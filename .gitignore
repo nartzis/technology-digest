@@ -1,0 +1,29 @@
+# В репозиторий входят только скрипты сборки и этот файл.
+*
+!.gitignore
+!scripts/
+scripts/*
+!scripts/*.py
+
+# Секреты и локальные учётные данные не включаются даже при изменении правил выше.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.token
+*.tokens
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*
+
+# Локальные результаты и служебные файлы.
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.DS_Store
