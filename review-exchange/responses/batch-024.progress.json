@@ -1,0 +1,748 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-024",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T11:10:55.883680+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "packer",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/packer",
+          "quote": "building identical machine images for multiple platforms from a single source configuration.",
+          "supports": "Подготавливает образы машин из общей конфигурации для разных платформ."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготавливает образы машин из общей конфигурации для разных платформ."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "podman",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.podman.io/en/latest/",
+          "quote": "a daemonless, open source, Linux native tool",
+          "supports": "Собирает образы и управляет контейнерами на этапе разработки и эксплуатации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Собирает образы и управляет контейнерами на этапе разработки и эксплуатации."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "podman-desktop",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "графическое приложение для работы с контейнерами и Kubernetes",
+      "proposed_summary_ru": "Podman Desktop позволяет разработчику собирать и запускать контейнеры, просматривать образы и работать с ресурсами Kubernetes с рабочего стола.",
+      "evidence": [
+        {
+          "url": "https://github.com/podman-desktop/podman-desktop",
+          "quote": "A graphical tool for developing on containers and Kubernetes",
+          "supports": "Графический интерфейс локальной контейнерной разработки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Графический интерфейс локальной контейнерной разработки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "porter",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/getporter/porter",
+          "quote": "Package that into a versioned bundle distributed over standard Docker registries",
+          "supports": "Упаковывает инструменты и инструкции развёртывания в распространяемый комплект."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Упаковывает инструменты и инструкции развёртывания в распространяемый комплект."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "quarkus",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас разработки Java-приложений",
+      "proposed_summary_ru": "Quarkus предоставляет библиотеки и инструменты сборки Java-приложений для контейнерных сред. Полученные приложения можно развёртывать в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/quarkusio/quarkus",
+          "quote": "Container First framework for writing Java applications.",
+          "supports": "Сборка Java-приложений для запуска в контейнерах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сборка Java-приложений для запуска в контейнерах."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "radius",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа декларативного описания и доставки приложений",
+      "proposed_summary_ru": "Radius описывает сервисы и инфраструктурные зависимости приложения в одной конфигурации. Команды используют её для развёртывания и сопровождения приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/radius-project/radius",
+          "quote": "model an entire application — its services and the infrastructure they depend on",
+          "supports": "Связывает описание приложения с инфраструктурой."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает описание приложения с инфраструктурой."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "raftt",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "По https://www.raftt.io/ не удалось подтвердить функции и доступность исходного продукта."
+        }
+      ],
+      "comment": "По https://www.raftt.io/ не удалось подтвердить функции и доступность исходного продукта."
+    },
+    {
+      "id": "score",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/score-spec/spec",
+          "quote": "platform-agnostic Workload specification",
+          "supports": "Переносимое описание нагрузки для разных сред."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Переносимое описание нагрузки для разных сред."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "servicecomb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас разработки Java-микросервисов",
+      "proposed_summary_ru": "ServiceComb Java Chassis предоставляет компоненты для Java-микросервисов, включая удалённые вызовы и обнаружение сервисов. Разработчики используют их при создании распределённых приложений.",
+      "evidence": [
+        {
+          "url": "https://servicecomb.apache.org/",
+          "quote": "speed up building of microservice applications",
+          "supports": "Подготовка Java-микросервисов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка Java-микросервисов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "shipwright",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система сборки образов в Kubernetes",
+      "proposed_summary_ru": "Shipwright описывает сборку образа как ресурс Kubernetes и запускает её выбранным инструментом. Результат можно публиковать в реестре образов.",
+      "evidence": [
+        {
+          "url": "https://github.com/shipwright-io/build",
+          "quote": "a framework for building container images on Kubernetes",
+          "supports": "Сборка контейнерных образов в кластере."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сборка контейнерных образов в кластере."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "skaffold",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "утилита автоматизации сборки и развёртывания",
+      "proposed_summary_ru": "Skaffold связывает сборку образа, публикацию в реестре и развёртывание приложения. Разработчик может повторять этот цикл при изменении кода.",
+      "evidence": [
+        {
+          "url": "https://skaffold.dev/",
+          "quote": "handles the workflow for building, pushing and deploying your application",
+          "supports": "Координирует этапы сборки и развёртывания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует этапы сборки и развёртывания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "squash",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент отладки микросервисов Kubernetes",
+      "proposed_summary_ru": "Squash позволяет подключать отладчик к процессу сервиса в кластере Kubernetes. Разработчик может исследовать работу сервиса в его окружении.",
+      "evidence": [
+        {
+          "url": "https://github.com/solo-io/squash",
+          "quote": "The debugger for microservices",
+          "supports": "Отладка приложения после развёртывания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Отладка приложения после развёртывания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stacker",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сборщик образов OCI по YAML",
+      "proposed_summary_ru": "Stacker строит контейнерные образы OCI из декларативного описания YAML. На этапе сборки можно подготовить сопутствующие артефакты, например перечень компонентов ПО.",
+      "evidence": [
+        {
+          "url": "https://github.com/project-stacker/stacker",
+          "quote": "a tool for building OCI images natively via a declarative yaml format.",
+          "supports": "Подготовка образов для доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка образов для доставки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tanka",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/grafana/tanka",
+          "quote": "expresses your apps",
+          "supports": "Генерирует конфигурации Kubernetes из переиспользуемого кода Jsonnet."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Генерирует конфигурации Kubernetes из переиспользуемого кода Jsonnet."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "telepresence",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/telepresenceio/telepresence",
+          "quote": "Local development against a remote Kubernetes or OpenShift cluster",
+          "supports": "Связывает локальную разработку с сервисами удалённого кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает локальную разработку с сервисами удалённого кластера."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "tilt",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент автоматизации цикла разработки в Kubernetes",
+      "proposed_summary_ru": "Tilt связывает сборку и обновление приложения в Kubernetes с изменениями исходного кода. Разработчик описывает цикл в Tiltfile.",
+      "evidence": [
+        {
+          "url": "https://tilt.dev/",
+          "quote": "Already have a Dockerfile and a Kubernetes config?",
+          "supports": "Подготовка и повторный запуск приложения в среде разработки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка и повторный запуск приложения в среде разработки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "visual-studio-code-kubernetes-tools",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools",
+          "quote": "This extension was born from the",
+          "supports": "Расширение редактора для разработки и диагностики приложений Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Расширение редактора для разработки и диагностики приложений Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "vmapi",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/vm-api/vm-api",
+          "quote": "It defines portable VM configuration and a generic controller",
+          "supports": "Описывает виртуальные машины переносимой конфигурацией Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Описывает виртуальные машины переносимой конфигурацией Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "vmware-application-catalog",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каталог готовых программных компонентов",
+      "proposed_summary_ru": "Каталог предоставляет предварительно упакованные компоненты приложений. Текущая страница описывает Bitnami Secure Images и доступ к образам и чартам Helm.",
+      "evidence": [
+        {
+          "url": "https://tanzu.vmware.com/application-catalog",
+          "quote": "prepackaged application stacks",
+          "supports": "Поставка готовых компонентов. Ссылка ведёт на предложение Bitnami."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поставка готовых компонентов. Ссылка ведёт на предложение Bitnami."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "xregistry",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/xregistry/server",
+          "quote": "a metadata registry for discovering, validating, and versioning resources in distributed systems.",
+          "supports": "Реестр метаданных ресурсов и их версий."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Реестр метаданных ресурсов и их версий."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "yoke",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "менеджер пакетов Kubernetes с описанием на WebAssembly",
+      "proposed_summary_ru": "Yoke запускает пакет в виде программы WebAssembly, получает из неё манифесты и применяет их к Kubernetes. Инструмент отслеживает версии развёртывания.",
+      "evidence": [
+        {
+          "url": "https://github.com/yokecd/yoke",
+          "quote": "A flight is a wasm executable that outputs the Kubernetes resources",
+          "supports": "Генерирует и применяет описание приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Генерирует и применяет описание приложения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "akuity",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа непрерывной доставки приложений",
+      "proposed_summary_ru": "Akuity предоставляет средства доставки приложений Kubernetes на основе Argo CD и Kargo. Команды используют их для синхронизации конфигурации и продвижения изменений между средами.",
+      "evidence": [
+        {
+          "url": "https://akuity.io",
+          "quote": "Enterprise software delivery, from the creators of Argo CD and Kargo.",
+          "supports": "Доставка приложений между окружениями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Доставка приложений между окружениями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "appveyor",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В https://www.appveyor.com/ и https://www.appveyor.com/docs/ не удалось получить проверяемое описание поддерживаемых сред и функций продукта."
+        }
+      ],
+      "comment": "В https://www.appveyor.com/ и https://www.appveyor.com/docs/ не удалось получить проверяемое описание поддерживаемых сред и функций продукта."
+    },
+    {
+      "id": "argo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент непрерывной доставки Kubernetes по GitOps",
+      "proposed_summary_ru": "Argo CD следит за декларативной конфигурацией приложения в Git и синхронизирует с ней ресурсы Kubernetes. Он входит в семейство Argo.",
+      "evidence": [
+        {
+          "url": "https://github.com/argoproj/argo-cd",
+          "quote": "Argo CD is a declarative GitOps continuous delivery tool for Kubernetes.",
+          "supports": "Компонент Argo CD отвечает за непрерывную доставку."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Компонент Argo CD отвечает за непрерывную доставку."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "aws-codepipeline",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html",
+          "quote": "automate the steps required to release your software",
+          "supports": "Управляемая координация этапов сборки, тестирования и выпуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемая координация этапов сборки, тестирования и выпуска."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "azure-pipelines",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис непрерывной интеграции и доставки",
+      "proposed_summary_ru": "Azure Pipelines запускает задачи сборки, тестирования и развёртывания в конвейере. Команды задают этапы и среды выполнения, а результаты проверок видны в Azure DevOps.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines",
+          "quote": "Review detailed, customizable test results",
+          "supports": "Автоматизация проверок и выпуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизация проверок и выпуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bamboo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "самостоятельно размещаемый сервер CI/CD",
+      "proposed_summary_ru": "Bamboo Data Center выполняет сборки и тесты и управляет доставкой выпусков в целевые среды. Команды описывают эти операции в планах сборки и развёртывания.",
+      "evidence": [
+        {
+          "url": "https://www.atlassian.com/software/bamboo",
+          "quote": "Bamboo Data Center is a continuous delivery pipeline",
+          "supports": "Координирует конвейеры CI/CD. Текущая страница описывает Data Center."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует конвейеры CI/CD. Текущая страница описывает Data Center."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "buildkite",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://buildkite.com/",
+          "quote": "Self-hosted agents",
+          "supports": "Запускает задачи CI на агентах команды. Поставщик также предлагает размещённые агенты."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запускает задачи CI на агентах команды. Поставщик также предлагает размещённые агенты."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "bunnyshell",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис создания временных окружений",
+      "proposed_summary_ru": "Bunnyshell создаёт отдельную среду для проверки изменения приложения. Команда использует её для тестирования перед объединением изменений и выпуском.",
+      "evidence": [
+        {
+          "url": "https://bunnyshell.com/",
+          "quote": "Spin up production-like environments for every pull request.",
+          "supports": "Обеспечивает временные среды для проверок в CI/CD."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обеспечивает временные среды для проверок в CI/CD."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bytebase",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления изменениями баз данных",
+      "proposed_summary_ru": "Bytebase хранит историю изменений схемы и помогает согласовывать и применять миграции. Команды используют его для доставки изменений базы данных между средами.",
+      "evidence": [
+        {
+          "url": "https://github.com/bytebase/bytebase",
+          "quote": "Implement database schema version control",
+          "supports": "Контролирует применение миграций базы данных в конвейере выпуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контролирует применение миграций базы данных в конвейере выпуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

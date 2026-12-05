@@ -1,0 +1,756 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-010",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T06:00:12.964408+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "expontech",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт https://www.expontech.com/ не дал доступного первичного описания конкретного продукта. Формулировка о поставщике не устанавливает тип и назначение системы хранения."
+        }
+      ],
+      "comment": "Сайт https://www.expontech.com/ не дал доступного первичного описания конкретного продукта. Формулировка о поставщике не устанавливает тип и назначение системы хранения."
+    },
+    {
+      "id": "gluster",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая файловая система",
+      "proposed_summary_ru": "GlusterFS объединяет диски нескольких серверов в общие тома. Приложения используют файловый интерфейс для доступа к данным независимо от того, на каком узле они хранятся.",
+      "evidence": [
+        {
+          "url": "https://github.com/gluster/glusterfs",
+          "quote": "Gluster is a software defined distributed storage",
+          "supports": "Распределённое файловое хранение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределённое файловое хранение."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "google-persistent-disk",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемое блочное хранилище Google Cloud",
+      "proposed_summary_ru": "Persistent Disk предоставляет постоянные блочные тома для виртуальных машин и контейнерных нагрузок в Google Cloud. Том может служить загрузочным диском или хранить данные приложения.",
+      "evidence": [
+        {
+          "url": "https://docs.cloud.google.com/compute/docs/disks/persistent-disks",
+          "quote": "If you need block storage for a virtual machine (VM) instance or container",
+          "supports": "Подключаемые блочные тома для вычислительных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подключаемые блочные тома для вычислительных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hitachi",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.hitachivantara.com/en-us/products/storage-platforms",
+          "quote": "VSP One Block Storage for Mid-sized Enterprise datasheet",
+          "supports": "Запись обозначает поставщика корпоративных хранилищ. VSP One Block подтверждает пример блочного хранения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запись обозначает поставщика корпоративных хранилищ. VSP One Block подтверждает пример блочного хранения."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "hpe-storage",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "линейка систем хранения данных HPE",
+      "proposed_summary_ru": "HPE Storage объединяет продукты для хранения данных в корпоративной инфраструктуре. В линейку входят системы Alletra Storage, которые обслуживают постоянные данные приложений.",
+      "evidence": [
+        {
+          "url": "https://www.hpe.com/us/en/storage.html",
+          "quote": "HPE Alletra Storage MP B10000",
+          "supports": "Портфель систем хранения поставщика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Портфель систем хранения поставщика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "huawei",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "линейка систем хранения данных Huawei",
+      "proposed_summary_ru": "Huawei предлагает системы хранения OceanStor. Они используются как инфраструктурный уровень хранения данных приложений в центрах обработки данных.",
+      "evidence": [
+        {
+          "url": "https://e.huawei.com/en/products/storage",
+          "quote": "Huawei OceanStor A800 Storage Data Sheet",
+          "supports": "Запись относится к портфелю поставщика, а не к одному драйверу или продукту."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запись относится к портфелю поставщика, а не к одному драйверу или продукту."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hwameistor",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/hwameistor/hwameistor",
+          "quote": "It uses the CSI architecture to provide distributed services with local volumes",
+          "supports": "Предоставляет постоянные тома поверх локальных дисков узлов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет постоянные тома поверх локальных дисков узлов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "ibm-storage",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "портфель систем хранения IBM для контейнеров",
+      "proposed_summary_ru": "IBM предлагает средства хранения и защиты данных контейнерных приложений. Например, IBM Fusion предоставляет эти функции нагрузкам в Red Hat OpenShift.",
+      "evidence": [
+        {
+          "url": "https://www.ibm.com/products/storage-fusion",
+          "quote": "container-native data platform",
+          "supports": "Речь о продуктах хранения для контейнеров. Fusion — подтверждённый пример."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Речь о продуктах хранения для контейнеров. Fusion — подтверждённый пример."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "infinidat",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.infinidat.com/en",
+          "quote": "Unified block and file support",
+          "supports": "Портфель систем блочного и файлового хранения для приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Портфель систем блочного и файлового хранения для приложений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "infoscale-for-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система репликации и аварийного восстановления данных Kubernetes",
+      "proposed_summary_ru": "InfoScale for Kubernetes реплицирует постоянные данные приложений между кластерами. Команда использует реплики и средства восстановления для возобновления работы при отказе площадки.",
+      "evidence": [
+        {
+          "url": "https://assets.arctera.io/image/upload/v1768552616/InfoScale_for_Kubernetes_v1.pdf#page=3",
+          "quote": "InfoScale for Kubernetes manages the resiliency process with optimized replication between clusters",
+          "supports": "Защита постоянных данных и восстановление между кластерами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита постоянных данных и восстановление между кластерами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "inspur-storage",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "линейка систем хранения данных Inspur",
+      "proposed_summary_ru": "Inspur Storage — портфель систем хранения данных компании Inspur. Продукты этой линейки служат инфраструктурным уровнем для размещения данных приложений.",
+      "evidence": [
+        {
+          "url": "https://www.inspur.com/",
+          "quote": "storage products and solutions for their business development",
+          "supports": "Рубрика содержит портфель поставщика, а не отдельный продукт."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Рубрика содержит портфель поставщика, а не отдельный продукт."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "iomesh",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая система блочного хранения для Kubernetes",
+      "proposed_summary_ru": "IOMesh управляет дисками узлов и выделяет постоянные тома приложениям Kubernetes. Команда задаёт требования к хранилищу через StorageClass, а приложение запрашивает том через PVC.",
+      "evidence": [
+        {
+          "url": "https://www.iomesh.com/",
+          "quote": "Dynamically provision storage with PVC and StorageClass, providing local or distributed storage volumes.",
+          "supports": "Динамическое выделение постоянных томов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Динамическое выделение постоянных томов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ionir",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система хранения и переноса данных Kubernetes",
+      "proposed_summary_ru": "Ionir предоставляет постоянное хранилище приложениям Kubernetes. Средства управления данными помогают переносить их между средами.",
+      "evidence": [
+        {
+          "url": "https://ionir.com",
+          "quote": "container-native storage and data management platform for Kubernetes",
+          "supports": "Постоянное хранение и перенос данных контейнерных приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Постоянное хранение и перенос данных контейнерных приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "juicefs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая файловая система поверх объектного хранилища",
+      "proposed_summary_ru": "JuiceFS предоставляет приложениям файловый интерфейс POSIX. Данные хранятся в объектном хранилище, а метаданные обслуживает отдельный движок, например Redis.",
+      "evidence": [
+        {
+          "url": "https://github.com/juicedata/juicefs",
+          "quote": "supports the use of",
+          "supports": "В общем размещении предоставляет файловые тома; в ИИ-инфраструктуре обеспечивает общий доступ к наборам данных и артефактам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общем размещении предоставляет файловые тома; в ИИ-инфраструктуре обеспечивает общий доступ к наборам данных и артефактам."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общем размещении предоставляет файловые тома; в ИИ-инфраструктуре обеспечивает общий доступ к наборам данных и артефактам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "k8up",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/k8up-io/k8up",
+          "quote": "will handle PVC and application backups on a Kubernetes or OpenShift cluster.",
+          "supports": "Резервное копирование приложений и постоянных томов Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Резервное копирование приложений и постоянных томов Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kanister",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас управления данными приложений Kubernetes",
+      "proposed_summary_ru": "Kanister выполняет процедуры работы с данными приложения, описанные в шаблонах. Например, команда может задать согласованное резервное копирование и восстановление базы данных в кластере.",
+      "evidence": [
+        {
+          "url": "https://github.com/kanisterio/kanister",
+          "quote": "define, curate and run your first data protection workflow using Kanister blueprints",
+          "supports": "Операции с данными с учётом особенностей приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Операции с данными с учётом особенностей приложения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kasten",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.kasten.io/latest/",
+          "quote": "backup/restore, disaster recovery, and mobility of Kubernetes applications.",
+          "supports": "Резервное копирование, восстановление и перенос приложений Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Резервное копирование, восстановление и перенос приложений Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "linstor",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления реплицируемыми блочными томами",
+      "proposed_summary_ru": "LINSTOR управляет блочными томами на группе узлов и координирует их репликацию. В Kubernetes его используют как основу постоянного блочного хранения.",
+      "evidence": [
+        {
+          "url": "https://github.com/LINBIT/linstor-server",
+          "quote": "manages replicated volumes across a group of machines",
+          "supports": "Выделение и репликация блочных томов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выделение и репликация блочных томов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "longhorn",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённое блочное хранилище для Kubernetes",
+      "proposed_summary_ru": "Longhorn предоставляет приложениям постоянные блочные тома. Он реплицирует их данные на нескольких узлах кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/longhorn/longhorn",
+          "quote": "Longhorn is a distributed block storage system for Kubernetes.",
+          "supports": "Предоставляет постоянные блочные тома нагрузкам Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет постоянные блочные тома нагрузкам Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "minio",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "S3-совместимое объектное хранилище",
+      "proposed_summary_ru": "MinIO предоставляет доступ к объектам через совместимый с S3 API. Репозиторий открытой версии MinIO архивирован в апреле 2026 года.",
+      "evidence": [
+        {
+          "url": "https://github.com/minio/minio",
+          "quote": "This repository was archived by the owner on Apr 25, 2026.",
+          "supports": "Хранение объектов. Формулировки об ИИ относятся к продуктовому позиционированию и требуют уточнения конкретной редакции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение объектов. Формулировки об ИИ относятся к продуктовому позиционированию и требуют уточнения конкретной редакции."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mooncake",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kvcache-ai/Mooncake",
+          "quote": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
+          "supports": "Хранение и передача промежуточного кэша при распределённом выполнении языковых моделей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и передача промежуточного кэша при распределённом выполнении языковых моделей."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "moosefs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая сетевая файловая система",
+      "proposed_summary_ru": "MooseFS объединяет диски нескольких серверов и предоставляет приложениям общее файловое пространство. Клиенты обращаются к нему через файловый интерфейс.",
+      "evidence": [
+        {
+          "url": "https://github.com/moosefs/moosefs",
+          "quote": "Scalable Network Distributed File System",
+          "supports": "Файловый доступ к данным, размещённым на нескольких узлах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Файловый доступ к данным, размещённым на нескольких узлах."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "netapp",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "портфель систем хранения данных NetApp",
+      "proposed_summary_ru": "NetApp предлагает системы файлового, блочного и объектного хранения. Например, AFF обслуживает прикладные данные, а StorageGRID предоставляет объектное хранилище.",
+      "evidence": [
+        {
+          "url": "https://www.netapp.com/data-storage",
+          "quote": "file, block, and object workloads",
+          "supports": "Запись охватывает несколько семейств продуктов хранения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запись охватывает несколько семейств продуктов хранения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nokv",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "версионируемое хранилище рабочих пространств для ИИ",
+      "proposed_summary_ru": "NoKV хранит данные и артефакты в версионируемых рабочих пространствах. Вычислительные задания могут сохранять и читать контрольные точки через адаптеры Python и PyTorch.",
+      "evidence": [
+        {
+          "url": "https://github.com/NoKV-Lab/NoKV",
+          "quote": "Workbench-scoped fsspec, checkpoint helpers, and an optional torch Distributed Checkpoint reader/writer",
+          "supports": "В обеих рубриках хранит артефакты рабочих пространств. Для ИИ применим к сохранению контрольных точек обучения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках хранит артефакты рабочих пространств. Для ИИ применим к сохранению контрольных точек обучения."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках хранит артефакты рабочих пространств. Для ИИ применим к сохранению контрольных точек обучения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nutanix-data-services-for-kubernetes-ndk",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервисы защиты и репликации данных Kubernetes",
+      "proposed_summary_ru": "Nutanix Data Services for Kubernetes реплицирует постоянные данные приложений между площадками. Средства восстановления помогают возобновить работу нагрузки после сбоя.",
+      "evidence": [
+        {
+          "url": "https://www.nutanix.com/products/data-services-for-kubernetes",
+          "quote": "synchronous replication for file and block storage across sites.",
+          "supports": "Защита постоянного хранилища и восстановление приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита постоянного хранилища и восстановление приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ondat",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система постоянного хранения для Kubernetes",
+      "proposed_summary_ru": "Ondat предоставляет постоянное хранилище приложениям Kubernetes. В марте 2023 года Akamai объявила о соглашении о приобретении Ondat.",
+      "evidence": [
+        {
+          "url": "https://www.ir.akamai.com/news-releases/news-release-details/akamai-technologies-acquire-cloud-storage-technology-company",
+          "quote": "Ondat's technology delivers persistent storage directly onto any Kubernetes cluster",
+          "supports": "Постоянные данные рабочих нагрузок. Документация продукта по исходной ссылке недоступна."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Постоянные данные рабочих нагрузок. Документация продукта по исходной ссылке недоступна."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openebs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа постоянного хранения Kubernetes",
+      "proposed_summary_ru": "OpenEBS предоставляет приложениям постоянные тома Kubernetes. В зависимости от движка данные можно хранить на локальном диске узла или реплицировать между узлами.",
+      "evidence": [
+        {
+          "url": "https://github.com/openebs/openebs",
+          "quote": "Replicated storage NVMe / RDMA, Snapshots, Clones, High availability, CSI driver",
+          "supports": "Постоянное хранение для контейнерных приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Постоянное хранение для контейнерных приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openio",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В https://docs.openio.io/, https://openio.io/ и доступном тексте https://github.com/open-io/oio-sds не удалось подтвердить текущий статус проекта и характеристики системы. Проверенный адрес публикации OVHcloud также не дал текста."
+        }
+      ],
+      "comment": "В https://docs.openio.io/, https://openio.io/ и доступном тексте https://github.com/open-io/oio-sds не удалось подтвердить текущий статус проекта и характеристики системы. Проверенный адрес публикации OVHcloud также не дал текста."
+    },
+    {
+      "id": "pengyun-network",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт https://www.pengyunnetwork.cn/ не дал доступного первичного описания конкретного продукта. Назначение, интерфейсы и статус требуют дополнительного подтверждения."
+        }
+      ],
+      "comment": "Официальный сайт https://www.pengyunnetwork.cn/ не дал доступного первичного описания конкретного продукта. Назначение, интерфейсы и статус требуют дополнительного подтверждения."
+    },
+    {
+      "id": "piraeus-datastore",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/piraeusdatastore/piraeus-operator",
+          "quote": "The Piraeus Operator manages LINSTOR clusters in Kubernetes.",
+          "supports": "Управляет развёртыванием LINSTOR в Kubernetes для постоянного блочного хранения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет развёртыванием LINSTOR в Kubernetes для постоянного блочного хранения."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

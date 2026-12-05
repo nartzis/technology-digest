@@ -1,0 +1,1209 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-006",
+  "status": "assigned",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "fugue",
+    "gitguardian",
+    "goldilocks",
+    "grafeas",
+    "grype",
+    "in-toto",
+    "kaimon",
+    "keycloak",
+    "keylime",
+    "kics",
+    "kube-bench",
+    "kube-hunter",
+    "kubearmor",
+    "kubelinter",
+    "kubescape",
+    "kubewarden",
+    "kvantumci",
+    "kyverno",
+    "matano",
+    "metarget",
+    "mondoo",
+    "moresec",
+    "neuvector",
+    "nirmata-cloud-native-policy-manager",
+    "notary-project",
+    "oauth2-proxy",
+    "onam-security",
+    "open-policy-administration-layer-opal",
+    "open-policy-agent-opa",
+    "open-policy-containers"
+  ],
+  "cards": [
+    {
+      "id": "fugue",
+      "source_name": "Fugue",
+      "current": {
+        "display_name": "Fugue",
+        "homepage_url": "https://www.fugue.co",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Fugue позволяет командам облачной инженерии и безопасности работать быстрее и быть уверенными в своей облачной безопасности. Используйте Fugue для защиты всего жизненного цикла разработки — от инфраструктуры как кода до CI/CD и среды выполнения — с помощью унифицированного механизма политики на базе Open Policy Agent (OPA), стандарта с открытым исходным кодом для политики как кода.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.fugue.co",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Fugue empowers cloud engineering and security teams to move faster with confidence in their cloud security. Use Fugue to secure the entire development lifecycle—from infrastructure as code through CI/CD and runtime—using a unified policy engine powered by the Open Policy Agent (OPA), the open source standard for policy as code.",
+        "fact_source": "https://www.fugue.co",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Fugue",
+            "homepage_url": "https://www.fugue.co",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gitguardian",
+      "source_name": "GitGuardian",
+      "current": {
+        "display_name": "GitGuardian",
+        "homepage_url": "https://www.gitguardian.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "GitGuardian — это платформа безопасности кода для поколения DevOps, которая предлагает автоматическое обнаружение секретов, инфраструктуру как безопасность кода и возможности Honeytoken, облегчая жизненный цикл безопасной разработки программного обеспечения для команд разработчиков, безопасности и эксплуатации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.gitguardian.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "GitGuardian is the code security platform for the DevOps generation that offers automated Secrets Detection, Infra as Code Security,  and Honeytoken capabilities, facilitating a Secure Software Development Lifecycle for Dev, Sec, and Ops teams.",
+        "fact_source": "https://www.gitguardian.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "GitGuardian",
+            "homepage_url": "https://www.gitguardian.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "goldilocks",
+      "source_name": "Goldilocks",
+      "current": {
+        "display_name": "Goldilocks",
+        "homepage_url": "https://www.fairwinds.com/open-source-software",
+        "type": "инструмент рекомендаций по ресурсам Kubernetes",
+        "summary_ru": "Goldilocks анализирует фактическое потребление контейнеров через Vertical Pod Autoscaler и помогает подбирать requests и limits. Панель и рекомендации упрощают настройку CPU и памяти для рабочих нагрузок Kubernetes.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.fairwinds.com/open-source-software",
+        "repository_url": "https://github.com/FairwindsOps/goldilocks",
+        "cncf_status": null,
+        "original_text": "Fairwinds provides open source software for Kubernetes users. Learn more about the projects.",
+        "fact_source": "https://www.fairwinds.com/open-source-software",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Goldilocks",
+            "homepage_url": "https://www.fairwinds.com/open-source-software",
+            "repository_url": "https://github.com/FairwindsOps/goldilocks"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "grafeas",
+      "source_name": "Grafeas",
+      "current": {
+        "display_name": "Grafeas",
+        "homepage_url": "https://grafeas.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Открытый API метаданных артефактов для аудита и управления цепочкой поставок программного обеспечения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://grafeas.io/",
+        "repository_url": "https://github.com/grafeas/grafeas",
+        "cncf_status": null,
+        "original_text": "An open artifact metadata API to audit and govern your software supply chain.",
+        "fact_source": "https://grafeas.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Grafeas",
+            "homepage_url": "https://grafeas.io/",
+            "repository_url": "https://github.com/grafeas/grafeas"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "grype",
+      "source_name": "Grype",
+      "current": {
+        "display_name": "Grype",
+        "homepage_url": "https://github.com/anchore/grype",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Сканер уязвимостей для образов контейнеров и файловых систем.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/anchore/grype",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "A vulnerability scanner for container images and filesystems",
+        "fact_source": "https://github.com/anchore/grype",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Grype",
+            "homepage_url": "https://github.com/anchore/grype",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "in-toto",
+      "source_name": "in-toto",
+      "current": {
+        "display_name": "in-toto",
+        "homepage_url": "https://in-toto.io",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "in-toto — это платформа для защиты целостности цепочки поставок.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://in-toto.io",
+        "repository_url": "https://github.com/in-toto/in-toto",
+        "cncf_status": "graduated",
+        "original_text": "in-toto is a framework to protect supply chain integrity.",
+        "fact_source": "https://in-toto.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "in-toto",
+            "homepage_url": "https://in-toto.io",
+            "repository_url": "https://github.com/in-toto/in-toto"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kaimon",
+      "source_name": "kaimon",
+      "current": {
+        "display_name": "kaimon",
+        "homepage_url": "https://kaimon.co",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Kaimon — это платформа мониторинга целостности файлов для инфраструктуры Linux. Он использует eBPF для обнаружения несанкционированных изменений файлов и конфигурации на уровне ядра, а базовые показатели на основе искусственного интеллекта позволяют отличить рутинную деятельность по развертыванию от подлинных аномалий, создавая доказательства непрерывного аудита для SOC 2, HIPAA, PCI DSS и NIST SP 800-53.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kaimon.co",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "kaimon is a file integrity monitoring platform for Linux infrastructure. It uses eBPF to detect unauthorized file and configuration changes at the kernel level, with AI-driven baselining to distinguish routine deployment activity from genuine anomalies, producing continuous audit evidence for SOC 2, HIPAA, PCI DSS and NIST SP 800-53.",
+        "fact_source": "https://kaimon.co",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kaimon",
+            "homepage_url": "https://kaimon.co",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "keycloak",
+      "source_name": "Keycloak",
+      "current": {
+        "display_name": "Keycloak",
+        "homepage_url": "https://www.keycloak.org/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Keycloak — это решение для управления идентификацией и доступом с открытым исходным кодом для современных приложений и сервисов, построенное на основе стандартных протоколов отраслевой безопасности.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.keycloak.org/",
+        "repository_url": "https://github.com/keycloak/keycloak",
+        "cncf_status": "incubating",
+        "original_text": "Keycloak is an open-source identity and access management solution for modern applications and services,  built on top of industry security standard protocols.",
+        "fact_source": "https://www.keycloak.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Keycloak",
+            "homepage_url": "https://www.keycloak.org/",
+            "repository_url": "https://github.com/keycloak/keycloak"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "category": "AI Native Infra",
+          "subcategory": "Governance, Policy and Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "keylime",
+      "source_name": "Keylime",
+      "current": {
+        "display_name": "Keylime",
+        "homepage_url": "https://keylime.dev/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Начальная загрузка и поддержание доверия на периферии/облаке и Интернете вещей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://keylime.dev/",
+        "repository_url": "https://github.com/keylime/keylime",
+        "cncf_status": "sandbox",
+        "original_text": "Bootstrap & Maintain Trust on the Edge / Cloud and IoT.",
+        "fact_source": "https://keylime.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Keylime",
+            "homepage_url": "https://keylime.dev/",
+            "repository_url": "https://github.com/keylime/keylime"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kics",
+      "source_name": "KICS",
+      "current": {
+        "display_name": "KICS",
+        "homepage_url": "https://kics.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Находите уязвимости безопасности, проблемы соответствия требованиям и неправильные настройки инфраструктуры на ранних стадиях разработки вашей инфраструктуры как кода с помощью KICS от Checkmarx.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kics.io/",
+        "repository_url": "https://github.com/Checkmarx/kics",
+        "cncf_status": null,
+        "original_text": "Find security vulnerabilities, compliance issues, and infrastructure misconfigurations early in the development cycle of your infrastructure-as-code with KICS by Checkmarx.",
+        "fact_source": "https://kics.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KICS",
+            "homepage_url": "https://kics.io/",
+            "repository_url": "https://github.com/Checkmarx/kics"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kube-bench",
+      "source_name": "kube-bench",
+      "current": {
+        "display_name": "kube-bench",
+        "homepage_url": "https://github.com/aquasecurity/kube-bench",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Проверяет, развернут ли Kubernetes в соответствии с лучшими практиками безопасности, определенными в CIS Kubernetes Benchmark.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/aquasecurity/kube-bench",
+        "repository_url": "https://github.com/aquasecurity/kube-bench",
+        "cncf_status": null,
+        "original_text": "Checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark",
+        "fact_source": "https://github.com/aquasecurity/kube-bench",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kube-bench",
+            "homepage_url": "https://github.com/aquasecurity/kube-bench",
+            "repository_url": "https://github.com/aquasecurity/kube-bench"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kube-hunter",
+      "source_name": "kube-hunter",
+      "current": {
+        "display_name": "kube-hunter",
+        "homepage_url": "https://github.com/aquasecurity/kube-hunter",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Поиск слабых мест безопасности в кластерах Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/aquasecurity/kube-hunter",
+        "repository_url": "https://github.com/aquasecurity/kube-hunter",
+        "cncf_status": null,
+        "original_text": "Hunt for security weaknesses in Kubernetes clusters",
+        "fact_source": "https://github.com/aquasecurity/kube-hunter",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kube-hunter",
+            "homepage_url": "https://github.com/aquasecurity/kube-hunter",
+            "repository_url": "https://github.com/aquasecurity/kube-hunter"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubearmor",
+      "source_name": "KubeArmor",
+      "current": {
+        "display_name": "KubeArmor",
+        "homepage_url": "https://kubearmor.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Защита во время выполнения для Kubernetes и других облачных рабочих нагрузок. Kubearmor предоставляет систему наблюдения и применения политик для ограничения любого нежелательного и вредоносного поведения облачных рабочих нагрузок во время выполнения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubearmor.io/",
+        "repository_url": "https://github.com/kubearmor/kubearmor",
+        "cncf_status": "sandbox",
+        "original_text": "Runtime protection for Kubernetes & other cloud Workloads. Kubearmor provides a observability and policy enforcement system to restrict any unwanted, malicious behaviour of cloud-native workloads at runtime.",
+        "fact_source": "https://kubearmor.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeArmor",
+            "homepage_url": "https://kubearmor.io/",
+            "repository_url": "https://github.com/kubearmor/kubearmor"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubelinter",
+      "source_name": "KubeLinter",
+      "current": {
+        "display_name": "KubeLinter",
+        "homepage_url": "https://docs.kubelinter.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "KubeLinter анализирует YAML-файлы Kubernetes и диаграммы Helm и проверяет их на соответствие различным передовым практикам, уделяя особое внимание готовности к работе и безопасности.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.kubelinter.io/",
+        "repository_url": "https://github.com/stackrox/kube-linter",
+        "cncf_status": null,
+        "original_text": "KubeLinter analyzes Kubernetes YAML files and Helm charts, and checks them against a variety of best practices, with a focus on production readiness and security.",
+        "fact_source": "https://docs.kubelinter.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeLinter",
+            "homepage_url": "https://docs.kubelinter.io/",
+            "repository_url": "https://github.com/stackrox/kube-linter"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubescape",
+      "source_name": "Kubescape",
+      "current": {
+        "display_name": "Kubescape",
+        "homepage_url": "https://kubescape.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Kubescape — это платформа безопасности и соответствия требованиям с открытым исходным кодом, которая сканирует кластеры, файлы манифеста Kubernetes (файлы YAML и диаграммы Helm), репозитории кода, реестры контейнеров и образы. Он обнаруживает неправильные конфигурации в соответствии с такими структурами, как NSA-CISA, MITRE ATT&CK® и CIS, а также уязвимости программного обеспечения и рассчитывает оценки риска.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubescape.io/",
+        "repository_url": "https://github.com/kubescape/kubescape",
+        "cncf_status": "incubating",
+        "original_text": "Kubescape is an open source security and compliance platform that scans clusters, Kubernetes manifest files (YAML files, and Helm charts), code repositories, container registries and images. It detects misconfigurations according to frameworks such as the NSA-CISA,  MITRE ATT&CK® and CIS, as well as software vulnerabilities, and calculates risk scores.",
+        "fact_source": "https://kubescape.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubescape",
+            "homepage_url": "https://kubescape.io/",
+            "repository_url": "https://github.com/kubescape/kubescape"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubewarden",
+      "source_name": "Kubewarden",
+      "current": {
+        "display_name": "Kubewarden",
+        "homepage_url": "https://www.kubewarden.io",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Kubewarden — это платформа безопасности с открытым исходным кодом для Kubernetes: набор дополнительных компонентов для защиты ваших рабочих нагрузок на протяжении всего жизненного цикла, от допуска до выполнения. Он включает в себя Admission Controller (движок политик, основанный на политиках WebAssembly, написанных на CEL, Rego, Rust, Go, YAML и других), Network Enforcer, Runtime Enforcer и сканер SBOM.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubewarden.io",
+        "repository_url": "https://github.com/kubewarden/adm-controller",
+        "cncf_status": "sandbox",
+        "original_text": "Kubewarden is an open source security platform for Kubernetes: a set of complementary components to secure your workloads across the entire lifecycle, from admission to runtime. It includes the Admission Controller (a policy engine powered by WebAssembly policies written in CEL, Rego, Rust, Go, YAML, and others), the Network Enforcer, the Runtime Enforcer, and the SBOM Scanner.",
+        "fact_source": "https://www.kubewarden.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubewarden",
+            "homepage_url": "https://www.kubewarden.io",
+            "repository_url": "https://github.com/kubewarden/adm-controller"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kvantumci",
+      "source_name": "KvantumCI",
+      "current": {
+        "display_name": "KvantumCI",
+        "homepage_url": "https://kvantumci.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "KvantumCI постоянно проверяет и обеспечивает безопасность создания программного обеспечения и искусственного интеллекта, обеспечивая управление командами DevOps, Security и SRE в едином контексте.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kvantumci.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "KvantumCI continuously verifies and secures how software and AI are built, providing governance for DevOps, Security, and SRE teams under a unified context. It connects to GitHub, GitLab, and Azure Repos to detect missing or misconfigured security scans, pipeline gates, repository governance, and AI/MLOps guardrails across CI/CD, provides pipeline-aware remediation, and produces audit-ready SBOM, CBOM, AIBOM, and MLBOM evidence on every run. The open source kvantumci CLI lets scripts, CI jobs, and AI agents drive verifications safely via JSON output.",
+        "fact_source": "https://kvantumci.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KvantumCI",
+            "homepage_url": "https://kvantumci.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kyverno",
+      "source_name": "Kyverno",
+      "current": {
+        "display_name": "Kyverno",
+        "homepage_url": "https://kyverno.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Единая политика как код.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kyverno.io/",
+        "repository_url": "https://github.com/kyverno/kyverno",
+        "cncf_status": "graduated",
+        "original_text": "Unified Policy as Code.",
+        "fact_source": "https://github.com/kyverno/kyverno",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kyverno",
+            "homepage_url": "https://kyverno.io/",
+            "repository_url": "https://github.com/kyverno/kyverno"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "category": "AI Native Infra",
+          "subcategory": "Governance, Policy and Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "matano",
+      "source_name": "Matano",
+      "current": {
+        "display_name": "Matano",
+        "homepage_url": "https://www.matano.dev",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Платформа озера безопасности с открытым исходным кодом для AWS",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.matano.dev",
+        "repository_url": "https://github.com/matanolabs/matano",
+        "cncf_status": null,
+        "original_text": "Open source security lake platform for AWS",
+        "fact_source": "https://www.matano.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Matano",
+            "homepage_url": "https://www.matano.dev",
+            "repository_url": "https://github.com/matanolabs/matano"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "metarget",
+      "source_name": "Metarget",
+      "current": {
+        "display_name": "Metarget",
+        "homepage_url": "https://github.com/Metarget/metarget",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Metatarget — это фреймворк, обеспечивающий автоматическое создание уязвимых облачных инфраструктур.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/Metarget/metarget",
+        "repository_url": "https://github.com/Metarget/metarget",
+        "cncf_status": null,
+        "original_text": "Metarget is a framework providing automatic constructions of vulnerable cloud native infrastructures.",
+        "fact_source": "https://github.com/Metarget/metarget",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Metarget",
+            "homepage_url": "https://github.com/Metarget/metarget",
+            "repository_url": "https://github.com/Metarget/metarget"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mondoo",
+      "source_name": "Mondoo",
+      "current": {
+        "display_name": "Mondoo",
+        "homepage_url": "https://mondoo.com",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Безопасность облачной инфраструктуры для всего вашего автопарка",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mondoo.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Cloud native infrastructure security for your entire fleet",
+        "fact_source": "https://mondoo.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mondoo",
+            "homepage_url": "https://mondoo.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "moresec",
+      "source_name": "MoreSec",
+      "current": {
+        "display_name": "MoreSec",
+        "homepage_url": "https://www.moresec.cn/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Платформа Moresec Shangfu Cloud Native Protection Platform — это модель защиты безопасности, основанная на концепции облачной среды. Учитывая характеристики жизненного цикла облачных приложений, он включает в себя многие этапы защиты безопасности, включая создание НИОКР, тестирование безопасности, контроль образов, развертывание контейнера, работу контейнера и т. д.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.moresec.cn/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Moresec Shangfu Cloud Native Protection Platform is a security protection model based on the concept of cloud native. In view of the characteristics  of cloud native application life-cycle, it involves in many stages of security protection, including R&D construction, security testing, image  control, container deployment, container operation, etc. Shangfu also integrates security with development which means providing feedback of the  application security condition through correlating operation asset, and promoting the iteration and upgrade of application. Whereupon, a closed  loop of efficient cloud native application security risk is created, covering the whole stages of DevSecOps.",
+        "fact_source": "https://www.moresec.cn/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MoreSec",
+            "homepage_url": "https://www.moresec.cn/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "neuvector",
+      "source_name": "NeuVector",
+      "current": {
+        "display_name": "NeuVector",
+        "homepage_url": "https://neuvector.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Платформа безопасности контейнеров полного жизненного цикла NeuVector обеспечивает единственную облачную безопасность с бескомпромиссной комплексной защитой, от защиты уязвимостей DevOps до автоматизированной безопасности во время выполнения, а также включает в себя настоящий межсетевой экран контейнера уровня 7.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://neuvector.com/",
+        "repository_url": "https://github.com/neuvector/neuvector",
+        "cncf_status": null,
+        "original_text": "NeuVector Full Lifecycle Container Security Platform delivers the only cloud-native security with uncompromising end-to-end protection from DevOps vulnerability protection to automated run-time security, and featuring a true Layer 7 container firewall.",
+        "fact_source": "https://neuvector.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NeuVector",
+            "homepage_url": "https://neuvector.com/",
+            "repository_url": "https://github.com/neuvector/neuvector"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nirmata-cloud-native-policy-manager",
+      "source_name": "Nirmata Cloud Native Policy Manager",
+      "current": {
+        "display_name": "Nirmata Cloud Native Policy Manager",
+        "homepage_url": "https://www.nirmata.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Решение позволяет командам DevSecOps обеспечивать безопасность, соответствие требованиям и эксплуатационную готовность своих рабочих нагрузок и кластеров Kubernetes. Автоматизируя создание, развертывание и управление жизненным циклом интеллектуальных ограждений на основе политик, клиенты могут получать ценную информацию, оповещения и отчеты, а также обеспечивать эффективное сотрудничество групп разработки и эксплуатации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.nirmata.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The solution enables DevSecOps teams to ensure the security, compliance, and operational readiness of their Kubernetes workloads and clusters. By automating the creation, deployment, and lifecycle management of policy-based Intelligent Guardrails, customers can gain insights, alerts, and reports, and enable effective collaboration across development and operations teams.",
+        "fact_source": "https://www.nirmata.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nirmata Cloud Native Policy Manager",
+            "homepage_url": "https://www.nirmata.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "notary-project",
+      "source_name": "Notary Project",
+      "current": {
+        "display_name": "Notary Project",
+        "homepage_url": "https://notaryproject.dev/",
+        "type": "инструмент подписания и проверки артефактов",
+        "summary_ru": "Notary Project подписывает контейнерные образы и другие артефакты OCI и проверяет их происхождение и целостность. Спецификации и CLI помогают связывать подписи с реестром и применять требования доверия перед развёртыванием.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://notaryproject.dev/",
+        "repository_url": "https://github.com/notaryproject/notation",
+        "cncf_status": "incubating",
+        "original_text": "A CLI tool to sign and verify artifacts",
+        "fact_source": "https://notaryproject.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Notary Project",
+            "homepage_url": "https://notaryproject.dev/",
+            "repository_url": "https://github.com/notaryproject/notation"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oauth2-proxy",
+      "source_name": "OAuth2 Proxy",
+      "current": {
+        "display_name": "OAuth2 Proxy",
+        "homepage_url": "https://oauth2-proxy.github.io/oauth2-proxy/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Универсальный обратный прокси-сервер, обеспечивающий аутентификацию с помощью Google, Azure, OpenID Connect и многих других поставщиков удостоверений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://oauth2-proxy.github.io/oauth2-proxy/",
+        "repository_url": "https://github.com/oauth2-proxy/oauth2-proxy",
+        "cncf_status": "sandbox",
+        "original_text": "A generic reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more identity providers.",
+        "fact_source": "https://oauth2-proxy.github.io/oauth2-proxy/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OAuth2 Proxy",
+            "homepage_url": "https://oauth2-proxy.github.io/oauth2-proxy/",
+            "repository_url": "https://github.com/oauth2-proxy/oauth2-proxy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "onam-security",
+      "source_name": "Onam Security",
+      "current": {
+        "display_name": "Onam Security",
+        "homepage_url": "https://www.onamsecurity.com/solutions/kubernetes",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Мультиоблачные CSPM и CNAPP, которые проверяют кластеры Kubernetes и учетные записи AWS, Azure, Google Cloud, OCI, Alibaba Cloud и IBM Cloud на соответствие правилам состояния каждого облака, ранжируют пути атак и сопоставляют результаты с системами обеспечения соответствия.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.onamsecurity.com/solutions/kubernetes",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Multi-cloud CSPM and CNAPP that checks Kubernetes clusters and AWS, Azure, Google Cloud, OCI, Alibaba Cloud and IBM Cloud accounts against per-cloud posture rules, ranks attack paths and maps findings to compliance frameworks.",
+        "fact_source": "https://www.onamsecurity.com/solutions/kubernetes",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Onam Security",
+            "homepage_url": "https://www.onamsecurity.com/solutions/kubernetes",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "open-policy-administration-layer-opal",
+      "source_name": "Open Policy Administration Layer (OPAL)",
+      "current": {
+        "display_name": "Open Policy Administration Layer (OPAL)",
+        "homepage_url": "https://www.opal.ac",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Администрирование политик и данных, распространение и обновления в реальном времени поверх агентов политики (OPA, Cedar,...)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.opal.ac",
+        "repository_url": "https://github.com/permitio/opal",
+        "cncf_status": null,
+        "original_text": "Policy and data administration, distribution, and real-time updates on top of Policy Agents (OPA, Cedar, ...)",
+        "fact_source": "https://www.opal.ac",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Open Policy Administration Layer (OPAL)",
+            "homepage_url": "https://www.opal.ac",
+            "repository_url": "https://github.com/permitio/opal"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "open-policy-agent-opa",
+      "source_name": "Open Policy Agent (OPA)",
+      "current": {
+        "display_name": "Open Policy Agent (OPA)",
+        "homepage_url": "https://www.openpolicyagent.org/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Механизм политики общего назначения с открытым исходным кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.openpolicyagent.org/",
+        "repository_url": "https://github.com/open-policy-agent/opa",
+        "cncf_status": "graduated",
+        "original_text": "An open source, general-purpose policy engine",
+        "fact_source": "https://www.openpolicyagent.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Open Policy Agent (OPA)",
+            "homepage_url": "https://www.openpolicyagent.org/",
+            "repository_url": "https://github.com/open-policy-agent/opa"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "embedded-functions",
+          "category": "Serverless",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "open-policy-containers",
+      "source_name": "Open Policy Containers",
+      "current": {
+        "display_name": "Open Policy Containers",
+        "homepage_url": "https://openpolicycontainers.com",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Интерфейс командной строки на основе Docker для создания, маркировки, отправки, извлечения и подписания политик OPA в и из реестров, совместимых с OCI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openpolicycontainers.com",
+        "repository_url": "https://github.com/opcr-io/policy",
+        "cncf_status": "sandbox",
+        "original_text": "A docker-inspired CLI for building, tagging, pushing, pulling, and signing OPA policies to and from OCI-compliant registries.",
+        "fact_source": "https://openpolicycontainers.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Open Policy Containers",
+            "homepage_url": "https://openpolicycontainers.com",
+            "repository_url": "https://github.com/opcr-io/policy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

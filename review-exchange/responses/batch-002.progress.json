@@ -1,0 +1,781 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-002",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T04:42:14.658773+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "akri",
+      "verdict": "confirmed",
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/project-akri/akri",
+          "quote": "Akri's Discovery Handlers look for the device and inform the Agent of discovered devices.",
+          "supports": "Обнаружение устройств и их передача агенту Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует подготовку доступа к устройствам на узлах."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "ansible",
+      "verdict": "confirmed",
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/ansible/ansible",
+          "quote": "It handles configuration management, application deployment, cloud provisioning, ad-hoc task execution, network automation, and multi-node orchestration.",
+          "supports": "Подтверждены автоматизация состояния и запуск операций."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Настройка узлов и повторяемые операции."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apollo",
+      "verdict": "revise",
+      "proposed_type": "сервер централизованной конфигурации микросервисов",
+      "proposed_summary_ru": "Apollo хранит настройки приложений централизованно и распространяет изменения на запущенные сервисы. Команды управляют конфигурацией разных окружений из общего центра.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/apolloconfig/apollo",
+          "quote": "Apollo is a reliable configuration management system suitable for microservice configuration management scenarios.",
+          "supports": "Управляет конфигурацией микросервисов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка и сопровождение конфигурации приложений."
+        }
+      ],
+      "comment": "Уточнить объект управления."
+    },
+    {
+      "id": "atlantis",
+      "verdict": "revise",
+      "proposed_type": "сервер автоматизации Terraform через pull request",
+      "proposed_summary_ru": "Atlantis запускает планирование изменений Terraform при работе с pull request. После проверки команда может применить план через тот же процесс согласования.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://www.runatlantis.io/",
+          "quote": "Atlantis Terraform Pull Request Automation",
+          "supports": "Привязывает операции Terraform к PR."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует согласование и применение конфигурации инфраструктуры."
+        }
+      ],
+      "comment": "Исправить буквальный перевод pull request."
+    },
+    {
+      "id": "aws-cloudformation",
+      "verdict": "confirmed",
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html",
+          "quote": "A template describes all your resources and their properties.",
+          "supports": "Подтверждает декларативный шаблон и жизненный цикл стека."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка инфраструктуры AWS из шаблона."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "bosh",
+      "verdict": "revise",
+      "proposed_type": "набор инструментов развёртывания и сопровождения распределённых систем",
+      "proposed_summary_ru": "BOSH формирует выпуски программного обеспечения, развёртывает их на виртуальных машинах и управляет обновлениями и восстановлением экземпляров.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/cloudfoundry/bosh",
+          "quote": "BOSH is a project that unifies release engineering, deployment, and lifecycle management of small and large-scale cloud software.",
+          "supports": "Объединяет выпуск, развёртывание и эксплуатацию."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует подготовку виртуальных машин и эксплуатацию развёрнутого ПО."
+        }
+      ],
+      "comment": "«Разработка выпусков» требует пояснения."
+    },
+    {
+      "id": "bub",
+      "verdict": "revise",
+      "proposed_type": "расширяемая среда выполнения ИИ-агентов",
+      "proposed_summary_ru": "Bub запускает ИИ-агента и подключает дополнительные возможности через плагины. Его можно встроить в собственное приложение.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/bubbuild/bub",
+          "quote": "A tiny agent runtime, composable with plugins.",
+          "supports": "Среда выполнения агентов расширяется плагинами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "revise",
+          "proposed_role_ru": "Bub предоставляет среду запуска для агентных сценариев автоматизации.",
+          "comment": "В рубрике нужно уточнить предмет автоматизации."
+        }
+      ],
+      "comment": "Заменить слоган конкретным назначением."
+    },
+    {
+      "id": "cadence-workflow",
+      "verdict": "revise",
+      "proposed_type": "движок длительных рабочих процессов",
+      "proposed_summary_ru": "Cadence координирует выполнение шагов длительного процесса и сохраняет его состояние. При сбое рабочий процесс можно продолжить с учётом уже выполненных шагов.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/cadence-workflow/cadence",
+          "quote": "for building and running scalable, fault-tolerant, and long-running workflows",
+          "supports": "Движок выполняет длительные процессы с обработкой сбоев."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует многошаговые операции."
+        }
+      ],
+      "comment": "Исправить перевод fault-tolerant и назвать объект оркестрации."
+    },
+    {
+      "id": "caipe",
+      "verdict": "revise",
+      "proposed_type": "платформа создания и эксплуатации ИИ-агентов",
+      "proposed_summary_ru": "CAIPE помогает создавать и развёртывать ИИ-агентов для инженерных команд. Через платформу команда подключает инструменты и источники знаний, задаёт доступ и наблюдает за работой агентов.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/caipe-io/ai-platform-engineering",
+          "quote": "a platform for building, deploying, and managing AI agents and workflows",
+          "supports": "Подтверждена платформа управления агентами и процессами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "revise",
+          "proposed_role_ru": "В платформенной инженерии CAIPE подключает агентов к инструментам сопровождения инфраструктуры.",
+          "comment": "Нужно назвать сценарий инфраструктурной автоматизации."
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "revise",
+          "proposed_role_ru": "CAIPE предоставляет среду развёртывания и управления агентами, их инструментами и доступом.",
+          "comment": "Добавить роль платформы в агентной системе."
+        }
+      ],
+      "comment": "Автономность зависит от настроенного агента."
+    },
+    {
+      "id": "cdk-for-kubernetes-cdk8s",
+      "verdict": "revise",
+      "proposed_type": "каркас программного описания ресурсов Kubernetes",
+      "proposed_summary_ru": "cdk8s позволяет описывать ресурсы Kubernetes на языках программирования. Из этого кода инструмент генерирует манифесты, которые затем применяют к кластеру.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://cdk8s.io/",
+          "quote": "cdk8s apps synthesize into standard Kubernetes manifests",
+          "supports": "Код преобразуется в обычные манифесты Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Работает на этапе подготовки конфигурации Kubernetes."
+        }
+      ],
+      "comment": "Добавить результат работы инструмента."
+    },
+    {
+      "id": "cfengine",
+      "verdict": "revise",
+      "proposed_type": "система управления конфигурацией узлов",
+      "proposed_summary_ru": "CFEngine применяет заданные политики конфигурации и поддерживает настройки компьютеров. Администратор использует его для сопровождения парка узлов.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/cfengine/core",
+          "quote": "Its primary function is to provide automated configuration and maintenance of large-scale computer systems.",
+          "supports": "Автоматизирует настройку и сопровождение систем."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Настройка и сопровождение узлов."
+        }
+      ],
+      "comment": "Заменить рекламный призыв."
+    },
+    {
+      "id": "chaterm",
+      "verdict": "revise",
+      "proposed_type": "терминал с ИИ-помощником для эксплуатации инфраструктуры",
+      "proposed_summary_ru": "Chaterm объединяет терминал и ИИ-помощника. Он использует контекст серверного сеанса, чтобы предлагать команды для развёртывания и диагностики.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/chaterm/Chaterm",
+          "quote": "Open source AI terminal for cloud and infrastructure management",
+          "supports": "Терминал для операций с облаком и инфраструктурой."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "revise",
+          "proposed_role_ru": "Оператор использует Chaterm для выполнения инфраструктурных операций из терминала.",
+          "comment": "Уточнить роль терминала."
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "revise",
+          "proposed_role_ru": "ИИ-помощник Chaterm предлагает команды с учётом контекста серверного сеанса.",
+          "comment": "Добавить агентную роль."
+        }
+      ],
+      "comment": "Назвать точку применения вместо перечня EC2, баз данных и Kubernetes."
+    },
+    {
+      "id": "chef-infra",
+      "verdict": "revise",
+      "proposed_type": "система управления конфигурацией узлов",
+      "proposed_summary_ru": "Chef Infra описывает настройки узлов в рецептах. Клиент применяет рецепты на управляемых машинах, например устанавливает пакеты и настраивает службы.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/chef/chef",
+          "quote": "Chef Infra is a configuration management tool designed to bring automation to your entire infrastructure.",
+          "supports": "Репозиторий описывает конкретный инструмент управления конфигурацией."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сопровождает конфигурацию узлов."
+        }
+      ],
+      "comment": "Исходный текст описывает зонтичный бренд и маркетинг."
+    },
+    {
+      "id": "cloud-custodian",
+      "verdict": "revise",
+      "proposed_type": "движок политик для облачных ресурсов",
+      "proposed_summary_ru": "Cloud Custodian проверяет облачные ресурсы по политикам в YAML. Политика отбирает ресурсы и задаёт действие, например уведомление о нарушении.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/cloud-custodian/cloud-custodian",
+          "quote": "DSL in yaml for policies to query, filter, and take actions on resources",
+          "supports": "Политики отбирают облачные ресурсы и задают действия с ними."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует контроль состояния облачных ресурсов."
+        }
+      ],
+      "comment": "Раскрыть последовательность действий вместо кальки DSL."
+    },
+    {
+      "id": "cloudify",
+      "verdict": "confirmed",
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://docs.cloudify.co/latest/",
+          "quote": "enables you to model applications and services and automate their entire life cycle",
+          "supports": "Оркестрация жизненного цикла приложений и сервисов через модели."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Шаблоны развёртывания и оркестрация ресурсов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "couler",
+      "verdict": "revise",
+      "proposed_type": "интерфейс программного описания рабочих процессов",
+      "proposed_summary_ru": "Couler позволяет описывать рабочие процессы на Python и передавать их поддерживаемому движку, например Argo Workflows. Код описывает шаги и связи между ними, а движок выполняет процесс.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/couler-proj/couler",
+          "quote": "Unified Interface for Constructing and Managing Workflows on different workflow engines",
+          "supports": "Единый интерфейс поверх движков."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизация последовательностей задач."
+        }
+      ],
+      "comment": "Перевести workflow engine как «движок рабочих процессов» и назвать границу исполнения."
+    },
+    {
+      "id": "foreman",
+      "verdict": "revise",
+      "proposed_type": "система подготовки и сопровождения серверов",
+      "proposed_summary_ru": "Foreman автоматизирует развёртывание физических и виртуальных серверов. Администратор использует его для подготовки новых машин и управления существующими узлами.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://theforeman.org/",
+          "quote": "Foreman is a complete lifecycle management tool for physical and virtual servers.",
+          "supports": "Управляет жизненным циклом физических и виртуальных серверов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка узлов и повторяемые административные операции."
+        }
+      ],
+      "comment": "Добавить масштаб и место в архитектуре."
+    },
+    {
+      "id": "goose",
+      "verdict": "revise",
+      "proposed_type": "расширяемый ИИ-агент для задач разработки",
+      "proposed_summary_ru": "goose работает в среде разработки. Через подключённую модель и инструменты он может изменять файлы проекта, выполнять команды и запускать тесты.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/block/goose",
+          "quote": "an open source, extensible AI agent that goes beyond code suggestions",
+          "supports": "Расширяемый ИИ-агент с действиями в рабочей среде."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "revise",
+          "proposed_role_ru": "goose автоматизирует операции в рабочей среде разработчика через доступные ему инструменты.",
+          "comment": "В инфраструктурной рубрике важно указать конкретный сценарий."
+        }
+      ],
+      "comment": "Снять обещание совместимости с любой моделью."
+    },
+    {
+      "id": "gthulhu",
+      "verdict": "revise",
+      "proposed_type": "платформа наблюдения и настройки планирования CPU",
+      "proposed_summary_ru": "Gthulhu собирает данные о планировании процессов в Linux с помощью eBPF. На совместимых узлах проект также использует sched_ext для управления планированием рабочих нагрузок.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/Gthulhu/Gthulhu",
+          "quote": "The eBPF monitor does not require `sched_ext`. Custom CPU scheduling does.",
+          "supports": "Мониторинг отделён от настраиваемого планирования CPU."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Настраивает вычислительное поведение узлов."
+        }
+      ],
+      "comment": "Развести сбор сигналов и изменение планирования."
+    },
+    {
+      "id": "idem-project",
+      "verdict": "revise",
+      "proposed_type": "инструмент декларативного управления облачными ресурсами",
+      "proposed_summary_ru": "Idem описывает желаемое состояние облачных ресурсов данными и применяет его через API поставщика. Из существующих ресурсов он также может сформировать декларативное описание.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://docs.idemproject.io/getting-started/en/latest/topics/gettingstarted/introducing.html",
+      "evidence": [
+        {
+          "url": "https://docs.idemproject.io/getting-started/en/latest/topics/gettingstarted/introducing.html",
+          "quote": "Idem works from plain data that declaratively represents a cloud environment",
+          "supports": "Декларативные данные описывают состояние облачной среды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка и сопровождение облачной конфигурации."
+        }
+      ],
+      "comment": "Заменить маркетинговые термины и использовать доступную документацию."
+    },
+    {
+      "id": "juju",
+      "verdict": "revise",
+      "proposed_type": "движок оркестрации приложений",
+      "proposed_summary_ru": "Juju развёртывает приложения, связывает их компоненты и управляет их жизненным циклом. Операции для конкретного приложения описывает charm, который можно использовать в Kubernetes или на виртуальных машинах.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://github.com/juju/juju",
+      "evidence": [
+        {
+          "url": "https://github.com/juju/juju",
+          "quote": "through special operators called ‘charms’",
+          "supports": "Juju управляет приложениями через операторы charms."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизация развёртывания, интеграции и сопровождения."
+        }
+      ],
+      "comment": "Текст и URL описывают JAAS. Предмет записи — Juju."
+    },
+    {
+      "id": "kagent",
+      "verdict": "revise",
+      "proposed_type": "платформа управления ИИ-агентами в Kubernetes",
+      "proposed_summary_ru": "kagent позволяет описывать и развёртывать ИИ-агентов в Kubernetes. Платформа управляет определениями агентов и их инструментов на уровне кластера.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://kagent.dev/",
+          "quote": "deploy, manage and govern AI agents on Kubernetes",
+          "supports": "Подтверждена роль управляющего слоя на Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "revise",
+          "proposed_role_ru": "Платформенная команда описывает конфигурацию агентов как ресурсы Kubernetes.",
+          "comment": "Уточнить объект автоматизации."
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "revise",
+          "proposed_role_ru": "kagent управляет развёртыванием агентов и подключением инструментов в Kubernetes.",
+          "comment": "Добавить роль управляющего слоя."
+        }
+      ],
+      "comment": "Отделить управление агентами от непосредственного исполнения."
+    },
+    {
+      "id": "kairos",
+      "verdict": "revise",
+      "proposed_type": "инструменты сборки неизменяемой Linux-системы для узлов",
+      "proposed_summary_ru": "Kairos помогает подготовить неизменяемый образ Linux для узла. Такой образ служит основой для развёртывания и сопровождения кластеров Kubernetes, в том числе на периферии сети.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://kairos.io/",
+          "quote": "an immutable image-based OS with the openness of a distro-agnostic build system",
+          "supports": "Неизменяемые образы ОС и сборка на разных базах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Работает на уровне подготовки и сопровождения ОС узлов."
+        }
+      ],
+      "comment": "Раскрыть смысл «метадистрибутива»."
+    },
+    {
+      "id": "kapitan",
+      "verdict": "revise",
+      "proposed_type": "генератор конфигураций на основе шаблонов",
+      "proposed_summary_ru": "Kapitan подставляет параметры окружения в общие шаблоны и формирует конфигурации для инструментов вроде Kubernetes и Terraform.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kapicorp/kapitan",
+          "quote": "Generic templated configuration management for Kubernetes, Terraform and other things",
+          "supports": "Шаблонная генерация конфигураций для разных систем."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка конфигураций до применения целевой системой."
+        }
+      ],
+      "comment": "Указать вход и результат."
+    },
+    {
+      "id": "kbind",
+      "verdict": "revise",
+      "proposed_type": "инструмент подключения API сервисов между кластерами Kubernetes",
+      "proposed_summary_ru": "kbind позволяет потребителю подключить API сервиса из другого кластера Kubernetes. Потребитель работает с предоставленными типами ресурсов через API своего кластера.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kbind-dev/kbind",
+          "quote": "The service CRDs get installed in the service consumer clusters",
+          "supports": "API сервиса представлен через CRD в кластере потребителя."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует подключение сервисов к кластерам потребителей."
+        }
+      ],
+      "comment": "Уточнить механизм вместо пересказа цели проекта."
+    },
+    {
+      "id": "kcl",
+      "verdict": "revise",
+      "proposed_type": "декларативный язык конфигурации с ограничениями",
+      "proposed_summary_ru": "KCL позволяет описывать структурированные настройки, задавать схемы и правила их проверки. Его применяют при подготовке конфигураций и политик для облачных систем.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kcl-lang/kcl",
+          "quote": "Define schemas with rule constraints for configuration data and validate them automatically.",
+          "supports": "Язык описывает и проверяет конфигурацию по схемам и ограничениям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка и проверка конфигурации перед применением."
+        }
+      ],
+      "comment": "Record означает запись как структуру данных."
+    },
+    {
+      "id": "kiosk",
+      "verdict": "revise",
+      "proposed_type": "расширение многопользовательского доступа для Kubernetes",
+      "proposed_summary_ru": "kiosk позволял командам самостоятельно создавать пространства имён в общем кластере Kubernetes. Администратор мог задавать шаблоны, которые применяются при их создании. Репозиторий архивирован в 2024 году.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/loft-sh/kiosk",
+          "quote": "This product is no longer actively maintained",
+          "supports": "Авторы сообщают о прекращении активного сопровождения и архивации репозитория."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "revise",
+          "proposed_role_ru": "kiosk автоматизировал выдачу пространств имён и применение шаблонов в общем кластере Kubernetes.",
+          "comment": "В размещении важен исторический статус."
+        }
+      ],
+      "comment": "Отметить архивирование репозитория независимо от наличия продукта в снимке Landscape."
+    },
+    {
+      "id": "kitops",
+      "verdict": "revise",
+      "proposed_type": "инструменты упаковки и версионирования артефактов машинного обучения",
+      "proposed_summary_ru": "KitOps упаковывает модели, данные, код и конфигурацию в артефакты OCI. Команда хранит и распространяет версии этих пакетов через реестр OCI.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kitops-ml/kitops",
+          "quote": "for packaging and versioning AI/ML models, datasets, code, and configuration into an OCI Artifact",
+          "supports": "KitOps упаковывает модель и связанные материалы в артефакт OCI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизация упаковки и доставки материалов для развёртывания моделей."
+        }
+      ],
+      "comment": "Продукт реализует упаковку, а совместимость опирается на OCI."
+    },
+    {
+      "id": "kosko",
+      "verdict": "revise",
+      "proposed_type": "генератор манифестов Kubernetes на TypeScript",
+      "proposed_summary_ru": "Kosko позволяет описывать манифесты Kubernetes на TypeScript и переиспользовать конфигурацию в разных окружениях. Сформированные манифесты можно проверить по схемам Kubernetes OpenAPI.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/tommy351/kosko",
+          "quote": "Validate against Kubernetes OpenAPI definitions.",
+          "supports": "Подтверждена проверка манифестов по определениям Kubernetes OpenAPI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготавливает манифесты до их применения в кластере."
+        }
+      ],
+      "comment": "Убрать обращение к читателю и уточнить, что именно проверяется."
+    },
+    {
+      "id": "kpt",
+      "verdict": "revise",
+      "proposed_type": "инструмент управления пакетами конфигурации Kubernetes",
+      "proposed_summary_ru": "kpt работает с пакетами декларативных манифестов Kubernetes. Он позволяет преобразовывать и проверять конфигурацию повторно используемыми функциями перед её применением.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kptdev/kpt",
+          "quote": "kpt makes configuration easy to create and transform, via reusable functions",
+          "supports": "Повторно используемые функции преобразуют декларативную конфигурацию."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготавливает конфигурацию Kubernetes к доставке и применению."
+        }
+      ],
+      "comment": "Заменить призыв описанием действия."
+    }
+  ]
+}

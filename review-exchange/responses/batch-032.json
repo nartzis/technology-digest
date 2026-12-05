@@ -1,0 +1,754 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-032",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T14:22:12.797066+00:00",
+  "completed_at": "2026-12-04T14:24:00.559597+00:00",
+  "results": [
+    {
+      "id": "portainer",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "интерфейс управления контейнерами",
+      "proposed_summary_ru": "Portainer — веб-интерфейс для управления контейнерами и приложениями в средах Docker, Podman и Kubernetes. Он подключается к инфраструктуре и позволяет управлять её ресурсами.",
+      "evidence": [
+        {
+          "url": "https://github.com/portainer/portainer",
+          "quote": "a free, lightweight container management UI for Docker, Swarm, Podman, Kubernetes, and ACI environments",
+          "supports": "README определяет Portainer как интерфейс управления. Для классификации в качестве PaaS нужно отдельное основание."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "README определяет Portainer как интерфейс управления. Для классификации в качестве PaaS нужно отдельное основание."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "salad",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа запуска контейнеров",
+      "proposed_summary_ru": "SaladCloud запускает контейнерные приложения на распределённой сети вычислительных устройств, включая узлы с GPU. Платформа распределяет экземпляры приложений по доступным ресурсам.",
+      "evidence": [
+        {
+          "url": "https://docs.salad.com/",
+          "quote": "Applications on SaladCloud are deployed as docker containers",
+          "supports": "Документация подтверждает запуск контейнеров и горизонтальное масштабирование. Число узлов и заявление о лидерстве исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает запуск контейнеров и горизонтальное масштабирование. Число узлов и заявление о лидерстве исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "scalingo",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://doc.scalingo.com/platform/deployment/buildpacks/intro",
+          "quote": "This image will be loaded by our servers to run and scale your app.",
+          "supports": "Документация описывает сборку образа приложения, его запуск и масштабирование средствами платформы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает сборку образа приложения, его запуск и масштабирование средствами платформы."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "sogou-c-workflow",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека C++",
+      "proposed_summary_ru": "Sogou C++ Workflow — библиотека для асинхронных сетевых операций и параллельных вычислений. Она используется внутри приложений и управляет выполнением задач.",
+      "evidence": [
+        {
+          "url": "https://github.com/sogou/workflow",
+          "quote": "C++ Parallel Computing and Asynchronous Networking Framework",
+          "supports": "README определяет проект как фреймворк C++. Размещение в PaaS не описывает архитектурную роль библиотеки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "revise",
+          "proposed_role_ru": "Библиотека асинхронного исполнения и сетевого ввода-вывода внутри приложений.",
+          "comment": "README определяет проект как фреймворк C++. Размещение в PaaS не описывает архитектурную роль библиотеки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tsuru",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа приложений с открытым кодом",
+      "proposed_summary_ru": "Tsuru — расширяемая PaaS с открытым кодом для развёртывания и сопровождения контейнерных приложений. Она берёт на себя операции с серверами, на которых работают приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/tsuru/tsuru",
+          "quote": "an extensible and open source Platform as a Service (PaaS)",
+          "supports": "README подтверждает тип платформы и её роль в доставке приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает тип платформы и её роль в доставке приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "yellowdog",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "планировщик вычислительных заданий",
+      "proposed_summary_ru": "YellowDog выделяет вычислительные ресурсы и планирует выполнение заданий в облаках и локальной инфраструктуре. Он используется для пакетных, высокопроизводительных и других ресурсоёмких нагрузок.",
+      "evidence": [
+        {
+          "url": "https://yellowdog.co/",
+          "quote": "compute provisioning and job scheduling solution",
+          "supports": "Сайт подтверждает подготовку ресурсов и планирование. Сервис отличается от PaaS для запуска прикладных контейнеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает подготовку ресурсов и планирование. Сервис отличается от PaaS для запуска прикладных контейнеров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "protego",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "технология защиты бессерверных приложений",
+      "proposed_summary_ru": "Protego разрабатывала технологию защиты бессерверных приложений во время выполнения. В 2019 году её приобрела Check Point, которая включила защиту бессерверных нагрузок в своё облачное предложение.",
+      "evidence": [
+        {
+          "url": "https://www.checkpoint.com/downloads/investor/2019-CHKP-form-20F.pdf#page=21",
+          "quote": "we acquired 100% of the share capital of Protego, a new serverless security technology company",
+          "supports": "Отчёт приобретателя подтверждает тождество, год и назначение Protego."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "security",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Отчёт приобретателя подтверждает тождество, год и назначение Protego."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "threat-stack",
+      "verdict": "revise",
+      "proposed_display_name": "F5 Distributed Cloud AIP (ранее Threat Stack)",
+      "proposed_homepage_url": "https://www.f5.com/ja_jp/glossary/threat-stack",
+      "proposed_type": "облачный сервис защиты инфраструктуры",
+      "proposed_summary_ru": "F5 Distributed Cloud App Infrastructure Protection, ранее Threat Stack, анализирует события облачных API, виртуальных машин, контейнеров и Kubernetes. Сервис обнаруживает подозрительную активность и формирует оповещения.",
+      "evidence": [
+        {
+          "url": "https://www.f5.com/ja_jp/glossary/threat-stack",
+          "quote": "Threat Stack is now called F5 Distributed Cloud App Infrastructure Protection (AIP).",
+          "supports": "F5 подтверждает переименование и функции обнаружения для облачных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "security",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "F5 подтверждает переименование и функции обнаружения для облачных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cloud-native-landscape",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "генератор интерактивных каталогов",
+      "proposed_summary_ru": "CNCF Landscape App — инструмент генерации интерактивных сайтов-каталогов технологий. Его использовали для построения CNCF Cloud Native Landscape.",
+      "evidence": [
+        {
+          "url": "https://github.com/cncf/landscapeapp",
+          "quote": "supports building interactive landscape websites such as the",
+          "supports": "Репозиторий описывает генератор, а не каталог как таковой. CNCF также поддерживает отдельный генератор Landscape2."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает генератор, а не каталог как таковой. CNCF также поддерживает отдельный генератор Landscape2."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dashbird",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://dashbird.io/",
+          "quote": "real-time monitoring and automated error detection",
+          "supports": "Сайт подтверждает наблюдаемость бессерверных приложений и обнаружение ошибок. Карточка описывает роль мониторинга облачных ресурсов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает наблюдаемость бессерверных приложений и обнаружение ошибок. Карточка описывает роль мониторинга облачных ресурсов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "hasura-graphql-engine",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер GraphQL API",
+      "proposed_summary_ru": "Hasura GraphQL Engine предоставляет API GraphQL поверх источников данных и проверяет права доступа. Он поддерживает подписки и может вызывать вебхуки при событиях в базе данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/hasura/graphql-engine",
+          "quote": "realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events.",
+          "supports": "README подтверждает API, контроль прав и событийные вебхуки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает API, контроль прав и событийные вебхуки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "lumigo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости",
+      "proposed_summary_ru": "Lumigo помогает наблюдать за микросервисами и бессерверными приложениями. Она связывает трассировки и журналы, чтобы локализовать сбои в распределённых запросах.",
+      "evidence": [
+        {
+          "url": "https://lumigo.io/",
+          "quote": "Observability in minutes for Lambda functions",
+          "supports": "Сайт подтверждает наблюдаемость Lambda и предоставляет отдельный раздел распределённой трассировки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает наблюдаемость Lambda и предоставляет отдельный раздел распределённой трассировки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "node-lambda",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент командной строки",
+      "proposed_summary_ru": "node-lambda запускает функции Node.js локально для проверки и развёртывает их в AWS Lambda.",
+      "evidence": [
+        {
+          "url": "https://github.com/motdotla/node-lambda",
+          "quote": "Command line tool to locally run and deploy your node.js application to Amazon Lambda",
+          "supports": "Официальный репозиторий подтверждает два режима, назначение и целевой сервис."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает два режима, назначение и целевой сервис."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "scar",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент запуска контейнерных задач в AWS Lambda",
+      "proposed_summary_ru": "SCAR позволяет запускать задачи из контейнерных образов в бессерверной среде AWS Lambda.",
+      "evidence": [
+        {
+          "url": "https://github.com/grycap/scar",
+          "quote": "Serverless Container-aware ARchitectures (e.g. Docker in AWS Lambda)",
+          "supports": "Официальный репозиторий раскрывает аббревиатуру и указывает Docker в AWS Lambda."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий раскрывает аббревиатуру и указывает Docker в AWS Lambda."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sigma",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "браузерная среда разработки",
+      "proposed_summary_ru": "SLAppForge Sigma — браузерная IDE для бессерверных приложений. Она объединяет редактор кода, настройку событийных триггеров и развёртывание в облаке.",
+      "evidence": [
+        {
+          "url": "https://slappforge.github.io/sigma/",
+          "quote": "enables you to develop serverless applications",
+          "supports": "Документация подтверждает браузерный редактор, настройку ресурсов и запуск сборок и развёртывания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает браузерный редактор, настройку ресурсов и запуск сборок и развёртывания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stackery",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.stackery.io/security",
+          "quote": "a SaaS platform for designing, developing, and delivering AWS Serverless applications.",
+          "supports": "Официальный сайт подтверждает SaaS для проектирования и доставки решений в AWS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает SaaS для проектирования и доставки решений в AWS."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "thundra",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт Thundra не дал актуальной страницы продукта. Репозиторий https://github.com/thundra-io/thundra-agent-nodejs подтверждает историческое назначение мониторинга AWS Lambda, но текущая доступность SaaS не установлена."
+        }
+      ],
+      "comment": "Сайт Thundra не дал актуальной страницы продукта. Репозиторий https://github.com/thundra-io/thundra-agent-nodejs подтверждает историческое назначение мониторинга AWS Lambda, но текущая доступность SaaS не установлена."
+    },
+    {
+      "id": "architect",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк бессерверных приложений",
+      "proposed_summary_ru": "Architect — фреймворк для разработки и развёртывания бессерверных веб-приложений в AWS. Он описывает функции и связанные ресурсы и автоматизирует их доставку.",
+      "evidence": [
+        {
+          "url": "https://arc.codes/docs/en/get-started/quickstart",
+          "quote": "a simple framework for building and delivering powerful",
+          "supports": "Быстрый старт описывает фреймворк целиком. Репозиторий architect/functions относится к вспомогательному пакету."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Быстрый старт описывает фреймворк целиком. Репозиторий architect/functions относится к вспомогательному пакету."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "aws-server-application-model-sam",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк бессерверных приложений",
+      "proposed_summary_ru": "AWS Serverless Application Model (AWS SAM) — фреймворк описания и развёртывания бессерверных приложений в AWS. Его шаблоны расширяют CloudFormation, а SAM CLI поддерживает локальные проверки и доставку приложения.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html",
+          "quote": "an open-source framework for building serverless applications using infrastructure as code",
+          "supports": "Документация различает фреймворк SAM, преобразование CloudFormation и CLI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация различает фреймворк SAM, преобразование CloudFormation и CLI."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "chalice",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк Python для бессерверных приложений",
+      "proposed_summary_ru": "AWS Chalice — фреймворк Python для создания бессерверных приложений. Он развёртывает такой код в AWS Lambda и поддерживает подключение событий и HTTP API.",
+      "evidence": [
+        {
+          "url": "https://github.com/aws/chalice",
+          "quote": "Chalice is a framework for writing serverless apps in Python.",
+          "supports": "README подтверждает фреймворк и развёртывание приложений с AWS Lambda."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает фреймворк и развёртывание приложений с AWS Lambda."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "encore",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк серверных приложений",
+      "proposed_summary_ru": "Encore помогает разрабатывать и развёртывать серверные приложения. Фреймворк связывает код с описанием используемой инфраструктуры и автоматизирует её подготовку.",
+      "evidence": [
+        {
+          "url": "https://github.com/encoredev/encore",
+          "quote": "build and deploy backend applications without having to manually set up and manage infrastructure.",
+          "supports": "Репозиторий описывает разработку и доставку серверных приложений. ИИ-агенты названы пользователями инструмента."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает разработку и доставку серверных приложений. ИИ-агенты названы пользователями инструмента."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "eventmesh",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "событийное промежуточное ПО",
+      "proposed_summary_ru": "Apache EventMesh — шина событий для распределённых приложений. Она связывает сервисы и другие системы, принимая и передавая события между ними.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/eventmesh",
+          "quote": "a cloud-native event middleware that connects services, systems, and AI agents through a unified event bus",
+          "supports": "Официальный сайт подтверждает архитектурную роль шины. Прямое отнесение к фреймворкам требует обоснования."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает архитектурную роль шины. Прямое отнесение к фреймворкам требует обоснования."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "flogo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий событийных приложений",
+      "proposed_summary_ru": "Project Flogo — инструментарий для разработки событийных приложений, включая бессерверные функции и микросервисы. Он помогает связывать источники событий с обработчиками и развёртывать их в облаке или на периферии.",
+      "evidence": [
+        {
+          "url": "https://github.com/TIBCOSoftware/flogo",
+          "quote": "to simplify building efficient & modern serverless functions, microservices & edge apps.",
+          "supports": "README подтверждает несколько видов приложений и событийную модель."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает несколько видов приложений и событийную модель."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "layotto",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения для облачных приложений",
+      "proposed_summary_ru": "Layotto — среда выполнения для облачных приложений. Она работает рядом с приложением и предоставляет ему API доступа к инфраструктурным функциям, таким как обмен сообщениями и хранение состояния.",
+      "evidence": [
+        {
+          "url": "https://github.com/mosn/layotto",
+          "quote": "A fast and efficient cloud native application runtime",
+          "supports": "README описывает прикладной runtime и модель sidecar."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "README описывает прикладной runtime и модель sidecar."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "midway-serverless",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк Node.js",
+      "proposed_summary_ru": "Midway — фреймворк Node.js для серверных приложений и бессерверных функций. Его приложения можно развёртывать в средах FaaS, на виртуальных машинах и в контейнерах.",
+      "evidence": [
+        {
+          "url": "https://github.com/midwayjs/midway",
+          "quote": "A Node.js Serverless Framework for front-end/full-stack developers.",
+          "supports": "README подтверждает бессерверные и традиционные среды исполнения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает бессерверные и традиционные среды исполнения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nitric",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/nitrictech/nitric",
+          "quote": "Nitric is a multi-language framework for cloud applications with infrastructure from code.",
+          "supports": "README подтверждает несколько языков и вывод инфраструктурных требований из кода приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает несколько языков и вывод инфраструктурных требований из кода приложения."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "serverless",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк бессерверных приложений",
+      "proposed_summary_ru": "Serverless Framework описывает и развёртывает бессерверные приложения, в частности функции AWS Lambda и связанные облачные ресурсы. Конфигурация позволяет управлять доставкой отдельных функций или приложения целиком.",
+      "evidence": [
+        {
+          "url": "https://github.com/serverless/serverless",
+          "quote": "To deploy code and configuration changes to individual AWS Lambda functions",
+          "supports": "Документация подтверждает развёртывание функций. Затраты при простое зависят от состава ресурсов, поэтому общее обещание исключено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает развёртывание функций. Затраты при простое зависят от состава ресурсов, поэтому общее обещание исключено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sparta",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк Go для AWS Lambda",
+      "proposed_summary_ru": "Sparta — фреймворк для упаковки и развёртывания сервисов Go в AWS Lambda. Он связывает функции с ресурсами AWS, необходимыми приложению.",
+      "evidence": [
+        {
+          "url": "https://github.com/mweagle/Sparta",
+          "quote": "go microservices, powered by AWS Lambda",
+          "supports": "README подтверждает Go и AWS Lambda и описывает команды для сборки и развёртывания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает Go и AWS Lambda и описывает команды для сборки и развёртывания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spring-cloud-function",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк функций Spring",
+      "proposed_summary_ru": "Spring Cloud Function помогает выражать прикладную логику в виде функций. Адаптеры позволяют использовать тот же код в HTTP-сервисах, обработчиках потоков и облачных средах выполнения.",
+      "evidence": [
+        {
+          "url": "https://spring.io/projects/spring-cloud-function",
+          "quote": "Promote the implementation of business logic via functions.",
+          "supports": "Документация подтверждает отделение функции от транспорта и целевой среды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает отделение функции от транспорта и целевой среды."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sst",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий развёртывания облачных приложений",
+      "proposed_summary_ru": "SST описывает инфраструктуру приложения и развёртывает её в облачном аккаунте пользователя. Он подходит для приложений с клиентской и серверной частями, включая бессерверные компоненты.",
+      "evidence": [
+        {
+          "url": "https://sst.dev/",
+          "quote": "Deploy everything your app needs with a single config.",
+          "supports": "Сайт подтверждает единую конфигурацию развёртывания. Репозиторий указывает запуск в собственной инфраструктуре."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает единую конфигурацию развёртывания. Репозиторий указывает запуск в собственной инфраструктуре."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

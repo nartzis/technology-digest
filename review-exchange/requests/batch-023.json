@@ -1,0 +1,1195 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-023",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "kaniko",
+    "kapeta",
+    "ko",
+    "konveyor",
+    "kots",
+    "kubediagrams",
+    "kubefwd",
+    "kubeorbit",
+    "kubevela",
+    "kubevirt",
+    "kubevpn",
+    "kudo",
+    "kui",
+    "lagoon",
+    "llmman",
+    "maven",
+    "mesh-infra",
+    "mia-platform",
+    "microcks",
+    "mirrord",
+    "modelpack",
+    "monokle",
+    "okteto",
+    "open-application-model",
+    "open-service-broker-api",
+    "open-workflow-specification",
+    "openapi",
+    "openrun",
+    "operator-framework",
+    "oras"
+  ],
+  "cards": [
+    {
+      "id": "kaniko",
+      "source_name": "kaniko",
+      "current": {
+        "display_name": "kaniko",
+        "homepage_url": "https://github.com/chainguard-dev/kaniko",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Создайте образы контейнеров в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/chainguard-dev/kaniko",
+        "repository_url": "https://github.com/chainguard-dev/kaniko",
+        "cncf_status": null,
+        "original_text": "Build Container Images In Kubernetes.",
+        "fact_source": "https://github.com/chainguard-forks/kaniko",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kaniko",
+            "homepage_url": "https://github.com/chainguard-dev/kaniko",
+            "repository_url": "https://github.com/chainguard-dev/kaniko"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kapeta",
+      "source_name": "Kapeta",
+      "current": {
+        "display_name": "Kapeta",
+        "homepage_url": "https://kapeta.com",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Kapeta ускоряет и автоматизирует весь жизненный цикл разработки программного обеспечения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kapeta.com",
+        "repository_url": "https://github.com/kapetacom/kapeta",
+        "cncf_status": null,
+        "original_text": "Kapeta accelerates and automates the entire software development lifecycle",
+        "fact_source": "https://kapeta.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kapeta",
+            "homepage_url": "https://kapeta.com",
+            "repository_url": "https://github.com/kapetacom/kapeta"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ko",
+      "source_name": "ko",
+      "current": {
+        "display_name": "ko",
+        "homepage_url": "https://ko.build/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "ko — инструмент для упрощения создания образов контейнеров Go.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ko.build/",
+        "repository_url": "https://github.com/ko-build/ko",
+        "cncf_status": "sandbox",
+        "original_text": "ko is a tool to simplify building Go container images",
+        "fact_source": "https://ko.build/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ko",
+            "homepage_url": "https://ko.build/",
+            "repository_url": "https://github.com/ko-build/ko"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "konveyor",
+      "source_name": "Konveyor",
+      "current": {
+        "display_name": "Konveyor",
+        "homepage_url": "https://www.konveyor.io/",
+        "type": "набор инструментов модернизации и миграции приложений",
+        "summary_ru": "Konveyor помогает анализировать существующие приложения и переносить их в контейнеры и Kubernetes. Инструменты проекта оценивают зависимости и требуемые изменения, сопровождая модернизацию большого парка приложений.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.konveyor.io/",
+        "repository_url": "https://github.com/konveyor/operator",
+        "cncf_status": "sandbox",
+        "original_text": "Documentation for Konveyor Community",
+        "fact_source": "https://www.konveyor.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Konveyor",
+            "homepage_url": "https://www.konveyor.io/",
+            "repository_url": "https://github.com/konveyor/operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kots",
+      "source_name": "KOTS",
+      "current": {
+        "display_name": "KOTS",
+        "homepage_url": "https://kots.io",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "KOTS предоставляет структуру, инструменты и интеграцию, которые позволяют доставлять и управлять сторонними приложениями Kubernetes, также известными как готовое программное обеспечение Kubernetes (KOTS).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kots.io",
+        "repository_url": "https://github.com/replicatedhq/kots",
+        "cncf_status": null,
+        "original_text": "KOTS provides the framework, tools and integrations that enable the delivery and management of 3rd-party Kubernetes applications, a.k.a. Kubernetes Off-The-Shelf (KOTS) Software.'",
+        "fact_source": "https://kots.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KOTS",
+            "homepage_url": "https://kots.io",
+            "repository_url": "https://github.com/replicatedhq/kots"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubediagrams",
+      "source_name": "KubeDiagrams",
+      "current": {
+        "display_name": "KubeDiagrams",
+        "homepage_url": "https://github.com/philippemerle/KubeDiagrams",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "KubeDiagrams — это инструмент для создания диаграмм архитектуры Kubernetes на основе файлов манифеста Kubernetes, файлов настройки, диаграмм Helm и фактического состояния кластера. KubeDiagrams поддерживает большую часть всех встроенных ресурсов Kubernetes, любые пользовательские ресурсы и кластеризацию ресурсов на основе меток.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/philippemerle/KubeDiagrams",
+        "repository_url": "https://github.com/philippemerle/KubeDiagrams",
+        "cncf_status": null,
+        "original_text": "KubeDiagrams is a tool to generate Kubernetes architecture diagrams from Kubernetes manifest files, kustomization files, Helm charts, and actual cluster state. KubeDiagrams supports most of all Kubernetes built-in resources, any custom resources, and label-based resource clustering.",
+        "fact_source": "https://github.com/philippemerle/KubeDiagrams",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeDiagrams",
+            "homepage_url": "https://github.com/philippemerle/KubeDiagrams",
+            "repository_url": "https://github.com/philippemerle/KubeDiagrams"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubefwd",
+      "source_name": "kubefwd",
+      "current": {
+        "display_name": "kubefwd",
+        "homepage_url": "https://kubefwd.com",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Массовая переадресация сервисов Kubernetes на локальный хост с уникальными IP-адресами обратной связи, что позволяет использовать несколько сервисов на одном порту без конфликтов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubefwd.com",
+        "repository_url": "https://github.com/txn2/kubefwd",
+        "cncf_status": null,
+        "original_text": "Bulk port forwarding Kubernetes services to localhost with unique loopback IPs, enabling multiple services on the same port without conflicts.",
+        "fact_source": "https://kubefwd.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kubefwd",
+            "homepage_url": "https://kubefwd.com",
+            "repository_url": "https://github.com/txn2/kubefwd"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeorbit",
+      "source_name": "KubeOrbit",
+      "current": {
+        "display_name": "KubeOrbit",
+        "homepage_url": "https://www.kubeorbit.io/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "KubeOrbit — бесплатный инструмент для параллельного тестирования микросервисов. Вы можете добавить собственные ресурсы в свой кластер Kubernetes для тестирования в изолированном канале.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubeorbit.io/",
+        "repository_url": "https://github.com/teamcode-inc/kubeorbit",
+        "cncf_status": null,
+        "original_text": "KubeOrbit is a free testing tool for parallel testing of Microservices. You can add custom resources to your Kubernetes cluster for testing in isolated channel.",
+        "fact_source": "https://www.kubeorbit.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeOrbit",
+            "homepage_url": "https://www.kubeorbit.io/",
+            "repository_url": "https://github.com/teamcode-inc/kubeorbit"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubevela",
+      "source_name": "KubeVela",
+      "current": {
+        "display_name": "KubeVela",
+        "homepage_url": "https://kubevela.io",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Сделайте доставку приложений более приятной",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubevela.io",
+        "repository_url": "https://github.com/kubevela/kubevela",
+        "cncf_status": "incubating",
+        "original_text": "Make shipping applications more enjoyable",
+        "fact_source": "https://kubevela.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeVela",
+            "homepage_url": "https://kubevela.io",
+            "repository_url": "https://github.com/kubevela/kubevela"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubevirt",
+      "source_name": "KubeVirt",
+      "current": {
+        "display_name": "KubeVirt",
+        "homepage_url": "https://kubevirt.io/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "API виртуализации Kubernetes и среда выполнения для определения виртуальных машин и управления ими.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubevirt.io/",
+        "repository_url": "https://github.com/kubevirt/kubevirt",
+        "cncf_status": "graduated",
+        "original_text": "Kubernetes Virtualization API and runtime in order to define and manage virtual machines",
+        "fact_source": "https://kubevirt.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeVirt",
+            "homepage_url": "https://kubevirt.io/",
+            "repository_url": "https://github.com/kubevirt/kubevirt"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubevpn",
+      "source_name": "KubeVPN",
+      "current": {
+        "display_name": "KubeVPN",
+        "homepage_url": "https://kubevpn.cn",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "KubeVPN предлагает облачную среду разработки, которая легко подключается к сети вашего кластера Kubernetes. Получите доступ к сети кластера Kubernetes без особых усилий, используя имена служб или Pod IP/IP-адрес службы. Упростите перехват входящего трафика от удаленных служб кластера Kubernetes на ваш локальный компьютер через сервисную сетку и многое другое.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubevpn.cn",
+        "repository_url": "https://github.com/kubenetworks/kubevpn",
+        "cncf_status": null,
+        "original_text": "KubeVPN offers a Cloud-Native Dev Environment that seamlessly connects to your Kubernetes cluster network. Gain access to the Kubernetes cluster network effortlessly using service names or Pod IP/Service IP. Facilitate the interception of inbound traffic from remote Kubernetes cluster services to your local PC through a service mesh and more. For instance, you have the flexibility to run your Kubernetes pod within a local Docker container, ensuring an identical environment, volume, and network setup. With KubeVPN, empower yourself to develop applications entirely on your local PC!",
+        "fact_source": "https://kubevpn.cn",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeVPN",
+            "homepage_url": "https://kubevpn.cn",
+            "repository_url": "https://github.com/kubenetworks/kubevpn"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kudo",
+      "source_name": "KUDO",
+      "current": {
+        "display_name": "KUDO",
+        "homepage_url": "https://kudo.dev/",
+        "type": "каркас декларативных операторов Kubernetes",
+        "summary_ru": "KUDO позволяет описывать операторы приложений через YAML, планы и параметры без написания полноценного контроллера с нуля. Он автоматизирует установку и эксплуатационные шаги stateful-сервисов в Kubernetes.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://kudo.dev/",
+        "repository_url": "https://github.com/kudobuilder/kudo",
+        "cncf_status": "sandbox",
+        "original_text": "Kubernetes Universal Declarative Operator",
+        "fact_source": "https://kudo.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KUDO",
+            "homepage_url": "https://kudo.dev/",
+            "repository_url": "https://github.com/kudobuilder/kudo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kui",
+      "source_name": "Kui",
+      "current": {
+        "display_name": "Kui",
+        "homepage_url": "https://kui.tools/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Kui — это платформа для улучшения работы терминала с помощью визуализации. Он предоставляет пользователям современную альтернативу терминалам ASCII и веб-консолям. Это дает разработчикам инструментов возможность унифицировать этот опыт.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kui.tools/",
+        "repository_url": "https://github.com/kubernetes-sigs/kui",
+        "cncf_status": null,
+        "original_text": "Kui is a platform for enhancing the terminal experience with visualizations. It provides users a modern alternative to ASCII terminals and web-based consoles. It provides tool developers an opportunity to unify these experiences.",
+        "fact_source": "https://kui.tools/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kui",
+            "homepage_url": "https://kui.tools/",
+            "repository_url": "https://github.com/kubernetes-sigs/kui"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lagoon",
+      "source_name": "Lagoon",
+      "current": {
+        "display_name": "Lagoon",
+        "homepage_url": "https://github.com/uselagoon/lagoon",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Сборка и развертывание системы для OpenShift и Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/uselagoon/lagoon",
+        "repository_url": "https://github.com/uselagoon/lagoon",
+        "cncf_status": null,
+        "original_text": "Build and Deploy System for OpenShift & Kubernetes",
+        "fact_source": "https://github.com/uselagoon/lagoon",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Lagoon",
+            "homepage_url": "https://github.com/uselagoon/lagoon",
+            "repository_url": "https://github.com/uselagoon/lagoon"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "llmman",
+      "source_name": "llmman",
+      "current": {
+        "display_name": "llmman",
+        "homepage_url": "https://github.com/llmmanorg/llmman",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Запускает агенты и модели искусственного интеллекта на локальном оборудовании и хостинговых провайдерах, с упаковкой и распространением моделей через реестры OCI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/llmmanorg/llmman",
+        "repository_url": "https://github.com/llmmanorg/llmman",
+        "cncf_status": null,
+        "original_text": "Runs AI agents and models across local hardware and hosted providers, with model packaging and distribution through OCI registries.",
+        "fact_source": "https://github.com/llmmanorg/llmman",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "llmman",
+            "homepage_url": "https://github.com/llmmanorg/llmman",
+            "repository_url": "https://github.com/llmmanorg/llmman"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "model-asset-and-registry",
+          "category": "AI Native Infra",
+          "subcategory": "Model Asset and Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "maven",
+      "source_name": "Maven",
+      "current": {
+        "display_name": "Maven",
+        "homepage_url": "https://maven.apache.org/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Apache Maven — это инструмент управления и анализа программных проектов. Основываясь на концепции объектной модели проекта (POM), Maven может управлять сборкой проекта, отчетами и документацией из центральной части информации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://maven.apache.org/",
+        "repository_url": "https://github.com/apache/maven",
+        "cncf_status": null,
+        "original_text": "Apache Maven is a software project management and comprehension tool. Based on the concept of a project object model (POM), Maven can manage a project's build, reporting and documentation from a central piece of information.",
+        "fact_source": "https://maven.apache.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Maven",
+            "homepage_url": "https://maven.apache.org/",
+            "repository_url": "https://github.com/apache/maven"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mesh-infra",
+      "source_name": "Mesh Infra",
+      "current": {
+        "display_name": "Mesh Infra",
+        "homepage_url": "https://meshinfra.net",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Расширение VS Code и JetBrains IDE, которое визуализирует инфраструктуру Terraform, Kubernetes, Docker Compose и ArgoCD в виде интерактивных диаграмм непосредственно в редакторе. Сканируйте файлы IaC и создавайте живые карты топологии, не выходя из IDE.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://meshinfra.net",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "VS Code and JetBrains IDE extension that visualizes Terraform, Kubernetes, Docker Compose, and ArgoCD infrastructure as interactive diagrams directly inside the editor. Scan IaC files and generate live topology maps without leaving your IDE.",
+        "fact_source": "https://meshinfra.net",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mesh Infra",
+            "homepage_url": "https://meshinfra.net",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mia-platform",
+      "source_name": "Mia-Platform",
+      "current": {
+        "display_name": "Mia-Platform",
+        "homepage_url": "https://mia-platform.eu",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Mia-Platform — это конструктор цифровых платформ: он позволяет организациям создавать и координировать свои внутренние платформы разработчиков (IDP) для масштабирования облачных разработок и операций. Mia-Platform также предлагает решение Data Fabric, которое можно использовать для создания центра цифровой интеграции. Это решение принимает данные из разных источников, объединяет их в единые представления и делает доступными практически в реальном времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mia-platform.eu",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Mia-Platform is a Digital Platform Builder: it enables organizations to build and orchestrate their Internal Developer Platforms (IDP) to scale cloud-native development and operations. Mia-Platform also features a Data Fabric solution that can be used to build a Digital Integration Hub. This solution ingests data from different sources, aggregates it in single views, and makes it available in near real-time.",
+        "fact_source": "https://mia-platform.eu",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mia-Platform",
+            "homepage_url": "https://mia-platform.eu",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "microcks",
+      "source_name": "Microcks",
+      "current": {
+        "display_name": "Microcks",
+        "homepage_url": "https://microcks.io",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Облачный инструмент с открытым исходным кодом для моделирования и тестирования API.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://microcks.io",
+        "repository_url": "https://github.com/microcks/microcks",
+        "cncf_status": "incubating",
+        "original_text": "The open source, cloud native tool for API Mocking and Testing",
+        "fact_source": "https://microcks.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Microcks",
+            "homepage_url": "https://microcks.io",
+            "repository_url": "https://github.com/microcks/microcks"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mirrord",
+      "source_name": "mirrord",
+      "current": {
+        "display_name": "mirrord",
+        "homepage_url": "https://metalbear.com/mirrord/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Mirrord — это инструмент разработчика с открытым исходным кодом, который запускает локальный код, как если бы это был модуль в удаленном кластере Kubernetes, с реальными переменными окружения, DNS, сетью и входящим трафиком. Позволяет инженерам выполнять итерации над одним сервисом локально, взаимодействуя с остальной частью кластера, а также используется агентами кодирования ИИ (Claude, Cursor, Codex).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://metalbear.com/mirrord/",
+        "repository_url": "https://github.com/metalbear-co/mirrord",
+        "cncf_status": null,
+        "original_text": "mirrord is an open-source developer tool that runs local code as if it were a pod in a remote Kubernetes cluster, with real env vars, DNS, network, and inbound traffic. Lets engineers iterate on a single service locally while interacting with the rest of the cluster, and is also used by AI coding agents (Claude, Cursor, Codex).",
+        "fact_source": "https://metalbear.com/mirrord/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "mirrord",
+            "homepage_url": "https://metalbear.com/mirrord/",
+            "repository_url": "https://github.com/metalbear-co/mirrord"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "modelpack",
+      "source_name": "ModelPack",
+      "current": {
+        "display_name": "ModelPack",
+        "homepage_url": "https://github.com/modelpack/model-spec",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Проект устанавливает открытые стандарты для упаковки, распространения и запуска артефактов ИИ в облачной среде.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/modelpack/model-spec",
+        "repository_url": "https://github.com/modelpack/model-spec",
+        "cncf_status": "sandbox",
+        "original_text": "The project establishes open standards for packaging, distributing and running AI artifacts in the cloud-native environment.",
+        "fact_source": "https://github.com/modelpack/model-spec",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ModelPack",
+            "homepage_url": "https://github.com/modelpack/model-spec",
+            "repository_url": "https://github.com/modelpack/model-spec"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "model-asset-and-registry",
+          "category": "AI Native Infra",
+          "subcategory": "Model Asset and Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "monokle",
+      "source_name": "Monokle",
+      "current": {
+        "display_name": "Monokle",
+        "homepage_url": "https://monokle.io",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Monokle помогает вам добиться высококачественного развертывания Kubernetes на протяжении всего жизненного цикла приложения — от кода до кластера. Это позволяет вашей команде определять политики конфигурации Kubernetes, чтобы каждый раз обеспечивать согласованное, безопасное и совместимое развертывание приложений. В дополнение к обеспечению соблюдения политик экосистема инструментов Monokle упрощает ежедневные рабочие процессы настройки YAML вашей команды.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://monokle.io",
+        "repository_url": "https://github.com/kubeshop/monokle",
+        "cncf_status": null,
+        "original_text": "Monokle helps you achieve high-quality Kubernetes deployments throughout the entire application lifecycle — from code to cluster.  It enables your team to define Kubernetes configuration policies to ensure consistent, secure, and compliant application deployments every time. In addition to policy enforcement,  Monokle’s ecosystem of tools make your team’s daily YAML configuration workflows easier. Monokle is created and maintained by Kubeshop.",
+        "fact_source": "https://monokle.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Monokle",
+            "homepage_url": "https://monokle.io",
+            "repository_url": "https://github.com/kubeshop/monokle"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "okteto",
+      "source_name": "Okteto",
+      "current": {
+        "display_name": "Okteto",
+        "homepage_url": "https://okteto.com/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Разрабатывайте свои приложения непосредственно в кластере Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://okteto.com/",
+        "repository_url": "https://github.com/okteto/okteto",
+        "cncf_status": null,
+        "original_text": "Develop your applications directly in your Kubernetes Cluster",
+        "fact_source": "https://github.com/okteto/okteto",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Okteto",
+            "homepage_url": "https://okteto.com/",
+            "repository_url": "https://github.com/okteto/okteto"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "open-application-model",
+      "source_name": "Open Application Model",
+      "current": {
+        "display_name": "Open Application Model",
+        "homepage_url": "https://oam.dev/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Модель открытого приложения (OAM).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://oam.dev/",
+        "repository_url": "https://github.com/oam-dev/spec",
+        "cncf_status": null,
+        "original_text": "Open Application Model (OAM).",
+        "fact_source": "https://github.com/oam-dev/spec",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Open Application Model",
+            "homepage_url": "https://oam.dev/",
+            "repository_url": "https://github.com/oam-dev/spec"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "open-service-broker-api",
+      "source_name": "Open Service Broker API",
+      "current": {
+        "display_name": "Open Service Broker API",
+        "homepage_url": "https://www.openservicebrokerapi.org/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Спецификация API открытого сервисного брокера.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.openservicebrokerapi.org/",
+        "repository_url": "https://github.com/openservicebrokerapi/servicebroker",
+        "cncf_status": null,
+        "original_text": "Open Service Broker API Specification.",
+        "fact_source": "https://github.com/cloudfoundry/servicebroker",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Open Service Broker API",
+            "homepage_url": "https://www.openservicebrokerapi.org/",
+            "repository_url": "https://github.com/openservicebrokerapi/servicebroker"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "open-workflow-specification",
+      "source_name": "Open Workflow Specification",
+      "current": {
+        "display_name": "Open Workflow Specification",
+        "homepage_url": "https://open-workflow-specification.org",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Независимый от поставщика DSL с открытым исходным кодом для определения и координации рабочих процессов в распределенных системах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://open-workflow-specification.org",
+        "repository_url": "https://github.com/open-workflow-specification/specification",
+        "cncf_status": "sandbox",
+        "original_text": "A vendor-neutral, open-source DSL for defining and orchestrating workflows across distributed systems.",
+        "fact_source": "https://open-workflow-specification.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Open Workflow Specification",
+            "homepage_url": "https://open-workflow-specification.org",
+            "repository_url": "https://github.com/open-workflow-specification/specification"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openapi",
+      "source_name": "OpenAPI",
+      "current": {
+        "display_name": "OpenAPI",
+        "homepage_url": "https://www.openapis.org/",
+        "type": "спецификация описания HTTP API",
+        "summary_ru": "OpenAPI описывает пути, операции, параметры, схемы данных и ответы HTTP API в машинно читаемом документе. Спецификация служит общим контрактом для документации, генерации клиентов и серверов, проверки запросов и тестирования.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.openapis.org/",
+        "repository_url": "https://github.com/OAI/OpenAPI-Specification",
+        "cncf_status": null,
+        "original_text": "Want to learn more about OpenAPI? Take our new OpenAPI Fundamentals training course — LEARN MORE All OpenAPI Publications How to Get Involved View Latest OpenAPI Spec View Latest Arazzo Spec View New…",
+        "fact_source": "https://openapis.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenAPI",
+            "homepage_url": "https://www.openapis.org/",
+            "repository_url": "https://github.com/OAI/OpenAPI-Specification"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openrun",
+      "source_name": "OpenRun",
+      "current": {
+        "display_name": "OpenRun",
+        "homepage_url": "https://openrun.dev",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Платформа развертывания на основе GitOps, аналогичная Google Cloud Run и AWS App Runner. Легко развертывайте внутренние инструменты в команде.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openrun.dev",
+        "repository_url": "https://github.com/openrundev/openrun",
+        "cncf_status": null,
+        "original_text": "GitOps based deployment platform similar to Google Cloud Run and AWS App Runner. Easily deploy internal tools across a team.",
+        "fact_source": "https://openrun.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenRun",
+            "homepage_url": "https://openrun.dev",
+            "repository_url": "https://github.com/openrundev/openrun"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "operator-framework",
+      "source_name": "Operator Framework",
+      "current": {
+        "display_name": "Operator Framework",
+        "homepage_url": "https://operatorframework.io/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Набор инструментов с открытым исходным кодом для эффективного, автоматизированного и масштабируемого управления собственными приложениями Kubernetes, называемыми «Операторами». Предоставляет управляющие контроллеры и инструменты разработчика.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://operatorframework.io/",
+        "repository_url": "https://github.com/operator-framework/operator-sdk",
+        "cncf_status": "incubating",
+        "original_text": "An open source toolkit to manage Kubernetes native applications, called Operators in an effective, automated, and scalable way. Provides managing controllers and developer tooling",
+        "fact_source": "https://operatorframework.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Operator Framework",
+            "homepage_url": "https://operatorframework.io/",
+            "repository_url": "https://github.com/operator-framework/operator-sdk"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oras",
+      "source_name": "ORAS",
+      "current": {
+        "display_name": "ORAS",
+        "homepage_url": "https://oras.land/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "ORAS — инструмент для работы с артефактами OCI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://oras.land/",
+        "repository_url": "https://github.com/oras-project/oras",
+        "cncf_status": "sandbox",
+        "original_text": "ORAS is the tool for working with OCI Artifacts",
+        "fact_source": "https://oras.land/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ORAS",
+            "homepage_url": "https://oras.land/",
+            "repository_url": "https://github.com/oras-project/oras"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

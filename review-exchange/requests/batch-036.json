@@ -1,0 +1,1188 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-036",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "appdynamics",
+    "application-high-availability-service",
+    "applications-manager",
+    "appneta",
+    "appoptics",
+    "appsignal",
+    "argonaut",
+    "argonix",
+    "aspecto",
+    "aternity",
+    "azure-monitor",
+    "beats",
+    "betterdb-monitor",
+    "blue-matador",
+    "botkube",
+    "bronto",
+    "catchpoint",
+    "causely",
+    "centreon",
+    "checkmk",
+    "chronosphere",
+    "cloudwise-synthetic-monitoring",
+    "coroot",
+    "cortex",
+    "dash0",
+    "databuff",
+    "datadog",
+    "dataset",
+    "develocity",
+    "dx-o2-by-broadcom"
+  ],
+  "cards": [
+    {
+      "id": "appdynamics",
+      "source_name": "AppDynamics",
+      "current": {
+        "display_name": "AppDynamics",
+        "homepage_url": "https://www.appdynamics.com/",
+        "type": "платформа мониторинга производительности приложений",
+        "summary_ru": "AppDynamics связывает показатели работы приложений с инфраструктурой и пользовательскими операциями. Он помогает находить медленные вызовы, ошибки и зависимости между компонентами распределённой системы.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.appdynamics.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.appdynamics.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AppDynamics",
+            "homepage_url": "https://www.appdynamics.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "application-high-availability-service",
+      "source_name": "Application High Availability Service",
+      "current": {
+        "display_name": "Application High Availability Service",
+        "homepage_url": "https://www.alibabacloud.com/product/ahas",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Сервис на базе SaaS, целью которого является повышение доступности ваших приложений. Служба высокой доступности приложений обеспечивает автоматическое обнаружение архитектуры приложений, оценку высокой доступности в соответствии с принципами хаос-инжиниринга, управление трафиком приложений и резервное обслуживание служб.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.alibabacloud.com/product/ahas",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "A SaaS-based service that aims to improve the high availability of your applications. Application High Availability Service features automatic application architecture discovery, high availability assessment following principles of chaos engineering, application traffic control, and service fallback.",
+        "fact_source": "https://www.alibabacloud.com/product/ahas",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Application High Availability Service",
+            "homepage_url": "https://www.alibabacloud.com/product/ahas",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "applications-manager",
+      "source_name": "Applications Manager",
+      "current": {
+        "display_name": "Applications Manager",
+        "homepage_url": "https://www.manageengine.com/products/applications_manager/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Applications Manager — это многоплатформенный инструмент мониторинга, созданный для ИТ-администраторов и DevOps для отслеживания ключевых показателей эффективности более чем 100 технологий, охватывающих гибридные облака, контейнеры, а также традиционные среды (веб-приложения, серверы, виртуальные машины, серверы приложений, базы данных, хранилища больших данных, промежуточное программное обеспечение и компоненты обмена сообщениями, веб-серверы, веб-сервисы и пакеты ERP).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.manageengine.com/products/applications_manager/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Applications Manager is a multi-platform monitoring tool built for IT admins and DevOps for tracking KPIs of 100+ technologies spanning hybrid clouds, containers as well as traditional environments (web applications, servers, VMs, application servers, databases, big data stores, middleware & messaging components, web servers, web services & ERP suites).",
+        "fact_source": "https://www.manageengine.com/products/applications_manager/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Applications Manager",
+            "homepage_url": "https://www.manageengine.com/products/applications_manager/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "appneta",
+      "source_name": "AppNeta",
+      "current": {
+        "display_name": "AppNeta",
+        "homepage_url": "https://www.appneta.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Отмеченный наградами набор инструментов сетевого мониторинга AppNeta обеспечивает беспрецедентный мониторинг производительности конечных пользователей SaaS-приложений со 100% уверенностью в доставке.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.appneta.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The AppNeta award-winning suite of network monitoring tools allow unparalleled SaaS-based application end-user performance monitoring for 100% delivery confidence.",
+        "fact_source": "https://www.broadcom.com/products/software/network-management/appneta",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AppNeta",
+            "homepage_url": "https://www.appneta.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "appoptics",
+      "source_name": "AppOptics",
+      "current": {
+        "display_name": "AppOptics",
+        "homepage_url": "https://www.appoptics.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Простой и мощный мониторинг инфраструктуры и приложений",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.appoptics.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Simple, powerful infrastructure and application monitoring",
+        "fact_source": "https://www.appoptics.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AppOptics",
+            "homepage_url": "https://www.appoptics.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "appsignal",
+      "source_name": "AppSignal",
+      "current": {
+        "display_name": "AppSignal",
+        "homepage_url": "https://www.appsignal.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "AppSignal — это мощный APM, готовый к работе с Elixir, Ruby и Node.js.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.appsignal.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "AppSignal is a powerful APM that works out-of-the-box for Elixir, Ruby, and Node.js.",
+        "fact_source": "https://www.appsignal.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AppSignal",
+            "homepage_url": "https://www.appsignal.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "argonaut",
+      "source_name": "argonaut",
+      "current": {
+        "display_name": "argonaut",
+        "homepage_url": "https://github.com/darksworm/argonaut",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Пользовательский интерфейс терминала с клавиатурой для Argo CD. Просматривайте приложения, транслируйте состояние ресурсов в реальном времени, запускайте синхронизацию, проверяйте различия и откатывайте развертывания, не покидая терминал.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/darksworm/argonaut",
+        "repository_url": "https://github.com/darksworm/argonaut",
+        "cncf_status": null,
+        "original_text": "Keyboard-first terminal UI for Argo CD. Browse applications, stream live resource status, trigger syncs, inspect diffs and roll back deployments without leaving the terminal.",
+        "fact_source": "https://github.com/darksworm/argonaut",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "argonaut",
+            "homepage_url": "https://github.com/darksworm/argonaut",
+            "repository_url": "https://github.com/darksworm/argonaut"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "argonix",
+      "source_name": "Argonix",
+      "current": {
+        "display_name": "Argonix",
+        "homepage_url": "https://argonix.io",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Платформа SRE на базе суверенного искусственного интеллекта, объединяющая возможности наблюдения, управления состоянием облачной безопасности, FinOps и реагирования на инциденты для облачных сред.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://argonix.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Sovereign AI-powered SRE platform combining observability, cloud security posture management, FinOps and incident response for cloud-native environments.",
+        "fact_source": "https://argonix.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Argonix",
+            "homepage_url": "https://argonix.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aspecto",
+      "source_name": "Aspecto",
+      "current": {
+        "display_name": "Aspecto",
+        "homepage_url": "https://www.aspecto.io/",
+        "type": "инструмент распределённой трассировки и наблюдаемости",
+        "summary_ru": "Aspecto использует данные распределённой трассировки для исследования взаимодействий между сервисами. Инструмент помогает разработчикам видеть путь запроса, диагностировать ошибки и анализировать телеметрию OpenTelemetry.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.aspecto.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.aspecto.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Aspecto",
+            "homepage_url": "https://www.aspecto.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aternity",
+      "source_name": "Aternity",
+      "current": {
+        "display_name": "Aternity",
+        "homepage_url": "https://www.aternity.com/application-performance-monitoring/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Облачный масштабируемый мониторинг производительности приложений (APM) высокого разрешения для приложений следующего поколения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.aternity.com/application-performance-monitoring/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Cloud-native, scalable, high-definition application performance monitoring (APM) for next gen apps.",
+        "fact_source": "https://www.aternity.com/application-performance-monitoring/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Aternity",
+            "homepage_url": "https://www.aternity.com/application-performance-monitoring/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "azure-monitor",
+      "source_name": "Azure Monitor",
+      "current": {
+        "display_name": "Azure Monitor",
+        "homepage_url": "https://azure.microsoft.com/en-us/services/monitor/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Собирайте, анализируйте и действуйте на основе данных телеметрии из Azure и локальных сред. Azure Monitor помогает максимизировать производительность и доступность ваших приложений, а также заранее выявлять проблемы за считанные секунды.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://azure.microsoft.com/en-us/services/monitor/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Collect, analyze, and act on telemetry data from your Azure and on-premises environments. Azure Monitor helps you maximize performance and availability of your applications and proactively identify problems in seconds.",
+        "fact_source": "https://azure.microsoft.com/en-us/services/monitor/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Azure Monitor",
+            "homepage_url": "https://azure.microsoft.com/en-us/services/monitor/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "beats",
+      "source_name": "Beats",
+      "current": {
+        "display_name": "Beats",
+        "homepage_url": "https://www.elastic.co/beats",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Платформа с открытым исходным кодом для создания поставщиков журналов, сетевых, инфраструктурных данных и т. д., интегрируемая с Elasticsearch, Logstash и Kibana.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.elastic.co/beats",
+        "repository_url": "https://github.com/elastic/beats",
+        "cncf_status": null,
+        "original_text": "The open source platform for building shippers for log, network, infrastructure data, and more — and integrates with Elasticsearch, Logstash & Kibana.",
+        "fact_source": "https://www.elastic.co/beats",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Beats",
+            "homepage_url": "https://www.elastic.co/beats",
+            "repository_url": "https://github.com/elastic/beats"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "betterdb-monitor",
+      "source_name": "BetterDB Monitor",
+      "current": {
+        "display_name": "BetterDB Monitor",
+        "homepage_url": "https://betterdb.com",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "BetterDB Monitor — это панель мониторинга для Valkey, Redis и Dragonfly, которая сохраняет медленные журналы, шаблоны команд и активность клиента для исторической отладки, экспортирует метрики Prometheus и телеметрию OTLP, а также обнаруживает аномалии в режиме реального времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://betterdb.com",
+        "repository_url": "https://github.com/BetterDB-inc/monitor",
+        "cncf_status": null,
+        "original_text": "BetterDB Monitor is a monitoring dashboard for Valkey, Redis and Dragonfly that persists slowlogs, command patterns and client activity for historical debugging, exports Prometheus metrics and OTLP telemetry, and detects anomalies in real time.",
+        "fact_source": "https://betterdb.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "BetterDB Monitor",
+            "homepage_url": "https://betterdb.com",
+            "repository_url": "https://github.com/BetterDB-inc/monitor"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "blue-matador",
+      "source_name": "Blue Matador",
+      "current": {
+        "display_name": "Blue Matador",
+        "homepage_url": "https://www.bluematador.com",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Blue Matador — это самый быстрый и простой способ настройки мониторинга инфраструктуры AWS, позволяющий небольшим командам полностью контролировать свое облако без ручной настройки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.bluematador.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Blue Matador is the fastest, easiest way to set up AWS infrastructure monitoring, allowing small teams to fully monitor their cloud with no manual setup.",
+        "fact_source": "https://www.bluematador.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Blue Matador",
+            "homepage_url": "https://www.bluematador.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "botkube",
+      "source_name": "Botkube",
+      "current": {
+        "display_name": "Botkube",
+        "homepage_url": "https://www.botkube.io",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Приложение, которое помогает вам контролировать ваш кластер Kubernetes, отлаживать критические развертывания и дает рекомендации по стандартным практикам.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.botkube.io",
+        "repository_url": "https://github.com/kubeshop/botkube",
+        "cncf_status": null,
+        "original_text": "An app that helps you monitor your Kubernetes cluster, debug critical deployments & gives recommendations for standard practices",
+        "fact_source": "https://github.com/kubeshop/botkube",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Botkube",
+            "homepage_url": "https://www.botkube.io",
+            "repository_url": "https://github.com/kubeshop/botkube"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bronto",
+      "source_name": "Bronto",
+      "current": {
+        "display_name": "Bronto",
+        "homepage_url": "https://bronto.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Bronto — это платформа данных наблюдения на основе искусственного интеллекта для журналов, метрик и трассировок. Оно позволяет командам получать телеметрические данные в петабайтном масштабе с поиском за доли секунды, 12-месячным хранением горячих данных по умолчанию и снижением затрат на хранение до 90 %, при этом все данные анализируются, доступны для поиска и обогащаются контекстом как для человеческих, так и для агентских рабочих процессов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://bronto.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Bronto is an AI-native observability data platform for logs, metrics and traces. It lets teams ingest telemetry at petabyte scale with sub-second search, 12-month hot data retention by default and up to 90% lower storage costs, with all data parsed, searchable and enriched with context for both human and agentic workflows.",
+        "fact_source": "https://bronto.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Bronto",
+            "homepage_url": "https://bronto.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "catchpoint",
+      "source_name": "Catchpoint",
+      "current": {
+        "display_name": "Catchpoint",
+        "homepage_url": "https://www.catchpoint.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Catchpoint теперь является частью LogicMonitor. Узнайте, как наши объединенные возможности помогают компаниям контролировать производительность, доступность и цифровые возможности Интернета.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.catchpoint.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Catchpoint is now part of LogicMonitor. Discover how our combined capabilities help businesses monitor internet performance, availability, and digital experiences.",
+        "fact_source": "https://www.catchpoint.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Catchpoint",
+            "homepage_url": "https://www.catchpoint.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "causely",
+      "source_name": "Causely",
+      "current": {
+        "display_name": "Causely",
+        "homepage_url": "https://www.causely.ai/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Платформа причинно-следственных рассуждений Causely постоянно анализирует наблюдаемые аномалии, чтобы автоматически определять коренные причины и инициировать немедленные действия по устранению.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.causely.ai/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Causely's Causal Reasoning Platform continuously analyzes observed anomalies to automatically pinpoint root causes and trigger immediate remediation actions.",
+        "fact_source": "https://www.causely.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Causely",
+            "homepage_url": "https://www.causely.ai/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "centreon",
+      "source_name": "Centreon",
+      "current": {
+        "display_name": "Centreon",
+        "homepage_url": "https://www.centreon.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Centreon — это инструмент мониторинга сети, системы и приложений. Centreon — единственная платформа AIOps, обеспечивающая комплексное представление сложных ИТ-рабочих процессов от облака до периферии.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.centreon.com/",
+        "repository_url": "https://github.com/centreon/centreon",
+        "cncf_status": null,
+        "original_text": "Centreon is a network, system and application monitoring tool. Centreon is the only AIOps Platform Providing Holistic Visibility to Complex IT Workflows from Cloud to Edge.",
+        "fact_source": "https://github.com/centreon/centreon",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Centreon",
+            "homepage_url": "https://www.centreon.com/",
+            "repository_url": "https://github.com/centreon/centreon"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "checkmk",
+      "source_name": "Checkmk",
+      "current": {
+        "display_name": "Checkmk",
+        "homepage_url": "https://checkmk.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Checkmk — лучший в своем классе мониторинг инфраструктуры и приложений",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://checkmk.com/",
+        "repository_url": "https://github.com/Checkmk/checkmk",
+        "cncf_status": null,
+        "original_text": "Checkmk - Best-in-class infrastructure & application monitoring",
+        "fact_source": "https://github.com/Checkmk/checkmk",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Checkmk",
+            "homepage_url": "https://checkmk.com/",
+            "repository_url": "https://github.com/Checkmk/checkmk"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chronosphere",
+      "source_name": "Chronosphere",
+      "current": {
+        "display_name": "Chronosphere",
+        "homepage_url": "https://chronosphere.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Быстрее находите и устраняйте проблемы, влияющие на клиентов, и перестаньте платить за данные, которые вы не используете. ChronSphere — самая надежная в мире платформа наблюдения за микросервисами и контейнерами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://chronosphere.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Find and fix customer-impacting issues faster and stop paying for data you don’t use. Chronosphere is the world’s most reliable observability platform for microservices and containers.",
+        "fact_source": "https://chronosphere.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Chronosphere",
+            "homepage_url": "https://chronosphere.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudwise-synthetic-monitoring",
+      "source_name": "Cloudwise Synthetic Monitoring",
+      "current": {
+        "display_name": "Cloudwise Synthetic Monitoring",
+        "homepage_url": "https://www.jiankongbao.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "[Monitoring Treasure] Платформа мониторинга ИТ-операций и обслуживания нового поколения, более 300 распределенных сетей мониторинга по всему миру, 7ⅹ24 интеллектуальный мониторинг веб-сайта, сервера, доступности API и времени ответа; полноканальная сигнализация о неисправности второго уровня, эффективность эксплуатации и обслуживания увеличена в 10 раз",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.jiankongbao.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "【监控宝】新一代IT运维监控平台，全球300+分布式监测网络，7ⅹ24智能监测网站、服务器、API可用性和响应时间；全通道秒级故障告警，运维效率提升10倍",
+        "fact_source": "https://www.jiankongbao.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cloudwise Synthetic Monitoring",
+            "homepage_url": "https://www.jiankongbao.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "coroot",
+      "source_name": "Coroot",
+      "current": {
+        "display_name": "Coroot",
+        "homepage_url": "https://coroot.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Coroot — это инструмент наблюдения и APM с открытым исходным кодом, позволяющий анализировать первопричины на основе искусственного интеллекта. Он сочетает в себе метрики, журналы, трассировки, непрерывное профилирование и оповещения на основе SLO с предопределенными панелями мониторинга и проверками.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://coroot.com/",
+        "repository_url": "https://github.com/coroot/coroot",
+        "cncf_status": null,
+        "original_text": "Coroot is an open-source observability and APM tool with AI-powered Root Cause Analysis. It combines metrics, logs, traces, continuous profiling, and SLO-based alerting with predefined dashboards and inspections.",
+        "fact_source": "https://github.com/coroot/coroot",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Coroot",
+            "homepage_url": "https://coroot.com/",
+            "repository_url": "https://github.com/coroot/coroot"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cortex",
+      "source_name": "Cortex",
+      "current": {
+        "display_name": "Cortex",
+        "homepage_url": "https://cortexmetrics.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Мультиарендный горизонтально масштабируемый Prometheus как услуга",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cortexmetrics.io/",
+        "repository_url": "https://github.com/cortexproject/cortex",
+        "cncf_status": "incubating",
+        "original_text": "A multitenant, horizontally scalable Prometheus as a Service",
+        "fact_source": "https://cortexmetrics.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cortex",
+            "homepage_url": "https://cortexmetrics.io/",
+            "repository_url": "https://github.com/cortexproject/cortex"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dash0",
+      "source_name": "Dash0",
+      "current": {
+        "display_name": "Dash0",
+        "homepage_url": "https://www.dash0.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Dash0 — это собственное облачное решение для наблюдения, основанное на OpenTelemetry, Prometheus и Perses. Получите глубокое понимание своих приложений и инфраструктуры с помощью решения, полностью основанного на открытых стандартах. Создано для разработчиков и любимо SRE — готово для вашего стека.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.dash0.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Dash0 is the cloud native observability solution, powered by OpenTelemetry, Prometheus and Perses. Gain deep insights into your applications and infrastructure with a solution that is fully based on open standards. Built for developers and loved by SREs - ready for your stack.",
+        "fact_source": "https://www.dash0.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dash0",
+            "homepage_url": "https://www.dash0.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "databuff",
+      "source_name": "DataBuff",
+      "current": {
+        "display_name": "DataBuff",
+        "homepage_url": "https://databuff.ai/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Платформа OpenTelemetry APM с открытым исходным кодом и поддержкой искусственного интеллекта. Трассировка OTLP и прием метрик, топология службы и многоагентное исследование SRE, определяющее реальные промежутки времени. Самостоятельное размещение через Docker или Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://databuff.ai/",
+        "repository_url": "https://github.com/databufflabs/databuff",
+        "cncf_status": null,
+        "original_text": "Open-source, AI-native OpenTelemetry APM platform. OTLP trace and metrics ingest, service topology, and multi-agent SRE investigation that cites real spans. Self-hosted via Docker or Kubernetes.",
+        "fact_source": "https://databuff.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DataBuff",
+            "homepage_url": "https://databuff.ai/",
+            "repository_url": "https://github.com/databufflabs/databuff"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "datadog",
+      "source_name": "Datadog",
+      "current": {
+        "display_name": "Datadog",
+        "homepage_url": "https://www.datadoghq.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Загляните внутрь любого стека, любого приложения, в любом масштабе и в любом месте.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.datadoghq.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "See inside any stack, any app, at any scale, anywhere.",
+        "fact_source": "https://www.datadoghq.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Datadog",
+            "homepage_url": "https://www.datadoghq.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dataset",
+      "source_name": "DataSet",
+      "current": {
+        "display_name": "DataSet",
+        "homepage_url": "https://www.dataset.com",
+        "type": "платформа анализа журналов и событий",
+        "summary_ru": "DataSet принимает большие потоки журналов и событий и предоставляет поиск, агрегацию и визуализацию. Сервис применяется для диагностики распределённых приложений и наблюдения за инфраструктурой.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.dataset.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.dataset.com",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DataSet",
+            "homepage_url": "https://www.dataset.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "develocity",
+      "source_name": "Develocity",
+      "current": {
+        "display_name": "Develocity",
+        "homepage_url": "https://gradle.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Develocity ускоряет сборки и тесты, делает устранение неполадок более эффективным и повышает наблюдаемость цепочки инструментов с помощью отчетов и визуализации. Develocity возвращает разработчикам хотя бы один день в неделю при потере производительности и поддерживает системы сборки Apache Maven, Bazel, sbt и Gradle.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gradle.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Develocity speeds up builds and tests, makes troubleshooting more efficient, and increases toolchain observability with reporting and visualization. Develocity gives developers back at least one day each week in lost productivity, and supports Apache Maven, Bazel, sbt, and Gradle build systems.",
+        "fact_source": "https://gradle.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Develocity",
+            "homepage_url": "https://gradle.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dx-o2-by-broadcom",
+      "source_name": "DX O2 by Broadcom",
+      "current": {
+        "display_name": "DX O2 by Broadcom",
+        "homepage_url": "https://www.broadcom.com/products/software/aiops-observability/operational-observability",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "DX O2 — это платформа AIOps и Observability, которая предлагает гарантию инфраструктуры, приложений и услуг от мейнфрейма до мобильных устройств в гибридном облачном центре обработки данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.broadcom.com/products/software/aiops-observability/operational-observability",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "DX O2 is an AIOps & Observability platform that offers infrastructure, applications & service assurance across Mainframe to mobile in hybrid cloud data center.",
+        "fact_source": "https://www.broadcom.com/products/software/aiops-observability/operational-observability",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DX O2 by Broadcom",
+            "homepage_url": "https://www.broadcom.com/products/software/aiops-observability/operational-observability",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

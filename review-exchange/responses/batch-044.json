@@ -1,0 +1,760 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-044",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T23:21:12.010907+00:00",
+  "completed_at": "2026-12-04T23:23:29.408480+00:00",
+  "results": [
+    {
+      "id": "wasm2c",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/WebAssembly/wabt",
+          "quote": "convert a WebAssembly binary file to a C source and header",
+          "supports": "README WABT подтверждает генерацию C-кода, который можно собрать целевой цепочкой C."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README WABT подтверждает генерацию C-кода, который можно собрать целевой цепочкой C."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "wit-bindgen",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "генератор языковых привязок WIT",
+      "proposed_summary_ru": "wit-bindgen генерирует программные привязки по описаниям WIT. Они связывают код компонента WebAssembly с типизированными импортами и экспортами Component Model.",
+      "evidence": [
+        {
+          "url": "https://github.com/bytecodealliance/wit-bindgen",
+          "quote": "a suite of bindings generators for languages that are compiled to WebAssembly",
+          "supports": "Репозиторий подтверждает генерацию привязок из WIT и компонентную модель."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает генерацию привязок из WIT и компонентную модель."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "witc",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "генератор кода из WIT",
+      "proposed_summary_ru": "witc генерирует код по определениям интерфейсов WIT для использования с WasmEdge.",
+      "evidence": [
+        {
+          "url": "https://github.com/second-state/witc",
+          "quote": "A compiler generates code for `*.wit` files",
+          "supports": "Репозиторий подтверждает назначение генератора и связь с WasmEdge."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает назначение генератора и связь с WasmEdge."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "container2wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "конвертер контейнерных образов",
+      "proposed_summary_ru": "container2wasm преобразует контейнерный образ в формат, который можно запускать в среде WebAssembly. Он помогает перенести существующее приложение без переписывания его исходного кода.",
+      "evidence": [
+        {
+          "url": "https://github.com/container2wasm/container2wasm",
+          "quote": "a container-to-wasm image converter that enables to run the container on WASM.",
+          "supports": "README подтверждает конвертацию образов и запуск в Wasm. Это подготовка артефакта для запуска, а не оркестрация кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает конвертацию образов и запуск в Wasm. Это подготовка артефакта для запуска, а не оркестрация кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cri-o-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реализация интерфейса CRI для Kubernetes",
+      "proposed_summary_ru": "CRI-O выполняет контейнеры Kubernetes по интерфейсу CRI. Для запуска Wasm он может использовать подходящую сборку crun, которая передаёт выполнение движку WebAssembly.",
+      "evidence": [
+        {
+          "url": "https://github.com/containers/crun/blob/main/docs/wasm-wasi-on-kubernetes.md",
+          "quote": "once `cri-o` is using `crun` built with `wasm` support.",
+          "supports": "Репозиторий crun прямо описывает интеграцию Wasm через CRI-O."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий crun прямо описывает интеграцию Wasm через CRI-O."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "crun",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения контейнеров OCI",
+      "proposed_summary_ru": "crun запускает контейнеры OCI. Сборка с поддержкой WebAssembly может передавать выполнение Wasm-модулей подключённому движку, в том числе при работе через CRI-O.",
+      "evidence": [
+        {
+          "url": "https://github.com/containers/crun/blob/main/docs/wasm-wasi-on-kubernetes.md",
+          "quote": "`cri-o` is using `crun` built with `wasm` support.",
+          "supports": "Руководство crun прямо описывает специальную сборку Wasm и интеграцию с Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Руководство crun прямо описывает специальную сборку Wasm и интеграцию с Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "docker-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://docs.docker.com/desktop/features/wasm/",
+      "proposed_type": "интеграция WebAssembly в Docker Desktop",
+      "proposed_summary_ru": "Docker Desktop поддерживал запуск Wasm-нагрузок через containerd и подключаемые среды исполнения. Docker объявила эту возможность устаревшей и прекратила её активное сопровождение.",
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/desktop/features/wasm/",
+          "quote": "Wasm workloads are deprecated and will be removed in a future Docker Desktop release.",
+          "supports": "Документация прямо отмечает статус функции и описывает её в контексте Docker Desktop."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "revise",
+          "proposed_role_ru": "Устаревшая интеграция для запуска Wasm-нагрузок средствами Docker Desktop.",
+          "comment": "Документация прямо отмечает статус функции и описывает её в контексте Docker Desktop."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kuasar-wasm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kuasar-io/kuasar",
+          "quote": "For wasm: Wasm container needs its own container image",
+          "supports": "Репозиторий описывает отдельный Wasm sandboxer, образы и интеграцию с containerd."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает отдельный Wasm sandboxer, образы и интеграцию с containerd."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeedge-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа периферийной оркестрации Kubernetes",
+      "proposed_summary_ru": "KubeEdge расширяет Kubernetes на периферийные узлы. Он распределяет приложения, связывает облачный контур управления с узлами и помогает управлять подключёнными устройствами.",
+      "evidence": [
+        {
+          "url": "https://kubeedge.io/docs/",
+          "quote": "users can orchestrate apps, manage devices and monitor app and device status on Edge nodes",
+          "supports": "Официальная документация подтверждает оркестрацию на периферии. Способ исполнения Wasm-нагрузок по первоисточнику не установлен."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальная документация подтверждает оркестрацию на периферии. Способ исполнения Wasm-нагрузок по первоисточнику не установлен."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kwasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор установки поддержки Wasm",
+      "proposed_summary_ru": "KWasm Operator добавлял поддержку WebAssembly на узлы Kubernetes с containerd. Авторы прекратили развитие проекта.",
+      "evidence": [
+        {
+          "url": "https://github.com/KWasm/kwasm-operator",
+          "quote": "KWasm has been retired.",
+          "supports": "README прямо подтверждает прекращение работы над проектом и объясняет функцию установки на узлы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "revise",
+          "proposed_role_ru": "Исторический оператор настройки узлов Kubernetes для запуска Wasm.",
+          "comment": "README прямо подтверждает прекращение работы над проектом и объясняет функцию установки на узлы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "meshery-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа моделирования инфраструктуры",
+      "proposed_summary_ru": "Meshery описывает компоненты облачной инфраструктуры и связи между ними. Его веб-интерфейс использует WebAssembly для вычисления связей в модели на стороне браузера.",
+      "evidence": [
+        {
+          "url": "https://docs.meshery.io/concepts/logical/policies/",
+          "quote": "a `js/wasm` WebAssembly module that runs the identical evaluation logic in the browser",
+          "supports": "Документация подтверждает использование Wasm внутри интерфейса. Это не подтверждает отдельную роль Meshery как оркестратора Wasm-нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает использование Wasm внутри интерфейса. Это не подтверждает отдельную роль Meshery как оркестратора Wasm-нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "podman-wasm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/containers/crun/blob/main/docs/wasm-wasi-on-kubernetes.md",
+          "quote": "running-oci-wasm-compat-images-with-buildah-and-podman",
+          "supports": "Документация crun связывает запуск совместимых Wasm-образов с Podman и описывает необходимый нижележащий runtime."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация crun связывает запуск совместимых Wasm-образов с Podman и описывает необходимый нижележащий runtime."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "runwasi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "интеграционный слой containerd для WebAssembly",
+      "proposed_summary_ru": "runwasi предоставляет средства запуска Wasm- и WASI-нагрузок под управлением containerd. Адаптеры связывают жизненный цикл нагрузки с поддерживаемой средой выполнения WebAssembly.",
+      "evidence": [
+        {
+          "url": "https://github.com/containerd/runwasi",
+          "quote": "Facilitates running Wasm / WASI workloads managed by containerd",
+          "supports": "Репозиторий подтверждает интеграцию с containerd и запуск Wasm и WASI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает интеграцию с containerd и запуск Wasm и WASI."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spinkube",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.spinkube.dev/",
+          "quote": "enables deploying and running Spin applications in Kubernetes.",
+          "supports": "Документация подтверждает оператор Spin, shim containerd и запуск приложений Spin как нагрузок Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает оператор Spin, shim containerd и запуск приложений Spin как нагрузок Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "superedge-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления периферийными контейнерами",
+      "proposed_summary_ru": "SuperEdge расширяет управление контейнерными приложениями Kubernetes на периферийные узлы.",
+      "evidence": [
+        {
+          "url": "https://github.com/superedge/superedge",
+          "quote": "An edge-native container management system for edge computing",
+          "supports": "Репозиторий подтверждает контейнерную оркестрацию на периферии. Поддержка WebAssembly по официальным материалам не установлена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает контейнерную оркестрацию на периферии. Поддержка WebAssembly по официальным материалам не установлена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "youki-wasm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/youki-dev/youki",
+          "quote": "youki also runs",
+          "supports": "README прямо указывает запуск модулей WebAssembly и ссылается на документацию соответствующего обработчика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README прямо указывает запуск модулей WebAssembly и ссылается на документацию соответствующего обработчика."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "azure-kubernetes-service-aks-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "предварительная возможность Azure Kubernetes Service",
+      "proposed_summary_ru": "Azure Kubernetes Service описывает пулы узлов WasmWasi для выполнения модулей WebAssembly через Krustlet. В справочнике API эта возможность указана как предварительная.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/rest/api/aks/agent-pools/get?view=rest-aks-2026-01-01",
+          "quote": "Nodes will use Krustlet to run WASM workloads using the WASI provider (Preview).",
+          "supports": "Справочник API подтверждает назначение и статус Preview. Доступность создания новых пулов в регионах не установлена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Справочник API подтверждает назначение и статус Preview. Доступность создания новых пулов в регионах не установлена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cloudflare-workers-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная среда исполнения WebAssembly",
+      "proposed_summary_ru": "Cloudflare Workers позволяет выполнять модули WebAssembly в управляемой среде Cloudflare. Приложения Workers используют Wasm для отдельных вычислений и подключения библиотек.",
+      "evidence": [
+        {
+          "url": "https://developers.cloudflare.com/workers/runtime-apis/webassembly/",
+          "quote": "WebAssembly (Wasm)",
+          "supports": "Официальная документация описывает поддержку WebAssembly. Маркетинговые обещания исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная документация описывает поддержку WebAssembly. Маркетинговые обещания исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cosmonic",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа изолированного выполнения приложений",
+      "proposed_summary_ru": "Cosmonic запускает приложения, функции и инструменты ИИ в изолированных средах с явно заданными разрешениями. Desktop выполняет их локально, а Control позволяет переносить тот же сценарий в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://cosmonic.com/",
+          "quote": "Cosmonic Control runs the same sandbox and the same manifests on clusters you already have.",
+          "supports": "Сайт подтверждает обе модели. Текущее предложение не подтверждает размещение вычислений у поставщика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает обе модели. Текущее предложение не подтверждает размещение вычислений у поставщика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cosmonic-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа выполнения компонентов WebAssembly",
+      "proposed_summary_ru": "Cosmonic использует компоненты WebAssembly для изолированного выполнения приложений и функций. Они работают локально через Desktop или в кластере пользователя через Cosmonic Control.",
+      "evidence": [
+        {
+          "url": "https://cosmonic.com/",
+          "quote": "Cosmonic Desktop builds what it writes into a WebAssembly component",
+          "supports": "Сайт подтверждает компонентную модель и запуск на машине или кластере пользователя. Отдельная размещаемая платформа не подтверждена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает компонентную модель и запуск на машине или кластере пользователя. Отдельная размещаемая платформа не подтверждена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "fastly-compute-edge",
+      "verdict": "revise",
+      "proposed_display_name": "Fastly Compute (ранее Compute@Edge)",
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная среда исполнения WebAssembly",
+      "proposed_summary_ru": "Fastly Compute, ранее Compute@Edge, запускает пользовательский код в виде модулей WebAssembly на периферийных узлах Fastly. Код обрабатывает запросы рядом с пользователями.",
+      "evidence": [
+        {
+          "url": "https://docs-archive.fastly.com/snapshots/static/2026-02-28-products-aio.pdf#page=73",
+          "quote": "Fastly’s Compute platform, formerly known as Compute@Edge",
+          "supports": "Документация подтверждает действующее имя и запуск WebAssembly в сети Fastly."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает действующее имя и запуск WebAssembly в сети Fastly."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "fermyon-cloud",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа приложений WebAssembly",
+      "proposed_summary_ru": "Fermyon Cloud размещает приложения Spin и запускает их компоненты WebAssembly. Платформа управляет средой исполнения, а разработчик развёртывает приложение через инструментарий Spin.",
+      "evidence": [
+        {
+          "url": "https://www.fermyon.com/cloud",
+          "quote": "deploy a simple 'chatGPT like' app with Fermyon",
+          "supports": "Официальная страница Cloud описывает развёртывание Spin-приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница Cloud описывает развёртывание Spin-приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "flows-network",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.secondstate.io/",
+          "quote": "Flows.network is a serverless platform for building complex data flow applications.",
+          "supports": "Second State подтверждает бессерверную платформу потоков и документацию интеграций Wasm-приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Second State подтверждает бессерверную платформу потоков и документацию интеграций Wasm-приложений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "golem-cloud-wasm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://learn.golem.cloud/next/operate/architecture",
+          "quote": "Golem Cloud runs the distributed form as a hosted service.",
+          "supports": "Официальная архитектурная документация подтверждает размещаемую поставку и выполнение компонентов WebAssembly."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная архитектурная документация подтверждает размещаемую поставку и выполнение компонентов WebAssembly."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "taikun-cloudworks-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления облачной инфраструктурой",
+      "proposed_summary_ru": "Taikun CloudWorks управляет кластерами и облачной инфраструктурой. В примечаниях к выпуску описана поддержка запуска нагрузок WebAssembly в контейнерной модели.",
+      "evidence": [
+        {
+          "url": "https://docs.taikun.cloud/CloudWorks/Taikun_Release_Notes/",
+          "quote": "Taikun CloudWorks supports WebAssembly (WASM) containers!",
+          "supports": "Документация подтверждает поддержку Wasm. Она не устанавливает, что сами Wasm-нагрузки исполняются на инфраструктуре провайдера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает поддержку Wasm. Она не устанавливает, что сами Wasm-нагрузки исполняются на инфраструктуре провайдера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "taubyte",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа разработки и развёртывания приложений",
+      "proposed_summary_ru": "Taubyte предоставляет инструменты разработки и развёртывания приложений на собственной облачной инфраструктуре. Среда выполнения использует WebAssembly, а Tau служит основой платформы.",
+      "evidence": [
+        {
+          "url": "https://taubyte.com/doc/",
+          "quote": "WebAssembly runtime for safety and portability",
+          "supports": "Документация подтверждает использование WebAssembly. Выполнение на инфраструктуре провайдера для текущего предложения не установлено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает использование WebAssembly. Выполнение на инфраструктуре провайдера для текущего предложения не установлено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasmer-edge",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа WebAssembly",
+      "proposed_summary_ru": "Wasmer Edge размещает и выполняет Wasm-приложения на распределённой инфраструктуре Wasmer. Приложения используют среду Wasmer и поддерживаемые системные интерфейсы WASIX.",
+      "evidence": [
+        {
+          "url": "https://docs.wasmer.io/edge/",
+          "quote": "a next-generation cloud platform powered by WebAssembly, Wasmer, and WASIX.",
+          "supports": "Документация подтверждает облачное размещение и связь с Wasm, Wasmer и WASIX."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает облачное размещение и связь с Wasm, Wasmer и WASIX."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "casper",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "публичный блокчейн",
+      "proposed_summary_ru": "Casper — публичный блокчейн с консенсусом Proof of Stake. Узлы сети выполняют смарт-контракты в формате WebAssembly.",
+      "evidence": [
+        {
+          "url": "https://docs.casper.network/",
+          "quote": "a smart-contracting platform, backed by a Proof-of-Stake (PoS) consensus algorithm and WebAssembly (Wasm).",
+          "supports": "Документация подтверждает децентрализованную сеть и использование Wasm для контрактов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает децентрализованную сеть и использование Wasm для контрактов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cosmwasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда смарт-контрактов WebAssembly",
+      "proposed_summary_ru": "CosmWasm предоставляет среду разработки и исполнения смарт-контрактов WebAssembly. Блокчейн интегрирует эту среду, чтобы запускать пользовательские контракты и применять их результаты к состоянию сети.",
+      "evidence": [
+        {
+          "url": "https://github.com/CosmWasm/cosmwasm",
+          "quote": "You may notice that all the Wasm exports are taken care of by",
+          "supports": "Репозиторий подтверждает Wasm-контракты. Сравнение распространённости исключено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает Wasm-контракты. Сравнение распространённости исключено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dfinity",
+      "verdict": "revise",
+      "proposed_display_name": "Internet Computer (DFINITY)",
+      "proposed_homepage_url": null,
+      "proposed_type": "децентрализованная вычислительная платформа",
+      "proposed_summary_ru": "Internet Computer — децентрализованная платформа DFINITY. Узлы сети исполняют и реплицируют контейнеры canister, которые объединяют Wasm-код и постоянное состояние.",
+      "evidence": [
+        {
+          "url": "https://docs.internetcomputer.org/concepts/canisters/",
+          "quote": "Each canister bundles compiled WebAssembly code with its own persistent state",
+          "supports": "Документация подтверждает идентичность технологической платформы и роль WebAssembly."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает идентичность технологической платформы и роль WebAssembly."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

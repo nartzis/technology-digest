@@ -1,0 +1,587 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-013",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-013.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 35,
+    "confirmed": 4,
+    "revise": 23,
+    "uncertain": 3,
+    "deferred": 3,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "kube-vip",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/kube-vip/kube-vip",
+          "quote": "Kubernetes Virtual IP and Load-Balancer for both control plane and Kubernetes services",
+          "supports": "Виртуальные адреса и распределение трафика к компонентам Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "ligato",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/ligato/vpp-agent",
+          "quote": "Control plane management agent for FD.io's VPP",
+          "supports": "Управляет конфигурацией программного сетевого тракта."
+        }
+      ]
+    },
+    {
+      "id": "multus",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "homepage_url",
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/k8snetworkplumbingwg/multus-cni",
+          "quote": "a CNI plugin that can call multiple other CNI plugins.",
+          "supports": "Подключение подов Kubernetes к нескольким сетям."
+        }
+      ]
+    },
+    {
+      "id": "network-service-mesh",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://networkservicemesh.io/",
+          "quote": "Per Network Service Connectivity/Security/Observability",
+          "supports": "Устанавливает соединения на сетевом уровне."
+        }
+      ]
+    },
+    {
+      "id": "nuage-networks",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://onestore.nokia.com/asset/i/165442/",
+          "quote": "virtualizes any DC network infrastructure and automatically establishes connectivity",
+          "supports": "Виртуализация сети и управление связностью в центре обработки данных."
+        }
+      ]
+    },
+    {
+      "id": "open-vswitch",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://www.openvswitch.org/",
+          "quote": "multilayer virtual switch",
+          "supports": "Программируемая коммутация на уровне виртуальных сетей и узлов."
+        }
+      ]
+    },
+    {
+      "id": "opensdn",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "ovn-kubernetes",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/ovn-kubernetes/ovn-kubernetes",
+          "quote": "A robust Kubernetes networking platform",
+          "supports": "Виртуальная сеть для подов Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "project-calico",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/projectcalico/calico",
+          "quote": "Kubernetes Networking Policy Support",
+          "supports": "Связность подов и контроль сетевого обмена."
+        }
+      ]
+    },
+    {
+      "id": "spiderpool",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/spidernet-io/spiderpool",
+          "quote": "Spiderpool offers RDMA solutions based on RoCE and InfiniBand technologies.",
+          "supports": "Подключение контейнеров к физической инфраструктуре и сетям RDMA."
+        }
+      ]
+    },
+    {
+      "id": "submariner",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://submariner.io/",
+          "quote": "Submariner enables direct networking between Pods and Services in different Kubernetes clusters",
+          "supports": "Связность подов и сервисов между кластерами."
+        }
+      ]
+    },
+    {
+      "id": "vmware-nsx",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "homepage_url",
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "official_page_metadata_partial",
+      "verification": "Официальная страница подтверждает тождество и общий класс продукта через заголовок и метаданные; исходная краткая цитата ревьюера в доступном тексте не найдена.",
+      "evidence": [
+        {
+          "url": "https://www.vmware.com/products/cloud-infrastructure/nsx",
+          "quote": "NSX network virtualization for VMware Cloud Foundation",
+          "supports": "Виртуализация и сегментация сети центра обработки данных."
+        }
+      ]
+    },
+    {
+      "id": "agent-substrate",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/agent-substrate/substrate",
+          "quote": "It adds agent-specific scheduling, snapshotting, identity, and network mediation.",
+          "supports": "Планирует и изолирует выполнение агентных нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "agones",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/agones-dev/agones",
+          "quote": "create, run, manage and scale dedicated game server processes within Kubernetes clusters",
+          "supports": "Оркестрация игровых серверов."
+        }
+      ]
+    },
+    {
+      "id": "amazon-elastic-container-service-ecs",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html",
+          "quote": "a fully managed container orchestration service",
+          "supports": "Управляемая оркестрация контейнеров в AWS."
+        }
+      ]
+    },
+    {
+      "id": "apache-mesos",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://attic.apache.org/projects/mesos.html",
+          "quote": "Mesos was a cluster manager that provides efficient resource isolation and sharing across distributed applications.",
+          "supports": "Историческая технология распределения ресурсов кластера."
+        }
+      ]
+    },
+    {
+      "id": "armada",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://armadaproject.io/",
+          "quote": "batch job meta-scheduler",
+          "supports": "В общем размещении распределяет пакетные задания между кластерами. В ИИ-инфраструктуре подходит для постановки вычислительных заданий в общие очереди."
+        }
+      ]
+    },
+    {
+      "id": "azure-service-fabric",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-overview",
+          "quote": "package, deploy, and manage scalable and reliable microservices and containers.",
+          "supports": "Управляет развёртыванием и эксплуатацией микросервисов и контейнеров."
+        }
+      ]
+    },
+    {
+      "id": "backend-ai",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/lablup/backend.ai",
+          "quote": "a streamlined, container-based computing cluster platform",
+          "supports": "В общей рубрике координирует контейнерные вычисления. В ИИ-рубрике предоставляет среду запуска задач с ускорителями."
+        }
+      ]
+    },
+    {
+      "id": "capsule",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/projectcapsule/capsule",
+          "quote": "It runs as a Kubernetes operator and relies only on upstream Kubernetes",
+          "supports": "Разделяет административные ресурсы общего кластера между командами."
+        }
+      ]
+    },
+    {
+      "id": "china-mobile-cloud-cnp",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "china-mobile-panji-paas-platform",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "clusternet",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/clusternet/clusternet",
+          "quote": "deploy and coordinate applications to multiple clusters from a single set of APIs",
+          "supports": "Управление развёртываниями в нескольких кластерах."
+        }
+      ]
+    },
+    {
+      "id": "clusterpedia",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/clusterpedia-io/clusterpedia",
+          "quote": "Search for",
+          "supports": "Поиск и инвентаризация ресурсов в контуре управления кластерами."
+        }
+      ]
+    },
+    {
+      "id": "cohdi",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/CoHDI",
+          "quote": "dynamically compose bare-metal hardware servers through software-defined configurations.",
+          "supports": "Распределение аппаратных ресурсов между узлами."
+        }
+      ]
+    },
+    {
+      "id": "cozystack",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/cozystack/cozystack",
+          "quote": "a free and open-source platform and framework for building clouds.",
+          "supports": "Общая оркестрация относится к управлению облачными ресурсами. ИИ-размещения относятся к вычислительным средам с ускорителями. Для двух сертификационных рубрик отдельно фиксировать версию и запись реестра, а не утверждать бессрочную сертификацию."
+        }
+      ]
+    },
+    {
+      "id": "crossplane",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/crossplane/crossplane",
+          "quote": "orchestrate applications and infrastructure no matter where they run",
+          "supports": "Оркестрация внешней инфраструктуры через декларативный API."
+        }
+      ]
+    },
+    {
+      "id": "docker-swarm",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/engine/swarm/",
+          "quote": "Swarm mode for natively managing a cluster of Docker Engines called a swarm.",
+          "supports": "Оркестрация контейнерных сервисов на нескольких узлах."
+        }
+      ]
+    },
+    {
+      "id": "dolphinscheduler",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/dolphinscheduler",
+          "quote": "Create and manage workflows by drag and drop",
+          "supports": "Планирование этапов конвейера данных."
+        }
+      ]
+    },
+    {
+      "id": "eraser",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/eraser-dev/eraser",
+          "quote": "remove a list of non-running images from all Kubernetes nodes in a cluster.",
+          "supports": "Операционное сопровождение узлов и управление кэшем образов."
+        }
+      ]
+    }
+  ]
+}

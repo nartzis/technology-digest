@@ -257,7 +257,7 @@ def main():
         "total_placements": full_cards + repeat_cards + remaining_names,
         "directory_names_per_slide": args.names_per_directory_slide,
         "scene_kinds": dict(Counter(scene["kind"] for scene in scenes)),
-        "output": str(output_path),
+        "output": str(args.output),
     }
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))

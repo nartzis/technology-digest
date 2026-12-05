@@ -1,0 +1,1209 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-020",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "shardingsphere",
+    "singlestore",
+    "snowflake",
+    "software-ag",
+    "spicedb",
+    "starrocks",
+    "stolon",
+    "supabase",
+    "tarantool",
+    "tdengine",
+    "tidb",
+    "tikv",
+    "timescale",
+    "uqbar",
+    "vald",
+    "valkey",
+    "vertica",
+    "vitess",
+    "voltdb",
+    "weaviate",
+    "xtdb",
+    "ydb",
+    "yellowbrick",
+    "yugabytedb",
+    "amazon-kinesis",
+    "apache-nifi",
+    "apache-rocketmq",
+    "apache-spark",
+    "apache-storm",
+    "apache-streampipes"
+  ],
+  "cards": [
+    {
+      "id": "shardingsphere",
+      "source_name": "ShardingSphere",
+      "current": {
+        "display_name": "ShardingSphere",
+        "homepage_url": "https://shardingsphere.apache.org/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Экосистема для преобразования любой базы данных в распределенную систему баз данных и улучшения ее с помощью сегментирования, эластичного масштабирования, функций шифрования и многого другого.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://shardingsphere.apache.org/",
+        "repository_url": "https://github.com/apache/shardingsphere",
+        "cncf_status": null,
+        "original_text": "The ecosystem to transform any database into a distributed database system, and enhance it with sharding, elastic scaling, encryption features & more",
+        "fact_source": "https://shardingsphere.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ShardingSphere",
+            "homepage_url": "https://shardingsphere.apache.org/",
+            "repository_url": "https://github.com/apache/shardingsphere"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "singlestore",
+      "source_name": "SingleStore",
+      "current": {
+        "display_name": "SingleStore",
+        "homepage_url": "https://www.singlestore.com/",
+        "type": "распределённая SQL-база данных для транзакций и аналитики",
+        "summary_ru": "SingleStore объединяет операционные запросы и аналитическую обработку в распределённой реляционной базе данных. Она рассчитана на параллельное выполнение SQL, работу со строковыми и колоночными данными и масштабирование по узлам.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.singlestore.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.singlestore.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SingleStore",
+            "homepage_url": "https://www.singlestore.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "snowflake",
+      "source_name": "Snowflake",
+      "current": {
+        "display_name": "Snowflake",
+        "homepage_url": "https://www.snowflake.com/",
+        "type": "облачная платформа хранения и аналитики данных",
+        "summary_ru": "Snowflake предоставляет управляемое хранилище данных с раздельным масштабированием вычислений и хранения. Платформа используется для SQL-аналитики, обмена данными и построения конвейеров обработки без самостоятельного администрирования кластера СУБД.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.snowflake.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.snowflake.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Snowflake",
+            "homepage_url": "https://www.snowflake.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "software-ag",
+      "source_name": "Software AG",
+      "current": {
+        "display_name": "Software AG",
+        "homepage_url": "https://www.softwareag.com/en_corporate/platform/adabas-natural/cloud-transformation.html",
+        "type": "база данных или система управления данными",
+        "summary_ru": "С помощью Adabas для LUW вы можете обеспечить чрезвычайно высокую скорость транзакций, используя лишь часть персонала и системных ресурсов, необходимых для сопоставимых систем управления базами данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.softwareag.com/en_corporate/platform/adabas-natural/cloud-transformation.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "With Adabas for LUW, you can deliver extremely high transaction speeds with a fraction of the staff and system resources needed for comparable database management systems.",
+        "fact_source": "https://www.softwareag.com/en_corporate/platform/adabas-natural/cloud-transformation.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Software AG",
+            "homepage_url": "https://www.softwareag.com/en_corporate/platform/adabas-natural/cloud-transformation.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spicedb",
+      "source_name": "SpiceDB",
+      "current": {
+        "display_name": "SpiceDB",
+        "homepage_url": "https://authzed.com/spicedb",
+        "type": "база данных или система управления данными",
+        "summary_ru": "SpiceDB — это база данных с открытым исходным кодом, оптимизированная для хранения и запроса данных авторизации. SpiceDB устанавливает стандарт масштабируемой авторизации, оставаясь верным дизайну разрешений для работы системы в Google: Занзибар.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://authzed.com/spicedb",
+        "repository_url": "https://github.com/authzed/spicedb",
+        "cncf_status": null,
+        "original_text": "SpiceDB is an open source database optimized for storing and querying authorization data. SpiceDB sets the standard for scalable authorization by remaining true to the design of the system powering permissions at Google: Zanzibar.\n",
+        "fact_source": "https://authzed.com/spicedb",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SpiceDB",
+            "homepage_url": "https://authzed.com/spicedb",
+            "repository_url": "https://github.com/authzed/spicedb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "category": "AI Native Infra",
+          "subcategory": "Governance, Policy and Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "starrocks",
+      "source_name": "StarRocks",
+      "current": {
+        "display_name": "StarRocks",
+        "homepage_url": "https://starrocks.io",
+        "type": "база данных или система управления данными",
+        "summary_ru": "StarRocks — это база данных MPP нового поколения, работающая менее секунды, для сценариев полной аналитики, включая многомерную аналитику, аналитику в реальном времени и специальные запросы.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://starrocks.io",
+        "repository_url": "https://github.com/StarRocks/starrocks",
+        "cncf_status": null,
+        "original_text": "StarRocks is a next-gen sub-second MPP database for full analytics scenarios, including multi-dimensional analytics, real-time analytics and ad-hoc query.",
+        "fact_source": "https://starrocks.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "StarRocks",
+            "homepage_url": "https://starrocks.io",
+            "repository_url": "https://github.com/StarRocks/starrocks"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stolon",
+      "source_name": "Stolon",
+      "current": {
+        "display_name": "Stolon",
+        "homepage_url": "https://sorintoss.io/projects/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Облачная высокая доступность PostgreSQL",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sorintoss.io/projects/",
+        "repository_url": "https://github.com/sorintlab/stolon",
+        "cncf_status": null,
+        "original_text": "Cloud Native PostgreSQL High Availability",
+        "fact_source": "https://sorintoss.io/projects/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Stolon",
+            "homepage_url": "https://sorintoss.io/projects/",
+            "repository_url": "https://github.com/sorintlab/stolon"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "supabase",
+      "source_name": "Supabase",
+      "current": {
+        "display_name": "Supabase",
+        "homepage_url": "https://supabase.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "альтернатива Firebase с открытым исходным кодом",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://supabase.com/",
+        "repository_url": "https://github.com/supabase/supabase",
+        "cncf_status": null,
+        "original_text": "an open source Firebase alternative",
+        "fact_source": "https://supabase.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Supabase",
+            "homepage_url": "https://supabase.com/",
+            "repository_url": "https://github.com/supabase/supabase"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tarantool",
+      "source_name": "Tarantool",
+      "current": {
+        "display_name": "Tarantool",
+        "homepage_url": "https://www.tarantool.io/en/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Платформа вычислений в памяти, состоящая из базы данных и сервера приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tarantool.io/en/",
+        "repository_url": "https://github.com/tarantool/tarantool",
+        "cncf_status": null,
+        "original_text": "In-memory computing platform consisting of a database and an application server",
+        "fact_source": "https://www.tarantool.io/en/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tarantool",
+            "homepage_url": "https://www.tarantool.io/en/",
+            "repository_url": "https://github.com/tarantool/tarantool"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tdengine",
+      "source_name": "TDengine",
+      "current": {
+        "display_name": "TDengine",
+        "homepage_url": "https://tdengine.com",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Лучшая альтернатива традиционным архиваторам данных. TDengine сочетает в себе хранение временных рядов, моделирование активов и агенты искусственного интеллекта. Бесплатно навсегда до 5000 тегов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tdengine.com",
+        "repository_url": "https://github.com/taosdata/TDengine",
+        "cncf_status": null,
+        "original_text": "The best alternative to traditional data historians. TDengine combines time-series storage, asset modeling, and AI agents. Free forever up to 5,000 tags.",
+        "fact_source": "https://tdengine.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TDengine",
+            "homepage_url": "https://tdengine.com",
+            "repository_url": "https://github.com/taosdata/TDengine"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tidb",
+      "source_name": "TiDB",
+      "current": {
+        "display_name": "TiDB",
+        "homepage_url": "https://en.pingcap.com",
+        "type": "база данных или система управления данными",
+        "summary_ru": "TiDB создан для непредсказуемо растущих агентских рабочих нагрузок с гарантиями ACID и встроенной поддержкой транзакций, аналитики и векторного поиска. Никаких хранилищ данных. Никаких шумных соседей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://en.pingcap.com",
+        "repository_url": "https://github.com/pingcap/tidb",
+        "cncf_status": null,
+        "original_text": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
+        "fact_source": "https://github.com/pingcap/tidb",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TiDB",
+            "homepage_url": "https://en.pingcap.com",
+            "repository_url": "https://github.com/pingcap/tidb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tikv",
+      "source_name": "TiKV",
+      "current": {
+        "display_name": "TiKV",
+        "homepage_url": "https://tikv.org",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Распределенная транзакционная база данных «ключ-значение». На основе дизайна Google Spanner и HBase, но проще в управлении и не зависит от какой-либо распределенной файловой системы.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tikv.org",
+        "repository_url": "https://github.com/tikv/tikv",
+        "cncf_status": "graduated",
+        "original_text": "A distributed transactional key-value database. Based on the design of Google Spanner and HBase, but simpler to manage and without dependencies on any distributed filesystem",
+        "fact_source": "https://tikv.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TiKV",
+            "homepage_url": "https://tikv.org",
+            "repository_url": "https://github.com/tikv/tikv"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "timescale",
+      "source_name": "Timescale",
+      "current": {
+        "display_name": "Timescale",
+        "homepage_url": "https://www.timescale.com",
+        "type": "база данных или система управления данными",
+        "summary_ru": "PostgreSQL для временных рядов. TimescaleDB — ведущая реляционная база данных с открытым исходным кодом для данных временных рядов. Полностью управляемый или автономный.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.timescale.com",
+        "repository_url": "https://github.com/timescale/timescaledb",
+        "cncf_status": null,
+        "original_text": "PostgreSQL for time‑series. TimescaleDB is the leading open-source relational database for time-series data. Fully managed or self‑hosted.",
+        "fact_source": "https://www.timescale.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Timescale",
+            "homepage_url": "https://www.timescale.com",
+            "repository_url": "https://github.com/timescale/timescaledb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "uqbar",
+      "source_name": "Uqbar",
+      "current": {
+        "display_name": "Uqbar",
+        "homepage_url": "https://mogdb.io/en/uqbar/",
+        "type": "гибридная временная и реляционная база данных",
+        "summary_ru": "Uqbar — база данных временных рядов на ядре openGauss, поддерживающая одновременно временную и реляционную модели. Она предназначена в том числе для данных IoT, где измерения должны сохраняться и анализироваться вместе со связанными структурированными сведениями.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://mogdb.io/en/uqbar/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://docs.mogdb.io/en/uqbar/latest/overview/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Uqbar",
+            "homepage_url": "https://mogdb.io/en/uqbar/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vald",
+      "source_name": "Vald",
+      "current": {
+        "display_name": "Vald",
+        "homepage_url": "https://vald.vdaas.org/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Vald — это масштабируемая облачная поисковая система распределенных векторов, оптимизированная для машинного обучения и приложений искусственного интеллекта. Он обеспечивает эффективный поиск многомерных векторных данных практически в реальном времени, обеспечивая надежную производительность и гибкость при работе с большими наборами данных. Разработанный для простоты использования и интеграции, Vald предоставляет разработчикам передовые возможности поиска.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://vald.vdaas.org/",
+        "repository_url": "https://github.com/vdaas/vald",
+        "cncf_status": null,
+        "original_text": "Vald is a highly scalable, cloud-native distributed vector search engine optimized for machine learning and AI applications. It offers efficient, near real-time search for high-dimensional vector data, ensuring robust performance and flexibility in handling large datasets. Engineered for ease of use and integration, Vald empowers developers with cutting-edge search capabilities.",
+        "fact_source": "https://vald.vdaas.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Vald",
+            "homepage_url": "https://vald.vdaas.org/",
+            "repository_url": "https://github.com/vdaas/vald"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "valkey",
+      "source_name": "Valkey",
+      "current": {
+        "display_name": "Valkey",
+        "homepage_url": "https://valkey.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Гибкое распределенное хранилище данных «ключ-значение», оптимизированное для кэширования и других рабочих нагрузок в реальном времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://valkey.io/",
+        "repository_url": "https://github.com/valkey-io/valkey",
+        "cncf_status": null,
+        "original_text": "A flexible distributed key-value datastore that is optimized for caching and other realtime workloads.",
+        "fact_source": "https://valkey.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Valkey",
+            "homepage_url": "https://valkey.io/",
+            "repository_url": "https://github.com/valkey-io/valkey"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vertica",
+      "source_name": "Vertica",
+      "current": {
+        "display_name": "Vertica",
+        "homepage_url": "https://www.vertica.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Vertica, основная аналитическая платформа в портфеле программного обеспечения OpenText, представляет собой унифицированную аналитическую платформу, основанную на масштабируемой архитектуре с широчайшим набором аналитических возможностей и сквозным машинным обучением в базе данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.vertica.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The core analytical platform within the OpenText software portfolio, Vertica is the Unified Analytics Platform, based on a massively scalable architecture with the broadest set of analytical capabilities and end-to-end in-database machine learning.",
+        "fact_source": "https://www.vertica.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Vertica",
+            "homepage_url": "https://www.vertica.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vitess",
+      "source_name": "Vitess",
+      "current": {
+        "display_name": "Vitess",
+        "homepage_url": "https://vitess.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "MySQL-совместимое, горизонтально масштабируемое облачное решение для работы с базами данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://vitess.io/",
+        "repository_url": "https://github.com/vitessio/vitess",
+        "cncf_status": "graduated",
+        "original_text": "MySQL-compatible, horizontally scalable, cloud-native database solution.",
+        "fact_source": "https://vitess.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Vitess",
+            "homepage_url": "https://vitess.io/",
+            "repository_url": "https://github.com/vitessio/vitess"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "voltdb",
+      "source_name": "VoltDB",
+      "current": {
+        "display_name": "VoltDB",
+        "homepage_url": "https://www.voltactivedata.com",
+        "type": "база данных или система управления данными",
+        "summary_ru": "VoltDB — это высокоскоростной механизм принятия решений, обеспечивающий работу приложений реального времени, которые должны реагировать за миллисекунды.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.voltactivedata.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "VoltDB is a high-velocity decisioning engine, powering real-time applications that must react in milliseconds.",
+        "fact_source": "https://www.voltactivedata.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "VoltDB",
+            "homepage_url": "https://www.voltactivedata.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "weaviate",
+      "source_name": "Weaviate",
+      "current": {
+        "display_name": "Weaviate",
+        "homepage_url": "https://weaviate.io/developers/weaviate/current/index.html",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Weaviate — это векторная база данных с открытым исходным кодом, в которой хранятся как объекты, так и векторы, что позволяет сочетать векторный поиск со структурированной фильтрацией с отказоустойчивостью и масштабируемостью облачной базы данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://weaviate.io/developers/weaviate/current/index.html",
+        "repository_url": "https://github.com/weaviate/weaviate",
+        "cncf_status": null,
+        "original_text": "Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​.",
+        "fact_source": "https://github.com/weaviate/weaviate",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Weaviate",
+            "homepage_url": "https://weaviate.io/developers/weaviate/current/index.html",
+            "repository_url": "https://github.com/weaviate/weaviate"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "category": "AI Agent",
+          "subcategory": "Vector Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "xtdb",
+      "source_name": "XTDB",
+      "current": {
+        "display_name": "XTDB",
+        "homepage_url": "https://xtdb.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Неизменяемая база данных SQL для разработки приложений, создания отчетов о перемещениях во времени и обеспечения соответствия данных. Разработано @juxt",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://xtdb.com/",
+        "repository_url": "https://github.com/xtdb/xtdb",
+        "cncf_status": null,
+        "original_text": "An immutable SQL database for application development, time-travel reporting and data compliance. Developed by @juxt",
+        "fact_source": "https://github.com/xtdb/xtdb",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "XTDB",
+            "homepage_url": "https://xtdb.com/",
+            "repository_url": "https://github.com/xtdb/xtdb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ydb",
+      "source_name": "YDB",
+      "current": {
+        "display_name": "YDB",
+        "homepage_url": "https://ydb.tech",
+        "type": "база данных или система управления данными",
+        "summary_ru": "YDB — это распределенная база данных SQL с открытым исходным кодом, которая сочетает в себе высокую доступность и масштабируемость с высокой согласованностью и транзакциями ACID.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ydb.tech",
+        "repository_url": "https://github.com/ydb-platform/ydb",
+        "cncf_status": null,
+        "original_text": "YDB is an open-source Distributed SQL Database that combines high availability and scalability with strong consistency and ACID transactions.",
+        "fact_source": "https://ydb.tech",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "YDB",
+            "homepage_url": "https://ydb.tech",
+            "repository_url": "https://github.com/ydb-platform/ydb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "yellowbrick",
+      "source_name": "Yellowbrick",
+      "current": {
+        "display_name": "Yellowbrick",
+        "homepage_url": "https://www.yellowbrick.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Yellowbrick предлагает хранилище данных SQL, созданное с нуля на Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.yellowbrick.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Yellowbrick offers a SQL data warehouse built from the ground up on Kubernetes.",
+        "fact_source": "https://www.yellowbrick.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Yellowbrick",
+            "homepage_url": "https://www.yellowbrick.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "yugabytedb",
+      "source_name": "YugabyteDB",
+      "current": {
+        "display_name": "YugabyteDB",
+        "homepage_url": "https://www.yugabyte.com/yugabytedb/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "YugabyteDB обеспечивает критически важные для бизнеса приложения отказоустойчивой масштабируемой базой данных, предлагающей гибкое географическое распределение и API-интерфейсы, совместимые с PostgreSQL.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.yugabyte.com/yugabytedb/",
+        "repository_url": "https://github.com/YugaByte/yugabyte-db",
+        "cncf_status": null,
+        "original_text": "YugabyteDB powers business-critical apps with a resilient, scalable database offering flexible geo-distribution and PostgreSQL-compatible APIs",
+        "fact_source": "https://www.yugabyte.com/yugabytedb/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "YugabyteDB",
+            "homepage_url": "https://www.yugabyte.com/yugabytedb/",
+            "repository_url": "https://github.com/YugaByte/yugabyte-db"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "amazon-kinesis",
+      "source_name": "Amazon Kinesis",
+      "current": {
+        "display_name": "Amazon Kinesis",
+        "homepage_url": "https://aws.amazon.com/kinesis/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Amazon Kinesis упрощает сбор, обработку и анализ потоковых данных в режиме реального времени, что позволяет вам получать своевременную информацию и быстро реагировать на новую информацию.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/kinesis/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Amazon Kinesis makes it easy to collect, process, and analyze real-time, streaming data so you can get timely insights and react quickly to new information.",
+        "fact_source": "https://aws.amazon.com/kinesis/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Amazon Kinesis",
+            "homepage_url": "https://aws.amazon.com/kinesis/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-nifi",
+      "source_name": "Apache NiFi",
+      "current": {
+        "display_name": "Apache NiFi",
+        "homepage_url": "https://nifi.apache.org/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Apache NiFi — простая в использовании, мощная и надежная система для обработки и распространения данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nifi.apache.org/",
+        "repository_url": "https://github.com/apache/nifi",
+        "cncf_status": null,
+        "original_text": "Apache NiFi is an easy to use, powerful, and reliable system to process and distribute data",
+        "fact_source": "https://nifi.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache NiFi",
+            "homepage_url": "https://nifi.apache.org/",
+            "repository_url": "https://github.com/apache/nifi"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-rocketmq",
+      "source_name": "Apache RocketMQ",
+      "current": {
+        "display_name": "Apache RocketMQ",
+        "homepage_url": "https://rocketmq.apache.org/",
+        "type": "распределённый брокер сообщений и событий",
+        "summary_ru": "Apache RocketMQ передаёт сообщения между производителями и потребителями через темы и очереди. Брокер рассчитан на распределённое развёртывание, асинхронную интеграцию сервисов и обработку потоков событий.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://rocketmq.apache.org/",
+        "repository_url": "https://github.com/apache/rocketmq",
+        "cncf_status": null,
+        "original_text": "官方网站",
+        "fact_source": "https://rocketmq.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache RocketMQ",
+            "homepage_url": "https://rocketmq.apache.org/",
+            "repository_url": "https://github.com/apache/rocketmq"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-spark",
+      "source_name": "Apache Spark",
+      "current": {
+        "display_name": "Apache Spark",
+        "homepage_url": "https://spark.apache.org/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Apache Spark — это многоязычный движок для выполнения обработки данных, анализа данных и машинного обучения на одноузловых машинах или кластерах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://spark.apache.org/",
+        "repository_url": "https://github.com/apache/spark",
+        "cncf_status": null,
+        "original_text": "Apache Spark is a multi-language engine for executing data engineering, data science, and machine learning on single-node machines or clusters.",
+        "fact_source": "https://spark.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Spark",
+            "homepage_url": "https://spark.apache.org/",
+            "repository_url": "https://github.com/apache/spark"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-storm",
+      "source_name": "Apache Storm",
+      "current": {
+        "display_name": "Apache Storm",
+        "homepage_url": "https://storm.apache.org/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Apache Storm — это бесплатная распределенная система вычислений в реальном времени с открытым исходным кодом. Storm упрощает надежную обработку неограниченных потоков данных, делая для обработки в реальном времени то же, что Hadoop делал для пакетной обработки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://storm.apache.org/",
+        "repository_url": "https://github.com/apache/storm",
+        "cncf_status": null,
+        "original_text": "Apache Storm is a free and open source distributed realtime computation system. Storm makes it easy to reliably process unbounded streams of data, doing for realtime processing what Hadoop did for batch processing.",
+        "fact_source": "https://storm.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Storm",
+            "homepage_url": "https://storm.apache.org/",
+            "repository_url": "https://github.com/apache/storm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-streampipes",
+      "source_name": "Apache StreamPipes",
+      "current": {
+        "display_name": "Apache StreamPipes",
+        "homepage_url": "https://streampipes.apache.org/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Apache StreamPipes — это промышленная платформа данных Интернета вещей с открытым исходным кодом. Подключайте машины через OPC UA, MQTT, S7 и Modbus, обрабатывайте текущие данные в визуальных конвейерах, сохраняйте наборы данных и создавайте диаграммы и информационные панели.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://streampipes.apache.org/",
+        "repository_url": "https://github.com/apache/streampipes",
+        "cncf_status": null,
+        "original_text": "Apache StreamPipes is an open-source industrial IoT data platform. Connect machines via OPC UA, MQTT, S7 and Modbus, process live data in visual pipelines, store datasets and build charts and dashboards.",
+        "fact_source": "https://streampipes.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache StreamPipes",
+            "homepage_url": "https://streampipes.apache.org/",
+            "repository_url": "https://github.com/apache/streampipes"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

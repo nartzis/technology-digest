@@ -1,0 +1,1216 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-013",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "kube-vip",
+    "ligato",
+    "multus",
+    "network-service-mesh",
+    "nuage-networks",
+    "open-vswitch",
+    "opensdn",
+    "ovn-kubernetes",
+    "project-calico",
+    "spiderpool",
+    "submariner",
+    "vmware-nsx",
+    "agent-substrate",
+    "agones",
+    "amazon-elastic-container-service-ecs",
+    "apache-mesos",
+    "armada",
+    "azure-service-fabric",
+    "backend-ai",
+    "capsule",
+    "china-mobile-cloud-cnp",
+    "china-mobile-panji-paas-platform",
+    "clusternet",
+    "clusterpedia",
+    "cohdi",
+    "cozystack",
+    "crossplane",
+    "docker-swarm",
+    "dolphinscheduler",
+    "eraser"
+  ],
+  "cards": [
+    {
+      "id": "kube-vip",
+      "source_name": "kube-vip",
+      "current": {
+        "display_name": "kube-vip",
+        "homepage_url": "https://kube-vip.io",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Виртуальный IP-адрес Kubernetes и балансировщик нагрузки как для плоскости управления, так и для сервисов Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kube-vip.io",
+        "repository_url": "https://github.com/kube-vip/kube-vip",
+        "cncf_status": "sandbox",
+        "original_text": "Kubernetes Virtual IP and Load-Balancer for both control plane and Kubernetes services",
+        "fact_source": "https://kube-vip.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kube-vip",
+            "homepage_url": "https://kube-vip.io",
+            "repository_url": "https://github.com/kube-vip/kube-vip"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ligato",
+      "source_name": "Ligato",
+      "current": {
+        "display_name": "Ligato",
+        "homepage_url": "https://ligato.io/",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "⚡️ Агент управления плоскостью управления для VPP FD.io.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ligato.io/",
+        "repository_url": "https://github.com/ligato/vpp-agent",
+        "cncf_status": null,
+        "original_text": "⚡️ Control plane management agent for FD.io's VPP.",
+        "fact_source": "https://github.com/ligato/vpp-agent",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Ligato",
+            "homepage_url": "https://ligato.io/",
+            "repository_url": "https://github.com/ligato/vpp-agent"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "multus",
+      "source_name": "Multus",
+      "current": {
+        "display_name": "Multus",
+        "homepage_url": "https://networkbuilders.intel.com/intel-technologies/container-experience-kits",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Мета-плагин CNI для многодомных модулей в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://networkbuilders.intel.com/intel-technologies/container-experience-kits",
+        "repository_url": "https://github.com/k8snetworkplumbingwg/multus-cni",
+        "cncf_status": null,
+        "original_text": "A CNI meta-plugin for multi-homed pods in Kubernetes",
+        "fact_source": "https://github.com/k8snetworkplumbingwg/multus-cni",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Multus",
+            "homepage_url": "https://networkbuilders.intel.com/intel-technologies/container-experience-kits",
+            "repository_url": "https://github.com/k8snetworkplumbingwg/multus-cni"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "network-service-mesh",
+      "source_name": "Network Service Mesh",
+      "current": {
+        "display_name": "Network Service Mesh",
+        "homepage_url": "https://networkservicemesh.io/",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Гибридная/мультиоблачная сеть IP-сервисов",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://networkservicemesh.io/",
+        "repository_url": "https://github.com/networkservicemesh/api",
+        "cncf_status": "sandbox",
+        "original_text": "The Hybrid/Multi-cloud IP Service Mesh",
+        "fact_source": "https://networkservicemesh.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Network Service Mesh",
+            "homepage_url": "https://networkservicemesh.io/",
+            "repository_url": "https://github.com/networkservicemesh/api"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nuage-networks",
+      "source_name": "Nuage Networks",
+      "current": {
+        "display_name": "Nuage Networks",
+        "homepage_url": "https://www.nuagenetworks.net/",
+        "type": "платформа программно определяемых сетей",
+        "summary_ru": "Nuage Networks автоматизирует сетевую связность и политики для центров обработки данных, облаков и филиалов. Решение предоставляет виртуализированные сети и сегментацию для виртуальных машин, контейнеров и других рабочих нагрузок.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.nuagenetworks.net/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.nuagenetworks.net/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nuage Networks",
+            "homepage_url": "https://www.nuagenetworks.net/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "open-vswitch",
+      "source_name": "Open vSwitch",
+      "current": {
+        "display_name": "Open vSwitch",
+        "homepage_url": "https://www.openvswitch.org/",
+        "type": "программный виртуальный коммутатор",
+        "summary_ru": "Open vSwitch соединяет виртуальные машины, контейнеры и физические сети через программируемые потоки коммутации. Он используется как сетевой dataplane в облачных платформах и системах виртуализации.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.openvswitch.org/",
+        "repository_url": "https://github.com/openvswitch/ovs",
+        "cncf_status": null,
+        "original_text": "Open vSwitch.",
+        "fact_source": "https://github.com/openvswitch/ovs",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Open vSwitch",
+            "homepage_url": "https://www.openvswitch.org/",
+            "repository_url": "https://github.com/openvswitch/ovs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opensdn",
+      "source_name": "OpenSDN",
+      "current": {
+        "display_name": "OpenSDN",
+        "homepage_url": "https://opensdn.io",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Открытая коммутационная сеть для всех. OpenSDN имеет 40 доступных репозиториев. Следуйте их коду на GitHub.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opensdn.io",
+        "repository_url": "https://github.com/OpenSDN-io",
+        "cncf_status": null,
+        "original_text": "Open Fabric Networking for All. OpenSDN has 40 repositories available. Follow their code on GitHub.",
+        "fact_source": "https://github.com/OpenSDN-io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenSDN",
+            "homepage_url": "https://opensdn.io",
+            "repository_url": "https://github.com/OpenSDN-io"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ovn-kubernetes",
+      "source_name": "OVN-Kubernetes",
+      "current": {
+        "display_name": "OVN-Kubernetes",
+        "homepage_url": "https://ovn-kubernetes.io/",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Надежная сетевая платформа Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ovn-kubernetes.io/",
+        "repository_url": "https://github.com/ovn-kubernetes/ovn-kubernetes",
+        "cncf_status": "sandbox",
+        "original_text": "A robust Kubernetes networking platform",
+        "fact_source": "https://ovn-kubernetes.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OVN-Kubernetes",
+            "homepage_url": "https://ovn-kubernetes.io/",
+            "repository_url": "https://github.com/ovn-kubernetes/ovn-kubernetes"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "project-calico",
+      "source_name": "Project Calico",
+      "current": {
+        "display_name": "Project Calico",
+        "homepage_url": "https://www.tigera.io/project-calico",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Бесплатный проект с открытым исходным кодом Project Calico предназначен для упрощения, масштабирования и защиты контейнерных сетей и сетей Kubernetes. Изобретён и поддерживается Tigera.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tigera.io/project-calico",
+        "repository_url": "https://github.com/projectcalico/calico",
+        "cncf_status": null,
+        "original_text": "Free and open source, Project Calico is designed to simplify, scale, and secure container and Kubernetes networks. Invented and maintained by Tigera.",
+        "fact_source": "https://www.tigera.io/project-calico/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Project Calico",
+            "homepage_url": "https://www.tigera.io/project-calico",
+            "repository_url": "https://github.com/projectcalico/calico"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spiderpool",
+      "source_name": "Spiderpool",
+      "current": {
+        "display_name": "Spiderpool",
+        "homepage_url": "https://spidernet-io.github.io/spiderpool/",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Spiderpool — это базовое сетевое решение RDMA для Kubernetes для «голого железа», виртуальных машин и публичного облака.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://spidernet-io.github.io/spiderpool/",
+        "repository_url": "https://github.com/spidernet-io/spiderpool",
+        "cncf_status": "sandbox",
+        "original_text": "Spiderpool is the underlay and RDMA network solution of the Kubernetes, for bare metal, VM and public cloud",
+        "fact_source": "https://spidernet-io.github.io/spiderpool/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Spiderpool",
+            "homepage_url": "https://spidernet-io.github.io/spiderpool/",
+            "repository_url": "https://github.com/spidernet-io/spiderpool"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "submariner",
+      "source_name": "Submariner",
+      "current": {
+        "display_name": "Submariner",
+        "homepage_url": "https://submariner.io",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Submariner обеспечивает прямое сетевое взаимодействие между модулями и службами в разных кластерах Kubernetes, как локально, так и в облаке.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://submariner.io",
+        "repository_url": "https://github.com/submariner-io/submariner",
+        "cncf_status": "sandbox",
+        "original_text": "Submariner enables direct networking between Pods and Services in different Kubernetes clusters, either on-premises or in the cloud.",
+        "fact_source": "https://submariner.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Submariner",
+            "homepage_url": "https://submariner.io",
+            "repository_url": "https://github.com/submariner-io/submariner"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vmware-nsx",
+      "source_name": "VMware NSX",
+      "current": {
+        "display_name": "VMware NSX",
+        "homepage_url": "https://www.vmware.com/products/nsx.html",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "VMware NSX® Data Center полностью обеспечивает виртуализированную сеть и безопасность с помощью программного обеспечения, завершая ключевой компонент программно-определяемого центра обработки данных (SDDC) и позволяя виртуальной облачной сети подключаться и защищать центры обработки данных, облака и приложения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.vmware.com/products/nsx.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "VMware NSX® Data Center delivers virtualized networking and security entirely in software, completing a key pillar of the Software-defined Data Center (SDDC), and enabling the virtual cloud network to connect and protect across data centers, clouds, and applications.",
+        "fact_source": "https://www.vmware.com/products/nsx.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "VMware NSX",
+            "homepage_url": "https://www.vmware.com/products/nsx.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "agent-substrate",
+      "source_name": "Agent Substrate",
+      "current": {
+        "display_name": "Agent Substrate",
+        "homepage_url": "https://github.com/agent-substrate/substrate",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Защищенная по умолчанию среда выполнения агента для запуска миллионов песочниц.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/agent-substrate/substrate",
+        "repository_url": "https://github.com/agent-substrate/substrate",
+        "cncf_status": "sandbox",
+        "original_text": "A secure-by-default agent execution runtime for running millions of sandboxes.",
+        "fact_source": "https://github.com/agent-substrate/substrate",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Agent Substrate",
+            "homepage_url": "https://github.com/agent-substrate/substrate",
+            "repository_url": "https://github.com/agent-substrate/substrate"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "agones",
+      "source_name": "Agones",
+      "current": {
+        "display_name": "Agones",
+        "homepage_url": "https://agones.dev/site/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Agones — это библиотека для размещения, запуска и масштабирования выделенных игровых серверов в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://agones.dev/site/",
+        "repository_url": "https://github.com/agones-dev/agones",
+        "cncf_status": "sandbox",
+        "original_text": "Agones is a library for hosting, running, and scaling dedicated game servers on Kubernetes.",
+        "fact_source": "https://agones.dev/site/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Agones",
+            "homepage_url": "https://agones.dev/site/",
+            "repository_url": "https://github.com/agones-dev/agones"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "amazon-elastic-container-service-ecs",
+      "source_name": "Amazon Elastic Container Service (ECS)",
+      "current": {
+        "display_name": "Amazon Elastic Container Service (ECS)",
+        "homepage_url": "https://aws.amazon.com/ecs/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Amazon Elastic Container Service (Amazon ECS) — это высокомасштабируемый и высокопроизводительный сервис оркестрации контейнеров, который поддерживает контейнеры Docker и позволяет легко запускать и масштабировать контейнерные приложения на AWS.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/ecs/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Amazon Elastic Container Service (Amazon ECS) is a highly scalable, high-performance container orchestration service that supports Docker containers and allows you to easily run and scale containerized applications on AWS.",
+        "fact_source": "https://aws.amazon.com/ecs/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Amazon Elastic Container Service (ECS)",
+            "homepage_url": "https://aws.amazon.com/ecs/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-mesos",
+      "source_name": "Apache Mesos",
+      "current": {
+        "display_name": "Apache Mesos",
+        "homepage_url": "https://mesos.apache.org/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Apache Mesos абстрагирует ресурсы от машин, позволяя легко создавать и эффективно использовать отказоустойчивые и эластичные распределенные системы.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mesos.apache.org/",
+        "repository_url": "https://github.com/apache/mesos",
+        "cncf_status": null,
+        "original_text": "Apache Mesos abstracts resources away from machines, enabling fault-tolerant and elastic distributed systems to easily be built and run effectively.",
+        "fact_source": "https://mesos.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Mesos",
+            "homepage_url": "https://mesos.apache.org/",
+            "repository_url": "https://github.com/apache/mesos"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "armada",
+      "source_name": "Armada",
+      "current": {
+        "display_name": "Armada",
+        "homepage_url": "https://armadaproject.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Armada — планировщик пакетных заданий для нескольких кластеров Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://armadaproject.io/",
+        "repository_url": "https://github.com/armadaproject/armada",
+        "cncf_status": "sandbox",
+        "original_text": "Armada is a multi-Kubernetes cluster batch job scheduler",
+        "fact_source": "https://armadaproject.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Armada",
+            "homepage_url": "https://armadaproject.io/",
+            "repository_url": "https://github.com/armadaproject/armada"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "azure-service-fabric",
+      "source_name": "Azure Service Fabric",
+      "current": {
+        "display_name": "Azure Service Fabric",
+        "homepage_url": "https://docs.microsoft.com/en-us/azure/service-fabric/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Azure Service Fabric — это платформа распределенных систем, которая упрощает упаковку, развертывание и управление масштабируемыми и надежными микросервисами и контейнерами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.microsoft.com/en-us/azure/service-fabric/",
+        "repository_url": "https://github.com/Microsoft/service-fabric",
+        "cncf_status": null,
+        "original_text": "Azure Service Fabric is a distributed systems platform that makes it easy to package, deploy, and manage scalable and reliable microservices and containers.",
+        "fact_source": "https://learn.microsoft.com/en-us/azure/service-fabric/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Azure Service Fabric",
+            "homepage_url": "https://docs.microsoft.com/en-us/azure/service-fabric/",
+            "repository_url": "https://github.com/Microsoft/service-fabric"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "backend-ai",
+      "source_name": "Backend.AI",
+      "current": {
+        "display_name": "Backend.AI",
+        "homepage_url": "https://backend.ai/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Backend.AI превращает сложность графического процессора в простоту эксплуатации. Наша виртуализация графического процессора на уровне контейнера обеспечивает максимальную производительность при минимальных затратах. Платформа поддерживает весь жизненный цикл ИИ: от анализа данных до обучения и вывода, оптимизируя разработку ИИ для предприятий всех масштабов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://backend.ai/",
+        "repository_url": "https://github.com/lablup/backend.ai",
+        "cncf_status": null,
+        "original_text": "Backend.AI transforms GPU complexity into operational simplicity. Our container-level GPU virtualization maximizes performance while minimizing costs. The platform supports the entire AI lifecycle from data analysis to training and inference, streamlining AI development for businesses of all scales.",
+        "fact_source": "https://backend.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Backend.AI",
+            "homepage_url": "https://backend.ai/",
+            "repository_url": "https://github.com/lablup/backend.ai"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "capsule",
+      "source_name": "Capsule",
+      "current": {
+        "display_name": "Capsule",
+        "homepage_url": "https://projectcapsule.dev",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Capsule реализует мультитенантную среду на основе политик в вашем кластере Kubernetes. Он спроектирован как экосистема на основе микросервисов с минималистским подходом, использующая только вышестоящие Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://projectcapsule.dev",
+        "repository_url": "https://github.com/projectcapsule/capsule",
+        "cncf_status": "sandbox",
+        "original_text": "Capsule implements a multi-tenant and policy-based environment in your Kubernetes cluster. It is designed as a micro-services-based ecosystem with the minimalist approach, leveraging only on upstream Kubernetes.",
+        "fact_source": "https://projectcapsule.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Capsule",
+            "homepage_url": "https://projectcapsule.dev",
+            "repository_url": "https://github.com/projectcapsule/capsule"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "china-mobile-cloud-cnp",
+      "source_name": "China Mobile Cloud CNP",
+      "current": {
+        "display_name": "China Mobile Cloud CNP",
+        "homepage_url": "https://ecloud.10086.cn/home/product-introduction/CNP",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "China Mobile Cloud CNP — это платформа управления приложениями для сценариев с несколькими кластерами и облаками.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ecloud.10086.cn/home/product-introduction/CNP",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "China Mobile Cloud CNP is an application management platform for multi-cluster and multi-cloud scenarios.",
+        "fact_source": "https://ecloud.10086.cn/home/product-introduction/CNP",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "China Mobile Cloud CNP",
+            "homepage_url": "https://ecloud.10086.cn/home/product-introduction/CNP",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "china-mobile-panji-paas-platform",
+      "source_name": "China Mobile Panji PaaS Platform",
+      "current": {
+        "display_name": "China Mobile Panji PaaS Platform",
+        "homepage_url": "https://it.10086.cn/services/paas/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Платформа China Mobile Panji PaaS — это открытая, стандартная и самоконтролируемая облачная техническая база. Используя технологию контейнеризации, он обеспечивает основные возможности, включая управление службами приложений на уровне предприятия, эластичную масштабируемость, унифицированное управление гетерогенной средой микросервисов, а также панорамное наблюдение в облаке и т. д.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://it.10086.cn/services/paas/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "China Mobile Panji PaaS Platform is an open, standard and self-controlled cloud native technical base. Using containerization technology, it provides core capabilities including enterprise-level application service management, elastic scalability, unified governance of heterogeneous microservice framework, and panoramic cloud native observation, etc.",
+        "fact_source": "https://it.10086.cn/services/paas/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "China Mobile Panji PaaS Platform",
+            "homepage_url": "https://it.10086.cn/services/paas/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "clusternet",
+      "source_name": "Clusternet",
+      "current": {
+        "display_name": "Clusternet",
+        "homepage_url": "https://clusternet.io",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "[Проект CNCF Sandbox] Управляйте кластерами Kubernetes (включая публичные, частные, периферийные и т. д.) так же легко, как при посещении Интернета.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://clusternet.io",
+        "repository_url": "https://github.com/clusternet/clusternet",
+        "cncf_status": "sandbox",
+        "original_text": "[CNCF Sandbox Project] Managing your Kubernetes clusters (including public, private, edge, etc.) as easily as visiting the Internet",
+        "fact_source": "https://clusternet.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Clusternet",
+            "homepage_url": "https://clusternet.io",
+            "repository_url": "https://github.com/clusternet/clusternet"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "clusterpedia",
+      "source_name": "Clusterpedia",
+      "current": {
+        "display_name": "Clusterpedia",
+        "homepage_url": "https://clusterpedia.io",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Clusterpedia используется для сложного поиска ресурсов в нескольких кластерах, поддерживает одновременный поиск одного вида ресурсов или нескольких видов ресурсов, существующих в нескольких кластерах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://clusterpedia.io",
+        "repository_url": "https://github.com/clusterpedia-io/clusterpedia",
+        "cncf_status": "sandbox",
+        "original_text": "Clusterpedia is used for complex resources search across multiple clusters, support simultaneous search of a single kind of resource  or multiple kinds of resources existing in multiple clusters.",
+        "fact_source": "https://clusterpedia.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Clusterpedia",
+            "homepage_url": "https://clusterpedia.io",
+            "repository_url": "https://github.com/clusterpedia-io/clusterpedia"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cohdi",
+      "source_name": "CoHDI",
+      "current": {
+        "display_name": "CoHDI",
+        "homepage_url": "https://github.com/CoHDI",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "CoHDI (составное оборудование в дезагрегированной инфраструктуре) обеспечивает динамическое масштабирование устройств в архитектурах следующего поколения. Будучи открытой экосистемой, управляемой сообществом и основанной на стандартах, CoHDI фокусируется на расширении облачных инфраструктур, построенных на дезагрегированной инфраструктуре.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/CoHDI",
+        "repository_url": "https://github.com/CoHDI",
+        "cncf_status": "sandbox",
+        "original_text": "CoHDI (Composable Hardware in Disaggregated Infrastructure) enables dynamic device scaling across next-generation architectures. As a community-driven, standards-based open ecosystem, CoHDI focuses on expanding cloud-native frameworks built on disaggregate infrastructure. Our core objective is to bridge the gap between Kubernetes and underlying hardware by actively collaborating with upstream projects to increase cloud native composability, specifically Dynamic Resource Allocation (DRA), Autoscaler, and Scheduling. By integrating these cloud-native capabilities, CoHDI empowers data center and infrastructure operators to maximize cost efficiency, achieve high availability, and drive sustainability through a seamlessly disaggregated computing system.",
+        "fact_source": "https://github.com/CoHDI",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CoHDI",
+            "homepage_url": "https://github.com/CoHDI",
+            "repository_url": "https://github.com/CoHDI"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cozystack",
+      "source_name": "Cozystack",
+      "current": {
+        "display_name": "Cozystack",
+        "homepage_url": "https://cozystack.io",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Cozystack — это бесплатная платформа и платформа PaaS для создания частных облаков и предоставления пользователям/клиентам управляемых Kubernetes, виртуальных машин на базе KubeVirt, баз данных как услуги, NATS, брокеров сообщений и т. д. с поддержкой графического процессора в виртуальных машинах и кластерах Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cozystack.io",
+        "repository_url": "https://github.com/cozystack/cozystack",
+        "cncf_status": "sandbox",
+        "original_text": "Cozystack is a free PaaS platform and framework for building private clouds and providing users/customers with managed Kubernetes, KubeVirt-based VMs, databases as a service, NATS, message brokers, etc. with GPU support in VMs and Kubernetes clusters.",
+        "fact_source": "https://cozystack.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cozystack",
+            "homepage_url": "https://cozystack.io",
+            "repository_url": "https://github.com/cozystack/cozystack"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "crossplane",
+      "source_name": "Crossplane",
+      "current": {
+        "display_name": "Crossplane",
+        "homepage_url": "https://crossplane.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Crossplane — это облачная платформа плоскостей управления, которая позволяет создавать плоскости управления без необходимости писать код. Crossplane имеет расширяемую внутреннюю часть, которая позволяет вам управлять приложениями и инфраструктурой независимо от того, где они выполняются, а также легко настраиваемый внешний интерфейс, который позволяет вам определять предлагаемый декларативный API.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://crossplane.io/",
+        "repository_url": "https://github.com/crossplane/crossplane",
+        "cncf_status": "graduated",
+        "original_text": "Crossplane is the cloud native control plane framework that allows you to build control planes without needing to write code. Crossplane has a highly extensible backend that enables you to orchestrate applications and infrastructure no matter where they run and a highly configurable frontend that lets you define the declarative API it offers.",
+        "fact_source": "https://crossplane.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Crossplane",
+            "homepage_url": "https://crossplane.io/",
+            "repository_url": "https://github.com/crossplane/crossplane"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "docker-swarm",
+      "source_name": "Docker Swarm",
+      "current": {
+        "display_name": "Docker Swarm",
+        "homepage_url": "https://docs.docker.com/engine/swarm/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Обзор режима Docker Engine Swarm",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.docker.com/engine/swarm/",
+        "repository_url": "https://github.com/moby/swarmkit",
+        "cncf_status": null,
+        "original_text": "Docker Engine Swarm mode overview",
+        "fact_source": "https://docs.docker.com/engine/swarm/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Docker Swarm",
+            "homepage_url": "https://docs.docker.com/engine/swarm/",
+            "repository_url": "https://github.com/moby/swarmkit"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dolphinscheduler",
+      "source_name": "DolphinScheduler",
+      "current": {
+        "display_name": "DolphinScheduler",
+        "homepage_url": "https://dolphinscheduler.apache.org",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Apache DolphinScheduler — это распределенная и расширяемая платформа оркестрации рабочих процессов с открытым исходным кодом и мощными визуальными интерфейсами DAG.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://dolphinscheduler.apache.org",
+        "repository_url": "https://github.com/apache/dolphinscheduler",
+        "cncf_status": null,
+        "original_text": "Apache DolphinScheduler is a distributed and extensible open-source workflow orchestration platform with powerful DAG visual interfaces.",
+        "fact_source": "https://dolphinscheduler.apache.org",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DolphinScheduler",
+            "homepage_url": "https://dolphinscheduler.apache.org",
+            "repository_url": "https://github.com/apache/dolphinscheduler"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "eraser",
+      "source_name": "Eraser",
+      "current": {
+        "display_name": "Eraser",
+        "homepage_url": "https://eraser-dev.github.io/eraser/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Eraser использует данные об уязвимостях для удаления неработающих образов со всех узлов Kubernetes в кластере.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://eraser-dev.github.io/eraser/",
+        "repository_url": "https://github.com/eraser-dev/eraser",
+        "cncf_status": "sandbox",
+        "original_text": "Eraser uses vulnerability data to remove non-running images from all Kubernetes nodes in a cluster.",
+        "fact_source": "https://eraser-dev.github.io/eraser/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Eraser",
+            "homepage_url": "https://eraser-dev.github.io/eraser/",
+            "repository_url": "https://github.com/eraser-dev/eraser"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

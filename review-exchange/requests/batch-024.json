@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-024",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "packer",
+    "podman",
+    "podman-desktop",
+    "porter",
+    "quarkus",
+    "radius",
+    "raftt",
+    "score",
+    "servicecomb",
+    "shipwright",
+    "skaffold",
+    "squash",
+    "stacker",
+    "tanka",
+    "telepresence",
+    "tilt",
+    "visual-studio-code-kubernetes-tools",
+    "vmapi",
+    "vmware-application-catalog",
+    "xregistry",
+    "yoke",
+    "akuity",
+    "appveyor",
+    "argo",
+    "aws-codepipeline",
+    "azure-pipelines",
+    "bamboo",
+    "buildkite",
+    "bunnyshell",
+    "bytebase"
+  ],
+  "cards": [
+    {
+      "id": "packer",
+      "source_name": "Packer",
+      "current": {
+        "display_name": "Packer",
+        "homepage_url": "https://www.packer.io/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Packer — это инструмент для создания идентичных образов машин для нескольких платформ из одной исходной конфигурации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.packer.io/",
+        "repository_url": "https://github.com/hashicorp/packer",
+        "cncf_status": null,
+        "original_text": "Packer is a tool for creating identical machine images for multiple platforms from a single source configuration.",
+        "fact_source": "https://github.com/hashicorp/packer",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Packer",
+            "homepage_url": "https://www.packer.io/",
+            "repository_url": "https://github.com/hashicorp/packer"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "podman",
+      "source_name": "Podman",
+      "current": {
+        "display_name": "Podman",
+        "homepage_url": "https://podman.io/",
+        "type": "инструмент управления OCI-контейнерами и подами",
+        "summary_ru": "Podman собирает, запускает и управляет контейнерами и группами контейнеров, называемыми подами. Он поддерживает работу без центрального демона, rootless-контейнеры и совместимые с Docker команды для локальной разработки и эксплуатации.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://podman.io/",
+        "repository_url": "https://github.com/containers/podman",
+        "cncf_status": null,
+        "original_text": "Podman: A tool for managing OCI containers and pods.",
+        "fact_source": "https://github.com/podman-container-tools/podman",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Podman",
+            "homepage_url": "https://podman.io/",
+            "repository_url": "https://github.com/containers/podman"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "podman-desktop",
+      "source_name": "Podman Desktop",
+      "current": {
+        "display_name": "Podman Desktop",
+        "homepage_url": "https://podman-desktop.io/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Инструмент с открытым исходным кодом для разработчиков, позволяющий работать с контейнерами и Kubernetes, с интуитивно понятным и удобным интерфейсом, позволяющим легко создавать, управлять и развертывать контейнеры и Kubernetes — и все это с рабочего стола.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://podman-desktop.io/",
+        "repository_url": "https://github.com/podman-desktop/podman-desktop",
+        "cncf_status": "sandbox",
+        "original_text": "An open-source tool for developers to work with containers and Kubernetes with an intuitive and user-friendly interface to effortlessly build, manage, and deploy containers and Kubernetes — all from the desktop.",
+        "fact_source": "https://podman-desktop.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Podman Desktop",
+            "homepage_url": "https://podman-desktop.io/",
+            "repository_url": "https://github.com/podman-desktop/podman-desktop"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "porter",
+      "source_name": "Porter",
+      "current": {
+        "display_name": "Porter",
+        "homepage_url": "https://porter.sh/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Porter позволяет вам упаковать артефакт вашего приложения, клиентские инструменты, конфигурацию и логику развертывания вместе в виде версионного пакета, который вы можете распространять и устанавливать с помощью одной команды.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://porter.sh/",
+        "repository_url": "https://github.com/getporter/porter",
+        "cncf_status": "sandbox",
+        "original_text": "Porter enables you to package your application artifact, client tools, configuration and deployment logic together as a versioned bundle that you can distribute, and install with a single command",
+        "fact_source": "https://porter.sh/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Porter",
+            "homepage_url": "https://porter.sh/",
+            "repository_url": "https://github.com/getporter/porter"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "quarkus",
+      "source_name": "Quarkus",
+      "current": {
+        "display_name": "Quarkus",
+        "homepage_url": "https://www.quarkus.io/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Quarkus — это Java-фреймворк, основанный на Kubernetes, который позволяет разработчикам Java создавать приложения для современного облачного мира. Он адаптирован для GraalVM и HotSpot и создан на основе лучших в своем классе библиотек и стандартов Java.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.quarkus.io/",
+        "repository_url": "https://github.com/quarkusio/quarkus",
+        "cncf_status": null,
+        "original_text": "Quarkus is a Kubernetes-native Java framework, designed to enable Java developers to create applications for a modern, cloud-native world. It is tailored for GraalVM and HotSpot, and crafted from best-of-breed Java libraries and standards.",
+        "fact_source": "https://www.quarkus.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Quarkus",
+            "homepage_url": "https://www.quarkus.io/",
+            "repository_url": "https://github.com/quarkusio/quarkus"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "radius",
+      "source_name": "Radius",
+      "current": {
+        "display_name": "Radius",
+        "homepage_url": "https://radapp.io/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Radius — это облачная платформа приложений, которая позволяет разработчикам и поддерживающим их инженерам платформы сотрудничать при доставке и управлении облачными приложениями, которые по умолчанию соответствуют передовым организационным практикам в отношении затрат, операций и безопасности.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://radapp.io/",
+        "repository_url": "https://github.com/radius-project/radius",
+        "cncf_status": "sandbox",
+        "original_text": "Radius is a cloud-native application platform that enables developers and the platform engineers that support them to collaborate on delivering and managing cloud-native applications that follow organizational best practices for cost, operations and security, by default.",
+        "fact_source": "https://radapp.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Radius",
+            "homepage_url": "https://radapp.io/",
+            "repository_url": "https://github.com/radius-project/radius"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "raftt",
+      "source_name": "Raftt",
+      "current": {
+        "display_name": "Raftt",
+        "homepage_url": "https://www.raftt.io/",
+        "type": "платформа облачных сред разработки для Kubernetes",
+        "summary_ru": "Raftt создаёт изолированные среды разработки, связанные с сервисами и зависимостями проекта. Разработчик может запускать и отлаживать изменения в окружении, похожем на целевой Kubernetes-кластер, не собирая всю инфраструктуру локально.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.raftt.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.raftt.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Raftt",
+            "homepage_url": "https://www.raftt.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "score",
+      "source_name": "Score",
+      "current": {
+        "display_name": "Score",
+        "homepage_url": "https://score.dev/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Score — это спецификация рабочей нагрузки с открытым исходным кодом, предназначенная для упрощения разработки облачных разработчиков.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://score.dev/",
+        "repository_url": "https://github.com/score-spec/spec",
+        "cncf_status": "sandbox",
+        "original_text": "Score is an open-source workload specification designed to simplify development for cloud-native developers.",
+        "fact_source": "https://score.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Score",
+            "homepage_url": "https://score.dev/",
+            "repository_url": "https://github.com/score-spec/spec"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "servicecomb",
+      "source_name": "ServiceComb",
+      "current": {
+        "display_name": "ServiceComb",
+        "homepage_url": "https://servicecomb.apache.org",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Apache ServiceComb Java Chassis — это платформа RPC, реализующая спецификацию Open API, обеспечивающая управление конфигурацией, обнаружение сервисов, динамическую маршрутизацию, возможность наблюдения и функции управления сервисами. Начать",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://servicecomb.apache.org",
+        "repository_url": "https://github.com/apache/servicecomb-java-chassis",
+        "cncf_status": null,
+        "original_text": "Apache ServiceComb Java Chassis is an RPC framework that implements Open API specification, providing configuration management, service discovery, dynamic routing, observability, and service governance features. Get started",
+        "fact_source": "https://servicecomb.apache.org",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ServiceComb",
+            "homepage_url": "https://servicecomb.apache.org",
+            "repository_url": "https://github.com/apache/servicecomb-java-chassis"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "shipwright",
+      "source_name": "Shipwright",
+      "current": {
+        "display_name": "Shipwright",
+        "homepage_url": "https://shipwright.io",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Документация сообщества для Shipwright",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://shipwright.io",
+        "repository_url": "https://github.com/shipwright-io/build",
+        "cncf_status": "sandbox",
+        "original_text": "Community documentation for Shipwright",
+        "fact_source": "https://shipwright.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Shipwright",
+            "homepage_url": "https://shipwright.io",
+            "repository_url": "https://github.com/shipwright-io/build"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "skaffold",
+      "source_name": "Skaffold",
+      "current": {
+        "display_name": "Skaffold",
+        "homepage_url": "https://skaffold.dev/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Быстрый. Повторяемый. Простой.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://skaffold.dev/",
+        "repository_url": "https://github.com/GoogleContainerTools/skaffold",
+        "cncf_status": null,
+        "original_text": "Fast. Repeatable. Simple. Container & Kubernetes Development. Get Skaffold for CLI Get Skaffold in your IDE Get Started Skaffold handles the workflow for building, pushing and deploying your application, allowing you to focus on what matters most: writing code. An open source project from Google. Lightweight Skaffold is client-side only. With no on-cluster component, there is no overhead or maintenance burden to your cluster.",
+        "fact_source": "https://skaffold.dev/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Skaffold",
+            "homepage_url": "https://skaffold.dev/",
+            "repository_url": "https://github.com/GoogleContainerTools/skaffold"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "squash",
+      "source_name": "Squash",
+      "current": {
+        "display_name": "Squash",
+        "homepage_url": "https://squash.solo.io/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Отладчик для микросервисов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://squash.solo.io/",
+        "repository_url": "https://github.com/solo-io/squash",
+        "cncf_status": null,
+        "original_text": "The debugger for microservices.",
+        "fact_source": "https://github.com/solo-io/squash",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Squash",
+            "homepage_url": "https://squash.solo.io/",
+            "repository_url": "https://github.com/solo-io/squash"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stacker",
+      "source_name": "Stacker",
+      "current": {
+        "display_name": "Stacker",
+        "homepage_url": "https://stackerbuild.io",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Stacker — это инструмент для создания изображений OCI и связанных с ними артефактов, таких как SBOM, изначально через декларативный формат yaml.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://stackerbuild.io",
+        "repository_url": "https://github.com/project-stacker/stacker",
+        "cncf_status": "sandbox",
+        "original_text": "Stacker is a tool for building OCI images and related artifacts such as SBOMs natively via a declarative yaml format.",
+        "fact_source": "https://stackerbuild.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Stacker",
+            "homepage_url": "https://stackerbuild.io",
+            "repository_url": "https://github.com/project-stacker/stacker"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tanka",
+      "source_name": "Tanka",
+      "current": {
+        "display_name": "Tanka",
+        "homepage_url": "https://tanka.dev/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Tanka — это составная утилита настройки для Kubernetes. Он использует язык Jsonnet для реализации гибкой, многократно используемой и лаконичной конфигурации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tanka.dev/",
+        "repository_url": "https://github.com/grafana/tanka",
+        "cncf_status": null,
+        "original_text": "Tanka is a composable configuration utility for Kubernetes. It leverages the Jsonnet language to realize flexible, reusable and concise configuration.",
+        "fact_source": "https://tanka.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tanka",
+            "homepage_url": "https://tanka.dev/",
+            "repository_url": "https://github.com/grafana/tanka"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "telepresence",
+      "source_name": "Telepresence",
+      "current": {
+        "display_name": "Telepresence",
+        "homepage_url": "https://www.telepresence.io/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Локальная разработка на удаленном кластере Kubernetes или OpenShift.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.telepresence.io/",
+        "repository_url": "https://github.com/telepresenceio/telepresence",
+        "cncf_status": "sandbox",
+        "original_text": "Local development against a remote Kubernetes or OpenShift cluster",
+        "fact_source": "https://www.telepresence.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Telepresence",
+            "homepage_url": "https://www.telepresence.io/",
+            "repository_url": "https://github.com/telepresenceio/telepresence"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tilt",
+      "source_name": "Tilt",
+      "current": {
+        "display_name": "Tilt",
+        "homepage_url": "https://tilt.dev/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Определите свою среду разработки как код. Для приложений микросервисов в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tilt.dev/",
+        "repository_url": "https://github.com/tilt-dev/tilt",
+        "cncf_status": null,
+        "original_text": "Define your dev environment as code. For microservice apps on Kubernetes.",
+        "fact_source": "https://github.com/tilt-dev/tilt",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tilt",
+            "homepage_url": "https://tilt.dev/",
+            "repository_url": "https://github.com/tilt-dev/tilt"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "visual-studio-code-kubernetes-tools",
+      "source_name": "Visual Studio Code Kubernetes Tools",
+      "current": {
+        "display_name": "Visual Studio Code Kubernetes Tools",
+        "homepage_url": "https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Расширение для разработчиков, создающих приложения для работы в кластерах Kubernetes, а также для сотрудников DevOps, занимающихся устранением неполадок приложений Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools",
+        "repository_url": "https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools",
+        "cncf_status": "sandbox",
+        "original_text": "The extension for developers building applications to run in Kubernetes clusters and for DevOps staff troubleshooting Kubernetes applications.",
+        "fact_source": "https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Visual Studio Code Kubernetes Tools",
+            "homepage_url": "https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools",
+            "repository_url": "https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vmapi",
+      "source_name": "VMAPI",
+      "current": {
+        "display_name": "VMAPI",
+        "homepage_url": "https://github.com/vm-api/vm-api",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Независимые от поставщика API-интерфейсы Kubernetes и основные контроллеры для управления жизненным циклом виртуальных машин.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/vm-api/vm-api",
+        "repository_url": "https://github.com/vm-api/vm-api",
+        "cncf_status": "sandbox",
+        "original_text": "Provider-neutral Kubernetes APIs and core controllers for virtual machine lifecycle management",
+        "fact_source": "https://github.com/vm-api/vm-api",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "VMAPI",
+            "homepage_url": "https://github.com/vm-api/vm-api",
+            "repository_url": "https://github.com/vm-api/vm-api"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vmware-application-catalog",
+      "source_name": "VMware Application Catalog",
+      "current": {
+        "display_name": "VMware Application Catalog",
+        "homepage_url": "https://tanzu.vmware.com/application-catalog",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Каталог приложений VMware — это настраиваемый набор надежных, предварительно упакованных компонентов приложений с открытым исходным кодом, которые постоянно обслуживаются и проверяются для использования в производственных средах. Это корпоративная версия каталога приложений Bitnami.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tanzu.vmware.com/application-catalog",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "VMware Application Catalog is a customizable selection of trusted, pre-packaged open-source application components that are continuously maintained and verifiably tested for use in production environments. It is the enterprise version of Bitnami Application Catalog.",
+        "fact_source": "https://tanzu.vmware.com/application-catalog",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "VMware Application Catalog",
+            "homepage_url": "https://tanzu.vmware.com/application-catalog",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "xregistry",
+      "source_name": "xRegistry",
+      "current": {
+        "display_name": "xRegistry",
+        "homepage_url": "https://xregistry.io",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Проект xRegistry определяет абстрактную модель управления метаданными о ресурсах и предоставляет интерфейс на основе REST для обнаружения, создания, изменения и удаления этих ресурсов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://xregistry.io",
+        "repository_url": "https://github.com/xregistry/server",
+        "cncf_status": "sandbox",
+        "original_text": "The xRegistry project defines an abstract model for managing metadata about resources and provides a REST-based interface to discover, create, modify and delete those resources.",
+        "fact_source": "https://xregistry.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "xRegistry",
+            "homepage_url": "https://xregistry.io",
+            "repository_url": "https://github.com/xregistry/server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "yoke",
+      "source_name": "yoke",
+      "current": {
+        "display_name": "yoke",
+        "homepage_url": "https://yokecd.github.io/docs",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Yoke — это клиентский менеджер пакетов IaC, который развертывает приложения, упакованные в виде исполняемых файлов WASM, позволяя пользователям использовать код для определения своих приложений вместо шаблонов yaml. Проект yoke включает серверный компонент под названием Air-Traffic-Controller, позволяющий пользователям определять свои пакеты как CRD и развертывать их на стороне сервера. Иго — это руль и кро, то же самое, что пулуми — терраформирование.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://yokecd.github.io/docs",
+        "repository_url": "https://github.com/yokecd/yoke",
+        "cncf_status": null,
+        "original_text": "Yoke is an IaC client-side package manager that deploys applications packaged as WASM executables, allowing users to leverage code to define their Applications instead of yaml templates. The yoke project includes a server-side component called the Air-Traffic-Controller allowing users to define their packages as CRDs and have them deployed natively server-side. Yoke is to helm and kro what pulumi is to terraform. Infrastructure as Code, but actually code.",
+        "fact_source": "https://yokecd.github.io/docs",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "yoke",
+            "homepage_url": "https://yokecd.github.io/docs",
+            "repository_url": "https://github.com/yokecd/yoke"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "akuity",
+      "source_name": "Akuity",
+      "current": {
+        "display_name": "Akuity",
+        "homepage_url": "https://akuity.io",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Akuity — компания корпоративного уровня, разрабатывающая Argo, пакет инструментов доставки облачных приложений с открытым исходным кодом. Akuity была основана создателями Argo Хонг Ваном, Джесси Суеном и Александром Матюшенцевым, и ее миссия — дать командам DevOps возможность доставлять свои приложения более простым, безопасным и быстрым способом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://akuity.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Akuity is the enterprise-grade company for Argo, the open source suite of cloud native application delivery tools. Akuity was founded by                 Argo originators Hong Wang, Jesse Suen and Alexander Matyushentsev, and its mission is to empower DevOps teams to deliver their apps in a               simpler, safer, and faster way. The Akuity Platform provides a best-in-class developer experience with enterprise readiness, and enables                 organizations to modernize their toolchain for the cloud-native era.",
+        "fact_source": "https://akuity.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Akuity",
+            "homepage_url": "https://akuity.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "appveyor",
+      "source_name": "Appveyor",
+      "current": {
+        "display_name": "Appveyor",
+        "homepage_url": "https://www.appveyor.com/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Служба непрерывной доставки №1 для Windows",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.appveyor.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "#1 Continuous Delivery service for Windows",
+        "fact_source": "https://www.appveyor.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Appveyor",
+            "homepage_url": "https://www.appveyor.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "argo",
+      "source_name": "Argo",
+      "current": {
+        "display_name": "Argo",
+        "homepage_url": "https://argoproj.github.io/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Собственные инструменты Kubernetes для запуска рабочих процессов, управления кластерами и правильной реализации GitOps.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://argoproj.github.io/",
+        "repository_url": "https://github.com/argoproj/argo-cd",
+        "cncf_status": "graduated",
+        "original_text": "Kubernetes-native tools to run workflows, manage clusters, and do GitOps right.",
+        "fact_source": "https://argoproj.github.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Argo",
+            "homepage_url": "https://argoproj.github.io/",
+            "repository_url": "https://github.com/argoproj/argo-cd"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aws-codepipeline",
+      "source_name": "AWS CodePipeline",
+      "current": {
+        "display_name": "AWS CodePipeline",
+        "homepage_url": "https://aws.amazon.com/codepipeline/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "AWS CodePipeline — это полностью управляемый сервис непрерывной доставки, который помогает автоматизировать конвейеры выпуска для быстрого и надежного обновления приложений и инфраструктуры. CodePipeline автоматизирует этапы сборки, тестирования и развертывания процесса выпуска каждый раз, когда происходит изменение кода, на основе определенной вами модели выпуска.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/codepipeline/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "AWS CodePipeline is a fully managed continuous delivery service that helps you automate your release pipelines for fast and reliable application and infrastructure updates. CodePipeline automates the build, test, and deploy phases of your release process every time there is a code change, based on the release model you define.",
+        "fact_source": "https://aws.amazon.com/codepipeline/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AWS CodePipeline",
+            "homepage_url": "https://aws.amazon.com/codepipeline/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "azure-pipelines",
+      "source_name": "Azure Pipelines",
+      "current": {
+        "display_name": "Azure Pipelines",
+        "homepage_url": "https://azure.microsoft.com/en-us/services/devops/pipelines/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Постоянно создавайте, тестируйте и развертывайте на любой платформе и в облаке.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://azure.microsoft.com/en-us/services/devops/pipelines/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Continuously build, test, and deploy to any platform and cloud",
+        "fact_source": "https://azure.microsoft.com/en-us/services/devops/pipelines/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Azure Pipelines",
+            "homepage_url": "https://azure.microsoft.com/en-us/services/devops/pipelines/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bamboo",
+      "source_name": "Bamboo",
+      "current": {
+        "display_name": "Bamboo",
+        "homepage_url": "https://www.atlassian.com/software/bamboo",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Bamboo Server — выбор профессиональных команд для непрерывной интеграции, развертывания и доставки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.atlassian.com/software/bamboo",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Bamboo Server is the choice of professional teams for continuous integration, deployment, and delivery",
+        "fact_source": "https://www.atlassian.com/software/bamboo",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Bamboo",
+            "homepage_url": "https://www.atlassian.com/software/bamboo",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "buildkite",
+      "source_name": "Buildkite",
+      "current": {
+        "display_name": "Buildkite",
+        "homepage_url": "https://buildkite.com/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Buildkite — это платформа для запуска быстрых, безопасных и масштабируемых конвейеров непрерывной интеграции в вашей собственной инфраструктуре.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://buildkite.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Buildkite is a platform for running fast, secure, and scalable continuous integration pipelines on your own infrastructure.",
+        "fact_source": "https://buildkite.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Buildkite",
+            "homepage_url": "https://buildkite.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bunnyshell",
+      "source_name": "Bunnyshell",
+      "current": {
+        "display_name": "Bunnyshell",
+        "homepage_url": "https://bunnyshell.com/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Bunnyshell — это EaaS-платформа, которая обеспечивает быстрое и чрезвычайно простое создание среды и управление ею для команд и разработчиков, которые хотят быстрее выпускать более качественный код.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://bunnyshell.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Bunnyshell is an EaaS platform that enables fast, dead-simple environment creation and management for teams and developers who want to release better code faster.",
+        "fact_source": "https://bunnyshell.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Bunnyshell",
+            "homepage_url": "https://bunnyshell.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bytebase",
+      "source_name": "Bytebase",
+      "current": {
+        "display_name": "Bytebase",
+        "homepage_url": "https://www.bytebase.com/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Надежная база данных CI/CD для разработчиков и администраторов баз данных",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.bytebase.com/",
+        "repository_url": "https://github.com/bytebase/bytebase",
+        "cncf_status": null,
+        "original_text": "Reliable Database CI/CD for Developers and DBAs",
+        "fact_source": "https://www.bytebase.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Bytebase",
+            "homepage_url": "https://www.bytebase.com/",
+            "repository_url": "https://github.com/bytebase/bytebase"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

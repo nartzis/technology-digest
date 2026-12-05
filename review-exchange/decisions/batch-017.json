@@ -1,0 +1,597 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-017",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-017.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 32,
+    "revise": 22,
+    "confirmed": 6,
+    "uncertain": 2,
+    "deferred": 2,
+    "modified_proposals": 2
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "gloo",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/solo-io/gloo",
+          "quote": "The Cloud-Native API Gateway and AI Gateway",
+          "supports": "Шлюз API. Репозиторий идентифицирует Gloo Gateway, а не весь портфель Solo.io."
+        }
+      ]
+    },
+    {
+      "id": "gravitee-io",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/gravitee-io/gravitee-api-management",
+          "quote": "document, discover, and publish your APIs.",
+          "supports": "Управление публикацией API и трафиком на шлюзе."
+        }
+      ]
+    },
+    {
+      "id": "hango",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "homepage_url",
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/hango-io/hango-gateway",
+          "quote": "Hango API Gateway, build on Envoy & Istio.",
+          "supports": "Шлюз API с отдельной плоскостью управления."
+        }
+      ]
+    },
+    {
+      "id": "higress",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/higress-group/higress",
+          "quote": "a cloud-native API gateway based on Istio and Envoy",
+          "supports": "В базовом размещении маршрутизирует API-трафик. В ИИ-рубрике служит точкой входа для запросов к моделям."
+        }
+      ]
+    },
+    {
+      "id": "kgateway",
+      "reviewer_verdict": "revise",
+      "decision": "accepted_modified",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором. Начиная с kgateway 2.3.0 управление agentgateway вынесено в отдельный репозиторий; утверждение о запросах к моделям убрано.",
+      "evidence": [
+        {
+          "url": "https://github.com/kgateway-dev/kgateway",
+          "quote": "implements the",
+          "supports": "В первой рубрике настраивает шлюзы API. В ИИ-рубрике настраивает обработку модельного трафика."
+        }
+      ]
+    },
+    {
+      "id": "kong",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/Kong/kong",
+          "quote": "Kong AI Gateway capabilities including LLM and MCP features",
+          "supports": "Управляемая точка входа для API с модулями обработки запросов, включая модельный трафик."
+        }
+      ]
+    },
+    {
+      "id": "krakend",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/luraproject/lura",
+          "quote": "formerly known as KrakenD framework",
+          "supports": "Шлюз между клиентами и несколькими сервисами. Репозиторий относится к ядру Lura."
+        }
+      ]
+    },
+    {
+      "id": "kuadrant",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kuadrant/kuadrant-operator",
+          "quote": "enhance gateway providers like",
+          "supports": "Дополняет управляемые шлюзы политиками доступа и обработки трафика."
+        }
+      ]
+    },
+    {
+      "id": "kubegateway",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/kubegateway",
+          "quote": "Specific Layer7 Gateway for kube-apiserver",
+          "supports": "Прокси перед управляющим API кластера."
+        }
+      ]
+    },
+    {
+      "id": "kusk-gateway",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeshop/kusk-gateway",
+          "quote": "configure your APIs from single OpenAPI manifest",
+          "supports": "Настраивает маршруты шлюза Kubernetes по описанию OpenAPI."
+        }
+      ]
+    },
+    {
+      "id": "lunar-dev",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/TheLunarCompany/lunar",
+          "quote": "across all outbound traffic, including LLM and agent calls.",
+          "supports": "Контроль исходящего API-трафика приложений."
+        }
+      ]
+    },
+    {
+      "id": "membrane",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/membrane/api-gateway",
+          "quote": "turns this",
+          "supports": "Прокси и преобразование интерфейсов на границе приложений."
+        }
+      ]
+    },
+    {
+      "id": "mulesoft",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/mulesoft/mule",
+          "quote": "Mule is a lightweight integration platform",
+          "supports": "Интеграционный слой для API. В репозитории представлен Mule, а не весь портфель MuleSoft."
+        }
+      ]
+    },
+    {
+      "id": "ngrok",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://ngrok.com/docs/",
+          "quote": "Configure endpoints in the dashboard, API, or Terraform",
+          "supports": "Управляемая точка входа для API и приложений."
+        }
+      ]
+    },
+    {
+      "id": "reactive-interaction-gateway",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "traefik",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/traefik/traefik",
+          "quote": "configures itself automatically and dynamically.",
+          "supports": "Динамически настраиваемый прокси на входе в приложения."
+        }
+      ]
+    },
+    {
+      "id": "tyk",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/TykTechnologies/tyk",
+          "quote": "Protecting, securing, and processing APIs",
+          "supports": "Проверка и маршрутизация запросов между клиентами и сервисами."
+        }
+      ]
+    },
+    {
+      "id": "wso2-api-microgateway",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "homepage_url",
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/wso2/product-microgateway",
+          "quote": "expose heterogeneous microservices as APIs to end consumers",
+          "supports": "Репозиторий описывает Choreo Connect. Удалить фрагмент CSS и использовать название, указанное первоисточником."
+        }
+      ]
+    },
+    {
+      "id": "aws-app-mesh",
+      "reviewer_verdict": "revise",
+      "decision": "accepted_modified",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором. Исправлена грамматически неудачная формулировка типа без изменения факта прекращения поддержки.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/app-mesh/latest/userguide/what-is-app-mesh.html",
+          "quote": "After September 30, 2026, you will no longer be able to access the AWS App Mesh console or AWS App Mesh resources.",
+          "supports": "Историческая технология сервисной сети AWS."
+        }
+      ]
+    },
+    {
+      "id": "consul",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/consul",
+          "quote": "enables secure service-to-service communication with automatic TLS encryption and identity-based authorization.",
+          "supports": "Защищённая связь между сервисами через прокси."
+        }
+      ]
+    },
+    {
+      "id": "easemesh",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/megaease/easemesh",
+          "quote": "Compatible with popular Java Spring Cloud ecosystem's Service registry/discovery.",
+          "supports": "Подключает приложения Spring Cloud к сетевому управлению и наблюдаемости."
+        }
+      ]
+    },
+    {
+      "id": "flomesh-service-mesh-fsm",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/flomesh-io/fsm",
+          "quote": "works by injecting a",
+          "supports": "Управляет межсервисным и входящим трафиком Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "glasnostic",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "gloo-mesh",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://docs.solo.io/gloo-mesh-enterprise/latest",
+          "quote": "Use Gloo policies to secure the traffic within your service mesh environment.",
+          "supports": "Управляющий слой над сервисной сетью в нескольких кластерах."
+        }
+      ]
+    },
+    {
+      "id": "greymatter-io",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://greymatter.io",
+          "quote": "SPIRE for identity, and has a CRD-based origin",
+          "supports": "Применяет правила межсервисной связи и наблюдает за состоянием приложений через сервисную сеть."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://greymatter.io"
+      }
+    },
+    {
+      "id": "istio",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://istio.io/latest/docs/concepts/what-is-istio/",
+          "quote": "generates telemetry within the service mesh",
+          "supports": "Управляет межсервисными соединениями и наблюдаемостью на уровне инфраструктуры."
+        }
+      ]
+    },
+    {
+      "id": "kmesh",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kmesh-net/kmesh",
+          "quote": "ServiceMesh Data Plane Based on eBPF and Programmable Kernel",
+          "supports": "Обрабатывает трафик сервисной сети на уровне узла без обязательного прокси в каждом поде."
+        }
+      ]
+    },
+    {
+      "id": "kuma",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kumahq/kuma",
+          "quote": "The multi-zone service mesh for containers, Kubernetes and VMs.",
+          "supports": "Управляет межсервисной связью через прокси Envoy."
+        }
+      ]
+    },
+    {
+      "id": "linkerd",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://github.com/linkerd/linkerd2",
+          "quote": "a service mesh for Kubernetes",
+          "supports": "Защита и наблюдаемость межсервисных соединений."
+        }
+      ]
+    },
+    {
+      "id": "opensergo",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/opensergo/opensergo-specification",
+          "quote": "Universal cloud-native microservice governance specification",
+          "supports": "Спецификация для сетевых и прикладных инструментов управления микросервисами."
+        }
+      ]
+    }
+  ]
+}

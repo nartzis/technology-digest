@@ -1,0 +1,1188 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-007",
+  "status": "assigned",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "openfga",
+    "openscap",
+    "openshell",
+    "orca-security",
+    "oscal-compass",
+    "oxeye",
+    "paladin-cloud",
+    "paralus",
+    "parsec",
+    "passage",
+    "permify",
+    "permit-io",
+    "pipelock",
+    "pluto",
+    "polaris",
+    "pomerium",
+    "portshift",
+    "primod",
+    "prisma-cloud",
+    "qingteng",
+    "rad-security",
+    "radware-kwaap",
+    "rapidfort",
+    "ratify",
+    "rbac-lookup",
+    "rbac-manager",
+    "rudder",
+    "scribe-security-platform",
+    "securecodebox",
+    "shoalcheck"
+  ],
+  "cards": [
+    {
+      "id": "openfga",
+      "source_name": "OpenFGA",
+      "current": {
+        "display_name": "OpenFGA",
+        "homepage_url": "https://openfga.dev",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "OpenFGA — это высокопроизводительная и гибкая система авторизации/разрешения, созданная для разработчиков и вдохновленная Google Zanzibar.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openfga.dev",
+        "repository_url": "https://github.com/openfga/openfga",
+        "cncf_status": "incubating",
+        "original_text": "OpenFGA is a high performance and flexible authorization/permission system built for developers and inspired by Google Zanzibar",
+        "fact_source": "https://openfga.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenFGA",
+            "homepage_url": "https://openfga.dev",
+            "repository_url": "https://github.com/openfga/openfga"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openscap",
+      "source_name": "OpenSCAP",
+      "current": {
+        "display_name": "OpenSCAP",
+        "homepage_url": "https://www.open-scap.org/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Сертифицированный NIST набор инструментов SCAP 1.2.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.open-scap.org/",
+        "repository_url": "https://github.com/OpenSCAP/openscap",
+        "cncf_status": null,
+        "original_text": "NIST Certified SCAP 1.2 toolkit.",
+        "fact_source": "https://github.com/OpenSCAP/openscap",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenSCAP",
+            "homepage_url": "https://www.open-scap.org/",
+            "repository_url": "https://github.com/OpenSCAP/openscap"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openshell",
+      "source_name": "OpenShell",
+      "current": {
+        "display_name": "OpenShell",
+        "homepage_url": "https://docs.nvidia.com/openshell/latest/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "OpenShell предоставляет безопасную изолированную среду выполнения с соблюдением политик для автономных агентов ИИ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.nvidia.com/openshell/latest/",
+        "repository_url": "https://github.com/ai-openshell/openshell",
+        "cncf_status": "sandbox",
+        "original_text": "OpenShell provides secure, policy-enforced sandboxed runtimes for autonomous AI agents.",
+        "fact_source": "https://docs.nvidia.com/openshell/latest/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenShell",
+            "homepage_url": "https://docs.nvidia.com/openshell/latest/",
+            "repository_url": "https://github.com/ai-openshell/openshell"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "orca-security",
+      "source_name": "Orca Security",
+      "current": {
+        "display_name": "Orca Security",
+        "homepage_url": "https://orca.security",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Защитите свою мультиоблачную среду от сборки до выполнения с помощью ведущего в отрасли решения CNAPP. Обеспечивает комплексную безопасность искусственного интеллекта и защиту рабочих нагрузок.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://orca.security",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Secure your multi-cloud environment from build to runtime with the industry-leading CNAPP. Featuring comprehensive AI security and workload defense.",
+        "fact_source": "https://orca.security",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Orca Security",
+            "homepage_url": "https://orca.security",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oscal-compass",
+      "source_name": "OSCAL-COMPASS",
+      "current": {
+        "display_name": "OSCAL-COMPASS",
+        "homepage_url": "https://oscal-compass.dev/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Проект OSCAL COMPASS представляет собой набор инструментов, которые позволяют создавать, проверять и управлять документацией для обеспечения соответствия требованиям. Он использует OSCAL (открытый язык оценки средств управления безопасностью) NIST в качестве стандартного формата данных для обмена между инструментами и людьми, а также обеспечивает самоуверенный подход к OSCAL SDK и принятию механизмами политики.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://oscal-compass.dev/",
+        "repository_url": "https://github.com/oscal-compass/compliance-trestle",
+        "cncf_status": "sandbox",
+        "original_text": "The OSCAL COMPASS project is set of tools that enable the creation, validation, and governance of documentation artifacts for compliance needs. It leverages NIST's OSCAL (Open Security Controls Assessment Language) as a standard data format for interchange between tools and people, and provides an opinionated approach to OSCAL SDK and adoption by policy engines.",
+        "fact_source": "https://oscal-compass.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OSCAL-COMPASS",
+            "homepage_url": "https://oscal-compass.dev/",
+            "repository_url": "https://github.com/oscal-compass/compliance-trestle"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oxeye",
+      "source_name": "Oxeye",
+      "current": {
+        "display_name": "Oxeye",
+        "homepage_url": "https://oxeye.io",
+        "type": "платформа безопасности облачных приложений",
+        "summary_ru": "Oxeye анализирует код, зависимости и поведение облачных приложений для выявления уязвимостей и рисков выполнения. Решение помогает связывать статические находки с фактически используемыми компонентами и потоками выполнения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://oxeye.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://oxeye.io",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Oxeye",
+            "homepage_url": "https://oxeye.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "paladin-cloud",
+      "source_name": "Paladin Cloud",
+      "current": {
+        "display_name": "Paladin Cloud",
+        "homepage_url": "https://paladincloud.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Paladin Cloud — это расширяемая облачная платформа безопасности для разработчиков. Присоединяйтесь к сообществу по адресу https://discord.gg/xvCFD29Jj4.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://paladincloud.io/",
+        "repository_url": "https://github.com/PaladinCloud/CE",
+        "cncf_status": null,
+        "original_text": "Paladin Cloud is an extensible, cloud security platform for developers. Join the community at https://discord.gg/xvCFD29Jj4",
+        "fact_source": "https://github.com/PaladinCloud/CE",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Paladin Cloud",
+            "homepage_url": "https://paladincloud.io/",
+            "repository_url": "https://github.com/PaladinCloud/CE"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "paralus",
+      "source_name": "Paralus",
+      "current": {
+        "display_name": "Paralus",
+        "homepage_url": "https://www.paralus.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Paralus — это бесплатный инструмент с открытым исходным кодом, который обеспечивает контролируемый и проверяемый доступ к инфраструктуре Kubernetes и нулевое доверие к Kubernetes с нулевыми трудностями.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.paralus.io/",
+        "repository_url": "https://github.com/paralus/paralus",
+        "cncf_status": "sandbox",
+        "original_text": "Paralus is a free, open source tool that enables controlled, audited access to Kubernetes infrastructure and Zero trust Kubernetes with zero friction.",
+        "fact_source": "https://www.paralus.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Paralus",
+            "homepage_url": "https://www.paralus.io/",
+            "repository_url": "https://github.com/paralus/paralus"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "parsec",
+      "source_name": "Parsec",
+      "current": {
+        "display_name": "Parsec",
+        "homepage_url": "https://parsec.community/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Платформа AbstRaction для службы безопасности",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://parsec.community/",
+        "repository_url": "https://github.com/parallaxsecond/parsec",
+        "cncf_status": "sandbox",
+        "original_text": "Platform AbstRaction for SECurity service",
+        "fact_source": "https://parsec.community/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Parsec",
+            "homepage_url": "https://parsec.community/",
+            "repository_url": "https://github.com/parallaxsecond/parsec"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "source_name": "Passage",
+      "current": {
+        "display_name": "Passage",
+        "homepage_url": "https://passage.id",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Passage позволяет разработчикам легко реализовать идентификацию клиентов без пароля в любом приложении.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://passage.id",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Passage makes it easy for developers to implement passwordless customer identity in any application.",
+        "fact_source": "https://passage.id",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Passage",
+            "homepage_url": "https://passage.id",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "permify",
+      "source_name": "Permify",
+      "current": {
+        "display_name": "Permify",
+        "homepage_url": "https://permify.co",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Permify — это сервис авторизации с открытым исходным кодом, вдохновленный Google Zanzibar, предназначенный для создания и управления детальными и масштабируемыми системами авторизации для любого приложения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://permify.co",
+        "repository_url": "https://github.com/Permify/permify",
+        "cncf_status": null,
+        "original_text": "Permify is an open-source authorization as a service inspired by Google Zanzibar, designed to build and manage fine-grained and scalable authorization systems for any application.\n",
+        "fact_source": "https://permify.co",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Permify",
+            "homepage_url": "https://permify.co",
+            "repository_url": "https://github.com/Permify/permify"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "category": "AI Native Infra",
+          "subcategory": "Governance, Policy and Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "permit-io",
+      "source_name": "Permit.io",
+      "current": {
+        "display_name": "Permit.io",
+        "homepage_url": "https://www.permit.io",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Permit.io предоставляет детализированную авторизацию как услугу (политика как код, API и пользовательский интерфейс, ориентированный на клиента), поэтому разработчики могут проверить, что все сделано, и сосредоточиться на своем основном продукте. Permit.io является сопровождающим проекта OPAL (уровень администрирования открытой политики).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.permit.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Permit.io provides fine-grained authorization as a service (Policy-as-Code,  APIs, and customer facing UI), so developers can check this as done and focus on their core product. Permit.io is the maintainer of the OPAL (Open Policy Administration Layer) project.",
+        "fact_source": "https://www.permit.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Permit.io",
+            "homepage_url": "https://www.permit.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pipelock",
+      "source_name": "Pipelock",
+      "current": {
+        "display_name": "Pipelock",
+        "homepage_url": "https://pipelab.org",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Pipelock — это брандмауэр с искусственным интеллектом с открытым исходным кодом. Он находится между агентами искусственного интеллекта и Интернетом и блокирует утечки секретов (DLP), SSRF, небезопасный трафик инструментов и оперативное внедрение контента через транспорты HTTP, WebSocket и MCP.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://pipelab.org",
+        "repository_url": "https://github.com/luckyPipewrench/pipelock",
+        "cncf_status": null,
+        "original_text": "Pipelock is an open-source AI agent firewall. It sits between AI agents and the internet and blocks secret leaks (DLP), SSRF, unsafe tool traffic, and prompt-injection content across HTTP, WebSocket, and MCP transports. It adds MCP-specific defenses for tool-baseline drift and rug-pull detection, and supports Ed25519-signed action receipts plus Audit Packet v0 bundles that can be verified offline with a standalone Go verifier and TypeScript, Rust, and Python verifier ports. Single Go binary, fail-closed defaults, Apache 2.0.",
+        "fact_source": "https://pipelab.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pipelock",
+            "homepage_url": "https://pipelab.org",
+            "repository_url": "https://github.com/luckyPipewrench/pipelock"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pluto",
+      "source_name": "Pluto",
+      "current": {
+        "display_name": "Pluto",
+        "homepage_url": "https://www.fairwinds.com/open-source-software",
+        "type": "анализатор устаревших Kubernetes API",
+        "summary_ru": "Pluto проверяет манифесты и объекты кластера на использование удалённых или устаревших версий Kubernetes API. Это помогает заранее находить ресурсы, которые перестанут работать после обновления кластера.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.fairwinds.com/open-source-software",
+        "repository_url": "https://github.com/FairwindsOps/pluto",
+        "cncf_status": null,
+        "original_text": "Fairwinds provides open source software for Kubernetes users. Learn more about the projects.",
+        "fact_source": "https://www.fairwinds.com/open-source-software",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pluto",
+            "homepage_url": "https://www.fairwinds.com/open-source-software",
+            "repository_url": "https://github.com/FairwindsOps/pluto"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "polaris",
+      "source_name": "Polaris",
+      "current": {
+        "display_name": "Polaris",
+        "homepage_url": "https://fairwinds.com/polaris",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Polaris — это механизм политики с открытым исходным кодом для Kubernetes, который проверяет и исправляет ресурсы Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://fairwinds.com/polaris",
+        "repository_url": "https://github.com/FairwindsOps/polaris",
+        "cncf_status": null,
+        "original_text": "Polaris is an open source policy engine for Kubernetes that validates and remediates Kubernetes resources.",
+        "fact_source": "https://www.fairwinds.com/polaris",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Polaris",
+            "homepage_url": "https://fairwinds.com/polaris",
+            "repository_url": "https://github.com/FairwindsOps/polaris"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pomerium",
+      "source_name": "Pomerium",
+      "current": {
+        "display_name": "Pomerium",
+        "homepage_url": "https://www.pomerium.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Pomerium — это прокси-сервер доступа с идентификацией личности, который позволяет командам реализовать настоящую безопасность с нулевым доверием, устраняя необходимость в VPN. Pomerium гарантирует, что каждый вызов аутентифицирован и авторизован, обеспечивая безопасный и бесперебойный пользовательский интерфейс.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.pomerium.com/",
+        "repository_url": "https://github.com/pomerium/pomerium",
+        "cncf_status": null,
+        "original_text": "Pomerium is an identity-aware access proxy that enables teams to implement true zero-trust security, eliminating the need for a VPN. Pomerium ensures that every single call is authenticated and authorized, providing a secure and seamless user experience.",
+        "fact_source": "https://www.pomerium.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pomerium",
+            "homepage_url": "https://www.pomerium.com/",
+            "repository_url": "https://github.com/pomerium/pomerium"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "portshift",
+      "source_name": "Portshift",
+      "current": {
+        "display_name": "Portshift",
+        "homepage_url": "https://github.com/Portshift",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Решения Kubernetes и Service Mesh для обеспечения безопасности во время выполнения — Portshift",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/Portshift",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Kubernetes and service mesh runtime security solutions - Portshift",
+        "fact_source": "https://github.com/Portshift",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Portshift",
+            "homepage_url": "https://github.com/Portshift",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "primod",
+      "source_name": "Primod",
+      "current": {
+        "display_name": "Primod",
+        "homepage_url": "https://primod.io",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Безопасность во время выполнения для рабочих нагрузок Kubernetes и Linux. Обнаруживает подозрительное поведение во время выполнения на основе активности процесса и идентификации рабочей нагрузки, а также определяет приоритетность уязвимостей в зависимости от того, действительно ли выполнялся уязвимый код.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://primod.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Runtime security for Kubernetes and Linux workloads. Detects suspicious runtime behavior from process activity and workload identity, and prioritizes vulnerabilities by whether the vulnerable code actually ran.",
+        "fact_source": "https://primod.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Primod",
+            "homepage_url": "https://primod.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "prisma-cloud",
+      "source_name": "Prisma Cloud",
+      "current": {
+        "display_name": "Prisma Cloud",
+        "homepage_url": "https://www.paloaltonetworks.com/prisma/cloud",
+        "type": "платформа защиты облачных приложений CNAPP",
+        "summary_ru": "Prisma Cloud проверяет безопасность кода, образов, облачных конфигураций и работающих приложений. Платформа CNAPP связывает уязвимости, права доступа и сетевые риски в мультиоблачных и гибридных средах.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.paloaltonetworks.com/prisma/cloud",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Prisma Cloud is the most complete Cloud Native Application Protection Platform (CNAPP) for code to cloud security in any cloud, multicloud, and hybrid environment.",
+        "fact_source": "https://www.paloaltonetworks.com/prisma/cloud",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Prisma Cloud",
+            "homepage_url": "https://www.paloaltonetworks.com/prisma/cloud",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "qingteng",
+      "source_name": "Qingteng",
+      "current": {
+        "display_name": "Qingteng",
+        "homepage_url": "https://qingteng.cn/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Qingteng Honeycomb · Платформа безопасности контейнеров может визуально отображать сценарии рисков для предприятий посредством непрерывного мониторинга и анализа состояния безопасности контейнера, а также защищает контейнерную среду на протяжении всего жизненного цикла (сборка, отгрузка и эксплуатация) контейнера.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://qingteng.cn/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Qingteng Honeycomb · Container Security Platform can display risk scenarios visually for enterprises through continuous monitoring and analysis of the container security status, and protects the container environment during the entire life cycle (build, ship, and run) of the container.",
+        "fact_source": "https://qingteng.cn/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Qingteng",
+            "homepage_url": "https://qingteng.cn/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rad-security",
+      "source_name": "RAD Security",
+      "current": {
+        "display_name": "RAD Security",
+        "homepage_url": "https://rad.security/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "RAD Security отображает широкий набор компонентов кластера на протяжении всего жизненного цикла Kubernetes с помощью графика в реальном времени, сокращая шум вдвое за счет контекстуализированных рисков, мер по устранению наиболее серьезных последствий и реагирования на инциденты в первую очередь в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://rad.security/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "RAD Security maps a broad set of cluster components across the Kubernetes lifecycle  using a real-time graph, cutting noise in half through contextualized risks, highest impact remediations and Kubernetes-first  incident response.",
+        "fact_source": "https://rad.security/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "RAD Security",
+            "homepage_url": "https://rad.security/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "radware-kwaap",
+      "source_name": "Radware KWAAP",
+      "current": {
+        "display_name": "Radware KWAAP",
+        "homepage_url": "https://www.radware.com/products/kubernetes-waf/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Radware KWAAP (Kubernetes Web Application and API Protection) — это собственное решение WAAP Kubernetes, которое защищает облачные приложения и API от угроз из списка OWASP Top 10. Разработанный для сред Kubernetes, он легко интегрируется с рабочими процессами DevOps и DevSecOps, поддерживая при этом локальное, облачное и изолированное развертывание. KWAAP сочетает в себе позитивные, негативные и поведенческие модели безопасности, обеспечивая комплексную защиту веб-приложений, API и микросервисов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.radware.com/products/kubernetes-waf/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Radware KWAAP (Kubernetes Web Application and API Protection) is a Kubernetes-native WAAP solution that protects cloud-native applications and APIs against OWASP Top 10 threats. Designed for Kubernetes environments, it integrates seamlessly with DevOps and DevSecOps workflows while supporting on-premises, cloud, and air-gapped deployments. KWAAP combines positive, negative, and behavioral security models to provide comprehensive protection for web applications, APIs, and microservices.",
+        "fact_source": "https://www.radware.com/products/kubernetes-waf/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Radware KWAAP",
+            "homepage_url": "https://www.radware.com/products/kubernetes-waf/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rapidfort",
+      "source_name": "RapidFort",
+      "current": {
+        "display_name": "RapidFort",
+        "homepage_url": "https://www.rapidfort.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "RapidFort предоставляет решения по обеспечению безопасности цепочки поставок программного обеспечения для выявления и уменьшения уязвимостей в контейнерных приложениях.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.rapidfort.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "RapidFort provides software supply chain security solutions for identifying and reducing vulnerabilities in containerized applications.",
+        "fact_source": "https://www.rapidfort.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "RapidFort",
+            "homepage_url": "https://www.rapidfort.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ratify",
+      "source_name": "Ratify",
+      "current": {
+        "display_name": "Ratify",
+        "homepage_url": "https://ratify.dev/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Механизм проверки в Kubernetes, который позволяет проверять метаданные безопасности артефактов и допускает к развертыванию только те из них, которые соответствуют созданным вами политикам.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ratify.dev/",
+        "repository_url": "https://github.com/ratify-project/ratify",
+        "cncf_status": "sandbox",
+        "original_text": "A verification engine on Kubernetes which enables verification of artifact security metadata and admits for deployment only those that comply with policies you create.",
+        "fact_source": "https://ratify.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Ratify",
+            "homepage_url": "https://ratify.dev/",
+            "repository_url": "https://github.com/ratify-project/ratify"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rbac-lookup",
+      "source_name": "RBAC Lookup",
+      "current": {
+        "display_name": "RBAC Lookup",
+        "homepage_url": "https://www.fairwinds.com/open-source-software",
+        "type": "инструмент анализа полномочий Kubernetes RBAC",
+        "summary_ru": "RBAC Lookup показывает, какие роли и привязки RBAC связаны с пользователем, группой или ServiceAccount. Инструмент помогает понимать фактические полномочия субъекта без ручного просмотра всех объектов кластера.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.fairwinds.com/open-source-software",
+        "repository_url": "https://github.com/FairwindsOps/rbac-lookup",
+        "cncf_status": null,
+        "original_text": "Fairwinds provides open source software for Kubernetes users. Learn more about the projects.",
+        "fact_source": "https://www.fairwinds.com/open-source-software",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "RBAC Lookup",
+            "homepage_url": "https://www.fairwinds.com/open-source-software",
+            "repository_url": "https://github.com/FairwindsOps/rbac-lookup"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rbac-manager",
+      "source_name": "RBAC Manager",
+      "current": {
+        "display_name": "RBAC Manager",
+        "homepage_url": "https://www.fairwinds.com/open-source-software",
+        "type": "контроллер декларативного управления Kubernetes RBAC",
+        "summary_ru": "RBAC Manager упрощает описание пользователей и их полномочий через специальные ресурсы Kubernetes. Контроллер преобразует декларативную конфигурацию в роли и привязки RBAC и поддерживает их в заданном состоянии.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.fairwinds.com/open-source-software",
+        "repository_url": "https://github.com/FairwindsOps/rbac-manager",
+        "cncf_status": null,
+        "original_text": "Fairwinds provides open source software for Kubernetes users. Learn more about the projects.",
+        "fact_source": "https://www.fairwinds.com/open-source-software",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "RBAC Manager",
+            "homepage_url": "https://www.fairwinds.com/open-source-software",
+            "repository_url": "https://github.com/FairwindsOps/rbac-manager"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rudder",
+      "source_name": "Rudder",
+      "current": {
+        "display_name": "Rudder",
+        "homepage_url": "https://www.rudder.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Улучшите управление состоянием безопасности с помощью Rudder: автоматизируйте настройку, установку исправлений и обеспечение соответствия требованиям в средах Linux и Windows.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.rudder.io/",
+        "repository_url": "https://github.com/normation/rudder",
+        "cncf_status": null,
+        "original_text": "Improve your security posture management with Rudder: automate configurations, patching, and compliance across Linux & Windows environments.",
+        "fact_source": "https://www.rudder.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Rudder",
+            "homepage_url": "https://www.rudder.io/",
+            "repository_url": "https://github.com/normation/rudder"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "scribe-security-platform",
+      "source_name": "Scribe Security Platform",
+      "current": {
+        "display_name": "Scribe Security Platform",
+        "homepage_url": "https://scribesecurity.com",
+        "type": "платформа безопасности цепочки поставки ПО",
+        "summary_ru": "Scribe Security Platform собирает доказательства происхождения и целостности программных артефактов. Она помогает проверять SBOM, подписи и политики на этапах сборки и поставки, связывая итоговый продукт с его исходными компонентами.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://scribesecurity.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://scribesecurity.com",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Scribe Security Platform",
+            "homepage_url": "https://scribesecurity.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "securecodebox",
+      "source_name": "secureCodeBox",
+      "current": {
+        "display_name": "secureCodeBox",
+        "homepage_url": "https://www.securecodebox.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "SecureCodeBox — это проект OWASP, предоставляющий автоматизированное и масштабируемое решение с открытым исходным кодом, которое объединяет несколько сканеров безопасности с простым и легким интерфейсом — для непрерывного и автоматизированного тестирования безопасности.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.securecodebox.io/",
+        "repository_url": "https://github.com/secureCodeBox/secureCodeBox",
+        "cncf_status": null,
+        "original_text": "secureCodeBox is an OWASP project providing an automated and scalable open source solution that integrates multiple security scanners with a simple and lightweight interface – for continuous and automated security testing.",
+        "fact_source": "https://www.securecodebox.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "secureCodeBox",
+            "homepage_url": "https://www.securecodebox.io/",
+            "repository_url": "https://github.com/secureCodeBox/secureCodeBox"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "shoalcheck",
+      "source_name": "Shoalcheck",
+      "current": {
+        "display_name": "Shoalcheck",
+        "homepage_url": "https://shoalcheck.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Аудит Kubernetes и предполетный механизм только для чтения. Перед утечкой узла, потерей зоны или обновлением версии он считывает собственные объекты кластера и называет то, что может остановить это: бюджеты сбоев, закрепленные тома, рабочие нагрузки, в которых не осталось узла, который их принимает, удаленные API.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://shoalcheck.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Read-only Kubernetes audit and preflight engine. Before a node drain, a zone loss or a version upgrade, it reads the cluster's own objects and names what would stop it: disruption budgets, pinned volumes, workloads with no node left that accepts them, removed APIs.",
+        "fact_source": "https://shoalcheck.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Shoalcheck",
+            "homepage_url": "https://shoalcheck.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

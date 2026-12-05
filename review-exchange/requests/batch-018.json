@@ -1,0 +1,1195 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-018",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "sermant",
+    "slime",
+    "tetrate-service-bridge-tsb",
+    "traefik-mesh",
+    "apache-hadoop",
+    "arangodb",
+    "bigchaindb",
+    "cassandra",
+    "clickhouse",
+    "cloudnativepg",
+    "cockroachdb",
+    "couchbase",
+    "crate-io",
+    "crunchy-postgres-operator",
+    "databend",
+    "dgraph",
+    "doris",
+    "dragonflydb",
+    "druid",
+    "edb",
+    "endee",
+    "epsilla",
+    "foundationdb",
+    "graphscope",
+    "greptimedb",
+    "hazelcast-imdg",
+    "ibm-db2",
+    "iguazio",
+    "infinispan",
+    "intersystems-iris-data-platform"
+  ],
+  "cards": [
+    {
+      "id": "sermant",
+      "source_name": "Sermant",
+      "current": {
+        "display_name": "Sermant",
+        "homepage_url": "https://sermant.io/",
+        "type": "сервисная сеть на основе Java-агента",
+        "summary_ru": "Sermant добавляет функции сервисной сети Java-приложениям через агент без отдельного sidecar-прокси. Плагины управляют трафиком и устойчивостью вызовов между сервисами.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://sermant.io/",
+        "repository_url": "https://github.com/sermant-io/Sermant",
+        "cncf_status": "sandbox",
+        "original_text": "Sermant a proxyless service mesh solution based on Javaagent.",
+        "fact_source": "https://sermant.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sermant",
+            "homepage_url": "https://sermant.io/",
+            "repository_url": "https://github.com/sermant-io/Sermant"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "slime",
+      "source_name": "Slime",
+      "current": {
+        "display_name": "Slime",
+        "homepage_url": "https://github.com/slime-io",
+        "type": "сервисная сеть для управления связью между сервисами",
+        "summary_ru": "Умный диспетчер ServiceMesh. slime-io имеет 18 доступных репозиториев. Следуйте их коду на GitHub.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/slime-io",
+        "repository_url": "https://github.com/slime-io/slime",
+        "cncf_status": null,
+        "original_text": "Smart ServiceMesh Manager. slime-io has 18 repositories available. Follow their code on GitHub.",
+        "fact_source": "https://github.com/slime-io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Slime",
+            "homepage_url": "https://github.com/slime-io",
+            "repository_url": "https://github.com/slime-io/slime"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tetrate-service-bridge-tsb",
+      "source_name": "Tetrate Service Bridge (TSB)",
+      "current": {
+        "display_name": "Tetrate Service Bridge (TSB)",
+        "homepage_url": "https://www.tetrate.io/tetrate-service-bridge/",
+        "type": "сервисная сеть для управления связью между сервисами",
+        "summary_ru": "Платформа подключения приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tetrate.io/tetrate-service-bridge/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Application connectivity platform.",
+        "fact_source": "https://www.tetrate.io/tetrate-service-bridge/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tetrate Service Bridge (TSB)",
+            "homepage_url": "https://www.tetrate.io/tetrate-service-bridge/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "traefik-mesh",
+      "source_name": "Traefik Mesh",
+      "current": {
+        "display_name": "Traefik Mesh",
+        "homepage_url": "https://traefik.io/traefik-mesh",
+        "type": "сервисная сеть для управления связью между сервисами",
+        "summary_ru": "Traefik Mesh — более простая сервисная сетка.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://traefik.io/traefik-mesh",
+        "repository_url": "https://github.com/traefik/mesh",
+        "cncf_status": null,
+        "original_text": "Traefik Mesh - Simpler Service Mesh.",
+        "fact_source": "https://github.com/traefik/mesh",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Traefik Mesh",
+            "homepage_url": "https://traefik.io/traefik-mesh",
+            "repository_url": "https://github.com/traefik/mesh"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-hadoop",
+      "source_name": "Apache Hadoop",
+      "current": {
+        "display_name": "Apache Hadoop",
+        "homepage_url": "https://hadoop.apache.org/",
+        "type": "платформа распределённого хранения и пакетной обработки данных",
+        "summary_ru": "Apache Hadoop распределяет большие наборы данных и вычисления по кластеру узлов. Экосистема включает файловую систему HDFS и модели обработки, позволяя хранить и анализировать данные без размещения всего объёма на одном сервере.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://hadoop.apache.org/",
+        "repository_url": "https://github.com/apache/hadoop",
+        "cncf_status": null,
+        "original_text": "Apache Hadoop.",
+        "fact_source": "https://github.com/apache/hadoop",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Hadoop",
+            "homepage_url": "https://hadoop.apache.org/",
+            "repository_url": "https://github.com/apache/hadoop"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "arangodb",
+      "source_name": "ArangoDB",
+      "current": {
+        "display_name": "ArangoDB",
+        "homepage_url": "https://www.arangodb.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Вашим ИИ-агентам, помощникам и приложениям необходим единый, актуальный и надежный бизнес-контекст, чтобы рассуждать, принимать решения и действовать. Аранго — это решение.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.arangodb.com/",
+        "repository_url": "https://github.com/arangodb/arangodb",
+        "cncf_status": null,
+        "original_text": "Your AI agents, assistants, and apps need unified, current and trusted business context to reason, decide, and act. Arango is the solution.",
+        "fact_source": "https://arango.ai/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ArangoDB",
+            "homepage_url": "https://www.arangodb.com/",
+            "repository_url": "https://github.com/arangodb/arangodb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bigchaindb",
+      "source_name": "BigchainDB",
+      "current": {
+        "display_name": "BigchainDB",
+        "homepage_url": "https://www.bigchaindb.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Встречайте BigchainDB. База данных блокчейна.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.bigchaindb.com/",
+        "repository_url": "https://github.com/bigchaindb/bigchaindb",
+        "cncf_status": null,
+        "original_text": "Meet BigchainDB. The blockchain database.",
+        "fact_source": "https://github.com/bigchaindb/bigchaindb",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "BigchainDB",
+            "homepage_url": "https://www.bigchaindb.com/",
+            "repository_url": "https://github.com/bigchaindb/bigchaindb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cassandra",
+      "source_name": "Cassandra",
+      "current": {
+        "display_name": "Cassandra",
+        "homepage_url": "https://cassandra.apache.org/_/index.html",
+        "type": "база данных или система управления данными",
+        "summary_ru": "База данных NoSQL с открытым исходным кодом. Управляйте огромными объемами данных быстро и без потери сна.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cassandra.apache.org/_/index.html",
+        "repository_url": "https://github.com/apache/cassandra",
+        "cncf_status": null,
+        "original_text": "Open Source NoSQL Database Manage massive amounts of data, fast, without losing sleep",
+        "fact_source": "https://cassandra.apache.org/_/index.html",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cassandra",
+            "homepage_url": "https://cassandra.apache.org/_/index.html",
+            "repository_url": "https://github.com/apache/cassandra"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "clickhouse",
+      "source_name": "ClickHouse",
+      "current": {
+        "display_name": "ClickHouse",
+        "homepage_url": "https://clickhouse.com",
+        "type": "база данных или система управления данными",
+        "summary_ru": "ClickHouse — это открытая компонуемая платформа для рабочих нагрузок с интенсивным использованием данных: от аналитики и транзакций в реальном времени до наблюдаемости, безопасности и разработки искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://clickhouse.com",
+        "repository_url": "https://github.com/ClickHouse/ClickHouse",
+        "cncf_status": null,
+        "original_text": "ClickHouse is the open, composable platform for data-intensive workloads, from real-time analytics and transactions to observability, security, and AI engineering.",
+        "fact_source": "https://clickhouse.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ClickHouse",
+            "homepage_url": "https://clickhouse.com",
+            "repository_url": "https://github.com/ClickHouse/ClickHouse"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudnativepg",
+      "source_name": "CloudNativePG",
+      "current": {
+        "display_name": "CloudNativePG",
+        "homepage_url": "https://www.cloudnative-pg.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Самый популярный оператор Kubernetes для PostgreSQL.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cloudnative-pg.io/",
+        "repository_url": "https://github.com/cloudnative-pg/cloudnative-pg",
+        "cncf_status": "incubating",
+        "original_text": "The most popular Kubernetes Operator for PostgreSQL.",
+        "fact_source": "https://www.cloudnative-pg.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CloudNativePG",
+            "homepage_url": "https://www.cloudnative-pg.io/",
+            "repository_url": "https://github.com/cloudnative-pg/cloudnative-pg"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cockroachdb",
+      "source_name": "CockroachDB",
+      "current": {
+        "display_name": "CockroachDB",
+        "homepage_url": "https://www.cockroachlabs.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Компания Cockroach Labs разрабатывает CockroachDB и Cockroach Continuum, облачную агентную базу данных, распределенную базу данных SQL, предназначенную для обеспечения максимальной отказоустойчивости, плавного горизонтального масштабирования и глобального развертывания.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cockroachlabs.com/",
+        "repository_url": "https://github.com/cockroachdb/cockroach",
+        "cncf_status": null,
+        "original_text": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
+        "fact_source": "https://www.cockroachlabs.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CockroachDB",
+            "homepage_url": "https://www.cockroachlabs.com/",
+            "repository_url": "https://github.com/cockroachdb/cockroach"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "couchbase",
+      "source_name": "Couchbase",
+      "current": {
+        "display_name": "Couchbase",
+        "homepage_url": "https://www.couchbase.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Репозиторий исходного кода верхнего уровня для исходного кода Couchbase Server и проектов сборки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.couchbase.com/",
+        "repository_url": "https://github.com/couchbase/manifest",
+        "cncf_status": null,
+        "original_text": "Top-level source repository for Couchbase Server source code and build projects",
+        "fact_source": "https://github.com/couchbase/manifest",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Couchbase",
+            "homepage_url": "https://www.couchbase.com/",
+            "repository_url": "https://github.com/couchbase/manifest"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "crate-io",
+      "source_name": "Crate.io",
+      "current": {
+        "display_name": "Crate.io",
+        "homepage_url": "https://crate.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "CrateDB — это европейская база данных с открытым исходным кодом для анализа в реальном времени оперативных данных. Принадлежит Европе, развертывается где угодно, теперь и на STACKIT.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://crate.io/",
+        "repository_url": "https://github.com/crate/crate",
+        "cncf_status": null,
+        "original_text": "CrateDB is the European open-source database for real-time analytics on live operational data. Owned in Europe, deploy anywhere, now also on STACKIT.",
+        "fact_source": "https://cratedb.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Crate.io",
+            "homepage_url": "https://crate.io/",
+            "repository_url": "https://github.com/crate/crate"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "crunchy-postgres-operator",
+      "source_name": "Crunchy Postgres Operator",
+      "current": {
+        "display_name": "Crunchy Postgres Operator",
+        "homepage_url": "https://www.crunchydata.com",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Разверните готовый к использованию PostgreSQL на выбранной вами платформе и инфраструктуре с коммерческой поддержкой от Crunchy Data.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.crunchydata.com",
+        "repository_url": "https://github.com/CrunchyData/postgres-operator",
+        "cncf_status": null,
+        "original_text": "Deploy enterprise-ready PostgreSQL on your choice of platform and infrastructure with commercial support from Crunchy Data.",
+        "fact_source": "https://www.crunchydata.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Crunchy Postgres Operator",
+            "homepage_url": "https://www.crunchydata.com",
+            "repository_url": "https://github.com/CrunchyData/postgres-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "databend",
+      "source_name": "Databend",
+      "current": {
+        "display_name": "Databend",
+        "homepage_url": "https://databend.rs",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Databend — это современное облачное хранилище данных по эластичности и производительности, активируйте свое объектное хранилище для аналитики в реальном времени. Databend Serverless на https://app.databend.com/",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://databend.rs",
+        "repository_url": "https://github.com/datafuselabs/databend",
+        "cncf_status": null,
+        "original_text": "Databend is a modern Elasticity and Performance cloud data warehouse, activate your object storage for real-time analytics.  Databend Serverless at https://app.databend.com/",
+        "fact_source": "https://databend.rs",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Databend",
+            "homepage_url": "https://databend.rs",
+            "repository_url": "https://github.com/datafuselabs/databend"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dgraph",
+      "source_name": "Dgraph",
+      "current": {
+        "display_name": "Dgraph",
+        "homepage_url": "https://dgraph.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "высокопроизводительная графовая база данных для сценариев использования в режиме реального времени",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://dgraph.io/",
+        "repository_url": "https://github.com/dgraph-io/dgraph",
+        "cncf_status": null,
+        "original_text": "high-performance graph database for real-time use cases",
+        "fact_source": "https://github.com/dgraph-io/dgraph",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dgraph",
+            "homepage_url": "https://dgraph.io/",
+            "repository_url": "https://github.com/dgraph-io/dgraph"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "doris",
+      "source_name": "Doris",
+      "current": {
+        "display_name": "Doris",
+        "homepage_url": "https://doris.apache.org/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Apache Doris — это база данных аналитики в реальном времени с открытым исходным кодом, построенная на архитектуре MPP. Выполняйте запросы OLAP, аналитику Lakehouse и гибридный поиск в петабайтном масштабе на одном механизме.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://doris.apache.org/",
+        "repository_url": "https://github.com/apache/doris",
+        "cncf_status": null,
+        "original_text": "Apache Doris is an open-source, real-time analytics database built on MPP architecture. Run OLAP queries, lakehouse analytics, and hybrid search at petabyte scale on a single engine.",
+        "fact_source": "https://doris.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Doris",
+            "homepage_url": "https://doris.apache.org/",
+            "repository_url": "https://github.com/apache/doris"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dragonflydb",
+      "source_name": "DragonflyDB",
+      "current": {
+        "display_name": "DragonflyDB",
+        "homepage_url": "https://dragonflydb.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Современная замена Redis и Memcached.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://dragonflydb.io/",
+        "repository_url": "https://github.com/dragonflydb/dragonfly",
+        "cncf_status": null,
+        "original_text": "A modern replacement for Redis and Memcached.",
+        "fact_source": "https://github.com/dragonflydb/dragonfly",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DragonflyDB",
+            "homepage_url": "https://dragonflydb.io/",
+            "repository_url": "https://github.com/dragonflydb/dragonfly"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "druid",
+      "source_name": "Druid",
+      "current": {
+        "display_name": "Druid",
+        "homepage_url": "https://druid.apache.org/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Apache Druid: высокопроизводительная база данных для анализа в реальном времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://druid.apache.org/",
+        "repository_url": "https://github.com/apache/druid",
+        "cncf_status": null,
+        "original_text": "Apache Druid: a high performance real-time analytics database.",
+        "fact_source": "https://github.com/apache/druid",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Druid",
+            "homepage_url": "https://druid.apache.org/",
+            "repository_url": "https://github.com/apache/druid"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "edb",
+      "source_name": "EDB",
+      "current": {
+        "display_name": "EDB",
+        "homepage_url": "https://www.enterprisedb.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "EDB Postgres for Kubernetes — это оператор PostgreSQL, основанный на CloudNativePG.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.enterprisedb.com/",
+        "repository_url": "https://github.com/EnterpriseDB/cloudnative-pg",
+        "cncf_status": null,
+        "original_text": "EDB Postgres for Kubernetes is a PostgreSQL operator based on CloudNativePG",
+        "fact_source": "https://www.enterprisedb.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "EDB",
+            "homepage_url": "https://www.enterprisedb.com/",
+            "repository_url": "https://github.com/EnterpriseDB/cloudnative-pg"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "endee",
+      "source_name": "Endee",
+      "current": {
+        "display_name": "Endee",
+        "homepage_url": "https://endee.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Высокопроизводительная векторная база данных с открытым исходным кодом для поиска AI, RAG, семантического поиска и гибридного поиска.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://endee.io/",
+        "repository_url": "https://github.com/endee-io/endee",
+        "cncf_status": null,
+        "original_text": "High-performance open-source vector database for AI search, RAG, semantic search, and hybrid retrieval.",
+        "fact_source": "https://endee.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Endee",
+            "homepage_url": "https://endee.io/",
+            "repository_url": "https://github.com/endee-io/endee"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "epsilla",
+      "source_name": "Epsilla",
+      "current": {
+        "display_name": "Epsilla",
+        "homepage_url": "https://epsilla.com",
+        "type": "база данных или система управления данными",
+        "summary_ru": "База данных векторов в 10 раз быстрее и универсальная платформа RAGaaS для создания приложений LLM",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://epsilla.com",
+        "repository_url": "https://github.com/epsilla-cloud/vectordb",
+        "cncf_status": null,
+        "original_text": "10x faster vector database and one-stop RAGaaS platform for building LLM applications",
+        "fact_source": "https://epsilla.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Epsilla",
+            "homepage_url": "https://epsilla.com",
+            "repository_url": "https://github.com/epsilla-cloud/vectordb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "foundationdb",
+      "source_name": "FoundationDB",
+      "current": {
+        "display_name": "FoundationDB",
+        "homepage_url": "https://www.foundationdb.org/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "FoundationDB — распределенное транзакционное хранилище ключей и значений с открытым исходным кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.foundationdb.org/",
+        "repository_url": "https://github.com/apple/foundationdb",
+        "cncf_status": null,
+        "original_text": "FoundationDB - the open source, distributed, transactional key-value store",
+        "fact_source": "https://github.com/apple/foundationdb",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "FoundationDB",
+            "homepage_url": "https://www.foundationdb.org/",
+            "repository_url": "https://github.com/apple/foundationdb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "graphscope",
+      "source_name": "GraphScope",
+      "current": {
+        "display_name": "GraphScope",
+        "homepage_url": "https://graphscope.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Универсальная крупномасштабная графовая вычислительная система от Alibaba",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://graphscope.io/",
+        "repository_url": "https://github.com/alibaba/graphscope",
+        "cncf_status": null,
+        "original_text": "A One-Stop Large-Scale Graph Computing System from Alibaba",
+        "fact_source": "https://graphscope.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "GraphScope",
+            "homepage_url": "https://graphscope.io/",
+            "repository_url": "https://github.com/alibaba/graphscope"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "greptimedb",
+      "source_name": "GreptimeDB",
+      "current": {
+        "display_name": "GreptimeDB",
+        "homepage_url": "https://greptime.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "GreptimeDB — это облачная база данных временных рядов с открытым исходным кодом, которая также обладает мощными аналитическими функциями.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://greptime.com/",
+        "repository_url": "https://github.com/grepTimeTeam/greptimedb",
+        "cncf_status": null,
+        "original_text": "GreptimeDB is an open-source, cloud-native time series database which also has powerful analytical features",
+        "fact_source": "https://greptime.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "GreptimeDB",
+            "homepage_url": "https://greptime.com/",
+            "repository_url": "https://github.com/grepTimeTeam/greptimedb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hazelcast-imdg",
+      "source_name": "Hazelcast IMDG",
+      "current": {
+        "display_name": "Hazelcast IMDG",
+        "homepage_url": "https://hazelcast.com/open-source-projects",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Объедините современную потоковую обработку с быстрым хранилищем данных. Разработчикам нравится наша подробная документация, наше обширное сообщество и бесплатное обучение. Загрузите сейчас!",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://hazelcast.com/open-source-projects",
+        "repository_url": "https://github.com/hazelcast/hazelcast",
+        "cncf_status": null,
+        "original_text": "Combine modern stream processing with a fast data store. Developers love our detailed docs, our vast community, and free training. Download now!",
+        "fact_source": "https://hazelcast.com/community-edition-projects/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hazelcast IMDG",
+            "homepage_url": "https://hazelcast.com/open-source-projects",
+            "repository_url": "https://github.com/hazelcast/hazelcast"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ibm-db2",
+      "source_name": "IBM Db2",
+      "current": {
+        "display_name": "IBM Db2",
+        "homepage_url": "https://www.ibm.com/analytics/db2",
+        "type": "база данных или система управления данными",
+        "summary_ru": "IBM Db2® — это семейство продуктов для управления гибридными данными, предлагающее полный набор возможностей искусственного интеллекта, призванных помочь вам управлять как структурированными, так и неструктурированными данными локально, а также в частных и общедоступных облачных средах. Db2 построена на базе интеллектуального общего механизма SQL, обеспечивающего масштабируемость и гибкость.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.ibm.com/analytics/db2",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "IBM Db2® is a family of hybrid data management products offering a complete suite of AI empowered capabilities designed to help you manage both structured and unstructured data on premises as well as in private and public cloud environments. Db2 is built on an intelligent common SQL engine designed for scalability and flexibility.",
+        "fact_source": "https://www.ibm.com/analytics/db2",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "IBM Db2",
+            "homepage_url": "https://www.ibm.com/analytics/db2",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "iguazio",
+      "source_name": "iguazio",
+      "current": {
+        "display_name": "iguazio",
+        "homepage_url": "https://www.iguazio.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Платформа Iguazio AI позволяет реализовать масштабные приложения машинного обучения и генерации искусственного интеллекта и снизить риски. Превратите свои проекты искусственного интеллекта в реальные результаты для бизнеса.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.iguazio.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The Iguazio AI platform operationalizes and de-risks ML & gen AI applications at scale. Turn your AI projects into real business impact.",
+        "fact_source": "https://www.iguazio.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "iguazio",
+            "homepage_url": "https://www.iguazio.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "infinispan",
+      "source_name": "Infinispan",
+      "current": {
+        "display_name": "Infinispan",
+        "homepage_url": "https://infinispan.org/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Infinispan — это распределенная база данных с открытым исходным кодом, хранящаяся в памяти, с полнотекстовым и векторным поиском.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://infinispan.org/",
+        "repository_url": "https://github.com/infinispan/infinispan",
+        "cncf_status": null,
+        "original_text": "Infinispan is an open-source, distributed, in-memory database with full-text and vector search",
+        "fact_source": "https://infinispan.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Infinispan",
+            "homepage_url": "https://infinispan.org/",
+            "repository_url": "https://github.com/infinispan/infinispan"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "intersystems-iris-data-platform",
+      "source_name": "InterSystems IRIS Data Platform",
+      "current": {
+        "display_name": "InterSystems IRIS Data Platform",
+        "homepage_url": "https://www.intersystems.com/products/intersystems-iris/",
+        "type": "мультимодельная платформа данных и интеграции",
+        "summary_ru": "InterSystems IRIS сочетает реляционное хранение, работу с объектами и документами, аналитику и механизмы интеграции. Платформа применяется для транзакционных приложений, которым одновременно нужны обработка данных и обмен сообщениями между системами.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.intersystems.com/products/intersystems-iris/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.intersystems.com/products/intersystems-iris/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "InterSystems IRIS Data Platform",
+            "homepage_url": "https://www.intersystems.com/products/intersystems-iris/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

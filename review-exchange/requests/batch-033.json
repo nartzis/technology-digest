@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-033",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "stateful-functions",
+    "webiny",
+    "alibaba-cloud-function-compute",
+    "alibaba-cloud-serverless-app-engine",
+    "aws-lambda",
+    "azure-functions",
+    "baidu-cloud-function-compute",
+    "catalyst-by-zoho",
+    "cloudflare-workers",
+    "google-cloud-run",
+    "huawei-functionstage",
+    "ibm-cloud-code-engine",
+    "ibm-cloud-functions",
+    "koyeb",
+    "netlify-functions",
+    "nimbella",
+    "nuweba",
+    "oracle-functions",
+    "pubnub-functions",
+    "second-state-functions",
+    "standard-library",
+    "tencent-cloud-serverless-cloud-function",
+    "twilio-functions",
+    "vercel",
+    "apache-openserverless",
+    "apache-openwhisk",
+    "appscale",
+    "direktiv",
+    "fission",
+    "knix"
+  ],
+  "cards": [
+    {
+      "id": "stateful-functions",
+      "source_name": "Stateful Functions",
+      "current": {
+        "display_name": "Stateful Functions",
+        "homepage_url": "https://nightlies.apache.org/flink/flink-statefun-docs-master/",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Функции с отслеживанием состояния: независимый от платформы стек без сервера с отслеживанием состояния. Простой способ создания эффективных, масштабируемых и согласованных приложений в современной инфраструктуре — в малых и больших масштабах. Функции с отслеживанием состояния — это API, который упрощает создание распределенных приложений с отслеживанием состояния с помощью среды выполнения, созданной для бессерверных архитектур.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nightlies.apache.org/flink/flink-statefun-docs-master/",
+        "repository_url": "https://github.com/apache/flink-statefun",
+        "cncf_status": null,
+        "original_text": "Stateful Functions: A Platform-Independent Stateful Serverless Stack A simple way to create efficient, scalable, and consistent applications on modern infrastructure - at small and large scale. Stateful Functions is an API that simplifies the building of distributed stateful applications with a runtime built for serverless architectures. It brings together the benefits of stateful stream processing - the processing of large datasets with low latency and bounded resource constraints - along with a runtime for modeling stateful entities that supports location transparency, concurrency, scaling, and resiliency.",
+        "fact_source": "https://nightlies.apache.org/flink/flink-statefun-docs-master/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Stateful Functions",
+            "homepage_url": "https://nightlies.apache.org/flink/flink-statefun-docs-master/",
+            "repository_url": "https://github.com/apache/flink-statefun"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "webiny",
+      "source_name": "Webiny",
+      "current": {
+        "display_name": "Webiny",
+        "homepage_url": "https://www.webiny.com",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Webiny — это автономная платформа CMS с открытым исходным кодом, созданная для корпоративного масштаба. Мультитенантный, настраиваемый и полностью под вашим контролем.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.webiny.com",
+        "repository_url": "https://github.com/webiny/webiny-js",
+        "cncf_status": null,
+        "original_text": "Webiny is an open-source, self-hosted headless CMS platform built for enterprise scale. Multi-tenant, customizable, and fully under your control.",
+        "fact_source": "https://www.webiny.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Webiny",
+            "homepage_url": "https://www.webiny.com",
+            "repository_url": "https://github.com/webiny/webiny-js"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cloud-function-compute",
+      "source_name": "Alibaba Cloud Function Compute",
+      "current": {
+        "display_name": "Alibaba Cloud Function Compute",
+        "homepage_url": "https://www.alibabacloud.com/product/function-compute",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Полностью размещенная и бессерверная рабочая среда, которая устраняет необходимость в управлении инфраструктурой, такой как серверы, и позволяет разработчикам сосредоточиться на написании и загрузке кода.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.alibabacloud.com/product/function-compute",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "A fully hosted and serverless running environment that takes away the need to manage infrastructure such as servers and enables developers to focus on writing and uploading code.",
+        "fact_source": "https://www.alibabacloud.com/product/function-compute",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Alibaba Cloud Function Compute",
+            "homepage_url": "https://www.alibabacloud.com/product/function-compute",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cloud-serverless-app-engine",
+      "source_name": "Alibaba Cloud Serverless App Engine",
+      "current": {
+        "display_name": "Alibaba Cloud Serverless App Engine",
+        "homepage_url": "https://cn.aliyun.com/product/aliware/sae",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Serverless Application Engine (SAE) — это ориентированная на приложения бессерверная платформа PaaS, которая помогает пользователям PaaS перейти в облако без эксплуатации и обслуживания, оплаты по мере использования и низкопороговых микросервисов. Он идеально сочетает в себе бессерверную архитектуру и микросервисную архитектуру.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cn.aliyun.com/product/aliware/sae",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Serverless Application Engine (SAE) is an application-oriented Serverless PaaS platform that helps PaaS users to go to the cloud without O&M, pay-as-you-go, and low-threshold microservices. It combines Serverless architecture and microservice architecture perfectly.",
+        "fact_source": "https://cn.aliyun.com/product/aliware/sae",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Alibaba Cloud Serverless App Engine",
+            "homepage_url": "https://cn.aliyun.com/product/aliware/sae",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aws-lambda",
+      "source_name": "AWS Lambda",
+      "current": {
+        "display_name": "AWS Lambda",
+        "homepage_url": "https://aws.amazon.com/lambda/",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "AWS Lambda позволяет запускать код без подготовки серверов и управления ими. Вы платите только за затраченное вычислительное время — плата не взимается, когда ваш код не выполняется.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/lambda/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "AWS Lambda lets you run code without provisioning or managing servers. You pay only for the compute time you consume - there is no charge when your code is not running.",
+        "fact_source": "https://aws.amazon.com/lambda/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AWS Lambda",
+            "homepage_url": "https://aws.amazon.com/lambda/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "azure-functions",
+      "source_name": "Azure Functions",
+      "current": {
+        "display_name": "Azure Functions",
+        "homepage_url": "https://azure.microsoft.com/en-us/services/functions/",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Разрабатывайте более эффективно с помощью Functions — управляемой событиями бессерверной вычислительной платформы, которая также может решать сложные проблемы оркестрации. Создавайте и отлаживайте локально без дополнительной настройки, развертывайте и работайте в облаке в любом масштабе, а также интегрируйте сервисы с помощью триггеров и привязок.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://azure.microsoft.com/en-us/services/functions/",
+        "repository_url": "https://github.com/Azure/azure-functions-host",
+        "cncf_status": null,
+        "original_text": "Develop more efficiently with Functions, an event-driven serverless compute platform that can also solve complex orchestration problems. Build and debug locally without additional setup, deploy and operate at scale in the cloud, and integrate services using triggers and bindings.",
+        "fact_source": "https://azure.microsoft.com/en-us/services/functions/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Azure Functions",
+            "homepage_url": "https://azure.microsoft.com/en-us/services/functions/",
+            "repository_url": "https://github.com/Azure/azure-functions-host"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "baidu-cloud-function-compute",
+      "source_name": "Baidu Cloud Function Compute",
+      "current": {
+        "display_name": "Baidu Cloud Function Compute",
+        "homepage_url": "https://cloud.baidu.com/product/cfc.html",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "CFC (Cloud Function Compute) — это бессерверное решение, предоставляемое Baidu предприятиям и разработчикам. Он обеспечивает основанные на событиях, гибкие, высокодоступные, масштабируемые и быстродействующие возможности облачных вычислений, а также поддерживает множество триггеров функций, соответствующих различным сценариям.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloud.baidu.com/product/cfc.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "CFC (Cloud Function Compute) is a serverless solution provided by Baidu for enterprises and developers. It provides event-based, flexible, highly available, scalable and highly responsive cloud computing capabilities, and supports a variety of function triggers meeting a variety of scenarios.",
+        "fact_source": "https://cloud.baidu.com/product/cfc.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Baidu Cloud Function Compute",
+            "homepage_url": "https://cloud.baidu.com/product/cfc.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "catalyst-by-zoho",
+      "source_name": "Catalyst by Zoho",
+      "current": {
+        "display_name": "Catalyst by Zoho",
+        "homepage_url": "https://catalyst.zoho.com/?utm_source=cncf",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Catalyst — это полнофункциональная облачная платформа разработки, позволяющая создавать многофункциональные приложения. Catalyst оптимизирует цикл разработки — от сборки и тестирования до хостинга и развертывания с помощью богатого набора бессерверных компонентов, серверных инструментов, DevOps, возможностей искусственного интеллекта и машинного обучения и многого другого.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://catalyst.zoho.com/?utm_source=cncf",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Catalyst is a full-stack cloud development platform that enables you to build feature-rich applications. From building and testing to hosting and deploying, Catalyst streamlines your development cycle with a rich suite of Serverless components, Backend tools, DevOps, AI/ML capabilities and more.",
+        "fact_source": "https://catalyst.zoho.com/?utm_source=cncf",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Catalyst by Zoho",
+            "homepage_url": "https://catalyst.zoho.com/?utm_source=cncf",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudflare-workers",
+      "source_name": "Cloudflare Workers",
+      "current": {
+        "display_name": "Cloudflare Workers",
+        "homepage_url": "https://workers.cloudflare.com",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Cloudflare Workers предоставляет облегченную среду выполнения JavaScript, которая позволяет разработчикам расширять существующие приложения или создавать совершенно новые без настройки или обслуживания инфраструктуры.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://workers.cloudflare.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Cloudflare Workers provides a lightweight JavaScript execution environment that allows developers to augment existing applications or create entirely new ones without configuring or maintaining infrastructure.",
+        "fact_source": "https://workers.cloudflare.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cloudflare Workers",
+            "homepage_url": "https://workers.cloudflare.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "google-cloud-run",
+      "source_name": "Google Cloud Run",
+      "current": {
+        "display_name": "Google Cloud Run",
+        "homepage_url": "https://cloud.google.com/run/",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Cloud Run позволяет создавать и развертывать масштабируемые контейнерные приложения, написанные на любом языке (включая Go, Python, Java, Node.js, .NET и Ruby) на полностью управляемой бессерверной платформе.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloud.google.com/run/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Cloud Run allows you to build and deploy scalable containerized apps written in any language (including Go, Python, Java, Node.js, .NET, and Ruby) on a fully managed serverless platform.",
+        "fact_source": "https://cloud.google.com/run/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Google Cloud Run",
+            "homepage_url": "https://cloud.google.com/run/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "huawei-functionstage",
+      "source_name": "Huawei FunctionStage",
+      "current": {
+        "display_name": "Huawei FunctionStage",
+        "homepage_url": "https://www.huaweicloud.com/intl/en-us",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "FunctionStage — это управляемая событиями служба хостинга и вычислений функций, которая компилирует код функции и настраивает условия выполнения без подготовки или управления серверами, обеспечивая тем самым масштабируемую, не требующую обслуживания и надежную рабочую среду для функций. Вы платите только за то, чем пользуетесь.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.huaweicloud.com/intl/en-us",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "FunctionStage is an event-driven function hosting and computing service, that compiles function code and configures running conditions without provisioning or managing servers, thus providing a scalable, maintenance-free, and reliable operation environment for functions. You only pay for what you use.",
+        "fact_source": "https://www.huaweicloud.com/intl/en-us",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Huawei FunctionStage",
+            "homepage_url": "https://www.huaweicloud.com/intl/en-us",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ibm-cloud-code-engine",
+      "source_name": "IBM Cloud Code Engine",
+      "current": {
+        "display_name": "IBM Cloud Code Engine",
+        "homepage_url": "https://cloud.ibm.com/login",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Разместите все свои приложения Cloud Native на одной платформе. Вы получите все преимущества бессерверной обработки (отсутствие серверов, автоматическое масштабирование) вместе с пакетной обработкой и платите только за то, что используете.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloud.ibm.com/login",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Host all your Cloud Native applications in one platform. You'll get all the benefits of serverless (no servers, auto-scaling) along with batch processing and only pay for what you use.",
+        "fact_source": "https://cloud.ibm.com/login",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "IBM Cloud Code Engine",
+            "homepage_url": "https://cloud.ibm.com/login",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ibm-cloud-functions",
+      "source_name": "IBM Cloud Functions",
+      "current": {
+        "display_name": "IBM Cloud Functions",
+        "homepage_url": "https://cloud.ibm.com/functions/",
+        "type": "размещённая платформа функций как сервиса",
+        "summary_ru": "IBM Cloud Functions выполняет код в ответ на события и HTTP-запросы без выделения серверов пользователем. Платформа автоматически масштабирует вызовы и связывает функции с другими сервисами IBM Cloud.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://cloud.ibm.com/functions/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Run your application code without servers, scale it automatically, and pay nothing when it's not in use.",
+        "fact_source": "https://cloud.ibm.com/functions/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "IBM Cloud Functions",
+            "homepage_url": "https://cloud.ibm.com/functions/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "koyeb",
+      "source_name": "Koyeb",
+      "current": {
+        "display_name": "Koyeb",
+        "homepage_url": "https://www.koyeb.com",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Koyeb — это удобная для разработчиков бессерверная платформа для развертывания приложений по всему миру. Беспрепятственно запускайте контейнеры Docker, веб-приложения и API-интерфейсы с помощью развертывания на основе git, встроенного автоматического масштабирования, глобальной периферийной сети, а также встроенных сервисных сеток и обнаружения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.koyeb.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Koyeb is a developer-friendly serverless platform to deploy apps globally. Seamlessly run Docker containers, web apps, and APIs with git-based deployment, native autoscaling, a global edge network, and built-in service mesh and discovery.",
+        "fact_source": "https://www.koyeb.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Koyeb",
+            "homepage_url": "https://www.koyeb.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "netlify-functions",
+      "source_name": "Netlify Functions",
+      "current": {
+        "display_name": "Netlify Functions",
+        "homepage_url": "https://www.netlify.com/products/functions/",
+        "type": "размещённый сервис serverless-функций для веб-приложений",
+        "summary_ru": "Netlify Functions добавляет серверную логику к сайтам и приложениям, развёрнутым через Netlify. Функции вызываются по HTTP или событиям и выполняются в управляемой инфраструктуре без отдельного администрирования серверов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.netlify.com/products/functions/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Run your application code without servers, scale it automatically, and pay nothing when it's not in use.",
+        "fact_source": "https://www.netlify.com/products/functions/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Netlify Functions",
+            "homepage_url": "https://www.netlify.com/products/functions/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nimbella",
+      "source_name": "Nimbella",
+      "current": {
+        "display_name": "Nimbella",
+        "homepage_url": "https://www.digitalocean.com/nimbella",
+        "type": "serverless-платформа для облачных приложений",
+        "summary_ru": "Nimbella предоставляет модель разработки и развёртывания функций, API и связанных облачных ресурсов. Платформа объединяет выполнение кода с хранением и интеграциями, уменьшая необходимость отдельно управлять серверами каждого компонента.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.digitalocean.com/nimbella",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.digitalocean.com/nimbella",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nimbella",
+            "homepage_url": "https://www.digitalocean.com/nimbella",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nuweba",
+      "source_name": "Nuweba",
+      "current": {
+        "display_name": "Nuweba",
+        "homepage_url": "https://www.nuweba.com",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Nuweba — это сверхбыстрая и высокобезопасная платформа FaaS. Nuweba переработала бессерверную архитектуру от ядра до уровня, чтобы позволить компаниям использовать бессерверные технологии для приложений, которым требуется масштабируемость, высокая производительность, повышенная безопасность приложений и глубокая видимость в режиме реального времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.nuweba.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Nuweba is an ultra-fast and highly-secure FaaS Platform. Nuweba rearchitected serverless from the kernel up to enable companies to use serverless for applications that require scalability, high performance, advanced application security and deep visibility in real-time. Nuweba is compatible with leading serverless platforms, so you can start using Nuweba with only one click and without any changes to your code or configuration.",
+        "fact_source": "https://www.nuweba.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nuweba",
+            "homepage_url": "https://www.nuweba.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oracle-functions",
+      "source_name": "Oracle Functions",
+      "current": {
+        "display_name": "Oracle Functions",
+        "homepage_url": "https://www.oracle.com/cloud-native/functions",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Создавайте, развертывайте и запускайте код без необходимости выделять серверы, управлять ими или масштабировать их. Oracle Functions — это полностью управляемая, легко масштабируемая платформа «функции как услуга», предоставляемая по требованию, построенная на базе Oracle Cloud Infrastructure корпоративного уровня и работающая на базе механизма с открытым исходным кодом Fn Project.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.oracle.com/cloud-native/functions",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Write, deploy, and run code without having to provision, manage, or scale servers. Oracle Functions is a fully managed, highly scalable, on-demand, functions-as-a-service platform, built on enterprise-grade Oracle Cloud Infrastructure and powered by the Fn Project open source engine.",
+        "fact_source": "https://www.oracle.com/cloud-native/functions",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Oracle Functions",
+            "homepage_url": "https://www.oracle.com/cloud-native/functions",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pubnub-functions",
+      "source_name": "PubNub Functions",
+      "current": {
+        "display_name": "PubNub Functions",
+        "homepage_url": "https://www.pubnub.com/products/functions/",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Оперативное манипулирование данными без затрат на инфраструктуру",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.pubnub.com/products/functions/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "In-stream data manipulation without the infrastructure overhead",
+        "fact_source": "https://www.pubnub.com/products/functions/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "PubNub Functions",
+            "homepage_url": "https://www.pubnub.com/products/functions/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "second-state-functions",
+      "source_name": "Second State Functions",
+      "current": {
+        "display_name": "Second State Functions",
+        "homepage_url": "https://www.secondstate.io/faas",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Высокопроизводительная функция как услуга (FaaS) на базе WasmEdge.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.secondstate.io/faas",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "High-performance Function as a Service (FaaS), powered by WasmEdge.",
+        "fact_source": "https://www.secondstate.io/faas",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Second State Functions",
+            "homepage_url": "https://www.secondstate.io/faas",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "standard-library",
+      "source_name": "Standard Library",
+      "current": {
+        "display_name": "Standard Library",
+        "homepage_url": "https://autocode.com",
+        "type": "размещённая платформа API и serverless-функций",
+        "summary_ru": "Standard Library, связанная с сервисом Autocode, предоставляет среду для создания и публикации API и событийных функций. Платформа берёт на себя размещение и выполнение кода, позволяя сосредоточиться на интеграциях и прикладной логике.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://autocode.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://autocode.com",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Standard Library",
+            "homepage_url": "https://autocode.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tencent-cloud-serverless-cloud-function",
+      "source_name": "Tencent Cloud Serverless Cloud Function",
+      "current": {
+        "display_name": "Tencent Cloud Serverless Cloud Function",
+        "homepage_url": "https://cloud.tencent.com/product/scf",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Serverless Cloud Function (SCF) — это бессерверная среда выполнения, предоставляемая Tencent Cloud предприятиям и разработчикам, которая поможет вам запускать код без покупки серверов и управления ими.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloud.tencent.com/product/scf",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Serverless Cloud Function (SCF) is a serverless execution environment provided by Tencent Cloud for enterprises and developers to help you run your code without purchasing and managing servers.",
+        "fact_source": "https://cloud.tencent.com/product/scf",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tencent Cloud Serverless Cloud Function",
+            "homepage_url": "https://cloud.tencent.com/product/scf",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "twilio-functions",
+      "source_name": "Twilio Functions",
+      "current": {
+        "display_name": "Twilio Functions",
+        "homepage_url": "https://www.twilio.com/docs/serverless/functions-assets/functions",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Бессерверная среда для создания и запуска вашего кода Twilio, чтобы вы могли быстрее приступить к работе.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.twilio.com/docs/serverless/functions-assets/functions",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "A serverless environment to build and run your Twilio code so you can get to production faster.",
+        "fact_source": "https://www.twilio.com/docs/serverless/functions-assets/functions",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Twilio Functions",
+            "homepage_url": "https://www.twilio.com/docs/serverless/functions-assets/functions",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "source_name": "Vercel",
+      "current": {
+        "display_name": "Vercel",
+        "homepage_url": "https://vercel.com/",
+        "type": "размещённая serverless-платформа",
+        "summary_ru": "Автономный стек для каждого приложения и агента.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://vercel.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The autonomous stack for every app and agent.",
+        "fact_source": "https://vercel.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Vercel",
+            "homepage_url": "https://vercel.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-openserverless",
+      "source_name": "Apache OpenServerless",
+      "current": {
+        "display_name": "Apache OpenServerless",
+        "homepage_url": "https://openserverless.apache.org/",
+        "type": "устанавливаемая serverless-платформа",
+        "summary_ru": "Apache OpenServerless предоставляет окружение для развёртывания функций и связанных сервисов в Kubernetes. Платформа объединяет выполнение кода, хранение и интеграции, позволяя создавать событийные приложения в собственной инфраструктуре.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://openserverless.apache.org/",
+        "repository_url": "https://github.com/apache/openserverless",
+        "cncf_status": null,
+        "original_text": "A Docsy example site",
+        "fact_source": "https://openserverless.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache OpenServerless",
+            "homepage_url": "https://openserverless.apache.org/",
+            "repository_url": "https://github.com/apache/openserverless"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-openwhisk",
+      "source_name": "Apache OpenWhisk",
+      "current": {
+        "display_name": "Apache OpenWhisk",
+        "homepage_url": "https://openwhisk.apache.org/",
+        "type": "устанавливаемая serverless-платформа",
+        "summary_ru": "Apache OpenWhisk — бессерверная облачная платформа с открытым исходным кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openwhisk.apache.org/",
+        "repository_url": "https://github.com/apache/openwhisk",
+        "cncf_status": null,
+        "original_text": "Apache OpenWhisk is an open source serverless cloud platform",
+        "fact_source": "https://github.com/apache/openwhisk",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache OpenWhisk",
+            "homepage_url": "https://openwhisk.apache.org/",
+            "repository_url": "https://github.com/apache/openwhisk"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "appscale",
+      "source_name": "AppScale",
+      "current": {
+        "display_name": "AppScale",
+        "homepage_url": "https://www.appscale.com/",
+        "type": "устанавливаемая serverless-платформа",
+        "summary_ru": "AppScale ATS (Eucalyptus) — это гибридная облачная программная платформа, которая позволяет запускать рабочие нагрузки AWS на собственных серверах без какой-либо модификации кода.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.appscale.com/",
+        "repository_url": "https://github.com/AppScale/gts",
+        "cncf_status": null,
+        "original_text": "AppScale ATS (Eucalyptus) is a hybrid cloud software platform that lets you run AWS workloads on your own servers without any code modification.",
+        "fact_source": "https://www.appscale.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AppScale",
+            "homepage_url": "https://www.appscale.com/",
+            "repository_url": "https://github.com/AppScale/gts"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "direktiv",
+      "source_name": "Direktiv",
+      "current": {
+        "display_name": "Direktiv",
+        "homepage_url": "https://www.direktiv.io/",
+        "type": "устанавливаемая serverless-платформа",
+        "summary_ru": "Бессерверная оркестровка контейнеров.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.direktiv.io/",
+        "repository_url": "https://github.com/direktiv/direktiv",
+        "cncf_status": null,
+        "original_text": "Serverless Container Orchestration.",
+        "fact_source": "https://github.com/direktiv/direktiv",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Direktiv",
+            "homepage_url": "https://www.direktiv.io/",
+            "repository_url": "https://github.com/direktiv/direktiv"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "fission",
+      "source_name": "Fission",
+      "current": {
+        "display_name": "Fission",
+        "homepage_url": "https://fission.io/",
+        "type": "устанавливаемая serverless-платформа",
+        "summary_ru": "Быстрые и простые бессерверные функции для Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://fission.io/",
+        "repository_url": "https://github.com/fission/fission",
+        "cncf_status": null,
+        "original_text": "Fast and Simple Serverless Functions for Kubernetes",
+        "fact_source": "https://github.com/fission/fission",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Fission",
+            "homepage_url": "https://fission.io/",
+            "repository_url": "https://github.com/fission/fission"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "knix",
+      "source_name": "Knix",
+      "current": {
+        "display_name": "Knix",
+        "homepage_url": "https://github.com/knix-microfunctions/knix?tab=readme-ov-file",
+        "type": "устанавливаемая serverless-платформа",
+        "summary_ru": "Бессерверная вычислительная платформа с облегченным выполнением функций на основе процессов и изоляцией приложений на основе контейнеров. Работает в средах Knative и Bare Metal/VM.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/knix-microfunctions/knix?tab=readme-ov-file",
+        "repository_url": "https://github.com/knix-microfunctions/knix",
+        "cncf_status": null,
+        "original_text": "Serverless computing platform with process-based lightweight function execution and container-based application isolation. Works in Knative and bare metal/VM environments.",
+        "fact_source": "https://github.com/knix-microfunctions/knix?tab=readme-ov-file",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Knix",
+            "homepage_url": "https://github.com/knix-microfunctions/knix?tab=readme-ov-file",
+            "repository_url": "https://github.com/knix-microfunctions/knix"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

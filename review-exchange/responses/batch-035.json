@@ -1,0 +1,754 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-035",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T14:31:18.309847+00:00",
+  "completed_at": "2026-12-04T14:33:57.750183+00:00",
+  "results": [
+    {
+      "id": "cloudpilot-ai",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа автомасштабирования Kubernetes",
+      "proposed_summary_ru": "CloudPilot AI автоматизирует подбор и масштабирование ресурсов Kubernetes. Платформа помогает уменьшать расходы на облачные ресурсы с учётом потребностей рабочих нагрузок.",
+      "evidence": [
+        {
+          "url": "https://www.cloudpilot.ai/",
+          "quote": "The in-cluster agent falls back to native autoscaling and Karpenter adds capacity",
+          "supports": "Сайт подтверждает управление масштабированием. Проценты экономии, время установки и гарантии производительности исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает управление масштабированием. Проценты экономии, время установки и гарантии производительности исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cloudzero",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа анализа облачных затрат",
+      "proposed_summary_ru": "CloudZero собирает данные о расходах на облако, Kubernetes и ИИ. Платформа распределяет затраты по командам, продуктам и клиентам и помогает находить аномалии и возможности экономии.",
+      "evidence": [
+        {
+          "url": "https://docs.cloudzero.com/docs/cloudzero",
+          "quote": "CloudZero collects, analyzes, and organizes your cost data",
+          "supports": "Документация подтверждает сбор, распределение и анализ стоимости и отдельно описывает рекомендации по оптимизации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает сбор, распределение и анализ стоимости и отдельно описывает рекомендации по оптимизации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "controltheory",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления телеметрией",
+      "proposed_summary_ru": "ControlTheory управляет потоком телеметрии между приложениями и системами наблюдаемости. Платформа фильтрует и перенаправляет данные и управляет выборкой трассировок, помогая сдерживать объём и стоимость наблюдаемости.",
+      "evidence": [
+        {
+          "url": "https://www.controltheory.com/observability-control-platform/",
+          "quote": "intelligently rerouting, filtering, and tail-sampling logs and traces",
+          "supports": "Сайт описывает непрерывную оптимизацию потока телеметрии, а не ресурсов выполнения приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт описывает непрерывную оптимизацию потока телеметрии, а не ресурсов выполнения приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gocrane",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/gocrane/crane",
+          "quote": "a FinOps Platform for Cloud Resource Analytics and Economics in Kubernetes clusters.",
+          "supports": "README подтверждает FinOps и анализ облачных ресурсов в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает FinOps и анализ облачных ресурсов в Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "granulate",
+      "verdict": "revise",
+      "proposed_display_name": "Intel Tiber App-Level Optimization (ранее Granulate)",
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа оптимизации выполнения приложений",
+      "proposed_summary_ru": "Intel Tiber App-Level Optimization, ранее Granulate, анализирует работу приложений и автоматически подбирает настройки управления ресурсами во время выполнения. Цель — улучшить производительность и снизить затраты на вычисления.",
+      "evidence": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/developer/articles/community/reduce-costs-using-tiber-app-level-optimization.html",
+          "quote": "formerly Intel® Granulate™ Cloud Optimization Software",
+          "supports": "Intel подтверждает новое имя и автономную оптимизацию приложений Linux и Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Intel подтверждает новое имя и автономную оптимизацию приложений Linux и Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ibm-turbonomic",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа оптимизации инфраструктурных ресурсов",
+      "proposed_summary_ru": "IBM Turbonomic анализирует потребности рабочих нагрузок и предлагает или применяет изменения настроек ресурсов. Платформа работает с облачной инфраструктурой, Kubernetes и Red Hat OpenShift.",
+      "evidence": [
+        {
+          "url": "https://www.ibm.com/products/turbonomic",
+          "quote": "Continuously optimize workloads without requiring changes to your existing application stack.",
+          "supports": "IBM подтверждает непрерывную оптимизацию рабочих нагрузок и интеграцию с Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "IBM подтверждает непрерывную оптимизацию рабочих нагрузок и интеграцию с Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "infracost",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент оценки облачных затрат на IaC",
+      "proposed_summary_ru": "Infracost оценивает, как предлагаемые изменения инфраструктуры как кода повлияют на облачные расходы. Он показывает разницу в стоимости ресурсов до развёртывания, в том числе в pull request.",
+      "evidence": [
+        {
+          "url": "https://github.com/infracost/infracost",
+          "quote": "Post cost diffs and policy checks directly on pull requests",
+          "supports": "README подтверждает оценки до развёртывания и вывод разницы в pull request."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает оценки до развёртывания и вывод разницы в pull request."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "karpenter",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "автомасштабировщик узлов Kubernetes",
+      "proposed_summary_ru": "Karpenter создаёт узлы Kubernetes под требования подов, которые ещё не получили место в кластере. Он также может консолидировать узлы, когда их ёмкость больше не нужна.",
+      "evidence": [
+        {
+          "url": "https://karpenter.sh/docs/",
+          "quote": "Provisioning nodes that meet the requirements of the pods",
+          "supports": "Документация подтверждает подбор узлов по требованиям подов и настройки консолидации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает подбор узлов по требованиям подов и настройки консолидации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kruize",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://kruize.github.io/kruize-website/",
+          "quote": "GPU Recommendations",
+          "supports": "Сайт выделяет рекомендации для GPU, а официальный репозиторий описывает генерацию рекомендаций по ресурсам Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт выделяет рекомендации для GPU, а официальный репозиторий описывает генерацию рекомендаций по ресурсам Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubecost",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа мониторинга затрат Kubernetes",
+      "proposed_summary_ru": "IBM Kubecost показывает использование ресурсов и расходы Kubernetes. Платформа распределяет затраты по компонентам кластера и помогает находить возможности экономии.",
+      "evidence": [
+        {
+          "url": "https://www.ibm.com/products/kubecost",
+          "quote": "visibility into Kubernetes spend and resource usage",
+          "supports": "IBM подтверждает анализ затрат и использования ресурсов. Оценка времени установки исключена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "IBM подтверждает анализ затрат и использования ресурсов. Оценка времени установки исключена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubex",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа оптимизации ресурсов Kubernetes",
+      "proposed_summary_ru": "Kubex подбирает настройки ресурсов для рабочих нагрузок Kubernetes по данным об их использовании. Он может менять запросы и лимиты контейнеров, конфигурацию узлов и параметры GPU.",
+      "evidence": [
+        {
+          "url": "https://kubex.ai/",
+          "quote": "Kubex automates resource tuning for Kubernetes workloads",
+          "supports": "Сайт подтверждает автоматическую настройку ресурсов и перечисляет изменяемые параметры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает автоматическую настройку ресурсов и перечисляет изменяемые параметры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mplat",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://communication.nri.com/en/service/solution/",
+          "quote": "A SaaS IT management product to optimize the management of multi-cloud environments.",
+          "supports": "NRI подтверждает SaaS управления несколькими облаками. Роль в оптимизации состоит в стандартизации и автоматизации эксплуатационных операций."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "NRI подтверждает SaaS управления несколькими облаками. Роль в оптимизации состоит в стандартизации и автоматизации эксплуатационных операций."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "nops",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://nops.io",
+          "quote": "Visibility into your multicloud, Kubernetes, SaaS and AI costs",
+          "supports": "Сайт подтверждает видимость затрат Kubernetes и оптимизацию скидочного покрытия. Репозиторий агента относится к сбору данных из кластеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает видимость затрат Kubernetes и оптимизацию скидочного покрытия. Репозиторий агента относится к сбору данных из кластеров."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "opencost",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.opencost.io/",
+          "quote": "Real-time cost allocation, broken down by Kubernetes concepts to the container level",
+          "supports": "Официальный сайт подтверждает распределение затрат Kubernetes с детализацией до контейнера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает распределение затрат Kubernetes с детализацией до контейнера."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "opsani",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа непрерывной оптимизации ресурсов",
+      "proposed_summary_ru": "Opsani разрабатывала сервис непрерывной оптимизации ресурсов приложений. Агент передавал измерения и применял изменения конфигурации, предложенные оптимизатором. В 2022 году Opsani вошла в Cisco AppDynamics.",
+      "evidence": [
+        {
+          "url": "https://github.com/opsani/servo",
+          "quote": "Opsani's continuous optimization service enabled by AI",
+          "supports": "Репозиторий подтверждает назначение сервиса. Cisco указывает Opsani в списке приобретений за 2022 год. Доступность отдельного предложения требует сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает назначение сервиса. Cisco указывает Opsani в списке приобретений за 2022 год. Доступность отдельного предложения требует сверки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "paralleliq",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа анализа загрузки GPU",
+      "proposed_summary_ru": "ParallelIQ анализирует использование GPU моделями в кластерах Kubernetes. Платформа выявляет недозагрузку и помогает находить изменения конфигурации для более эффективного использования ускорителей.",
+      "evidence": [
+        {
+          "url": "https://paralleliq.ai",
+          "quote": "The model-aware GPU fleet optimization layer for AI infrastructure.",
+          "supports": "Сайт подтверждает оптимизацию парка GPU с учётом моделей. Способ утверждения изменений не раскрыт в цитируемом описании."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает оптимизацию парка GPU с учётом моделей. Способ утверждения изменений не раскрыт в цитируемом описании."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "perfectscale-by-doit",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.doit.com/products/perfectscale-for-kubernetes",
+      "proposed_type": "платформа оптимизации Kubernetes",
+      "proposed_summary_ru": "PerfectScale by DoiT подбирает запросы CPU и памяти для подов, оптимизирует состав узлов и помогает анализировать инфраструктурные затраты Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://www.doit.com/products/perfectscale-for-kubernetes",
+          "quote": "Rightsizes CPU and memory requests and tunes HPA and KEDA.",
+          "supports": "DoiT подтверждает настройку подов и узлов. Заявления о максимуме производительности и минимуме затрат исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "DoiT подтверждает настройку подов и узлов. Заявления о максимуме производительности и минимуме затрат исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "platform9-elastic-machine-pool",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "слой виртуализации облачных вычислений",
+      "proposed_summary_ru": "Platform9 Elastic Machine Pool использует физические инстансы EC2 для запуска эластичных виртуальных машин. В Amazon EKS эти машины могут служить рабочими узлами и помогать плотнее размещать нагрузки.",
+      "evidence": [
+        {
+          "url": "https://platform9.com/elastic-machine-pool/",
+          "quote": "EKS w/ EVMs on EC2 metal",
+          "supports": "Схема провайдера связывает EVM, физические EC2 и узлы EKS. Эквивалентность любому обычному инстансу EC2 не гарантируется."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Схема провайдера связывает EVM, физические EC2 и узлы EKS. Эквивалентность любому обычному инстансу EC2 не гарантируется."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "scaleops",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://scaleops.com/product/automated-pod-rightsizing/",
+          "quote": "continuously sets CPU and memory requests and limits for Kubernetes pods to match real workload demand.",
+          "supports": "Страница продукта подтверждает автоматическую подстройку ресурсов подов по измеренной нагрузке."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница продукта подтверждает автоматическую подстройку ресурсов подов по измеренной нагрузке."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "sedai",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа автоматизации облачной эксплуатации",
+      "proposed_summary_ru": "Sedai подбирает параметры облачных ресурсов по целям стоимости и производительности. Поддерживаемые нагрузки включают AWS Lambda, ECS и приложения без состояния в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://docs.sedai.io/get-started/platform/settings/features/optimization",
+          "quote": "supports goal-based optimization for AWS ECS/Fargate, AWS Lambda, and Kubernetes stateless workloads.",
+          "supports": "Документация подтверждает оптимизацию нескольких видов нагрузок и уточняет её границы для Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает оптимизацию нескольких видов нагрузок и уточняет её границы для Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spot-io",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор сервисов оптимизации облачных ресурсов",
+      "proposed_summary_ru": "Spot — набор средств оптимизации облачной инфраструктуры, приобретённый Flexera. В его составе Ocean подбирает ресурсы и масштабирует вычислительные узлы, на которых работают контейнерные нагрузки.",
+      "evidence": [
+        {
+          "url": "https://www.flexera.com/blog/finops/technical-introduction-to-ocean-by-spot-serverless-infrastructure-engine-for-containers-and-kubernetes/",
+          "quote": "Spot has been acquired by Flexera.",
+          "supports": "Flexera подтверждает приобретение и указывает, что Ocean отвечает за размеры ресурсов, размещение и подготовку инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Flexera подтверждает приобретение и указывает, что Ocean отвечает за размеры ресурсов, размещение и подготовку инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stormforge",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа оптимизации ресурсов Kubernetes",
+      "proposed_summary_ru": "StormForge от CloudBolt анализирует рабочие нагрузки Kubernetes и рекомендует или автоматически меняет выделение ресурсов. Это помогает сократить избыточные запросы и устранить дефицит ресурсов.",
+      "evidence": [
+        {
+          "url": "https://www.cloudbolt.io/fact-sheet/optimize-live/",
+          "quote": "Continuous, Autonomous Rightsizing for Kubernetes Workloads",
+          "supports": "CloudBolt описывает постоянную настройку ресурсов. Конкретный процент экономии и гарантия производительности исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "CloudBolt описывает постоянную настройку ресурсов. Конкретный процент экономии и гарантия производительности исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "traas-has",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Указанная страница AntChain не дала извлекаемого описания TRaaS HAS. Тождество продукта, функции аварийного восстановления и обещанные сроки в первоисточнике не подтверждены."
+        }
+      ],
+      "comment": "Указанная страница AntChain не дала извлекаемого описания TRaaS HAS. Тождество продукта, функции аварийного восстановления и обещанные сроки в первоисточнике не подтверждены."
+    },
+    {
+      "id": "vamp-io",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент оркестрации релизов",
+      "proposed_summary_ru": "Vamp — платформа оркестрации релизов и непрерывной проверки приложений после выпуска. CircleCI приобрела Vamp в 2021 году для интеграции этих возможностей в свою платформу.",
+      "evidence": [
+        {
+          "url": "https://circleci.com/blog/vamp-and-circleci/",
+          "quote": "CircleCI has acquired Vamp",
+          "supports": "CircleCI подтверждает назначение и приобретение. Категория оптимизации относится к проверке релизов, а доступность отдельного продукта не подтверждена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "CircleCI подтверждает назначение и приобретение. Категория оптимизации относится к проверке релизов, а доступность отдельного продукта не подтверждена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "zesty",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа оптимизации ресурсов Kubernetes",
+      "proposed_summary_ru": "Zesty адаптирует вычислительные ресурсы, хранилище и GPU к изменению нагрузок Kubernetes. Платформа работает в заданных пользователем границах и помогает снижать затраты.",
+      "evidence": [
+        {
+          "url": "https://zesty.co/",
+          "quote": "automatically adapts compute, storage, and GPU resources to changing workload demands",
+          "supports": "Сайт подтверждает адаптацию ресурсов и наличие ограничений пользователя. Гарантия отсутствия влияния на производительность исключена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает адаптацию ресурсов и наличие ограничений пользователя. Гарантия отсутствия влияния на производительность исключена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "alibaba-cloud-application-real-time-service",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный сервис наблюдаемости",
+      "proposed_summary_ru": "Alibaba Cloud Application Real-Time Monitoring Service (ARMS) собирает телеметрию приложений, инфраструктуры и пользовательских интерфейсов. Он помогает отслеживать производительность и диагностировать сбои.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/arms/getting-started/activate-arms",
+          "quote": "provides observability for applications, infrastructure, and frontend through specialized sub-services.",
+          "supports": "Документация указывает актуальное полное название и перечисляет области наблюдаемости."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация указывает актуальное полное название и перечисляет области наблюдаемости."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "alibaba-cloud-log-service",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный сервис сбора и анализа журналов",
+      "proposed_summary_ru": "Alibaba Cloud Simple Log Service собирает, хранит и анализирует журналы и другие телеметрические данные. Сервис позволяет запрашивать данные и отправлять их в другие системы.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/product/log-service",
+          "quote": "collect large amounts of log data in real time",
+          "supports": "Страница подтверждает сбор журналов и работу с метриками и событиями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница подтверждает сбор журналов и работу с метриками и событиями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "amazon-cloudwatch",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный сервис мониторинга",
+      "proposed_summary_ru": "Amazon CloudWatch собирает и отображает метрики, журналы и трассировки приложений и ресурсов AWS. Сервис позволяет строить панели мониторинга и настраивать оповещения о сбоях.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html",
+          "quote": "you can view metrics, logs, and traces from source accounts across your organization.",
+          "supports": "Документация подтверждает несколько видов телеметрии и оповещения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает несколько видов телеметрии и оповещения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "anteon",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/getanteon/anteon",
+          "quote": "an open-source, eBPF-based Kubernetes Monitoring and Performance Testing platform.",
+          "supports": "README подтверждает наблюдаемость Kubernetes с агентом eBPF и отдельную функцию нагрузочного тестирования."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает наблюдаемость Kubernetes с агентом eBPF и отдельную функцию нагрузочного тестирования."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apica",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.apica.io/ai-llm-observability/",
+          "quote": "Filter, route, and store AI agent telemetry cost-efficiently",
+          "supports": "Сайт подтверждает обработку телеметрии ИИ-сервисов. Синтетические проверки относятся к отдельному инструменту наблюдаемости в составе предложения Apica."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает обработку телеметрии ИИ-сервисов. Синтетические проверки относятся к отдельному инструменту наблюдаемости в составе предложения Apica."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

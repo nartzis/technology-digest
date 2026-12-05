@@ -1,0 +1,1209 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-011",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "portabase",
+    "portworx",
+    "pure-storage",
+    "qingstor",
+    "qumulo",
+    "quobyte",
+    "robin-systems",
+    "rook",
+    "sandstone",
+    "sangfor-eds",
+    "scaleflash",
+    "scality-ring",
+    "simplyblock",
+    "soda-foundation",
+    "stash-by-appscode",
+    "storpool",
+    "swift",
+    "trilio",
+    "triton-object-storage",
+    "velero",
+    "xsky",
+    "yrcloudfile",
+    "zenko",
+    "composefs",
+    "containerd",
+    "cri-o",
+    "firecracker",
+    "gvisor",
+    "hyperlight",
+    "inclavare-containers"
+  ],
+  "cards": [
+    {
+      "id": "portabase",
+      "source_name": "Portabase",
+      "current": {
+        "display_name": "Portabase",
+        "homepage_url": "https://portabase.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Облачная платформа защиты данных для автоматического резервного копирования, миграции и восстановления.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://portabase.io/",
+        "repository_url": "https://github.com/Portabase/portabase",
+        "cncf_status": null,
+        "original_text": "Cloud-native data protection platform for automated backup, migration, and recovery",
+        "fact_source": "https://portabase.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Portabase",
+            "homepage_url": "https://portabase.io/",
+            "repository_url": "https://github.com/Portabase/portabase"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "portworx",
+      "source_name": "Portworx",
+      "current": {
+        "display_name": "Portworx",
+        "homepage_url": "https://portworx.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Автоматизируйте, защищайте и унифицируйте службы хранения и данных Kubernetes в облачных и локальных средах. Попробуйте Portworx или изучите платформу.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://portworx.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Automate, protect, and unify Kubernetes storage and data services across cloud and on-prem environments. Try Portworx or explore the platform.",
+        "fact_source": "https://portworx.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Portworx",
+            "homepage_url": "https://portworx.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pure-storage",
+      "source_name": "Pure Storage",
+      "current": {
+        "display_name": "Pure Storage",
+        "homepage_url": "https://www.purestorage.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Объедините все свои данные с помощью корпоративного облака данных, которое упрощает управление и позволяет быстро подготовиться к использованию ИИ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.purestorage.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Unify all your data with an enterprise data cloud that makes it easy to manage and get AI-ready fast.",
+        "fact_source": "https://www.everpuredata.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pure Storage",
+            "homepage_url": "https://www.purestorage.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "qingstor",
+      "source_name": "QingStor",
+      "current": {
+        "display_name": "QingStor",
+        "homepage_url": "https://www.qingcloud.com/products/qingstor/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Будучи технологически ведущим поставщиком облачных услуг корпоративного уровня и поставщиком цифровых решений, Qingyun настаивает на самостоятельном исследовании основных кодов, создает комплексные цифровые решения, продолжает создавать лучшие облачные практики и обслуживает Цифровой Китай с помощью китайских технологий.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.qingcloud.com/products/qingstor/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "青云作为技术领先的企业级云服务商与数字化解决方案提供商，坚持核心代码自研，构建端到端的数字化解决方案，持续打造云原生最佳实践，以中国科技服务数字中国。",
+        "fact_source": "https://www.qingcloud.com/products/storage-qingstor-neonsan/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "QingStor",
+            "homepage_url": "https://www.qingcloud.com/products/qingstor/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "qumulo",
+      "source_name": "Qumulo",
+      "current": {
+        "display_name": "Qumulo",
+        "homepage_url": "https://www.qumulo.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Qumulo предоставляет файловое хранилище, обеспечивающее количество миллиардов файлов, петабайтное масштабирование, гигабайтную пропускную способность в общедоступном облаке и AWS GovCloud (США) с флэш-накопителями и гибридными вариантами SSD/HDD.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.qumulo.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Qumulo provides file storage that delivers billion file count, petabyte scale, gigabyte throughput in the public cloud and AWS GovCloud(US) with all-flash and hybrid SSD/HDD options.",
+        "fact_source": "https://www.qumulo.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Qumulo",
+            "homepage_url": "https://www.qumulo.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "quobyte",
+      "source_name": "Quobyte",
+      "current": {
+        "display_name": "Quobyte",
+        "homepage_url": "https://www.quobyte.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Quobyte — это система хранения данных, разработанная для AI™, обеспечивающая высочайшую производительность с поддержкой искусственного интеллекта, безупречную отказоустойчивость и простоту, сравнимую со смартфоном, в любом масштабе.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.quobyte.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Quobyte is storage architected for AI™, delivering the fastest AI-ready performance, bulletproof resiliency, and smartphone-like simplicity at any scale.",
+        "fact_source": "https://www.quobyte.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Quobyte",
+            "homepage_url": "https://www.quobyte.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "robin-systems",
+      "source_name": "Robin Systems",
+      "current": {
+        "display_name": "Robin Systems",
+        "homepage_url": "https://robin.io/",
+        "type": "платформа хранения и управления данными Kubernetes",
+        "summary_ru": "Robin Systems предоставляет постоянное хранение и операции управления данными для stateful-приложений Kubernetes. Решение объединяет тома, снимки, копирование и восстановление с учётом состава всего приложения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://robin.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://robin.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Robin Systems",
+            "homepage_url": "https://robin.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rook",
+      "source_name": "Rook",
+      "current": {
+        "display_name": "Rook",
+        "homepage_url": "https://rook.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Оркестрация хранилища для Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://rook.io/",
+        "repository_url": "https://github.com/rook/rook",
+        "cncf_status": "graduated",
+        "original_text": "Storage Orchestration for Kubernetes",
+        "fact_source": "https://rook.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Rook",
+            "homepage_url": "https://rook.io/",
+            "repository_url": "https://github.com/rook/rook"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sandstone",
+      "source_name": "SandStone",
+      "current": {
+        "display_name": "SandStone",
+        "homepage_url": "https://www.szsandstone.com",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "ShenZhen SandStone Data Technology Co., Ltd. — высокотехнологичное предприятие, специализирующееся на программно-определяемом хранилище корпоративного уровня.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.szsandstone.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "ShenZhen SandStone Data Technology Co., Ltd.  is a high-tech enterprise focusing on enterprise-level software-defined storage.",
+        "fact_source": "https://www.szsandstone.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SandStone",
+            "homepage_url": "https://www.szsandstone.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sangfor-eds",
+      "source_name": "Sangfor EDS",
+      "current": {
+        "display_name": "Sangfor EDS",
+        "homepage_url": "https://www.sangfor.com.cn/product-and-solution/sangfor-its/3",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Sangfor Technologies — ведущий мировой поставщик решений для ИТ-инфраструктуры, специализирующийся на облачных вычислениях и сетевой безопасности и предлагающий широкий спектр продуктов и услуг.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.sangfor.com.cn/product-and-solution/sangfor-its/3",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Sangfor Technologies is a leading global vendor of IT infrastructure solutions, specializing in Cloud Computing & Network Security with a wide range of products & services.",
+        "fact_source": "https://www.sangfor.com.cn/product-and-solution/sangfor-its/3",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sangfor EDS",
+            "homepage_url": "https://www.sangfor.com.cn/product-and-solution/sangfor-its/3",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "scaleflash",
+      "source_name": "ScaleFlash",
+      "current": {
+        "display_name": "ScaleFlash",
+        "homepage_url": "https://www.scaleflash.com",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "ScaleFlash — ведущий поставщик высокопроизводительных программно-определяемых систем хранения данных и корпоративных облачных решений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.scaleflash.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "ScaleFlash is a leading provider of high-performance software-defined storage products and enterprise cloud solutions.",
+        "fact_source": "https://www.scaleflash.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ScaleFlash",
+            "homepage_url": "https://www.scaleflash.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "scality-ring",
+      "source_name": "Scality RING",
+      "current": {
+        "display_name": "Scality RING",
+        "homepage_url": "https://www.scality.com/products/ring/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Scality RING — это масштабируемое, киберустойчивое объектное хранилище для ИИ, облачных и корпоративных рабочих нагрузок с многомерным масштабированием и высокой надежностью.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.scality.com/products/ring/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Scality RING is scalable, cyber-resilient object storage for AI, cloud and enterprise workloads with multidimensional scale and high durability.",
+        "fact_source": "https://www.scality.com/products/ring/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Scality RING",
+            "homepage_url": "https://www.scality.com/products/ring/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "simplyblock",
+      "source_name": "Simplyblock",
+      "current": {
+        "display_name": "Simplyblock",
+        "homepage_url": "https://simplyblock.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Simplyblock — это распределенное, дезагрегированное, облачное эластичное блочное решение для хранения контейнеров с большим количеством операций ввода-вывода и чувствительных к задержкам рабочих нагрузок, доступное в Kubernetes через нашу реализацию CSI StorageClass.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://simplyblock.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Simplyblock is a distributed, disaggregated, cloud-native elastic block storage solution for IO-heavy and latency-sensitive container workloads, available in Kubernetes through our CSI StorageClass implementation.",
+        "fact_source": "https://simplyblock.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Simplyblock",
+            "homepage_url": "https://simplyblock.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "soda-foundation",
+      "source_name": "Soda Foundation",
+      "current": {
+        "display_name": "Soda Foundation",
+        "homepage_url": "https://sodafoundation.io/wp-content/uploads/2021/03/cn.png",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Модуль SODA Terra Project API: реализация SODA API с открытым исходным кодом, подключающая хранилище к таким платформам, как Kubernetes, OpenStack и VMware.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sodafoundation.io/wp-content/uploads/2021/03/cn.png",
+        "repository_url": "https://github.com/sodafoundation/api",
+        "cncf_status": null,
+        "original_text": "SODA Terra Project API module : is an open source implementation of SODA API connecting storage to platforms like Kubernetes, OpenStack, and VMware",
+        "fact_source": "https://github.com/sodafoundation/api",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Soda Foundation",
+            "homepage_url": "https://sodafoundation.io/wp-content/uploads/2021/03/cn.png",
+            "repository_url": "https://github.com/sodafoundation/api"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stash-by-appscode",
+      "source_name": "Stash by AppsCode",
+      "current": {
+        "display_name": "Stash by AppsCode",
+        "homepage_url": "https://stash.run",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "🛅 Сделайте резервную копию ваших приложений Kubernetes с отслеживанием состояния.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://stash.run",
+        "repository_url": "https://github.com/stashed/stash",
+        "cncf_status": null,
+        "original_text": "🛅 Backup your Kubernetes Stateful Applications.",
+        "fact_source": "https://github.com/stashed/stash",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Stash by AppsCode",
+            "homepage_url": "https://stash.run",
+            "repository_url": "https://github.com/stashed/stash"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "storpool",
+      "source_name": "StorPool",
+      "current": {
+        "display_name": "StorPool",
+        "homepage_url": "https://www.storpool.com/",
+        "type": "программно определяемая система блочного хранения",
+        "summary_ru": "StorPool объединяет локальные диски серверов в распределённый пул блочного хранения. Система предоставляет тома виртуальным машинам и контейнерным платформам, реплицирует данные и масштабирует ресурсы вместе с кластером.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.storpool.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.storpool.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "StorPool",
+            "homepage_url": "https://www.storpool.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "swift",
+      "source_name": "Swift",
+      "current": {
+        "display_name": "Swift",
+        "homepage_url": "https://docs.openstack.org/swift/latest/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "OpenStack Storage (Swift). Зеркало кода поддерживается на opendev.org.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.openstack.org/swift/latest/",
+        "repository_url": "https://github.com/openstack/swift",
+        "cncf_status": null,
+        "original_text": "OpenStack Storage (Swift). Mirror of code maintained at opendev.org.",
+        "fact_source": "https://github.com/openstack/swift",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Swift",
+            "homepage_url": "https://docs.openstack.org/swift/latest/",
+            "repository_url": "https://github.com/openstack/swift"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "trilio",
+      "source_name": "Trilio",
+      "current": {
+        "display_name": "Trilio",
+        "homepage_url": "https://www.trilio.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Trilio предлагает упрощенное корпоративное резервное копирование и восстановление для OpenStack и Kubernetes. Избегайте привязки к поставщику. Шифрование для каждого приложения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.trilio.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Trilio offers enterprise Backup and Recovery for OpenStack and Kubernetes made easy. Avoid Vendor Lock-in. Encryption per Application. Disaster Recovery",
+        "fact_source": "https://trilio.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Trilio",
+            "homepage_url": "https://www.trilio.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "triton-object-storage",
+      "source_name": "Triton Object Storage",
+      "current": {
+        "display_name": "Triton Object Storage",
+        "homepage_url": "https://www.tritondatacenter.com/triton/object-storage",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Manta — это масштабируемое хранилище объектов на основе HTTP.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tritondatacenter.com/triton/object-storage",
+        "repository_url": "https://github.com/TritonDataCenter/manta",
+        "cncf_status": null,
+        "original_text": "Manta is a scalable HTTP-based object store.",
+        "fact_source": "https://github.com/TritonDataCenter/manta",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Triton Object Storage",
+            "homepage_url": "https://www.tritondatacenter.com/triton/object-storage",
+            "repository_url": "https://github.com/TritonDataCenter/manta"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "velero",
+      "source_name": "Velero",
+      "current": {
+        "display_name": "Velero",
+        "homepage_url": "https://velero.io",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Резервное копирование и миграция приложений Kubernetes и их постоянных томов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://velero.io",
+        "repository_url": "https://github.com/velero-io/velero",
+        "cncf_status": "sandbox",
+        "original_text": "Backup and migrate Kubernetes applications and their persistent volumes",
+        "fact_source": "https://velero.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Velero",
+            "homepage_url": "https://velero.io",
+            "repository_url": "https://github.com/velero-io/velero"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "xsky",
+      "source_name": "XSKY",
+      "current": {
+        "display_name": "XSKY",
+        "homepage_url": "https://www.xsky.com",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "XSKY (Пекин) Data Technology Co., Ltd. — высокотехнологичное предприятие, специализирующееся на программно-определяемой инфраструктуре, предоставляющее программно-определяемые продукты распределенного хранения корпоративного уровня и помогающее клиентам достигать инноваций в структуре данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.xsky.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "XSKY (Beijing) Data Technology Co., Ltd. is a high-tech enterprise focusing on software defined infrastructure, providing software defined distributed storage product of enterprise-grade and helping customers achieve innovation in data structure.",
+        "fact_source": "https://www.xsky.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "XSKY",
+            "homepage_url": "https://www.xsky.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "yrcloudfile",
+      "source_name": "YRCloudFile",
+      "current": {
+        "display_name": "YRCloudFile",
+        "homepage_url": "https://www.yanrongyun.com/en-us/products/yrfs",
+        "type": "распределённая файловая система для облачных нагрузок",
+        "summary_ru": "YRCloudFile предоставляет распределённое файловое хранение для контейнеров, аналитики и высокопроизводительных вычислений. Система объединяет ресурсы узлов и рассчитана на параллельный доступ к большим наборам данных и постоянным томам.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.yanrongyun.com/en-us/products/yrfs",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.yanrongyun.com/en-us/products/yrfs",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "YRCloudFile",
+            "homepage_url": "https://www.yanrongyun.com/en-us/products/yrfs",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "zenko",
+      "source_name": "Zenko",
+      "current": {
+        "display_name": "Zenko",
+        "homepage_url": "https://www.zenko.io",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Zенко — это мультиоблачный контроллер данных с открытым исходным кодом: владейте и контролируйте свои данные в любом облаке.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.zenko.io",
+        "repository_url": "https://github.com/scality/zenko",
+        "cncf_status": null,
+        "original_text": "Zenko is the open source multi-cloud data controller: own and keep control of your data on any cloud.",
+        "fact_source": "https://github.com/scality/zenko",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Zenko",
+            "homepage_url": "https://www.zenko.io",
+            "repository_url": "https://github.com/scality/zenko"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "composefs",
+      "source_name": "composefs",
+      "current": {
+        "display_name": "composefs",
+        "homepage_url": "https://github.com/containers/composefs",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Проект, который объединяет функции ядра Linux для предоставления монтируемых деревьев файловых систем, доступных только для чтения, расположенных поверх базовой «нижней» файловой системы Linux, что особенно полезно для монтирования образов контейнеров.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/containers/composefs",
+        "repository_url": "https://github.com/containers/composefs",
+        "cncf_status": "sandbox",
+        "original_text": "A project that combines Linux kernel features to provide read-only mountable filesystem trees stacking on top of an underlying \"lower\" Linux filesystem, particularly useful for mounting container images.",
+        "fact_source": "https://github.com/containers/composefs",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "composefs",
+            "homepage_url": "https://github.com/containers/composefs",
+            "repository_url": "https://github.com/containers/composefs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "containerd",
+      "source_name": "containerd",
+      "current": {
+        "display_name": "containerd",
+        "homepage_url": "https://containerd.io/",
+        "type": "среда выполнения контейнеров",
+        "summary_ru": "На узле containerd загружает образы и управляет жизненным циклом контейнеров. Оркестратор обращается к нему для создания, запуска, остановки и удаления контейнерных процессов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://containerd.io/",
+        "repository_url": "https://github.com/containerd/containerd",
+        "cncf_status": "graduated",
+        "original_text": "An open and reliable container runtime",
+        "fact_source": "https://containerd.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "containerd",
+            "homepage_url": "https://containerd.io/",
+            "repository_url": "https://github.com/containerd/containerd"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": "На вычислительном узле containerd управляет контейнерами, в которых запускаются задания ИИ."
+        }
+      ]
+    },
+    {
+      "id": "cri-o",
+      "source_name": "CRI-O",
+      "current": {
+        "display_name": "CRI-O",
+        "homepage_url": "https://cri-o.io/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Реализация интерфейса времени выполнения контейнера Kubernetes на основе Open Container Initiative.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cri-o.io/",
+        "repository_url": "https://github.com/cri-o/cri-o",
+        "cncf_status": "graduated",
+        "original_text": "Open Container Initiative-based implementation of Kubernetes Container Runtime Interface",
+        "fact_source": "https://cri-o.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CRI-O",
+            "homepage_url": "https://cri-o.io/",
+            "repository_url": "https://github.com/cri-o/cri-o"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "firecracker",
+      "source_name": "Firecracker",
+      "current": {
+        "display_name": "Firecracker",
+        "homepage_url": "https://firecracker-microvm.github.io/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Безопасные и быстрые микровиртуальные машины для бессерверных вычислений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://firecracker-microvm.github.io/",
+        "repository_url": "https://github.com/firecracker-microvm/firecracker",
+        "cncf_status": null,
+        "original_text": "Secure and fast microVMs for serverless computing.",
+        "fact_source": "https://github.com/firecracker-microvm/firecracker",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Firecracker",
+            "homepage_url": "https://firecracker-microvm.github.io/",
+            "repository_url": "https://github.com/firecracker-microvm/firecracker"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gvisor",
+      "source_name": "gVisor",
+      "current": {
+        "display_name": "gVisor",
+        "homepage_url": "https://gvisor.dev/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "gVisor — это слой песочницы для эффективного и безопасного запуска контейнеров и агентных рабочих нагрузок.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gvisor.dev/",
+        "repository_url": "https://github.com/gvisor/gvisor",
+        "cncf_status": "sandbox",
+        "original_text": "gVisor is a sandboxing layer for running containers and agentic workloads efficiently and securely.",
+        "fact_source": "https://gvisor.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "gVisor",
+            "homepage_url": "https://gvisor.dev/",
+            "repository_url": "https://github.com/gvisor/gvisor"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hyperlight",
+      "source_name": "Hyperlight",
+      "current": {
+        "display_name": "Hyperlight",
+        "homepage_url": "https://github.com/hyperlight-dev/hyperlight",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Легкое и безопасное решение для выполнения контейнеров, предназначенное для современных облачных рабочих нагрузок.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/hyperlight-dev/hyperlight",
+        "repository_url": "https://github.com/hyperlight-dev/hyperlight",
+        "cncf_status": "sandbox",
+        "original_text": "A lightweight, secure container runtime solution designed for modern cloud-native workloads",
+        "fact_source": "https://github.com/hyperlight-dev/hyperlight",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hyperlight",
+            "homepage_url": "https://github.com/hyperlight-dev/hyperlight",
+            "repository_url": "https://github.com/hyperlight-dev/hyperlight"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "inclavare-containers",
+      "source_name": "Inclavare Containers",
+      "current": {
+        "display_name": "Inclavare Containers",
+        "homepage_url": "https://github.com/inclavare-containers/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Новая среда выполнения контейнера, также известная как конфиденциальный контейнер, для облачных конфиденциальных вычислений и экосистемы среды выполнения анклава.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/inclavare-containers/",
+        "repository_url": "https://github.com/inclavare-containers/inclavare-containers",
+        "cncf_status": "sandbox",
+        "original_text": "A novel container runtime, aka confidential container, for cloud-native confidential computing and enclave runtime ecosystem",
+        "fact_source": "https://github.com/inclavare-containers/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Inclavare Containers",
+            "homepage_url": "https://github.com/inclavare-containers/",
+            "repository_url": "https://github.com/inclavare-containers/inclavare-containers"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-007",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-007.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 31,
+    "revise": 20,
+    "confirmed": 7,
+    "uncertain": 3,
+    "deferred": 3,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "openfga",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/openfga/openfga",
+          "quote": "model and enforce fine-grained access control in their applications.",
+          "supports": "Проверка прав доступа к ресурсам приложения."
+        }
+      ]
+    },
+    {
+      "id": "openscap",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/OpenSCAP/openscap",
+          "quote": "NIST Certified SCAP 1.2 toolkit",
+          "supports": "Аудит конфигурации и соответствия требованиям."
+        }
+      ]
+    },
+    {
+      "id": "openshell",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/ai-openshell/openshell",
+          "quote": "Each agent runs in an isolated sandbox.",
+          "supports": "Контроль доступа к ресурсам во время исполнения ИИ-агентов."
+        }
+      ]
+    },
+    {
+      "id": "orca-security",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://orca.security",
+          "quote": "Research Pod Meet our team that discovers and analyzes cloud risks.",
+          "supports": "Оценка рисков облачной инфраструктуры и приложений."
+        }
+      ]
+    },
+    {
+      "id": "oscal-compass",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/oscal-compass/compliance-trestle",
+          "quote": "An opinionated tooling platform for managing compliance as code, using continuous integration and NIST's OSCAL standard.",
+          "supports": "Хранение и проверка машиночитаемых документов о соответствии требованиям."
+        }
+      ]
+    },
+    {
+      "id": "oxeye",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://about.gitlab.com/press/releases/2024-03-20-gitlab-acquires-oxeye-to-advance-application-security-and-governance-capabilities/",
+          "quote": "providing runtime context via different types of data collection and analysis.",
+          "supports": "Историческая технология анализа рисков приложений."
+        }
+      ]
+    },
+    {
+      "id": "paladin-cloud",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/PaladinCloud/CE",
+          "quote": "Continuous security policy evaluation",
+          "supports": "Непрерывная оценка конфигурации облака."
+        }
+      ]
+    },
+    {
+      "id": "paralus",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/paralus/paralus",
+          "quote": "enables controlled, audited access to Kubernetes infrastructure for your users, user groups, and services.",
+          "supports": "Контролирует административный доступ к Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "parsec",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/parallaxsecond/parsec",
+          "quote": "a common API to hardware security and cryptographic services in a platform-agnostic way.",
+          "supports": "Связывает приложения с аппаратно поддерживаемыми криптографическими операциями."
+        }
+      ]
+    },
+    {
+      "id": "passage",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "permify",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/Permify/permify",
+          "quote": "Permify is now part of FusionAuth",
+          "supports": "Проверка разрешений приложений, включая сервисы в инфраструктуре ИИ."
+        }
+      ]
+    },
+    {
+      "id": "permit-io",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.permit.io",
+          "quote": "Fine-grained authorization for your application, your APIs, and your agents.",
+          "supports": "Централизованное управление правилами доступа."
+        }
+      ]
+    },
+    {
+      "id": "pipelock",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/luckyPipewrench/pipelock",
+          "quote": "MCP proxy + bidirectional scanning",
+          "supports": "Применение политик на границе агента и внешних инструментов."
+        }
+      ]
+    },
+    {
+      "id": "pluto",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/FairwindsOps/pluto",
+          "quote": "Pluto differentiates between these two, and will tell you if a version is",
+          "supports": "Помогает выявить устаревшие и удалённые версии API до обновления кластера."
+        }
+      ]
+    },
+    {
+      "id": "polaris",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/FairwindsOps/polaris",
+          "quote": "validates and remediates resource configuration.",
+          "supports": "Проверка и исправление конфигурации Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "pomerium",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.pomerium.com/",
+          "quote": "the identity-aware proxy protects private applications and services",
+          "supports": "Контроль доступа на границе частных приложений."
+        }
+      ]
+    },
+    {
+      "id": "portshift",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/portshift/index.html",
+          "quote": "from development and policy enforcement to vulnerability management and run-time protection.",
+          "supports": "Историческая технология защиты Kubernetes и сервисных сетей."
+        }
+      ]
+    },
+    {
+      "id": "primod",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://primod.io",
+          "quote": "Vulnerable Newtonsoft.Json code executed",
+          "supports": "Наблюдает за работающими нагрузками и связывает приоритет уязвимости с контекстом исполнения."
+        }
+      ]
+    },
+    {
+      "id": "prisma-cloud",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://www.paloaltonetworks.com/prisma/cloud",
+          "quote": "Prisma Cloud is a comprehensive Cloud Native Application Protection Platform (CNAPP) that secures applications from code to cloud.",
+          "supports": "Защита приложений и облачной инфраструктуры на этапах разработки и эксплуатации."
+        }
+      ]
+    },
+    {
+      "id": "qingteng",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "rad-security",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "radware-kwaap",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.radware.com/products/kubernetes-waf/",
+          "quote": "application and API protection with our Kubernetes-native, fully self-contained solution",
+          "supports": "Фильтрация прикладного трафика перед сервисами Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "rapidfort",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.rapidfort.com/",
+          "quote": "software supply chain security platform for containerized applications",
+          "supports": "Сопровождение безопасности образов и работающих контейнеров."
+        }
+      ]
+    },
+    {
+      "id": "ratify",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/ratify-project/ratify",
+          "quote": "verification of artifact security metadata",
+          "supports": "Проверка артефактов на границе развёртывания."
+        }
+      ]
+    },
+    {
+      "id": "rbac-lookup",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/FairwindsOps/rbac-lookup",
+          "quote": "find Kubernetes roles and cluster roles bound to any user, service account, or group name.",
+          "supports": "Аудит назначений ролей. Формулировку «фактические полномочия» следует читать как сведения о привязках ролей Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "rbac-manager",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/FairwindsOps/rbac-manager",
+          "quote": "an operator that supports declarative configuration for RBAC with new custom resources.",
+          "supports": "Поддерживает декларативные назначения прав в Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "rudder",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/normation/rudder",
+          "quote": "Configuration policies can be created seamlessly using a visual editor, or YAML code.",
+          "supports": "Применение политик и аудит конфигурации узлов."
+        }
+      ]
+    },
+    {
+      "id": "scribe-security-platform",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://scribesecurity.com/wp-content/uploads/2025/08/From-Continuous-Assurance-to-Agentic-AppSec-.pdf#page=4",
+          "quote": "gather multi-stage SBOMs, scanner results, pipeline posture, and process context.",
+          "supports": "Собирает и проверяет свидетельства целостности артефактов в цепочке поставок."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://scribesecurity.com/wp-content/uploads/2025/08/From-Continuous-Assurance-to-Agentic-AppSec-.pdf#page=4"
+      }
+    },
+    {
+      "id": "securecodebox",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.securecodebox.io/",
+          "quote": "integrates multiple security scanners",
+          "supports": "Организует выполнение и сбор результатов проверок безопасности."
+        }
+      ]
+    },
+    {
+      "id": "shoalcheck",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://shoalcheck.com/",
+          "quote": "A read-only audit you run from your laptop: get and list, nothing installed.",
+          "supports": "Проверка безопасности и устойчивости запланированных изменений."
+        }
+      ]
+    }
+  ]
+}

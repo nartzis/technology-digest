@@ -1,0 +1,756 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-023",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T11:07:33.820681+00:00",
+  "completed_at": "2026-12-04T11:10:26.196075+00:00",
+  "results": [
+    {
+      "id": "kaniko",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сборщик контейнерных образов по Dockerfile",
+      "proposed_summary_ru": "kaniko выполняет шаги Dockerfile в пользовательском пространстве и формирует контейнерный образ без отдельного демона Docker. Его можно запускать в заданиях сборки Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/chainguard-dev/kaniko",
+          "quote": "kaniko doesn't depend on a Docker daemon",
+          "supports": "Сборка образов внутри контейнерного конвейера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сборка образов внутри контейнерного конвейера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kapeta",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В https://github.com/kapetacom/kapeta и https://kapeta.com/ не удалось получить проверяемое описание функций конкретной платформы. Обещание автоматизации всего жизненного цикла требует уточнения."
+        }
+      ],
+      "comment": "В https://github.com/kapetacom/kapeta и https://kapeta.com/ не удалось получить проверяемое описание функций конкретной платформы. Обещание автоматизации всего жизненного цикла требует уточнения."
+    },
+    {
+      "id": "ko",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сборщик контейнерных образов для Go",
+      "proposed_summary_ru": "ko компилирует приложение Go и упаковывает его в контейнерный образ. Команда использует его на этапе подготовки приложения к развёртыванию.",
+      "evidence": [
+        {
+          "url": "https://ko.build/",
+          "quote": "`ko` is a simple, fast container image builder for Go applications.",
+          "supports": "Сборка контейнерных артефактов из исходного кода Go."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сборка контейнерных артефактов из исходного кода Go."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "konveyor",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://www.konveyor.io/ и https://github.com/konveyor/operator не удалось подтвердить перечисленные механизмы анализа зависимостей и переноса."
+        }
+      ],
+      "comment": "В доступных материалах https://www.konveyor.io/ и https://github.com/konveyor/operator не удалось подтвердить перечисленные механизмы анализа зависимостей и переноса."
+    },
+    {
+      "id": "kots",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструменты поставки приложений Kubernetes заказчикам",
+      "proposed_summary_ru": "Replicated KOTS помогает поставщику упаковать приложение Kubernetes для установки в инфраструктуре заказчика. Утилита формирует манифесты с параметрами установки.",
+      "evidence": [
+        {
+          "url": "https://github.com/replicatedhq/kots",
+          "quote": "enable the distribution and management of Kubernetes Off-The-Shelf (KOTS) software.",
+          "supports": "Упаковка и сопровождение сторонних приложений Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Упаковка и сопровождение сторонних приложений Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubediagrams",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/philippemerle/KubeDiagrams",
+          "quote": "Generate Kubernetes architecture diagrams from Kubernetes manifest files, kustomization files, Helm charts, helmfiles, and actual cluster state",
+          "supports": "Визуализирует конфигурацию приложения и ресурсы кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Визуализирует конфигурацию приложения и ресурсы кластера."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubefwd",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/txn2/kubefwd",
+          "quote": "Each service gets its own unique loopback IP",
+          "supports": "Предоставляет локальной среде разработки доступ к сервисам кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет локальной среде разработки доступ к сервисам кластера."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeorbit",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент изоляции тестовых вызовов в Kubernetes",
+      "proposed_summary_ru": "KubeOrbit создаёт отдельный канал для тестирования компонентов в общем кластере. Разработчики могут проверять изменения микросервисов параллельно.",
+      "evidence": [
+        {
+          "url": "https://github.com/teamcode-inc/kubeorbit",
+          "quote": "KubeOrbit is meant to create a channel automatically",
+          "supports": "Организует проверку компонентов приложения в общей среде."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Организует проверку компонентов приложения в общей среде."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubevela",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа декларативной доставки приложений",
+      "proposed_summary_ru": "KubeVela развёртывает приложения и связанные ресурсы по декларативному описанию. Команда использует его для доставки и сопровождения приложений в разных окружениях.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubevela/kubevela",
+          "quote": "a modern application delivery platform",
+          "supports": "Связывает описание приложения с процессом развёртывания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает описание приложения с процессом развёртывания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubevirt",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubevirt/kubevirt",
+          "quote": "Kubernetes Virtualization API and runtime in order to define and manage virtual machines.",
+          "supports": "Описывает виртуальные машины как ресурсы Kubernetes и управляет их запуском."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Описывает виртуальные машины как ресурсы Kubernetes и управляет их запуском."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubevpn",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "клиент подключения среды разработки к сети Kubernetes",
+      "proposed_summary_ru": "KubeVPN подключает компьютер разработчика к сети кластера. Локальное приложение может обращаться к сервисам Kubernetes по их именам или адресам.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubenetworks/kubevpn",
+          "quote": "Connect directly to cluster network using Pod/Service IP or Kubernetes DNS",
+          "supports": "Связывает рабочее окружение разработчика с кластерными сервисами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает рабочее окружение разработчика с кластерными сервисами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kudo",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kudobuilder/kudo",
+          "quote": "provides a declarative approach to building production-grade Kubernetes Operators",
+          "supports": "Декларативное описание операторов и сценариев эксплуатации приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Декларативное описание операторов и сценариев эксплуатации приложений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kui",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://github.com/kubernetes-sigs/kui и https://kui.tools/ не удалось подтвердить, как терминальный интерфейс визуализирует результаты и каков статус проекта."
+        }
+      ],
+      "comment": "В доступных материалах https://github.com/kubernetes-sigs/kui и https://kui.tools/ не удалось подтвердить, как терминальный интерфейс визуализирует результаты и каков статус проекта."
+    },
+    {
+      "id": "lagoon",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа сборки и доставки веб-приложений",
+      "proposed_summary_ru": "Lagoon автоматизирует подготовку, развёртывание и сопровождение веб-приложений в Kubernetes и OpenShift. Система определяет конфигурацию сервисов для целевого кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/uselagoon/lagoon",
+          "quote": "provision, deploy and maintain sites hosted by Lagoon on Kubernetes",
+          "supports": "Связывает сборку и развёртывание веб-приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает сборку и развёртывание веб-приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "llmman",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/llmmanorg/llmman",
+          "quote": "Run any agent on any model, models stored as OCI images",
+          "supports": "В рубрике разработки запускает агент и модель. В рубрике реестров использует OCI для упаковки и распространения моделей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике разработки запускает агент и модель. В рубрике реестров использует OCI для упаковки и распространения моделей."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "model-asset-and-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике разработки запускает агент и модель. В рубрике реестров использует OCI для упаковки и распространения моделей."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "maven",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент сборки и управления зависимостями Java-проектов",
+      "proposed_summary_ru": "Maven читает описание проекта POM и выполняет этапы сборки, включая компиляцию, тестирование и упаковку. POM также задаёт зависимости проекта.",
+      "evidence": [
+        {
+          "url": "https://maven.apache.org/",
+          "quote": "Apache Maven builds, tests, and documents Java projects from a single project object model (POM).",
+          "supports": "Собирает и проверяет артефакты приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Собирает и проверяет артефакты приложения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mesh-infra",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://meshinfra.net",
+          "quote": "in a single dependency graph across all tools.",
+          "supports": "Визуализирует топологию по конфигурациям инфраструктуры в среде разработки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Визуализирует топологию по конфигурациям инфраструктуры в среде разработки."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "mia-platform",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа для создания внутренних порталов и инструментов разработки",
+      "proposed_summary_ru": "Mia-Platform помогает платформенным командам предоставлять разработчикам общую среду и стандартизировать работу с приложениями. Data Fabric — отдельное предложение компании для интеграции данных.",
+      "evidence": [
+        {
+          "url": "https://mia-platform.eu",
+          "quote": "The Developer Platform for",
+          "supports": "В этой рубрике речь о платформе для команд разработки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В этой рубрике речь о платформе для команд разработки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "microcks",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/microcks/microcks",
+          "quote": "the open source, cloud native tool for API Mocking and Testing.",
+          "supports": "Имитирует API зависимостей и проверяет совместимость реализаций с контрактами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Имитирует API зависимостей и проверяет совместимость реализаций с контрактами."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "mirrord",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент тестирования локального кода в окружении Kubernetes",
+      "proposed_summary_ru": "mirrord запускает код на компьютере разработчика и связывает его с выбранным подом Kubernetes. Локальный процесс может использовать сетевой и прикладной контекст этого пода.",
+      "evidence": [
+        {
+          "url": "https://github.com/metalbear-co/mirrord",
+          "quote": "mirrord routes its traffic, files, and environment variables through a target pod in the cluster.",
+          "supports": "Позволяет проверять локальные изменения с зависимостями из кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Позволяет проверять локальные изменения с зависимостями из кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "modelpack",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/modelpack/model-spec",
+          "quote": "An Open Standard for Packaging, Distributing and Running LLMs in Cloud-Native Environments",
+          "supports": "В разработке описывает упаковку моделей. В реестрах стандартизирует формат распространяемого модельного артефакта."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В разработке описывает упаковку моделей. В реестрах стандартизирует формат распространяемого модельного артефакта."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "model-asset-and-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В разработке описывает упаковку моделей. В реестрах стандартизирует формат распространяемого модельного артефакта."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "monokle",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов редактирования и проверки манифестов Kubernetes",
+      "proposed_summary_ru": "Monokle позволяет просматривать и редактировать манифесты Kubernetes, проверяя их по схемам и политикам. Команды обнаруживают ошибки ещё до применения конфигурации.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeshop/monokle",
+          "quote": "Validate your manifests in real time against YAML formatting, K8s schemas",
+          "supports": "Проверка конфигурации приложения перед развёртыванием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка конфигурации приложения перед развёртыванием."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "okteto",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа разработки приложений в Kubernetes",
+      "proposed_summary_ru": "Okteto предоставляет окружение разработки в Kubernetes. Команды могут выполнять удалённую сборку, развёртывание и тестирование приложения в кластере.",
+      "evidence": [
+        {
+          "url": "https://github.com/okteto/okteto",
+          "quote": "Remote builds, deployments and tests",
+          "supports": "Связывает цикл разработки и проверки с окружением Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает цикл разработки и проверки с окружением Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "open-application-model",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "спецификация декларативного описания приложений",
+      "proposed_summary_ru": "Open Application Model задаёт общий способ описывать компоненты приложения и требования к их развёртыванию. Реализация платформы преобразует это описание в настройки целевой среды.",
+      "evidence": [
+        {
+          "url": "https://github.com/oam-dev/spec",
+          "quote": "higher level abstractions for modeling cloud native applications",
+          "supports": "Переносимое описание приложения перед развёртыванием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Переносимое описание приложения перед развёртыванием."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "open-service-broker-api",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "спецификация API подключения сервисов к приложениям",
+      "proposed_summary_ru": "Open Service Broker API задаёт взаимодействие между платформой приложений и брокером сервисов. Через него платформа может запросить экземпляр сервиса и получить сведения, необходимые приложению для подключения.",
+      "evidence": [
+        {
+          "url": "https://www.openservicebrokerapi.org/",
+          "quote": "allow platforms to provision a new instance of a service.",
+          "supports": "Предоставление внешних зависимостей развёртываемому приложению."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставление внешних зависимостей развёртываемому приложению."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "open-workflow-specification",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/open-workflow-specification/specification",
+          "quote": "vendor-neutral, open-source, and entirely community-driven ecosystem for defining and executing DSL-based workflows.",
+          "supports": "Описывает рабочие процессы в форме, которую могут исполнять совместимые движки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Описывает рабочие процессы в форме, которую могут исполнять совместимые движки."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "openapi",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/OAI/OpenAPI-Specification",
+          "quote": "a standard, programming language-agnostic interface description for HTTP APIs.",
+          "supports": "Машиночитаемый контракт HTTP API для инструментов разработки и тестирования."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Машиночитаемый контракт HTTP API для инструментов разработки и тестирования."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "openrun",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "самостоятельно размещаемая платформа GitOps-доставки приложений",
+      "proposed_summary_ru": "OpenRun развёртывает приложения и внутренние инструменты по конфигурации из Git. Когда код или конфигурация меняются, платформа синхронизирует развёртывание.",
+      "evidence": [
+        {
+          "url": "https://github.com/openrundev/openrun",
+          "quote": "self-hosted GitOps platform for deploying web apps and internal tools.",
+          "supports": "Доставка приложений из репозитория в целевую среду."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Доставка приложений из репозитория в целевую среду."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "operator-framework",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов разработки и сопровождения операторов Kubernetes",
+      "proposed_summary_ru": "Operator Framework помогает создавать и распространять операторы Kubernetes. Входящий в набор Operator SDK упрощает разработку контроллеров, управляющих жизненным циклом приложений.",
+      "evidence": [
+        {
+          "url": "https://github.com/operator-framework/operator-sdk",
+          "quote": "The Operator SDK is a framework that uses the",
+          "supports": "Подготовка управляющих компонентов для установки и эксплуатации приложений Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка управляющих компонентов для установки и эксплуатации приложений Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "oras",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "утилита и библиотеки работы с OCI-артефактами",
+      "proposed_summary_ru": "ORAS позволяет публиковать и скачивать программные артефакты через реестры OCI. Команды используют его для доставки пакетов и связанных метаданных.",
+      "evidence": [
+        {
+          "url": "https://oras.land/",
+          "quote": "Manage artifacts in OCI registries.",
+          "supports": "Передаёт собранные артефакты через реестр OCI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Передаёт собранные артефакты через реестр OCI."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

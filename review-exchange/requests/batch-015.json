@@ -1,0 +1,1216 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-015",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "serverless-devs",
+    "slurm",
+    "stackstorm",
+    "superplane",
+    "upbound-member",
+    "volcano",
+    "wasmcloud",
+    "apache-zookeeper",
+    "aws-cloud-map",
+    "coredns",
+    "k8gb",
+    "kubebrain",
+    "nacos",
+    "netflix-eureka",
+    "oxia",
+    "apache-brpc",
+    "apache-thrift",
+    "cloudwego",
+    "connect-rpc",
+    "dubbo",
+    "easy-ngo",
+    "go-zero",
+    "gofr",
+    "grpc",
+    "kratos",
+    "sofarpc",
+    "srpc",
+    "tars",
+    "avi-networks",
+    "bfe"
+  ],
+  "cards": [
+    {
+      "id": "serverless-devs",
+      "source_name": "Serverless Devs",
+      "current": {
+        "display_name": "Serverless Devs",
+        "homepage_url": "https://www.serverless-devs.com/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Инструмент разработчика бессерверных разработчиков (инструмент разработчика бессерверных разработчиков)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.serverless-devs.com/",
+        "repository_url": "https://github.com/serverless-devs/serverless-devs",
+        "cncf_status": "sandbox",
+        "original_text": "Serverless Devs developer tool ( Serverless Devs 开发者工具 )",
+        "fact_source": "https://www.serverless-devs.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Serverless Devs",
+            "homepage_url": "https://www.serverless-devs.com/",
+            "repository_url": "https://github.com/serverless-devs/serverless-devs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "category": "Serverless",
+          "subcategory": "Tools",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "slurm",
+      "source_name": "Slurm",
+      "current": {
+        "display_name": "Slurm",
+        "homepage_url": "https://slurm.schedmd.com/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Slurm — это отказоустойчивая и масштабируемая система управления кластерами и планирования заданий с открытым исходным кодом для больших и малых кластеров Linux.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://slurm.schedmd.com/",
+        "repository_url": "https://github.com/SchedMD/slurm",
+        "cncf_status": null,
+        "original_text": "Slurm is an open source, fault-tolerant, and highly scalable cluster management and job scheduling system for large and small Linux clusters.",
+        "fact_source": "https://slurm.schedmd.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Slurm",
+            "homepage_url": "https://slurm.schedmd.com/",
+            "repository_url": "https://github.com/SchedMD/slurm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stackstorm",
+      "source_name": "StackStorm",
+      "current": {
+        "display_name": "StackStorm",
+        "homepage_url": "https://stackstorm.com/",
+        "type": "платформа событийной автоматизации эксплуатации",
+        "summary_ru": "StackStorm связывает события, правила и рабочие процессы для автоматического реагирования на инциденты и выполнения эксплуатационных задач. Пакеты интеграции предоставляют действия для внешних систем, а ChatOps позволяет запускать сценарии из командного чата.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://stackstorm.com/",
+        "repository_url": "https://github.com/stackstorm/st2",
+        "cncf_status": null,
+        "original_text": "StackStorm (aka \"IFTTT for Ops\") is event-driven automation for auto-remediation, incident responses, troubleshooting, deployments, and more for DevOps and SREs. Includes rules engine, workflow, 160 integration packs with 6000+ actions (see https://exchange.stackstorm.org) and ChatOps. Installer at https://docs.stackstorm.com/install/index.html",
+        "fact_source": "https://github.com/stackstorm/st2",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "StackStorm",
+            "homepage_url": "https://stackstorm.com/",
+            "repository_url": "https://github.com/stackstorm/st2"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "superplane",
+      "source_name": "SuperPlane",
+      "current": {
+        "display_name": "SuperPlane",
+        "homepage_url": "https://superplane.com",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Плоскость управления DevOps с открытым исходным кодом для рабочих процессов, управляемых событиями.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://superplane.com",
+        "repository_url": "https://github.com/superplanehq/superplane",
+        "cncf_status": null,
+        "original_text": "Open source DevOps control plane for event-driven workflows.",
+        "fact_source": "https://superplane.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SuperPlane",
+            "homepage_url": "https://superplane.com",
+            "repository_url": "https://github.com/superplanehq/superplane"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "upbound-member",
+      "source_name": "Upbound (member)",
+      "current": {
+        "display_name": "Upbound (member)",
+        "homepage_url": "https://upbound.io",
+        "type": "платформа управления облачными control planes",
+        "summary_ru": "Upbound развивает платформенные решения на основе Crossplane для управления инфраструктурой через декларативные API. Управляемые control planes помогают командам создавать внутренние облачные платформы и централизовать состав и политики ресурсов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://upbound.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://upbound.io",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Upbound (member)",
+            "homepage_url": "https://upbound.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "volcano",
+      "source_name": "Volcano",
+      "current": {
+        "display_name": "Volcano",
+        "homepage_url": "https://volcano.sh/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Собственная система Kubernetes для высокопроизводительных рабочих нагрузок.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://volcano.sh/",
+        "repository_url": "https://github.com/volcano-sh/volcano",
+        "cncf_status": "incubating",
+        "original_text": "A Kubernetes native system for high-performance workloads",
+        "fact_source": "https://volcano.sh/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Volcano",
+            "homepage_url": "https://volcano.sh/",
+            "repository_url": "https://github.com/volcano-sh/volcano"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasmcloud",
+      "source_name": "wasmCloud",
+      "current": {
+        "display_name": "wasmCloud",
+        "homepage_url": "https://wasmcloud.com",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "WasmCloud — это проект Cloud Native Computing Foundation с открытым исходным кодом (CNCF), который позволяет командам создавать многоязычные приложения, управлять ими и масштабировать их в любом облаке, K8 или Edge.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wasmcloud.com",
+        "repository_url": "https://github.com/wasmCloud/wasmCloud",
+        "cncf_status": "incubating",
+        "original_text": "wasmCloud is an open source Cloud Native Computing Foundation (CNCF) project that enables teams to build, manage, and scale polyglot apps across any cloud, K8s, or edge.",
+        "fact_source": "https://wasmcloud.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "wasmCloud",
+            "homepage_url": "https://wasmcloud.com",
+            "repository_url": "https://github.com/wasmCloud/wasmCloud"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-zookeeper",
+      "source_name": "Apache Zookeeper",
+      "current": {
+        "display_name": "Apache ZooKeeper",
+        "homepage_url": "https://zookeeper.apache.org/",
+        "type": "служба распределённой координации",
+        "summary_ru": "Apache ZooKeeper хранит небольшие объёмы согласованных служебных данных для распределённых приложений. Сервисы используют его для координации, выбора лидера, конфигурации и обнаружения участников.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://zookeeper.apache.org/",
+        "repository_url": "https://github.com/apache/zookeeper",
+        "cncf_status": null,
+        "original_text": "Apache ZooKeeper is a high-performance coordination service for distributed applications.",
+        "fact_source": "https://zookeeper.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Zookeeper",
+            "homepage_url": "https://zookeeper.apache.org/",
+            "repository_url": "https://github.com/apache/zookeeper"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "category": "Orchestration & Management",
+          "subcategory": "Coordination & Service Discovery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aws-cloud-map",
+      "source_name": "AWS Cloud Map",
+      "current": {
+        "display_name": "AWS Cloud Map",
+        "homepage_url": "https://aws.amazon.com/cloud-map/",
+        "type": "система координации или обнаружения сервисов",
+        "summary_ru": "AWS Cloud Map — это сервис обнаружения облачных ресурсов. С помощью Cloud Map вы можете определять собственные имена для ресурсов вашего приложения, и она поддерживает обновленное расположение этих динамически изменяющихся ресурсов. Это повышает доступность вашего приложения, поскольку ваш веб-сервис всегда обнаруживает самые актуальные местоположения своих ресурсов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/cloud-map/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "AWS Cloud Map is a cloud resource discovery service. With Cloud Map, you can define custom names for your application resources, and it maintains the updated location of these dynamically changing resources. This increases your application availability because your web service always discovers the most up-to-date locations of its resources.",
+        "fact_source": "https://aws.amazon.com/cloud-map/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AWS Cloud Map",
+            "homepage_url": "https://aws.amazon.com/cloud-map/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "category": "Orchestration & Management",
+          "subcategory": "Coordination & Service Discovery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "coredns",
+      "source_name": "CoreDNS",
+      "current": {
+        "display_name": "CoreDNS",
+        "homepage_url": "https://coredns.io/",
+        "type": "система координации или обнаружения сервисов",
+        "summary_ru": "CoreDNS — это DNS-сервер. Он написан на Go. Благодаря своей гибкости его можно использовать во множестве сред.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://coredns.io/",
+        "repository_url": "https://github.com/coredns/coredns",
+        "cncf_status": "graduated",
+        "original_text": "CoreDNS is a DNS server. It is written in Go. It can be used in a multitude of environments because of its flexibility.",
+        "fact_source": "https://coredns.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CoreDNS",
+            "homepage_url": "https://coredns.io/",
+            "repository_url": "https://github.com/coredns/coredns"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "category": "Orchestration & Management",
+          "subcategory": "Coordination & Service Discovery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "k8gb",
+      "source_name": "k8gb",
+      "current": {
+        "display_name": "k8gb",
+        "homepage_url": "https://www.k8gb.io",
+        "type": "система координации или обнаружения сервисов",
+        "summary_ru": "Нативное глобальное управление трафиком Kubernetes с балансировкой нагрузки и аварийным переключением на основе DNS.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.k8gb.io",
+        "repository_url": "https://github.com/k8gb-io/k8gb",
+        "cncf_status": "incubating",
+        "original_text": "Kubernetes-native global traffic management with DNS-based load balancing and failover",
+        "fact_source": "https://www.k8gb.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "k8gb",
+            "homepage_url": "https://www.k8gb.io",
+            "repository_url": "https://github.com/k8gb-io/k8gb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "category": "Orchestration & Management",
+          "subcategory": "Coordination & Service Discovery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubebrain",
+      "source_name": "KubeBrain",
+      "current": {
+        "display_name": "KubeBrain",
+        "homepage_url": "https://github.com/kubewharf/kubebrain",
+        "type": "система координации или обнаружения сервисов",
+        "summary_ru": "Высокопроизводительная система метаданных для Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/kubewharf/kubebrain",
+        "repository_url": "https://github.com/kubewharf/kubebrain",
+        "cncf_status": null,
+        "original_text": "A High Performance Metadata System for Kubernetes.",
+        "fact_source": "https://github.com/kubewharf/kubebrain",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeBrain",
+            "homepage_url": "https://github.com/kubewharf/kubebrain",
+            "repository_url": "https://github.com/kubewharf/kubebrain"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "category": "Orchestration & Management",
+          "subcategory": "Coordination & Service Discovery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nacos",
+      "source_name": "Nacos",
+      "current": {
+        "display_name": "Nacos",
+        "homepage_url": "https://nacos.io/en-us/",
+        "type": "система координации или обнаружения сервисов",
+        "summary_ru": "Простая в использовании платформа динамического обнаружения, настройки и управления услугами для создания собственных облачных приложений искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nacos.io/en-us/",
+        "repository_url": "https://github.com/alibaba/nacos",
+        "cncf_status": null,
+        "original_text": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
+        "fact_source": "https://github.com/alibaba/nacos",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nacos",
+            "homepage_url": "https://nacos.io/en-us/",
+            "repository_url": "https://github.com/alibaba/nacos"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "category": "Orchestration & Management",
+          "subcategory": "Coordination & Service Discovery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "netflix-eureka",
+      "source_name": "Netflix Eureka",
+      "current": {
+        "display_name": "Netflix Eureka",
+        "homepage_url": "https://github.com/Netflix/eureka",
+        "type": "система координации или обнаружения сервисов",
+        "summary_ru": "Реестр сервисов AWS для отказоустойчивой балансировки нагрузки и аварийного переключения среднего уровня.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/Netflix/eureka",
+        "repository_url": "https://github.com/Netflix/eureka",
+        "cncf_status": null,
+        "original_text": "AWS Service registry for resilient mid-tier load balancing and failover.",
+        "fact_source": "https://github.com/Netflix/eureka",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Netflix Eureka",
+            "homepage_url": "https://github.com/Netflix/eureka",
+            "repository_url": "https://github.com/Netflix/eureka"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "category": "Orchestration & Management",
+          "subcategory": "Coordination & Service Discovery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oxia",
+      "source_name": "Oxia",
+      "current": {
+        "display_name": "Oxia",
+        "homepage_url": "https://oxia-db.github.io",
+        "type": "система координации или обнаружения сервисов",
+        "summary_ru": "Oxia — масштабируемое хранилище метаданных и система координации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://oxia-db.github.io",
+        "repository_url": "https://github.com/oxia-db/oxia",
+        "cncf_status": "sandbox",
+        "original_text": "Oxia is a scalable metadata store and coordination system",
+        "fact_source": "https://oxia-db.github.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Oxia",
+            "homepage_url": "https://oxia-db.github.io",
+            "repository_url": "https://github.com/oxia-db/oxia"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "category": "Orchestration & Management",
+          "subcategory": "Coordination & Service Discovery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-brpc",
+      "source_name": "Apache bRPC",
+      "current": {
+        "display_name": "Apache bRPC",
+        "homepage_url": "https://brpc.apache.org/",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "Платформа RPC промышленного уровня для создания надежных и высокопроизводительных сервисов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://brpc.apache.org/",
+        "repository_url": "https://github.com/apache/brpc",
+        "cncf_status": null,
+        "original_text": "An industrial-grade RPC framework for building reliable and high-performance services.",
+        "fact_source": "https://brpc.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache bRPC",
+            "homepage_url": "https://brpc.apache.org/",
+            "repository_url": "https://github.com/apache/brpc"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-thrift",
+      "source_name": "Apache Thrift",
+      "current": {
+        "display_name": "Apache Thrift",
+        "homepage_url": "https://thrift.apache.org/",
+        "type": "RPC-каркас и система сериализации",
+        "summary_ru": "Apache Thrift описывает интерфейсы и типы данных на нейтральном языке IDL и генерирует клиентский и серверный код. Он помогает организовать удалённые вызовы и обмен структурированными данными между компонентами на разных языках программирования.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://thrift.apache.org/",
+        "repository_url": "https://github.com/apache/thrift",
+        "cncf_status": null,
+        "original_text": "Apache Thrift.",
+        "fact_source": "https://github.com/apache/thrift",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Thrift",
+            "homepage_url": "https://thrift.apache.org/",
+            "repository_url": "https://github.com/apache/thrift"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudwego",
+      "source_name": "CloudWeGo",
+      "current": {
+        "display_name": "CloudWeGo",
+        "homepage_url": "https://www.cloudwego.io/",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "CloudWeGo — это промежуточное программное обеспечение ByteDance с открытым исходным кодом, ориентированное на Golang, которое можно использовать для быстрого создания собственных облачных архитектур корпоративного класса.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cloudwego.io/",
+        "repository_url": "https://github.com/cloudwego/kitex",
+        "cncf_status": null,
+        "original_text": "CloudWeGo is ByteDance's open source Golang-centric middleware that can be used to quickly build enterprise-class cloud native architectures.",
+        "fact_source": "https://www.cloudwego.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CloudWeGo",
+            "homepage_url": "https://www.cloudwego.io/",
+            "repository_url": "https://github.com/cloudwego/kitex"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "connect-rpc",
+      "source_name": "Connect RPC",
+      "current": {
+        "display_name": "Connect RPC",
+        "homepage_url": "https://connectrpc.com/",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "Connect — это семейство библиотек для создания браузерных и gRPC-совместимых HTTP API.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://connectrpc.com/",
+        "repository_url": "https://github.com/connectrpc/connect-go",
+        "cncf_status": "sandbox",
+        "original_text": "Connect is a family of libraries for building browser and gRPC-compatible HTTP APIs.",
+        "fact_source": "https://connectrpc.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Connect RPC",
+            "homepage_url": "https://connectrpc.com/",
+            "repository_url": "https://github.com/connectrpc/connect-go"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dubbo",
+      "source_name": "Dubbo",
+      "current": {
+        "display_name": "Dubbo",
+        "homepage_url": "https://dubbo.apache.org/en/",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "Облачная платформа микросервисов. Создавайте приложения со встроенным RPC, управлением трафиком, безопасностью и поддержкой наблюдения, которые можно развертывать в Kubernetes и виртуальных машинах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://dubbo.apache.org/en/",
+        "repository_url": "https://github.com/apache/dubbo",
+        "cncf_status": null,
+        "original_text": "A Cloud-Native Microservice Framework Build apps with built-in rpc, traffic management, security, observability support that can deploy on kubernetes and vm.",
+        "fact_source": "https://dubbo.apache.org/en/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dubbo",
+            "homepage_url": "https://dubbo.apache.org/en/",
+            "repository_url": "https://github.com/apache/dubbo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "easy-ngo",
+      "source_name": "Easy-Ngo",
+      "current": {
+        "display_name": "Easy-Ngo",
+        "homepage_url": "https://netease-media.github.io/easy-ngo-website/",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "easy-ngo — это быстрая, готовая к использованию среда разработки микросервисов, основанная на языке Go.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://netease-media.github.io/easy-ngo-website/",
+        "repository_url": "https://github.com/NetEase-Media/easy-ngo",
+        "cncf_status": null,
+        "original_text": "easy-ngo is a fast, out-of-the-box microservice development framework based on the Go language.",
+        "fact_source": "https://netease-media.github.io/easy-ngo-website/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Easy-Ngo",
+            "homepage_url": "https://netease-media.github.io/easy-ngo-website/",
+            "repository_url": "https://github.com/NetEase-Media/easy-ngo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "go-zero",
+      "source_name": "go-zero",
+      "current": {
+        "display_name": "go-zero",
+        "homepage_url": "https://go-zero.dev/",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "go-zero — это фреймворк для Интернета и RPC, написанный на Go. Он создан для обеспечения стабильности загруженных сайтов благодаря отказоустойчивому дизайну. Встроенный goctl значительно повышает продуктивность разработки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://go-zero.dev/",
+        "repository_url": "https://github.com/zeromicro/go-zero",
+        "cncf_status": null,
+        "original_text": "go-zero is a web and rpc framework written in Go. It's born to ensure the stability of the busy sites with resilient design. Builtin goctl greatly improves the development productivity.",
+        "fact_source": "https://go-zero.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "go-zero",
+            "homepage_url": "https://go-zero.dev/",
+            "repository_url": "https://github.com/zeromicro/go-zero"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gofr",
+      "source_name": "GoFr",
+      "current": {
+        "display_name": "GoFr",
+        "homepage_url": "https://gofr.dev/",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "Opinionated Go Framework для ускоренной разработки микросервисов. Встроенная возможность наблюдения, более 15 источников данных, gRPC, GraphQL, WebSockets и pub/sub.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gofr.dev/",
+        "repository_url": "https://github.com/gofr-dev/gofr",
+        "cncf_status": null,
+        "original_text": "An Opinionated Go Framework for accelerated microservice development. Built-in observability, 15+ datasources, gRPC, GraphQL, WebSockets, and pub/sub.",
+        "fact_source": "https://gofr.dev/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "GoFr",
+            "homepage_url": "https://gofr.dev/",
+            "repository_url": "https://github.com/gofr-dev/gofr"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "grpc",
+      "source_name": "gRPC",
+      "current": {
+        "display_name": "gRPC",
+        "homepage_url": "https://grpc.io",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "Высокопроизводительная универсальная платформа RPC с открытым исходным кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://grpc.io",
+        "repository_url": "https://github.com/grpc/grpc",
+        "cncf_status": "incubating",
+        "original_text": "A high performance, open source universal RPC framework.",
+        "fact_source": "https://grpc.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "gRPC",
+            "homepage_url": "https://grpc.io",
+            "repository_url": "https://github.com/grpc/grpc"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kratos",
+      "source_name": "kratos",
+      "current": {
+        "display_name": "kratos",
+        "homepage_url": "https://go-kratos.dev/",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "Kratos — это микросервисно-ориентированная среда управления, реализованная компанией golang, которая предлагает удобные возможности, которые помогут вам быстро создать пуленепробиваемое приложение с нуля.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://go-kratos.dev/",
+        "repository_url": "https://github.com/go-kratos/kratos",
+        "cncf_status": null,
+        "original_text": "Kratos is a microservice-oriented governance framework implements by golang, which offers convenient capabilities to help you quickly build a bulletproof application from scratch.",
+        "fact_source": "https://go-kratos.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kratos",
+            "homepage_url": "https://go-kratos.dev/",
+            "repository_url": "https://github.com/go-kratos/kratos"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sofarpc",
+      "source_name": "SOFARPC",
+      "current": {
+        "display_name": "SOFARPC",
+        "homepage_url": "https://www.sofastack.tech/en/",
+        "type": "RPC-каркас из экосистемы SOFAStack",
+        "summary_ru": "SOFARPC организует удалённые вызовы между сервисами и поддерживает регистрацию, маршрутизацию и расширяемые сетевые протоколы. Он является компонентом SOFAStack и помогает стандартизировать межсервисное взаимодействие Java-приложений.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.sofastack.tech/en/",
+        "repository_url": "https://github.com/sofastack/sofa-rpc",
+        "cncf_status": null,
+        "original_text": "SOFAStack is a Scalable Open Financial Architecture for building cloud native applications",
+        "fact_source": "https://www.sofastack.tech/en/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SOFARPC",
+            "homepage_url": "https://www.sofastack.tech/en/",
+            "repository_url": "https://github.com/sofastack/sofa-rpc"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "srpc",
+      "source_name": "SRPC",
+      "current": {
+        "display_name": "SRPC",
+        "homepage_url": "https://github.com/sogou/srpc",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "Высокопроизводительная, легкая система RPC корпоративного уровня с низкой задержкой, поддерживающая протоколы Baidu bRPC, Tencent tRPC и экономичные протоколы.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/sogou/srpc",
+        "repository_url": "https://github.com/sogou/srpc",
+        "cncf_status": null,
+        "original_text": "High performance, low latency, lightweight enterprise-level RPC system, which supports Baidu bRPC, Tencent tRPC, thrift protocols.",
+        "fact_source": "https://github.com/sogou/srpc",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SRPC",
+            "homepage_url": "https://github.com/sogou/srpc",
+            "repository_url": "https://github.com/sogou/srpc"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tars",
+      "source_name": "TARS",
+      "current": {
+        "display_name": "TARS",
+        "homepage_url": "https://github.com/tarsCloud",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "TARS — это высокопроизводительная среда RPC, обеспечивающая интегрированное решение управления микросервисами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/tarsCloud",
+        "repository_url": "https://github.com/tarsCloud/tars",
+        "cncf_status": null,
+        "original_text": "TARS is a high-performance RPC framework that provides an integrated solution of microservice governance.",
+        "fact_source": "https://github.com/tarsCloud",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TARS",
+            "homepage_url": "https://github.com/tarsCloud",
+            "repository_url": "https://github.com/tarsCloud/tars"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "avi-networks",
+      "source_name": "Avi Networks",
+      "current": {
+        "display_name": "Avi Networks",
+        "homepage_url": "https://avinetworks.com/",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Avi Networks обеспечивает автоматизацию и аналитику в мультиоблачных средах с помощью сервисов приложений на основе намерений, включая LB и WAF.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://avinetworks.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Avi Networks drives automation and intelligence across multi-cloud environments with intent-based application services, including LB and WAF",
+        "fact_source": "https://avinetworks.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Avi Networks",
+            "homepage_url": "https://avinetworks.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bfe",
+      "source_name": "BFE",
+      "current": {
+        "display_name": "BFE",
+        "homepage_url": "https://www.bfe-networks.net",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Балансировщик нагрузки уровня 7 с открытым исходным кодом, созданный на основе собственной разработки Baidu FrontEnd.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.bfe-networks.net",
+        "repository_url": "https://github.com/bfenetworks/bfe",
+        "cncf_status": "sandbox",
+        "original_text": "Open-source layer 7 load balancer derived from proprietary Baidu FrontEnd",
+        "fact_source": "https://www.bfe-networks.net",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "BFE",
+            "homepage_url": "https://www.bfe-networks.net",
+            "repository_url": "https://github.com/bfenetworks/bfe"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

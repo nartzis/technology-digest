@@ -1,0 +1,805 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-001",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-03T13:36:47.510Z",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "airship",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.airshipit.org/",
+          "quote": "declaratively configure, deploy and maintain a Kubernetes environment",
+          "supports": "Подтверждает декларативное сопровождение среды Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка и конфигурирование среды."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "bootc",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://bootc.dev/bootc/",
+          "quote": "Transactional, in-place operating system updates using OCI/Docker container images.",
+          "supports": "Образ служит для обновления ОС."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике Container Runtime работает на уровне ОС узла. Граница уже объяснена в карточке."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "aks-engine-for-azure-stack",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": "AKS Engine — утилита для создания, обновления и масштабирования кластеров Kubernetes в Azure Stack Hub. Администратор управляет кластером на виртуальных машинах и других ресурсах Azure Resource Manager.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure-stack/user/azure-stack-kubernetes-aks-engine-overview",
+          "quote": "Use AKS engine to create, upgrade, and scale Azure Resource Manager native clusters.",
+          "supports": "Подтверждены создание, обновление и масштабирование."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Размещение Hosted принадлежит снимку. Текст корректно отделяет утилиту от управляемого сервиса."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apache-camel-k",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://camel.apache.org/camel-k/",
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://camel.apache.org/camel-k/",
+          "quote": "transform a user provided Integration custom resource into a Camel application running on the cloud",
+          "supports": "Оператор превращает декларацию интеграции в запущенное приложение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Устанавливаемый в Kubernetes оператор подходит для serverless-интеграций."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "google-container-registry",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.cloud.google.com/artifact-registry/docs/transition/transition-from-gcr",
+          "quote": "Container Registry is shut down as of March 18, 2025.",
+          "supports": "Подтверждает историческую роль и прекращение работы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Историческое размещение реестра образов корректно."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "algorithmia",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.datarobot.com/newsroom/press/datarobot-is-acquiring-algorithmia-enhancing-leading-mlops-architecture-for-the-enterprise/",
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.datarobot.com/newsroom/press/datarobot-is-acquiring-algorithmia-enhancing-leading-mlops-architecture-for-the-enterprise/",
+          "quote": "announced the acquisition of machine learning operations (MLOps) platform, Algorithmia",
+          "supports": "Покупатель подтверждает предмет сделки и назначение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Историческое размещение платформы обслуживания моделей."
+        }
+      ],
+      "comment": "Для исторической записи предпочтительна страница непосредственно об Algorithmia, а не общая страница продукта покупателя."
+    },
+    {
+      "id": "rbg",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://rolebasedgroup.github.io/docs/quick_start",
+          "quote": "It manages multi-role inference workloads that need coordinated scheduling, lifecycle management, rolling updates, and optional gang-scheduling.",
+          "supports": "Контроллер организует связанные роли при обслуживании моделей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует компоненты распределённого сервиса выполнения модели."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "deepflow",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/deepflowio/deepflow",
+          "quote": "Zero Code data collection with eBPF for metrics, distributed tracing, request logs and function profiling",
+          "supports": "Один проект собирает и связывает телеметрию облачных и ИИ-приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Диагностика инфраструктуры и приложений."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "revise",
+          "proposed_role_ru": "При диагностике ИИ-приложения DeepFlow связывает метрики, трассировки и профили его сервисов с телеметрией инфраструктуры.",
+          "comment": "Уточнить расплывчатое «дополнительно связывает наблюдения»."
+        }
+      ],
+      "comment": "Старый репозиторий deepflowys/deepflow перенаправляет в deepflowio/deepflow. Обе позиции относятся к одному проекту."
+    },
+    {
+      "id": "triton",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://triton-lang.org/main/index.html",
+          "quote": "Triton is a language and compiler for parallel programming.",
+          "supports": "Язык и компилятор для вычислительных ядер на GPU."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "accelerator-and-superpod",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Работает на уровне программирования ускорителя."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "hyperopt",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": "Hyperopt — библиотека для подбора гиперпараметров по заданной целевой функции. Она поддерживает разные стратегии поиска и асинхронную распределённую оценку вариантов.",
+      "evidence": [
+        {
+          "url": "https://hyperopt.github.io/hyperopt/",
+          "quote": "Random Search",
+          "supports": "Случайный поиск входит в доступные алгоритмы, поэтому описание только через байесовский поиск сужает назначение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подбирает параметры эксперимента на этапе адаптации модели."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "lunatic",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/lunatic-solutions/lunatic",
+          "quote": "Lunatic's design is all about spawning super lightweight processes",
+          "supports": "Лёгкие процессы среды Wasm, заимствующей идеи Erlang."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Среда исполнения, где процессы изолируются средствами Wasm."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "docling",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/docling-project/docling",
+          "quote": "page layout, reading order, table structure",
+          "supports": "Разбор структуры документов на этапе подготовки данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "rag",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В RAG преобразование документов предшествует индексации."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "containerd-wasm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/containerd/runwasi",
+          "quote": "Facilitates running Wasm / WASI workloads managed by containerd",
+          "supports": "runwasi связывает среду Wasm с containerd."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В этой рубрике речь об управлении запуском на узле."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "envoy",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.envoyproxy.io/",
+          "quote": "Envoy is an open source edge and service proxy",
+          "supports": "Подтверждены пограничный прокси и прокси между сервисами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проксирование и маршрутизация трафика."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "prisma-cloud-by-palo-alto-networks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.prismacloud.io/en/enterprise-edition/assets/pdf/prisma-cloud-compute-edition-admin-22-06.pdf#page=199",
+          "quote": "Define a serverless protection runtime policy.",
+          "supports": "Руководство описывает политики защиты функций AWS Lambda во время исполнения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "security",
+          "verdict": "revise",
+          "proposed_role_ru": "Для функций AWS Lambda Prisma Cloud позволяет задавать политики защиты во время выполнения.",
+          "comment": "В карточке отсутствует конкретная связь с serverless."
+        }
+      ],
+      "comment": "Общее определение CNAPP уместно, но для единственного размещения нужен пример защиты функций."
+    },
+    {
+      "id": "kafka",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://kafka.apache.org/intro",
+          "quote": "When a new event is published to a topic, it is actually appended to one of the topic’s partitions.",
+          "supports": "События записываются в темы и доступны потребителям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Потоковый обмен событиями."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В конвейере связывает производителей и потребителей событий."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "redis",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://redis.io/docs/latest/develop/data-types/lists/",
+          "quote": "Implement stacks and queues.",
+          "supports": "Списки Redis поддерживают очереди; это дополнительный сценарий хранилища."
+        },
+        {
+          "url": "https://github.com/redis/redis",
+          "quote": "secondary indexing on in-memory data",
+          "supports": "Обработка данных в памяти."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранилище структур данных."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "revise",
+          "proposed_role_ru": "В конвейере данных Redis может служить быстрым хранилищем по ключу или очередью между обработчиками.",
+          "comment": "У повтора отсутствует роль в архитектуре данных."
+        }
+      ],
+      "comment": "Основная карточка корректна. Дополнить второе размещение."
+    },
+    {
+      "id": "google-kubernetes-engine-gke",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview",
+          "quote": "In GKE, Google Cloud manages the control plane and system components for you.",
+          "supports": "Ответственность поставщика за плоскость управления."
+        },
+        {
+          "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/machine-learning",
+          "quote": "computing accelerators, such as GPUs or TPUs, for your AI/ML workloads on GKE",
+          "supports": "Документация подтверждает использование ускорителей для ИИ-нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемый Kubernetes."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "revise",
+          "proposed_role_ru": "В GKE задания обучения и сервисы выполнения моделей можно размещать на узлах с ускорителями GPU или TPU.",
+          "comment": "Отсутствует локальная роль в ИИ-инфраструктуре."
+        }
+      ],
+      "comment": "Основной текст точен, второму размещению нужна конкретная роль."
+    },
+    {
+      "id": "guardrails-ai",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека проверки входных данных и ответов языковых моделей",
+      "proposed_summary_ru": "Guardrails AI объединяет валидаторы в правила проверки входных данных и ответов языковой модели. Приложение использует их, чтобы выявлять нарушения заданных ограничений.",
+      "evidence": [
+        {
+          "url": "https://github.com/guardrails-ai/guardrails",
+          "quote": "Input and Output Guards that intercept the inputs and outputs of LLMs",
+          "supports": "Библиотека проверяет как вход, так и результат."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "guardrail",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверки на границе приложения и модели."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "chroma",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.trychroma.com/docs/overview/introduction",
+          "quote": "store embeddings with metadata, search with dense and sparse vectors",
+          "supports": "Хранение векторных представлений и поиск по ним."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Семантический поиск по векторам даёт приложению контекст."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "etcd",
+      "verdict": "revise",
+      "proposed_type": "распределённое согласованное хранилище ключей и значений",
+      "proposed_summary_ru": "etcd хранит состояние, к которому обращаются компоненты распределённой системы. Кластер использует это хранилище как общий источник согласованных данных.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://etcd.io/",
+          "quote": "etcd is a strongly consistent, distributed key-value store",
+          "supports": "Тип и модель доступа."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение общего состояния поддерживает координацию компонентов."
+        }
+      ],
+      "comment": "Удалить навигационное «Узнать больше»."
+    },
+    {
+      "id": "avro",
+      "verdict": "revise",
+      "proposed_type": "система сериализации данных по схеме",
+      "proposed_summary_ru": "Apache Avro кодирует структурированные данные по схеме. Приложения используют этот формат для записи данных и обмена ими, в том числе при удалённых вызовах.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://avro.apache.org/docs/1.12.0/",
+          "quote": "Apache Avro™ is a data serialization system.",
+          "supports": "Сериализация является основным назначением."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация также перечисляет Remote procedure call (RPC) среди возможностей."
+        }
+      ],
+      "comment": "Убрать рекламу, кнопки и перечень языков."
+    },
+    {
+      "id": "docker-compose",
+      "verdict": "revise",
+      "proposed_type": "инструмент описания и запуска многоконтейнерных приложений",
+      "proposed_summary_ru": "Docker Compose описывает сервисы многоконтейнерного приложения в одном файле конфигурации и запускает их совместно. Его часто используют для локальной разработки и тестирования.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/compose/",
+          "quote": "Docker Compose is a tool for defining and running multi-container applications.",
+          "supports": "Описывает и запускает многоконтейнерное приложение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Соответствует части рубрики про описание приложений."
+        }
+      ],
+      "comment": "Заменить вводную фразу страницы документации."
+    },
+    {
+      "id": "apache-ignite",
+      "verdict": "revise",
+      "proposed_type": "распределённая база данных SQL с обработкой в памяти",
+      "proposed_summary_ru": "Apache Ignite распределяет данные по узлам кластера и выполняет запросы SQL. Обработка опирается на оперативную память, а данные при необходимости можно сохранять на диске.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://ignite.apache.org/",
+          "quote": "Apache Ignite provides a memory-first distributed SQL database",
+          "supports": "Подтверждает тип и архитектуру хранения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределённая база для прикладных данных."
+        }
+      ],
+      "comment": "Убрать превосходную оценку и призыв начать работу."
+    },
+    {
+      "id": "logstash",
+      "verdict": "revise",
+      "proposed_type": "конвейер сбора и преобразования событий",
+      "proposed_summary_ru": "Logstash принимает события, преобразует и обогащает их с помощью фильтров, затем отправляет дальше. В системе наблюдаемости он подготавливает журналы для хранения и поиска, например в Elasticsearch.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://www.elastic.co/docs/reference/logstash/how-logstash-works",
+          "quote": "Inputs generate events, filters modify them, and outputs ship them elsewhere.",
+          "supports": "Три этапа обработки событий."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обрабатывает телеметрию перед передачей в хранилище."
+        }
+      ],
+      "comment": "Убрать кнопку скачивания и формулировку о поддержке любого источника и формата."
+    },
+    {
+      "id": "cloudsmith",
+      "verdict": "revise",
+      "proposed_type": null,
+      "proposed_summary_ru": "Cloudsmith — облачный реестр программных артефактов. В нём команды публикуют пакеты и контейнерные образы, которые затем загружают при сборке и развёртывании.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://docs.cloudsmith.com/formats/docker-registry",
+          "quote": "Cloudsmith provides public & private registries for Docker images.",
+          "supports": "Подтверждены публичные и частные реестры образов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и распространение контейнерных образов."
+        }
+      ],
+      "comment": "Заменить маркетинговые формулировки конкретной ролью."
+    },
+    {
+      "id": "qdrant",
+      "verdict": "revise",
+      "proposed_type": "векторная база данных",
+      "proposed_summary_ru": "Qdrant хранит векторные представления и ищет близкие к запросу объекты. Приложение может ограничить поиск по метаданным.",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://qdrant.tech/documentation/overview/",
+          "quote": "combined vector similarity and metadata filtering in a single pass",
+          "supports": "Поиск по близости векторов с фильтрацией по метаданным."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладное хранилище векторов и метаданных."
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "verdict": "revise",
+          "proposed_role_ru": "Агентное приложение может искать в Qdrant релевантные документы и передавать их содержимое модели как контекст.",
+          "comment": "Добавить роль в агентном приложении."
+        }
+      ],
+      "comment": "Заменить слоган определением."
+    },
+    {
+      "id": "apache-carbondata",
+      "verdict": "confirmed",
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://carbondata.apache.org/",
+          "quote": "Apache CarbonData is an indexed columnar data format for fast analytics on big data platform",
+          "supports": "Подтверждает формат, индексацию и аналитическое применение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Относится к хранению аналитических данных. Собственный тип формата указан в карточке."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "agola",
+      "verdict": "confirmed",
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/agola-io/agola",
+          "quote": "the same run definition used when pushing to git/opening a pull request",
+          "supports": "Подтверждает запуск по общему описанию при изменениях в Git."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запуски сборки, проверок и доставки относятся к CI/CD."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "aeraki-mesh",
+      "verdict": "confirmed",
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "evidence": [
+        {
+          "url": "https://github.com/aeraki-mesh/aeraki",
+          "quote": "Aeraki only handles non-HTTP layer-7 traffic in a service mesh",
+          "supports": "Подтверждает конкретную область ответственности расширения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Расширяет возможности сервисной сети для протоколов уровня приложения."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

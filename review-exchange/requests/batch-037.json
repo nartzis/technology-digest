@@ -1,0 +1,1188 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-037",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "dynatrace",
+    "easeagent",
+    "edge-delta",
+    "elastic",
+    "elastic-apm",
+    "elastiflow",
+    "embrace",
+    "epsagon",
+    "falcon",
+    "flowmill",
+    "fluentd",
+    "foresight",
+    "gigapipe",
+    "gonzo",
+    "google-stackdriver",
+    "grafana",
+    "grafana-loki",
+    "grafana-mimir",
+    "grafana-pyroscope",
+    "grafana-tempo",
+    "graphite",
+    "graylog",
+    "groundcover",
+    "guance-cloud",
+    "harmonycloud",
+    "headlamp",
+    "helios",
+    "hertzbeat",
+    "holmesgpt",
+    "honeybadger"
+  ],
+  "cards": [
+    {
+      "id": "dynatrace",
+      "source_name": "Dynatrace",
+      "current": {
+        "display_name": "Dynatrace",
+        "homepage_url": "https://www.dynatrace.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Внедряйте инновации быстрее, работайте более эффективно и добивайтесь лучших бизнес-результатов благодаря наблюдаемости, искусственному интеллекту, автоматизации и безопасности приложений на одной платформе.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.dynatrace.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Innovate faster, operate more efficiently, and drive better business outcomes with observability, AI, automation, and application security in one platform.",
+        "fact_source": "https://www.dynatrace.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dynatrace",
+            "homepage_url": "https://www.dynatrace.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "easeagent",
+      "source_name": "EaseAgent",
+      "current": {
+        "display_name": "EaseAgent",
+        "homepage_url": "https://github.com/megaease/easeagent",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "EaseAgent — это Java-агент, который можно интегрировать с основной системой мониторинга, предоставляя стандартные форматы данных, полностью совместимые с OpenZipkin и Prometheus. EaseAgent также очень легко расширить с помощью механизма плагинов, для завершения разработки плагина требуется реализовать всего минимум три интерфейса.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/megaease/easeagent",
+        "repository_url": "https://github.com/megaease/easeagent",
+        "cncf_status": null,
+        "original_text": "EaseAgent is a Javaagent that can be integrated with the mainstream monitoring system, providing standard data formats that are fully compatible with OpenZipkin and Prometheus. EaseAgent is also very easy to extend through the Plugin Mechanism which only a minimum of three interfaces are required to be implemented to complete a plugin development.",
+        "fact_source": "https://github.com/megaease/easeagent",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "EaseAgent",
+            "homepage_url": "https://github.com/megaease/easeagent",
+            "repository_url": "https://github.com/megaease/easeagent"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "edge-delta",
+      "source_name": "Edge Delta",
+      "current": {
+        "display_name": "Edge Delta",
+        "homepage_url": "https://edgedelta.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Edge Delta — это платформа для создания конвейеров наблюдения, мониторинга ресурсов Kubernetes и запроса крупномасштабных наборов данных. Edge Delta уникальным образом обрабатывает данные телеметрии в том виде, в котором они создаются в источнике, что обеспечивает больший масштаб и экономическую эффективность.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://edgedelta.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Edge Delta is a platform for creating observability pipelines, monitoring Kubernetes resources, and querying large-scale datasets. Edge Delta uniquely processes telemetry as it's created at the source to enable greater scale and cost-effectiveness.",
+        "fact_source": "https://edgedelta.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Edge Delta",
+            "homepage_url": "https://edgedelta.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "elastic",
+      "source_name": "Elastic",
+      "current": {
+        "display_name": "Elastic",
+        "homepage_url": "https://www.elastic.co/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "При поддержке Elasticsearch. Готовы развернуть свои данные? Начните бесплатно.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.elastic.co/",
+        "repository_url": "https://github.com/elastic/elasticsearch",
+        "cncf_status": null,
+        "original_text": "Powered by Elasticsearch. Ready to deploy your data? Start free.",
+        "fact_source": "https://www.elastic.co/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Elastic",
+            "homepage_url": "https://www.elastic.co/",
+            "repository_url": "https://github.com/elastic/elasticsearch"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "elastic-apm",
+      "source_name": "Elastic APM",
+      "current": {
+        "display_name": "Elastic APM",
+        "homepage_url": "https://www.elastic.co/observability/application-performance-monitoring",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Измеряйте производительность приложений с помощью сквозной распределенной трассировки с помощью метрик, журналов и данных в контексте ваших гибридных облачных приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.elastic.co/observability/application-performance-monitoring",
+        "repository_url": "https://github.com/elastic/apm-server",
+        "cncf_status": null,
+        "original_text": "Measure application performance with end-to-end distributed tracing with metrics, logs, and data in context for your hybrid cloud applications.",
+        "fact_source": "https://www.elastic.co/observability/application-performance-monitoring",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Elastic APM",
+            "homepage_url": "https://www.elastic.co/observability/application-performance-monitoring",
+            "repository_url": "https://github.com/elastic/apm-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "elastiflow",
+      "source_name": "ElastiFlow",
+      "current": {
+        "display_name": "ElastiFlow",
+        "homepage_url": "https://www.elastiflow.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "ElastiFlow обеспечивает возможность наблюдения за сетью и аналитическую информацию для OpenTelemetry.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.elastiflow.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "ElastiFlow brings network observability and insights to OpenTelemetry.",
+        "fact_source": "https://www.elastiflow.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ElastiFlow",
+            "homepage_url": "https://www.elastiflow.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "embrace",
+      "source_name": "Embrace",
+      "current": {
+        "display_name": "Embrace",
+        "homepage_url": "https://embrace.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Swift SDK от Embrace создан на основе OpenTelemetry.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://embrace.io/",
+        "repository_url": "https://github.com/embrace-io/embrace-apple-sdk",
+        "cncf_status": null,
+        "original_text": "Embrace's Swift SDK built on OpenTelemetry.",
+        "fact_source": "https://github.com/embrace-io/embrace-apple-sdk",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Embrace",
+            "homepage_url": "https://embrace.io/",
+            "repository_url": "https://github.com/embrace-io/embrace-apple-sdk"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "epsagon",
+      "source_name": "Epsagon",
+      "current": {
+        "display_name": "Epsagon",
+        "homepage_url": "https://github.com/epsagon",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Мониторинг приложений, созданный для контейнеров и бессерверных технологий — Epsagon",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/epsagon",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Application Monitoring Built for Containers and Serverless - Epsagon",
+        "fact_source": "https://github.com/epsagon",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Epsagon",
+            "homepage_url": "https://github.com/epsagon",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "falcon",
+      "source_name": "Falcon",
+      "current": {
+        "display_name": "Falcon",
+        "homepage_url": "https://github.com/open-falcon/falcon-plus",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Система мониторинга корпоративного уровня с открытым исходным кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/open-falcon/falcon-plus",
+        "repository_url": "https://github.com/open-falcon/falcon-plus",
+        "cncf_status": null,
+        "original_text": "An open-source and enterprise-level monitoring system.",
+        "fact_source": "https://github.com/open-falcon/falcon-plus",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Falcon",
+            "homepage_url": "https://github.com/open-falcon/falcon-plus",
+            "repository_url": "https://github.com/open-falcon/falcon-plus"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flowmill",
+      "source_name": "Flowmill",
+      "current": {
+        "display_name": "Flowmill",
+        "homepage_url": "https://www.splunk.com/en_us/investor-relations/acquisitions/flowmill.html",
+        "type": "система сетевой наблюдаемости на основе eBPF",
+        "summary_ru": "Flowmill собирает сведения о сетевых взаимодействиях процессов и сервисов с помощью механизмов ядра eBPF. Он помогает строить карту зависимостей и анализировать распределённый трафик без встраивания агентов в каждый исходный код.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.splunk.com/en_us/investor-relations/acquisitions/flowmill.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.splunk.com/en_us/investor-relations/acquisitions/flowmill.html",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Flowmill",
+            "homepage_url": "https://www.splunk.com/en_us/investor-relations/acquisitions/flowmill.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "fluentd",
+      "source_name": "Fluentd",
+      "current": {
+        "display_name": "Fluentd",
+        "homepage_url": "https://www.fluentd.org/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Fluentd — сборщик данных с открытым исходным кодом для унифицированного уровня журналирования.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.fluentd.org/",
+        "repository_url": "https://github.com/fluent/fluentd",
+        "cncf_status": "graduated",
+        "original_text": "Fluentd is an open source data collector for unified logging layer",
+        "fact_source": "https://www.fluentd.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Fluentd",
+            "homepage_url": "https://www.fluentd.org/",
+            "repository_url": "https://github.com/fluent/fluentd"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "foresight",
+      "source_name": "Foresight",
+      "current": {
+        "display_name": "Foresight",
+        "homepage_url": "https://www.runforesight.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Отслеживайте рабочий процесс и тенденции тестирования с течением времени, оценивайте риск изменений кода, устраняйте нестабильные тесты.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.runforesight.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Monitor workflow and test trends over time, assess the risk of code changes, deal with flaky tests.",
+        "fact_source": "https://www.runforesight.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Foresight",
+            "homepage_url": "https://www.runforesight.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gigapipe",
+      "source_name": "Gigapipe",
+      "current": {
+        "display_name": "Gigapipe",
+        "homepage_url": "https://gigapipe.com",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Хранилище наблюдаемости Polyglot для журналов, метрик, трассировок и профилей, построенное на ClickHouse. Принимает форматы OpenTelemetry, Loki, Prometheus, Tempo, Pyrscope, InfluxDB, Elastic и Datadog и передает их обратно через LogQL, PromQL, TraceQL и FlameQL в собственные источники данных Grafana и Perses или в любой пользовательский интерфейс, поддерживающий эти стандарты.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gigapipe.com",
+        "repository_url": "https://github.com/metrico/gigapipe",
+        "cncf_status": null,
+        "original_text": "Polyglot observability warehouse for logs, metrics, traces and profiles, built on ClickHouse. Ingests OpenTelemetry, Loki, Prometheus, Tempo, Pyroscope, InfluxDB, Elastic and Datadog formats, and serves them back over LogQL, PromQL, TraceQL and FlameQL to native Grafana and Perses datasources, or any UI that speaks those standards.",
+        "fact_source": "https://gigapipe.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Gigapipe",
+            "homepage_url": "https://gigapipe.com",
+            "repository_url": "https://github.com/metrico/gigapipe"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gonzo",
+      "source_name": "Gonzo",
+      "current": {
+        "display_name": "Gonzo",
+        "homepage_url": "https://www.controltheory.com/gonzo/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Gonzo — это мощный пользовательский интерфейс терминала для анализа журналов в реальном времени, вдохновленный k9s. Анализируйте потоки журналов с помощью красивых диаграмм, аналитических данных на основе искусственного интеллекта и расширенной фильтрации — и все это с вашего терминала.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.controltheory.com/gonzo/",
+        "repository_url": "https://github.com/control-theory/gonzo",
+        "cncf_status": null,
+        "original_text": "Gonzo is a powerful, real-time log analysis terminal UI inspired by k9s. Analyze log streams with beautiful charts, AI-powered insights, and advanced filtering – all from your terminal.",
+        "fact_source": "https://www.controltheory.com/gonzo/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Gonzo",
+            "homepage_url": "https://www.controltheory.com/gonzo/",
+            "repository_url": "https://github.com/control-theory/gonzo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "google-stackdriver",
+      "source_name": "Google Stackdriver",
+      "current": {
+        "display_name": "Google Stackdriver",
+        "homepage_url": "https://cloud.google.com/products/operations",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Stackdriver объединяет метрики, журналы и события из инфраструктуры, предоставляя разработчикам и операторам богатый набор наблюдаемых сигналов, которые ускоряют анализ первопричин и сокращают среднее время устранения проблем (MTTR).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloud.google.com/products/operations",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Stackdriver aggregates metrics, logs, and events from infrastructure, giving developers and operators a rich set of observable signals that speed root-cause analysis and reduce mean time to resolution (MTTR).",
+        "fact_source": "https://cloud.google.com/products/operations",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Google Stackdriver",
+            "homepage_url": "https://cloud.google.com/products/operations",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "grafana",
+      "source_name": "Grafana",
+      "current": {
+        "display_name": "Grafana",
+        "homepage_url": "https://grafana.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Grafana позволяет вам запрашивать, визуализировать, оповещать и понимать ваши метрики независимо от того, где они хранятся. Создавайте, исследуйте и делитесь красивыми информационными панелями со своей командой и развивайте культуру, основанную на данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://grafana.com/",
+        "repository_url": "https://github.com/grafana/grafana",
+        "cncf_status": null,
+        "original_text": "Grafana allows you to query, visualize, alert on and understand your metrics no matter where they are stored. Create, explore, and share beautiful dashboards with your team and foster a data driven culture.",
+        "fact_source": "https://grafana.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Grafana",
+            "homepage_url": "https://grafana.com/",
+            "repository_url": "https://github.com/grafana/grafana"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "grafana-loki",
+      "source_name": "Grafana Loki",
+      "current": {
+        "display_name": "Grafana Loki",
+        "homepage_url": "https://grafana.com/oss/loki",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Loki — это горизонтально масштабируемая, высокодоступная, многопользовательская система агрегирования журналов, вдохновленная Prometheus. Он спроектирован так, чтобы быть очень экономичным и простым в эксплуатации. Он индексирует не содержимое журналов, а набор меток для каждого потока журналов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://grafana.com/oss/loki",
+        "repository_url": "https://github.com/grafana/loki",
+        "cncf_status": null,
+        "original_text": "Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus. It is designed to be very cost effective and easy to operate. It does not index the contents of the logs, but rather a set of labels for each log stream.",
+        "fact_source": "https://grafana.com/oss/loki",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Grafana Loki",
+            "homepage_url": "https://grafana.com/oss/loki",
+            "repository_url": "https://github.com/grafana/loki"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "grafana-mimir",
+      "source_name": "Grafana Mimir",
+      "current": {
+        "display_name": "Grafana Mimir",
+        "homepage_url": "https://grafana.com/oss/mimir",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Grafana Mimir позволяет масштабироваться до 1 миллиарда метрик и выше, обеспечивая высокую доступность, мультиарендность, надежное хранилище и невероятно быструю производительность запросов в течение длительных периодов времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://grafana.com/oss/mimir",
+        "repository_url": "https://github.com/grafana/mimir",
+        "cncf_status": null,
+        "original_text": "Grafana Mimir lets you scale to 1 billion metrics and beyond, with high availability, multi-tenancy, durable storage, and blazing fast query performance over long periods of time.",
+        "fact_source": "https://grafana.com/oss/mimir",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Grafana Mimir",
+            "homepage_url": "https://grafana.com/oss/mimir",
+            "repository_url": "https://github.com/grafana/mimir"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "grafana-pyroscope",
+      "source_name": "Grafana Pyroscope",
+      "current": {
+        "display_name": "Grafana Pyroscope",
+        "homepage_url": "https://grafana.com/oss/pyroscope",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Grafana Pyrscope — это база данных непрерывного профилирования с открытым исходным кодом, которая обеспечивает быстрое, масштабируемое, высокодоступное и эффективное хранение и обработку запросов. Это поможет вам лучше понять использование ресурсов в ваших приложениях вплоть до номера строки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://grafana.com/oss/pyroscope",
+        "repository_url": "https://github.com/grafana/pyroscope",
+        "cncf_status": null,
+        "original_text": "Grafana Pyroscope is an open source continuous profiling database that provides fast, scalable, highly available, and efficient storage and querying. This helps you get a better understanding of resource usage in your applications down to the line number.",
+        "fact_source": "https://grafana.com/oss/pyroscope",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Grafana Pyroscope",
+            "homepage_url": "https://grafana.com/oss/pyroscope",
+            "repository_url": "https://github.com/grafana/pyroscope"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "grafana-tempo",
+      "source_name": "Grafana Tempo",
+      "current": {
+        "display_name": "Grafana Tempo",
+        "homepage_url": "https://grafana.com/oss/tempo/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Grafana Tempo — это простой в использовании и крупномасштабный сервер распределенной трассировки с открытым исходным кодом. Tempo экономически эффективен, для работы требуется только хранилище объектов и глубоко интегрирован с Grafana, Prometheus и Loki. Tempo можно использовать с любым протоколом трассировки с открытым исходным кодом, включая Jaeger, Zipkin и OpenTelemetry.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://grafana.com/oss/tempo/",
+        "repository_url": "https://github.com/grafana/tempo",
+        "cncf_status": null,
+        "original_text": "Grafana Tempo is an open source, easy-to-use and high-scale distributed tracing backend. Tempo is cost-efficient, requiring only object storage to operate, and is deeply integrated with Grafana, Prometheus, and Loki. Tempo can be used with any of the open source tracing protocols, including Jaeger, Zipkin, and OpenTelemetry.",
+        "fact_source": "https://grafana.com/oss/tempo/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Grafana Tempo",
+            "homepage_url": "https://grafana.com/oss/tempo/",
+            "repository_url": "https://github.com/grafana/tempo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "graphite",
+      "source_name": "Graphite",
+      "current": {
+        "display_name": "Graphite",
+        "homepage_url": "https://graphiteapp.org/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Высокомасштабируемая графическая система в реальном времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://graphiteapp.org/",
+        "repository_url": "https://github.com/graphite-project/graphite-web",
+        "cncf_status": null,
+        "original_text": "A highly scalable real-time graphing system.",
+        "fact_source": "https://github.com/graphite-project/graphite-web",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Graphite",
+            "homepage_url": "https://graphiteapp.org/",
+            "repository_url": "https://github.com/graphite-project/graphite-web"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "graylog",
+      "source_name": "Graylog",
+      "current": {
+        "display_name": "Graylog",
+        "homepage_url": "https://www.graylog.org/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Бесплатное и открытое управление журналами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.graylog.org/",
+        "repository_url": "https://github.com/Graylog2/graylog2-server",
+        "cncf_status": null,
+        "original_text": "Free and open log management.",
+        "fact_source": "https://github.com/Graylog2/graylog2-server",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Graylog",
+            "homepage_url": "https://www.graylog.org/",
+            "repository_url": "https://github.com/Graylog2/graylog2-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "groundcover",
+      "source_name": "groundcover",
+      "current": {
+        "display_name": "groundcover",
+        "homepage_url": "https://groundcover.com",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Groundcover — это облачная платформа наблюдения на базе eBPF. Оно работает внутри облака клиента и обеспечивает полную видимость приложений, инфраструктуры, сетей и систем искусственного интеллекта без эксплуатационных затрат.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://groundcover.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "groundcover is a cloud native observability platform powered by eBPF. It runs inside the customer’s cloud and provides complete visibility into applications, infrastructure, networks and AI systems without operational overhead.",
+        "fact_source": "https://groundcover.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "groundcover",
+            "homepage_url": "https://groundcover.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "guance-cloud",
+      "source_name": "Guance Cloud",
+      "current": {
+        "display_name": "Guance Cloud",
+        "homepage_url": "https://guance.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Guance Cloud предлагает полнофункциональную платформу наблюдения для облачных рабочих процессов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://guance.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Guance Cloud offers a full-stack observability platform for cloud-based workflows.",
+        "fact_source": "https://guance.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Guance Cloud",
+            "homepage_url": "https://guance.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "harmonycloud",
+      "source_name": "harmonycloud",
+      "current": {
+        "display_name": "harmonycloud",
+        "homepage_url": "https://harmonycloud.cn",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Предоставление собственной облачной платформы мониторинга на основе eBPF, целью которой является обеспечение эффективной сортировки проблем.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://harmonycloud.cn",
+        "repository_url": "https://github.com/KindlingProject/kindling",
+        "cncf_status": null,
+        "original_text": "Provide eBPF-based cloud native monitoring platform, which aim to achieve efficient triage of issues",
+        "fact_source": "https://harmonycloud.cn",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "harmonycloud",
+            "homepage_url": "https://harmonycloud.cn",
+            "repository_url": "https://github.com/KindlingProject/kindling"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "headlamp",
+      "source_name": "Headlamp",
+      "current": {
+        "display_name": "Headlamp",
+        "homepage_url": "https://headlamp.dev",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Расширяемый многокластерный пользовательский интерфейс Kubernetes с открытым исходным кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://headlamp.dev",
+        "repository_url": "https://github.com/kubernetes-sigs/headlamp",
+        "cncf_status": "sandbox",
+        "original_text": "Extensible open source multi-cluster Kubernetes user interface",
+        "fact_source": "https://headlamp.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Headlamp",
+            "homepage_url": "https://headlamp.dev",
+            "repository_url": "https://github.com/kubernetes-sigs/headlamp"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "helios",
+      "source_name": "Helios",
+      "current": {
+        "display_name": "Helios",
+        "homepage_url": "https://www.gethelios.dev/",
+        "type": "платформа наблюдаемости распределённых приложений",
+        "summary_ru": "Helios объединяет трассировки, журналы и сведения о выполнении кода для исследования поведения сервисов. Инструмент помогает разработчикам воспроизводить путь операции, находить ошибки и использовать данные OpenTelemetry при отладке.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.gethelios.dev/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.gethelios.dev/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Helios",
+            "homepage_url": "https://www.gethelios.dev/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hertzbeat",
+      "source_name": "HertzBeat",
+      "current": {
+        "display_name": "HertzBeat",
+        "homepage_url": "https://hertzbeat.apache.org/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Apache HertzBeat (Incubating) — это система мониторинга в реальном времени с открытым исходным кодом, настраиваемым мониторингом, высокопроизводительным кластером и безагентными возможностями.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://hertzbeat.apache.org/",
+        "repository_url": "https://github.com/apache/hertzbeat",
+        "cncf_status": null,
+        "original_text": "Apache HertzBeat (Incubating) is an open-source, real-time monitoring system with custom monitoring, high performance cluster and agentless capabilities.",
+        "fact_source": "https://hertzbeat.apache.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "HertzBeat",
+            "homepage_url": "https://hertzbeat.apache.org/",
+            "repository_url": "https://github.com/apache/hertzbeat"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "holmesgpt",
+      "source_name": "HolmesGPT",
+      "current": {
+        "display_name": "HolmesGPT",
+        "homepage_url": "https://holmesgpt.dev",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "HolmesGPT — это агент искусственного интеллекта, который автоматизирует устранение неполадок в облаке, устраняет пробелы в знаниях путем изучения предупреждений, выполнения модулей Runbook и корреляции данных наблюдения на облачных платформах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://holmesgpt.dev",
+        "repository_url": "https://github.com/HolmesGPT/holmesgpt",
+        "cncf_status": "sandbox",
+        "original_text": "HolmesGPT is an AI agent that automates cloud-native troubleshooting, bridging knowledge gaps by investigating alerts, executing runbooks, and correlating observability data in cloud-native platforms.",
+        "fact_source": "https://holmesgpt.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "HolmesGPT",
+            "homepage_url": "https://holmesgpt.dev",
+            "repository_url": "https://github.com/HolmesGPT/holmesgpt"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "honeybadger",
+      "source_name": "Honeybadger",
+      "current": {
+        "display_name": "Honeybadger",
+        "homepage_url": "https://www.honeybadger.io/",
+        "type": "сервис мониторинга ошибок и доступности приложений",
+        "summary_ru": "Honeybadger собирает сведения об исключениях, сбоях фоновых заданий и недоступности сервисов. Оповещения и контекст ошибки помогают команде обнаруживать проблемы после выпуска и связывать их с конкретным кодом и окружением.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.honeybadger.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.honeybadger.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Honeybadger",
+            "homepage_url": "https://www.honeybadger.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

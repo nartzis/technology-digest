@@ -1,0 +1,1188 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-003",
+  "status": "assigned",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "kratix",
+    "kubara",
+    "kubean",
+    "kubectl-mcp-server",
+    "kubeedge",
+    "kubefirst",
+    "kubezoo",
+    "kusionstack",
+    "linuxkit",
+    "maas",
+    "manageiq",
+    "massdriver",
+    "meshery",
+    "metal3-io",
+    "mist-io",
+    "nmstate",
+    "omni",
+    "openstack",
+    "opentofu",
+    "openyurt",
+    "project-syn",
+    "pulumi",
+    "puppet",
+    "rundeck",
+    "runme-notebooks",
+    "salt-project",
+    "sdc",
+    "shifu",
+    "spinifex",
+    "terraform"
+  ],
+  "cards": [
+    {
+      "id": "kratix",
+      "source_name": "Kratix",
+      "current": {
+        "display_name": "Kratix",
+        "homepage_url": "https://www.kratix.io/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Kratix — это платформа с открытым исходным кодом для создания платформ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kratix.io/",
+        "repository_url": "https://github.com/syntasso/kratix",
+        "cncf_status": null,
+        "original_text": "Kratix is an open-source framework for building platforms",
+        "fact_source": "https://github.com/syntasso/kratix",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kratix",
+            "homepage_url": "https://www.kratix.io/",
+            "repository_url": "https://github.com/syntasso/kratix"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubara",
+      "source_name": "kubara",
+      "current": {
+        "display_name": "kubara",
+        "homepage_url": "https://kubara.io/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Единый двоичный инструмент CLI, написанный на Go, для загрузки, сборки и упаковки платформ Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubara.io/",
+        "repository_url": "https://github.com/kubara-io/kubara",
+        "cncf_status": null,
+        "original_text": "A single binary CLI tool written in Go to bootstrap, build, and package Kubernetes platforms.",
+        "fact_source": "https://kubara.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kubara",
+            "homepage_url": "https://kubara.io/",
+            "repository_url": "https://github.com/kubara-io/kubara"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubean",
+      "source_name": "Kubean",
+      "current": {
+        "display_name": "Kubean",
+        "homepage_url": "https://kubean-io.github.io/kubean/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Готовые цепочки инструментов управления жизненным циклом кластера на основе kubespray и другого механизма LCM кластера.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubean-io.github.io/kubean/",
+        "repository_url": "https://github.com/kubean-io/kubean",
+        "cncf_status": "sandbox",
+        "original_text": "Product ready cluster lifecycle management toolchains based on kubespray and other cluster LCM engine.",
+        "fact_source": "https://kubean-io.github.io/kubean/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubean",
+            "homepage_url": "https://kubean-io.github.io/kubean/",
+            "repository_url": "https://github.com/kubean-io/kubean"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubectl-mcp-server",
+      "source_name": "kubectl-mcp-server",
+      "current": {
+        "display_name": "kubectl-mcp-server",
+        "homepage_url": "https://github.com/rohitg00/kubectl-mcp-server",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Управление Kubernetes с использованием искусственного интеллекта с помощью протокола контекста модели (MCP) с более чем 220 инструментами для операций с кластерами естественного языка.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/rohitg00/kubectl-mcp-server",
+        "repository_url": "https://github.com/rohitg00/kubectl-mcp-server",
+        "cncf_status": null,
+        "original_text": "AI-native Kubernetes management through Model Context Protocol (MCP) with 220+ tools for natural language cluster operations.",
+        "fact_source": "https://github.com/rohitg00/kubectl-mcp-server",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kubectl-mcp-server",
+            "homepage_url": "https://github.com/rohitg00/kubectl-mcp-server",
+            "repository_url": "https://github.com/rohitg00/kubectl-mcp-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeedge",
+      "source_name": "KubeEdge",
+      "current": {
+        "display_name": "KubeEdge",
+        "homepage_url": "https://kubeedge.io/en/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Платформа собственных пограничных вычислений Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubeedge.io/en/",
+        "repository_url": "https://github.com/kubeedge/kubeedge",
+        "cncf_status": "graduated",
+        "original_text": "A Kubernetes Native Edge Computing Framework",
+        "fact_source": "https://kubeedge.io/en/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeEdge",
+            "homepage_url": "https://kubeedge.io/en/",
+            "repository_url": "https://github.com/kubeedge/kubeedge"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubefirst",
+      "source_name": "Kubefirst",
+      "current": {
+        "display_name": "Kubefirst",
+        "homepage_url": "https://docs.kubefirst.com",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Мгновенно оперативные платформы gitops с открытым исходным кодом для команд разработки платформ, инфраструктуры и программного обеспечения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.kubefirst.com",
+        "repository_url": "https://github.com/kubefirst/kubefirst",
+        "cncf_status": null,
+        "original_text": "Instant operational open source gitops platforms for platform engineering, infrastructure, and software teams",
+        "fact_source": "https://docs.kubefirst.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubefirst",
+            "homepage_url": "https://docs.kubefirst.com",
+            "repository_url": "https://github.com/kubefirst/kubefirst"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubezoo",
+      "source_name": "KubeZoo",
+      "current": {
+        "display_name": "KubeZoo",
+        "homepage_url": "https://kubewharf.github.io",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "легкий многопользовательский шлюз Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubewharf.github.io",
+        "repository_url": "https://github.com/kubewharf/kubezoo",
+        "cncf_status": null,
+        "original_text": "a lightweight kubernetes multi-tenancy gateway.",
+        "fact_source": "https://github.com/kubewharf/kubezoo",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeZoo",
+            "homepage_url": "https://kubewharf.github.io",
+            "repository_url": "https://github.com/kubewharf/kubezoo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kusionstack",
+      "source_name": "KusionStack",
+      "current": {
+        "display_name": "KusionStack",
+        "homepage_url": "https://kusionstack.io/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Декларативный оркестратор платформы на основе намерений для внутренней платформы разработчиков (IDP)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kusionstack.io/",
+        "repository_url": "https://github.com/KusionStack/kusion",
+        "cncf_status": "sandbox",
+        "original_text": "Declarative Intent Driven Platform Orchestrator for Internal Developer Platform (IDP)",
+        "fact_source": "https://kusionstack.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KusionStack",
+            "homepage_url": "https://kusionstack.io/",
+            "repository_url": "https://github.com/KusionStack/kusion"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "linuxkit",
+      "source_name": "LinuxKit",
+      "current": {
+        "display_name": "LinuxKit",
+        "homepage_url": "https://github.com/linuxkit/linuxkit",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Набор инструментов для создания безопасных, портативных и экономичных операционных систем для контейнеров.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/linuxkit/linuxkit",
+        "repository_url": "https://github.com/linuxkit/linuxkit",
+        "cncf_status": null,
+        "original_text": "A toolkit for building secure, portable and lean operating systems for containers",
+        "fact_source": "https://github.com/linuxkit/linuxkit",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LinuxKit",
+            "homepage_url": "https://github.com/linuxkit/linuxkit",
+            "repository_url": "https://github.com/linuxkit/linuxkit"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "maas",
+      "source_name": "MAAS",
+      "current": {
+        "display_name": "MAAS",
+        "homepage_url": "https://maas.io/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Самостоятельная удаленная установка Windows, CentOS, ESXi и Ubuntu на реальных серверах превращает ваш центр обработки данных в «голое железо» облако.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://maas.io/",
+        "repository_url": "https://github.com/canonical/maas",
+        "cncf_status": null,
+        "original_text": "Self-service, remote installation of Windows, CentOS, ESXi and Ubuntu on real servers turns your data center into a bare-metal cloud.",
+        "fact_source": "https://maas.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MAAS",
+            "homepage_url": "https://maas.io/",
+            "repository_url": "https://github.com/canonical/maas"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "manageiq",
+      "source_name": "ManageIQ",
+      "current": {
+        "display_name": "ManageIQ",
+        "homepage_url": "https://www.manageiq.org/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Платформа управления с открытым исходным кодом ManageIQ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.manageiq.org/",
+        "repository_url": "https://github.com/ManageIQ/manageiq",
+        "cncf_status": null,
+        "original_text": "ManageIQ Open-Source Management Platform.",
+        "fact_source": "https://github.com/ManageIQ/manageiq",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ManageIQ",
+            "homepage_url": "https://www.manageiq.org/",
+            "repository_url": "https://github.com/ManageIQ/manageiq"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "massdriver",
+      "source_name": "Massdriver",
+      "current": {
+        "display_name": "Massdriver",
+        "homepage_url": "https://www.massdriver.cloud/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Massdriver — это внутренняя платформа разработчиков и оркестратор платформ. Команды платформы публикуют Terraform, OpenTofu и Helm, которые они уже записывают в каталог; разработчики и агенты ИИ снабжают его с помощью политики, применяемой перед каждым развертыванием. Самостоятельный или управляемый.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.massdriver.cloud/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Massdriver is an internal developer platform and platform orchestrator. Platform teams publish the Terraform, OpenTofu, and Helm they already write to a catalog; developers and AI agents provision from it with policy enforced before every deploy. Self-hosted or managed.",
+        "fact_source": "https://www.massdriver.cloud/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Massdriver",
+            "homepage_url": "https://www.massdriver.cloud/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "meshery",
+      "source_name": "Meshery",
+      "current": {
+        "display_name": "Meshery",
+        "homepage_url": "https://meshery.io",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Инфраструктура по дизайну",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://meshery.io",
+        "repository_url": "https://github.com/meshery/meshery",
+        "cncf_status": "incubating",
+        "original_text": "Infrastructure by Design",
+        "fact_source": "https://meshery.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Meshery",
+            "homepage_url": "https://meshery.io",
+            "repository_url": "https://github.com/meshery/meshery"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "metal3-io",
+      "source_name": "metal3-io",
+      "current": {
+        "display_name": "metal3-io",
+        "homepage_url": "https://metal3.io/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Metal3.io стремится использовать технологии подготовки хостов без операционной системы, чтобы предоставить собственный API Kubernetes для управления хостами без операционной системы через стек подготовки, который также работает в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://metal3.io/",
+        "repository_url": "https://github.com/metal3-io/baremetal-operator",
+        "cncf_status": "incubating",
+        "original_text": "Metal3.io aims to build on baremetal host provisioning technologies to provide a Kubernetes native API for managing bare metal hosts via a provisioning stack that is also running on Kubernetes.",
+        "fact_source": "https://metal3.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "metal3-io",
+            "homepage_url": "https://metal3.io/",
+            "repository_url": "https://github.com/metal3-io/baremetal-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mist-io",
+      "source_name": "Mist.io",
+      "current": {
+        "display_name": "Mist.io",
+        "homepage_url": "https://mist.io/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Mist — это мультиоблачная платформа управления с открытым исходным кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mist.io/",
+        "repository_url": "https://github.com/mistio/mist-ce",
+        "cncf_status": null,
+        "original_text": "Mist is an open source, multicloud management platform",
+        "fact_source": "https://github.com/mistio/mist-ce",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mist.io",
+            "homepage_url": "https://mist.io/",
+            "repository_url": "https://github.com/mistio/mist-ce"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nmstate",
+      "source_name": "NMstate",
+      "current": {
+        "display_name": "NMstate",
+        "homepage_url": "https://nmstate.io/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "NMstate — это библиотека с сопутствующим инструментом командной строки, которая декларативно управляет настройками сети хоста. При использовании в среде Kubernetes он позволяет выполнять декларативную настройку сети узлов через API Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nmstate.io/",
+        "repository_url": "https://github.com/nmstate/nmstate",
+        "cncf_status": "sandbox",
+        "original_text": "NMstate is a library with an accompanying command line tool that manages host networking settings in a declarative manner. When used in the Kubernetes environment it allows for declarative node network configuration through the Kubernetes API.",
+        "fact_source": "https://nmstate.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NMstate",
+            "homepage_url": "https://nmstate.io/",
+            "repository_url": "https://github.com/nmstate/nmstate"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "omni",
+      "source_name": "Omni",
+      "current": {
+        "display_name": "Omni",
+        "homepage_url": "https://siderolabs.com/omni",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Omni — это оркестратор Kubernetes для «голого железа» и периферийных сред. Он управляет полным жизненным циклом ОС и Kubernetes с помощью Talos Linux, а также удаленным управлением с помощью проводной связи.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://siderolabs.com/omni",
+        "repository_url": "https://github.com/siderolabs/omni",
+        "cncf_status": null,
+        "original_text": "Omni is a Kubernetes orchestrator for bare metal and edge environments. It manages full OS and Kubernetes lifecycles with Talos Linux and remote management with wireguard communication.",
+        "fact_source": "https://siderolabs.com/omni",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Omni",
+            "homepage_url": "https://siderolabs.com/omni",
+            "repository_url": "https://github.com/siderolabs/omni"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openstack",
+      "source_name": "OpenStack",
+      "current": {
+        "display_name": "OpenStack",
+        "homepage_url": "https://www.openstack.org/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Развернуто тысячами. Проверенное масштабное производство. OpenStack — это набор программных компонентов, которые предоставляют общие сервисы для облачной инфраструктуры.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.openstack.org/",
+        "repository_url": "https://github.com/openstack/openstack",
+        "cncf_status": null,
+        "original_text": "Deployed by thousands. Proven production at scale. OpenStack is a set of software components that provide common services for cloud infrastructure.",
+        "fact_source": "https://www.openstack.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenStack",
+            "homepage_url": "https://www.openstack.org/",
+            "repository_url": "https://github.com/openstack/openstack"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opentofu",
+      "source_name": "OpenTofu",
+      "current": {
+        "display_name": "OpenTofu",
+        "homepage_url": "https://opentofu.org/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "OpenTofu — это инфраструктура с открытым исходным кодом в качестве инструмента кода, который позволяет пользователям безопасно и предсказуемо предоставлять облачную и локальную инфраструктуру и управлять ею. Это управляемая сообществом версия Terraform, которая поддерживает обратную совместимость, предлагая при этом расширенные функции и стабильность.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opentofu.org/",
+        "repository_url": "https://github.com/opentofu/opentofu",
+        "cncf_status": "sandbox",
+        "original_text": "OpenTofu is an open source infrastructure as code tool that enables users to safely and predictably provision and manage cloud and on-prem infrastructure. It's a community-driven fork of Terraform that maintains backward compatibility while offering enhanced features, stability.",
+        "fact_source": "https://opentofu.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenTofu",
+            "homepage_url": "https://opentofu.org/",
+            "repository_url": "https://github.com/opentofu/opentofu"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openyurt",
+      "source_name": "OpenYurt",
+      "current": {
+        "display_name": "OpenYurt",
+        "homepage_url": "https://openyurt.io/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Открытая платформа, которая расширяет возможности Kubernetes до Edge.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openyurt.io/",
+        "repository_url": "https://github.com/openyurtio/openyurt",
+        "cncf_status": "incubating",
+        "original_text": "An open platform that extends upstream Kubernetes to Edge.",
+        "fact_source": "https://openyurt.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenYurt",
+            "homepage_url": "https://openyurt.io/",
+            "repository_url": "https://github.com/openyurtio/openyurt"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "project-syn",
+      "source_name": "Project Syn",
+      "current": {
+        "display_name": "Project Syn",
+        "homepage_url": "https://syn.tools/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Commodore обеспечивает продуманное управление реестрами и шаблонами Kapitan с учетом интересов арендаторов. Commodore использует Kapitan для выполнения тяжелой работы по шаблонам рендеринга и решения иерархической структуры конфигурации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://syn.tools/",
+        "repository_url": "https://github.com/projectsyn/commodore",
+        "cncf_status": null,
+        "original_text": "Commodore provides opinionated tenant-aware management of Kapitan inventories and templates. Commodore uses Kapitan for the heavy lifting of rendering templates and resolving a hierachical configuration structure.",
+        "fact_source": "https://github.com/projectsyn/commodore",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Project Syn",
+            "homepage_url": "https://syn.tools/",
+            "repository_url": "https://github.com/projectsyn/commodore"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pulumi",
+      "source_name": "Pulumi",
+      "current": {
+        "display_name": "Pulumi",
+        "homepage_url": "https://www.pulumi.com/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Пулуми - Инфраструктура как код на любом языке программирования 🚀",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.pulumi.com/",
+        "repository_url": "https://github.com/pulumi/pulumi",
+        "cncf_status": null,
+        "original_text": "Pulumi - Infrastructure as Code in any programming language 🚀",
+        "fact_source": "https://github.com/pulumi/pulumi",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pulumi",
+            "homepage_url": "https://www.pulumi.com/",
+            "repository_url": "https://github.com/pulumi/pulumi"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "puppet",
+      "source_name": "Puppet",
+      "current": {
+        "display_name": "Puppet",
+        "homepage_url": "https://puppet.com/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Perforce Puppet — это ведущая современная инфраструктурная платформа для автоматизации, управления конфигурациями, DevSecOps, обеспечения соответствия требованиям, CI/CD, установки исправлений и многого другого.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://puppet.com/",
+        "repository_url": "https://github.com/puppetlabs/puppet",
+        "cncf_status": null,
+        "original_text": "Perforce Puppet is the leading modern infrastructure ops platform for automation, configuration management, DevSecOps, compliance, CI/CD, patching & more.",
+        "fact_source": "https://www.puppet.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Puppet",
+            "homepage_url": "https://puppet.com/",
+            "repository_url": "https://github.com/puppetlabs/puppet"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rundeck",
+      "source_name": "Rundeck",
+      "current": {
+        "display_name": "Rundeck",
+        "homepage_url": "https://www.rundeck.com/open-source",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Включите операции самообслуживания: предоставьте определенным пользователям доступ к существующим инструментам, службам и сценариям.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.rundeck.com/open-source",
+        "repository_url": "https://github.com/rundeck/rundeck",
+        "cncf_status": null,
+        "original_text": "Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts",
+        "fact_source": "https://github.com/rundeck/rundeck",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Rundeck",
+            "homepage_url": "https://www.rundeck.com/open-source",
+            "repository_url": "https://github.com/rundeck/rundeck"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "runme-notebooks",
+      "source_name": "Runme Notebooks",
+      "current": {
+        "display_name": "Runme Notebooks",
+        "homepage_url": "https://runme.dev/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Набор инструментов, который превращает Markdown в интерактивные, облачные и работоспособные приложения Notebook для DevOps.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://runme.dev/",
+        "repository_url": "https://github.com/runmedev/runme",
+        "cncf_status": "sandbox",
+        "original_text": "A toolchain that turns Markdown into interactive, cloud-native, runnable Notebook experiences for DevOps.",
+        "fact_source": "https://runme.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Runme Notebooks",
+            "homepage_url": "https://runme.dev/",
+            "repository_url": "https://github.com/runmedev/runme"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "salt-project",
+      "source_name": "Salt Project",
+      "current": {
+        "display_name": "Salt Project",
+        "homepage_url": "https://saltproject.io",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Программное обеспечение для автоматизации управления и настройки инфраструктуры и приложений в любом масштабе.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://saltproject.io",
+        "repository_url": "https://github.com/saltstack/salt",
+        "cncf_status": null,
+        "original_text": "Software to automate the management and configuration of infrastructure and applications at scale.",
+        "fact_source": "https://github.com/saltstack/salt",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Salt Project",
+            "homepage_url": "https://saltproject.io",
+            "repository_url": "https://github.com/saltstack/salt"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sdc",
+      "source_name": "SDC",
+      "current": {
+        "display_name": "SDC",
+        "homepage_url": "https://docs.sdcio.dev/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "SDC (конфигурация на основе схемы) предоставляет любую конфигурацию на основе схемы как ресурсы Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.sdcio.dev/",
+        "repository_url": "https://github.com/sdcio/docs",
+        "cncf_status": "sandbox",
+        "original_text": "SDC (Schema Driven Configuration) exposes any schema based configuration as Kubernetes resources.",
+        "fact_source": "https://docs.sdcio.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SDC",
+            "homepage_url": "https://docs.sdcio.dev/",
+            "repository_url": "https://github.com/sdcio/docs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "shifu",
+      "source_name": "Shifu",
+      "current": {
+        "display_name": "Shifu",
+        "homepage_url": "https://shifu.dev/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Shifu — это облачная среда разработки Интернета вещей следующего поколения, которая может в 10 раз ускорить разработку программного обеспечения для Интернета вещей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://shifu.dev/",
+        "repository_url": "https://github.com/edgenesis/shifu",
+        "cncf_status": null,
+        "original_text": "Shifu is the next generation cloud native IoT development framework that could 10X your IoT software development",
+        "fact_source": "https://shifu.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Shifu",
+            "homepage_url": "https://shifu.dev/",
+            "repository_url": "https://github.com/edgenesis/shifu"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spinifex",
+      "source_name": "Spinifex",
+      "current": {
+        "display_name": "Spinifex",
+        "homepage_url": "https://mulgadc.com/spinifex",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Spinifex — это AWS-совместимое облако с открытым исходным кодом для «голого железа», периферийного и локального оборудования. Он реализует API-интерфейсы EC2, VPC, S3, EKS и RDS, поэтому существующие рабочие процессы AWS CLI, SDK и Terraform работают без изменений на ваших собственных серверах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mulgadc.com/spinifex",
+        "repository_url": "https://github.com/mulgadc/spinifex",
+        "cncf_status": null,
+        "original_text": "Spinifex is an open source, AWS-compatible cloud for bare-metal, edge and on-premise hardware. It implements the EC2, VPC, S3, EKS and RDS APIs, so existing AWS CLI, SDK and Terraform workflows run unchanged on your own servers.",
+        "fact_source": "https://mulgadc.com/spinifex",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Spinifex",
+            "homepage_url": "https://mulgadc.com/spinifex",
+            "repository_url": "https://github.com/mulgadc/spinifex"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "terraform",
+      "source_name": "Terraform",
+      "current": {
+        "display_name": "Terraform",
+        "homepage_url": "https://www.terraform.io/",
+        "type": "инструмент инфраструктуры как кода",
+        "summary_ru": "Terraform описывает инфраструктуру в декларативных файлах конфигурации и применяет изменения через API поставщиков. Команда хранит эти файлы в системе контроля версий и проверяет изменения перед применением.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.terraform.io/",
+        "repository_url": "https://github.com/hashicorp/terraform",
+        "cncf_status": null,
+        "original_text": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+        "fact_source": "https://github.com/hashicorp/terraform",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Terraform",
+            "homepage_url": "https://www.terraform.io/",
+            "repository_url": "https://github.com/hashicorp/terraform"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

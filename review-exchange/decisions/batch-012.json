@@ -1,0 +1,614 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-012",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-012.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 43,
+    "revise": 23,
+    "confirmed": 6,
+    "uncertain": 1,
+    "deferred": 1,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "interlink",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/interlink-hq/interLink",
+          "quote": "execution of a Kubernetes pod on any remote resource capable of managing a Container execution lifecycle",
+          "supports": "В Container Runtime делегирует запуск удалённой среде. В Installable Platform устанавливается как компонент расширения кластера."
+        }
+      ]
+    },
+    {
+      "id": "isulad",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "homepage_url",
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://atomgit.com/openeuler/iSulad",
+          "quote": "iSulad is a light weight container runtime daemon which is designed for IOT and Cloud infrastructure.",
+          "supports": "В обеих рубриках запускает контейнеры на узле. Старый адрес проекта сообщает о переносе на AtomGit."
+        }
+      ]
+    },
+    {
+      "id": "kata-containers",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kata-containers/kata-containers",
+          "quote": "lightweight Virtual Machines (VMs) that feel and perform like containers",
+          "supports": "В обеих рубриках обеспечивает изоляцию при запуске контейнеров, в том числе для ИИ-нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "kuasar",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/kuasar-io/kuasar",
+          "quote": "A multi-sandbox container runtime",
+          "supports": "В обеих рубриках предоставляет единый слой запуска нагрузок с разными механизмами изоляции."
+        }
+      ]
+    },
+    {
+      "id": "lima",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/lima-vm/lima",
+          "quote": "launches Linux virtual machines with automatic file sharing and port forwarding",
+          "supports": "Предоставляет гостевую Linux-среду для запуска контейнерных инструментов на компьютере разработчика."
+        }
+      ]
+    },
+    {
+      "id": "lxd",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "homepage_url",
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://documentation.ubuntu.com/lxd/latest/",
+          "quote": "LXD runs workloads on system containers or virtual machines.",
+          "supports": "Управляет жизненным циклом системных контейнеров и виртуальных машин. Исходная страница проекта Linux Containers представляет другой набор технологий."
+        }
+      ]
+    },
+    {
+      "id": "podman-container-tools",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://docs.podman.io/en/latest/",
+          "quote": "Podman is a daemonless, open source, Linux native tool",
+          "supports": "Набор охватывает запуск, сборку и перенос образов. Свойства Podman не следует обобщать на каждый режим всех утилит."
+        }
+      ]
+    },
+    {
+      "id": "runc",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/opencontainers/runc",
+          "quote": "a CLI tool for spawning and running containers on Linux according to the OCI specification.",
+          "supports": "В обеих рубриках выполняет запуск OCI-контейнеров на узле Linux."
+        }
+      ]
+    },
+    {
+      "id": "singularity",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "homepage_url",
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/sylabs/singularity",
+          "quote": "SingularityCE is the Community Edition of Singularity",
+          "supports": "Обе рубрики относятся к запуску вычислительных контейнеров. Репозиторий в задании архивирует ветвь проекта Apptainer, а сайт Sylabs обозначает SingularityCE."
+        }
+      ]
+    },
+    {
+      "id": "smartos",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.tritondatacenter.com/smartos",
+          "quote": "SmartOS on its own is a hypervisor.",
+          "supports": "В рубрике Container Runtime работает на уровне ОС и гипервизора."
+        }
+      ]
+    },
+    {
+      "id": "stratovirt",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "sysbox",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/nestybox/sysbox",
+          "quote": "Sysbox was forked from the excellent",
+          "supports": "Запуск системных контейнеров с изоляцией на уровне среды выполнения."
+        }
+      ]
+    },
+    {
+      "id": "urunc",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/urunc-dev/urunc",
+          "quote": "Unikernels are packaged inside OCI-compatible images",
+          "supports": "Интеграция специализированных нагрузок в контейнерный процесс доставки."
+        }
+      ]
+    },
+    {
+      "id": "virtual-kubelet",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/virtual-kubelet/virtual-kubelet",
+          "quote": "connecting Kubernetes to other APIs",
+          "supports": "В Container Runtime связывает оркестратор с исполнителем. В Installable Platform устанавливается как компонент расширения кластера."
+        }
+      ]
+    },
+    {
+      "id": "vsphere-pods",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://blogs.vmware.com/cloud-foundation/2026/05/05/platform-security-vcf-9-1/",
+          "quote": "run containers directly inside ESX-managed VMs",
+          "supports": "Запуск контейнеров в отдельной виртуальной машине на уровне vSphere."
+        }
+      ]
+    },
+    {
+      "id": "wasmedge-runtime",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/WasmEdge/WasmEdge",
+          "quote": "extensible WebAssembly runtime for cloud native, edge, and decentralized applications.",
+          "supports": "В Container Runtime и Workload Runtime служит исполнителем Wasm-модулей. В Wasm Runtimes это основная роль. В Application Frameworks предоставляет среду запуска для приложений и расширений."
+        }
+      ]
+    },
+    {
+      "id": "youki",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/youki-dev/youki",
+          "quote": "Rust is one of the best languages to implement the oci-runtime spec.",
+          "supports": "Низкоуровневый OCI-исполнитель процессов контейнера на Linux."
+        }
+      ]
+    },
+    {
+      "id": "antrea",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/antrea-io/antrea",
+          "quote": "Antrea relies on Open vSwitch to implement all networking functions",
+          "supports": "Межузловая сеть и правила передачи трафика Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "aviatrix",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://www.aviatrix.com/",
+          "quote": "Zero Trust Network Segmentation",
+          "supports": "Сетевой уровень облачной инфраструктуры с централизованным контролем связности и сегментации."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://www.aviatrix.com/"
+      }
+    },
+    {
+      "id": "chelsio-t6-unified-wire-100gbe-adapters",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://www.chelsio.com/wp-content/uploads/resources/Chelsio-Terminator-6-Brief.pdf",
+          "quote": "sixth-generation TCP offload (TOE) design",
+          "supports": "Аппаратные адаптеры серверного уровня с разгрузкой сетевых протоколов."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://www.chelsio.com/wp-content/uploads/resources/Chelsio-Terminator-6-Brief.pdf"
+      }
+    },
+    {
+      "id": "cilium",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/cilium/cilium",
+          "quote": "eBPF-based Networking, Security, and Observability",
+          "supports": "В общей сети подключает поды и контролирует трафик. В ИИ-инфраструктуре предоставляет сетевой слой Kubernetes для вычислительных нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "container-network-interface-cni",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/containernetworking/cni",
+          "quote": "a specification and libraries for writing plugins to configure network interfaces in Linux containers",
+          "supports": "Обе рубрики описывают интерфейс подключения к сети, в том числе для контейнеров с ИИ-нагрузками."
+        }
+      ]
+    },
+    {
+      "id": "cumulus",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "homepage_url",
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.nvidia.com/en-us/networking/ethernet-switching/cumulus-linux/",
+          "quote": "open network operating system",
+          "supports": "Сетевым оборудованием управляет Cumulus Linux. NVIDIA Spectrum обозначает аппаратную линейку."
+        }
+      ]
+    },
+    {
+      "id": "fd-io",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/FDio/vpp",
+          "quote": "a high performance, packet-processing stack that can run on commodity CPUs.",
+          "supports": "VPP работает в тракте передачи сетевых пакетов. Репозиторий представляет его реализацию."
+        }
+      ]
+    },
+    {
+      "id": "flannel",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/flannel-io/flannel",
+          "quote": "providing a layer 3 IPv4 network between multiple nodes in a cluster.",
+          "supports": "Межузловая сеть Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "guardicore-centra",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "homepage_url",
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.akamai.com/products/akamai-guardicore-segmentation",
+          "quote": "See what’s communicating in your network",
+          "supports": "Наблюдает за потоками и ограничивает сетевой обмен."
+        }
+      ]
+    },
+    {
+      "id": "isovalent",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://isovalent.com/",
+          "quote": "the creators of Cilium, Tetragon, and eBPF.",
+          "supports": "Запись обозначает поставщика. Сетевую роль в его портфеле выполняет Cilium."
+        }
+      ]
+    },
+    {
+      "id": "kilo",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/squat/kilo",
+          "quote": "multi-cloud network overlay built on WireGuard and designed for Kubernetes",
+          "supports": "Межузловая сеть Kubernetes поверх существующей инфраструктуры."
+        }
+      ]
+    },
+    {
+      "id": "kube-ovn",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeovn/kube-ovn",
+          "quote": "integrates OVN-based Network Virtualization with Kubernetes.",
+          "supports": "Виртуализация и разделение сетей Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "kube-router",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/cloudnativelabs/kube-router",
+          "quote": "BGP for inter-node Pod networking and IPVS for load balanced proxy Services",
+          "supports": "Межузловая маршрутизация и балансировка сервисного трафика."
+        }
+      ]
+    }
+  ]
+}

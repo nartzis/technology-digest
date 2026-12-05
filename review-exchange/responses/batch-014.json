@@ -1,0 +1,880 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-014",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T07:16:28.135330+00:00",
+  "completed_at": "2026-12-04T07:26:10.761164+00:00",
+  "results": [
+    {
+      "id": "fluid",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оркестратор наборов данных для Kubernetes",
+      "proposed_summary_ru": "Fluid описывает наборы данных и управляет их доступностью рядом с вычислительными нагрузками Kubernetes. Кэширование помогает повторно использовать данные без постоянного обращения к исходному хранилищу.",
+      "evidence": [
+        {
+          "url": "https://github.com/fluid-cloudnative/fluid",
+          "quote": "Kubernetes-native Distributed Dataset Orchestrator and Accelerator for data-intensive applications",
+          "supports": "В оркестрации координирует доступ задач к наборам данных. В архитектуре данных работает между источником и приложением."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации координирует доступ задач к наборам данных. В архитектуре данных работает между источником и приложением."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации координирует доступ задач к наборам данных. В архитектуре данных работает между источником и приложением."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "godel-scheduler",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "планировщик сервисов и пакетных заданий Kubernetes",
+      "proposed_summary_ru": "Gödel Scheduler размещает на узлах Kubernetes как постоянно работающие сервисы, так и пакетные задачи. Это позволяет управлять обоими видами нагрузок в одном кластере.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/godel-scheduler",
+          "quote": "a unified scheduler for online and offline tasks",
+          "supports": "Размещает сервисы и пакетные задания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Размещает сервисы и пакетные задания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hami",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система совместного использования ускорителей Kubernetes",
+      "proposed_summary_ru": "HAMi помогает нескольким рабочим нагрузкам Kubernetes использовать ресурсы одного ускорителя. Платформа учитывает запрошенные ресурсы устройства при размещении задач.",
+      "evidence": [
+        {
+          "url": "https://github.com/Project-HAMi/HAMi",
+          "quote": "Heterogeneous GPU Sharing on Kubernetes",
+          "supports": "В общей рубрике участвует в размещении нагрузок. В ИИ-рубрике распределяет ресурсы ускорителей между задачами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общей рубрике участвует в размещении нагрузок. В ИИ-рубрике распределяет ресурсы ускорителей между задачами."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общей рубрике участвует в размещении нагрузок. В ИИ-рубрике распределяет ресурсы ускорителей между задачами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "isscloud",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://www.isoftstone.com/ не удалось идентифицировать продукт ISSCloud и подтвердить соответствие названия описанию Multi-cloud Management System."
+        }
+      ],
+      "comment": "В доступных материалах https://www.isoftstone.com/ не удалось идентифицировать продукт ISSCloud и подтвердить соответствие названия описанию Multi-cloud Management System."
+    },
+    {
+      "id": "k0rdent",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления парком кластеров Kubernetes",
+      "proposed_summary_ru": "k0rdent создаёт и сопровождает кластеры по декларативному описанию через управляющий кластер. Платформенная команда может стандартизировать их конфигурацию и подключаемые сервисы.",
+      "evidence": [
+        {
+          "url": "https://github.com/k0rdent/k0rdent",
+          "quote": "a declarative approach to cluster management using the principles of the Kubernetes Cluster API",
+          "supports": "В оркестрации управляет парком кластеров. В двух сертификационных рубриках требуется привязка к конкретной поставке и версии; репозиторий описывает систему управления."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет парком кластеров. В двух сертификационных рубриках требуется привязка к конкретной поставке и версии; репозиторий описывает систему управления."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет парком кластеров. В двух сертификационных рубриках требуется привязка к конкретной поставке и версии; репозиторий описывает систему управления."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет парком кластеров. В двух сертификационных рубриках требуется привязка к конкретной поставке и версии; репозиторий описывает систему управления."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "k0s",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Kubernetes для Linux",
+      "proposed_summary_ru": "k0s поставляет компоненты для создания кластера Kubernetes в одном исполняемом файле. Дистрибутив опирается на ядро Linux и не требует отдельной установки большинства компонентов кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/k0sproject/k0s",
+          "quote": "no host OS deps besides the kernel",
+          "supports": "В оркестрации и платформенных размещениях предоставляет дистрибутив Kubernetes. Статус сертификации применим к конкретному выпуску, а роль ИИ зависит от развернутых дополнений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации и платформенных размещениях предоставляет дистрибутив Kubernetes. Статус сертификации применим к конкретному выпуску, а роль ИИ зависит от развернутых дополнений."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации и платформенных размещениях предоставляет дистрибутив Kubernetes. Статус сертификации применим к конкретному выпуску, а роль ИИ зависит от развернутых дополнений."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации и платформенных размещениях предоставляет дистрибутив Kubernetes. Статус сертификации применим к конкретному выпуску, а роль ИИ зависит от развернутых дополнений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "k2s",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Kubernetes для Windows-хостов",
+      "proposed_summary_ru": "K2s предоставляет Kubernetes на хостах Windows. Его используют для переноса приложений Windows в кластер и запуска рабочих нагрузок в смешанных средах.",
+      "evidence": [
+        {
+          "url": "https://github.com/k2s-project/k2s",
+          "quote": "Kubernetes distribution for Windows Hosts",
+          "supports": "Предоставляет среду Kubernetes для нагрузок Windows и Linux."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет среду Kubernetes для нагрузок Windows и Linux."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kai-scheduler",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "планировщик ИИ-нагрузок для Kubernetes",
+      "proposed_summary_ru": "KAI Scheduler размещает ИИ-нагрузки в Kubernetes с учётом доступных вычислительных ресурсов и ускорителей. Он помогает распределять ресурсы между задачами кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/kai-scheduler/KAI-Scheduler",
+          "quote": "an open source Kubernetes Native scheduler for AI workloads at large scale",
+          "supports": "В обеих рубриках планирует размещение задач, в ИИ-инфраструктуре учитывает ускорители."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках планирует размещение задач, в ИИ-инфраструктуре учитывает ускорители."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках планирует размещение задач, в ИИ-инфраструктуре учитывает ускорители."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "karmada",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система оркестрации нескольких кластеров Kubernetes",
+      "proposed_summary_ru": "Karmada распределяет ресурсы приложений по нескольким кластерам Kubernetes. Команды задают правила выбора кластеров и распределения экземпляров.",
+      "evidence": [
+        {
+          "url": "https://github.com/karmada-io/karmada",
+          "quote": "Propagation(placement) Policy API to define multi-cluster scheduling and spreading requirements.",
+          "supports": "В общей рубрике размещает приложения по кластерам. В ИИ-рубрике может распределять ресурсы ИИ-приложений между кластерами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общей рубрике размещает приложения по кластерам. В ИИ-рубрике может распределять ресурсы ИИ-приложений между кластерами."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общей рубрике размещает приложения по кластерам. В ИИ-рубрике может распределять ресурсы ИИ-приложений между кластерами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "katalyst",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления ресурсами Kubernetes по классам обслуживания",
+      "proposed_summary_ru": "Katalyst распределяет и изолирует вычислительные ресурсы с учётом требований рабочих нагрузок. Это позволяет размещать разные нагрузки на общих узлах Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/katalyst-core",
+          "quote": "fine-grained resource over-commitment, allocation and isolation strategies for each QoS",
+          "supports": "Управляет совместным размещением нагрузок и распределением ресурсов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет совместным размещением нагрузок и распределением ресурсов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kcp",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "плоскость управления для декларативных API в стиле Kubernetes",
+      "proposed_summary_ru": "kcp размещает декларативные API в изолированных рабочих пространствах. Команды могут использовать инструменты Kubernetes для управления ресурсами платформы, которые предоставляет этот API.",
+      "evidence": [
+        {
+          "url": "https://github.com/kcp-dev/kcp",
+          "quote": "A control plane for many independent, isolated “clusters” known as workspaces",
+          "supports": "Масштабируемый управляющий слой для ресурсов платформы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Масштабируемый управляющий слой для ресурсов платформы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "keda",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллер масштабирования Kubernetes по внешним событиям",
+      "proposed_summary_ru": "KEDA отслеживает сигналы, например длину очереди, и использует их для масштабирования приложений и заданий Kubernetes. Команда задаёт источник сигналов и целевую нагрузку.",
+      "evidence": [
+        {
+          "url": "https://github.com/kedacore/keda",
+          "quote": "integrates natively with Kubernetes components such as the Horizontal Pod Autoscaler",
+          "supports": "В оркестрации и ИИ масштабирует по спросу. В устанавливаемой рубрике дополняет Kubernetes как компонент."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации и ИИ масштабирует по спросу. В устанавливаемой рубрике дополняет Kubernetes как компонент."
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации и ИИ масштабирует по спросу. В устанавливаемой рубрике дополняет Kubernetes как компонент."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации и ИИ масштабирует по спросу. В устанавливаемой рубрике дополняет Kubernetes как компонент."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kestra",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оркестратор рабочих процессов",
+      "proposed_summary_ru": "Kestra запускает описанные декларативно последовательности задач по расписанию или событию. В задачах можно использовать разные языки и инструменты обработки данных и инфраструктуры.",
+      "evidence": [
+        {
+          "url": "https://github.com/kestra-io/kestra",
+          "quote": "It unifies scheduled and event-driven automation behind a declarative, language-agnostic interface.",
+          "supports": "Координирует запуск и порядок выполнения задач."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует запуск и порядок выполнения задач."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "knative",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа бессерверных приложений для Kubernetes",
+      "proposed_summary_ru": "Knative добавляет развёртывание и масштабирование сервисов и доставку событий в Kubernetes. Его можно использовать как основу сервисов выполнения моделей, масштабируемых по спросу.",
+      "evidence": [
+        {
+          "url": "https://knative.dev/docs/",
+          "quote": "These resources are used to define and control how your serverless workload behaves on the cluster.",
+          "supports": "В оркестрации управляет жизненным циклом сервисов. В Installable Platform устанавливается поверх Kubernetes. В Embedded Functions предоставляет среду доставки событий и запуска сервисов. В ИИ-рубрике может обслуживать модельные сервисы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет жизненным циклом сервисов. В Installable Platform устанавливается поверх Kubernetes. В Embedded Functions предоставляет среду доставки событий и запуска сервисов. В ИИ-рубрике может обслуживать модельные сервисы."
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет жизненным циклом сервисов. В Installable Platform устанавливается поверх Kubernetes. В Embedded Functions предоставляет среду доставки событий и запуска сервисов. В ИИ-рубрике может обслуживать модельные сервисы."
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет жизненным циклом сервисов. В Installable Platform устанавливается поверх Kubernetes. В Embedded Functions предоставляет среду доставки событий и запуска сервисов. В ИИ-рубрике может обслуживать модельные сервисы."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет жизненным циклом сервисов. В Installable Platform устанавливается поверх Kubernetes. В Embedded Functions предоставляет среду доставки событий и запуска сервисов. В ИИ-рубрике может обслуживать модельные сервисы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "koordinator",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "планировщик и система управления ресурсами Kubernetes",
+      "proposed_summary_ru": "Koordinator размещает рабочие нагрузки на общих узлах и учитывает требования к качеству обслуживания. Он помогает совместно запускать чувствительные к задержкам сервисы и пакетные задания.",
+      "evidence": [
+        {
+          "url": "https://github.com/koordinator-sh/koordinator",
+          "quote": "a QoS based scheduling system for hybrid orchestration workloads on Kubernetes",
+          "supports": "В обеих рубриках планирует размещение и ресурсы, включая вычислительные задачи ИИ."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках планирует размещение и ресурсы, включая вычислительные задачи ИИ."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках планирует размещение и ресурсы, включая вычислительные задачи ИИ."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kube-green",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллер временного отключения нагрузок Kubernetes",
+      "proposed_summary_ru": "kube-green сокращает число запущенных экземпляров выбранных нагрузок по заданному расписанию. Команда использует его, чтобы временно освобождать ресурсы кластера, например в нерабочие часы.",
+      "evidence": [
+        {
+          "url": "https://github.com/kube-green/kube-green",
+          "quote": "automatically shuts down (some of) your resources",
+          "supports": "Управляет временем работы выбранных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет временем работы выбранных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kube-rs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "клиентская библиотека и каркас контроллеров Kubernetes для Rust",
+      "proposed_summary_ru": "kube-rs предоставляет Rust-приложениям клиент Kubernetes API. Разработчики используют его для написания операторов и контроллеров, которые следят за ресурсами и реагируют на их изменения.",
+      "evidence": [
+        {
+          "url": "https://github.com/kube-rs/kube",
+          "quote": "Rust Kubernetes client and controller runtime",
+          "supports": "Библиотека разработки компонентов управления Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Библиотека разработки компонентов управления Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubeadmiral",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система многокластерной оркестрации Kubernetes",
+      "proposed_summary_ru": "KubeAdmiral согласует размещение и конфигурацию ресурсов в нескольких кластерах Kubernetes. Команда задаёт их состояние через общий управляющий слой.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/kubeadmiral",
+          "quote": "manage Kubernetes resources across multiple clusters",
+          "supports": "Оркестрация ресурсов между кластерами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оркестрация ресурсов между кластерами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubefleet",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система размещения приложений в нескольких кластерах Kubernetes",
+      "proposed_summary_ru": "KubeFleet распределяет ресурсы приложений между кластерами Kubernetes. Планировщик учитывает заданные правила размещения, доступную ёмкость и свойства кластеров.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubefleet-dev/kubefleet",
+          "quote": "evaluates member cluster properties, available capacity, and declarative placement policies",
+          "supports": "Размещает ресурсы приложений в парке кластеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Размещает ресурсы приложений в парке кластеров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubeflow",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор платформенных компонентов для машинного обучения в Kubernetes",
+      "proposed_summary_ru": "Kubeflow объединяет компоненты, которые помогают запускать рабочие процессы машинного обучения в Kubernetes. Команда может использовать их для экспериментов, обучения и доставки моделей.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeflow/kubeflow",
+          "quote": "modular, open source projects that form the Kubernetes-native stack for data & AI workloads.",
+          "supports": "Организует вычислительные и прикладные этапы жизненного цикла ML."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Организует вычислительные и прикладные этапы жизненного цикла ML."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubernetes",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/overview/",
+          "quote": "platform for managing containerized workloads and services",
+          "supports": "В базовой оркестрации управляет подами и сервисами. В Wasm-размещении координирует нагрузки при наличии подключённой среды Wasm. В ИИ-рубрике служит основой размещения задач и сервисов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В базовой оркестрации управляет подами и сервисами. В Wasm-размещении координирует нагрузки при наличии подключённой среды Wasm. В ИИ-рубрике служит основой размещения задач и сервисов."
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В базовой оркестрации управляет подами и сервисами. В Wasm-размещении координирует нагрузки при наличии подключённой среды Wasm. В ИИ-рубрике служит основой размещения задач и сервисов."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В базовой оркестрации управляет подами и сервисами. В Wasm-размещении координирует нагрузки при наличии подключённой среды Wasm. В ИИ-рубрике служит основой размещения задач и сервисов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeslice",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система сетевого объединения приложений в нескольких кластерах Kubernetes",
+      "proposed_summary_ru": "KubeSlice создаёт общую оверлейную сеть для частей приложения, развёрнутых в разных кластерах. Компоненты приложения могут обмениваться данными в выделенном сетевом сегменте.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeslice/kubeslice",
+          "quote": "creates a flat overlay network connecting clusters.",
+          "supports": "Поддерживает многокластерные приложения на уровне сетевой связности."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поддерживает многокластерные приложения на уровне сетевой связности."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubestellar",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система доставки конфигураций в несколько кластеров Kubernetes",
+      "proposed_summary_ru": "KubeStellar связывает объекты Kubernetes с целевыми кластерами по заданным политикам. Затем он распространяет конфигурацию по выбранным кластерам.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubestellar/kubestellar",
+          "quote": "define a binding policy between clusters and Kubernetes objects.",
+          "supports": "Координирует применение конфигураций в нескольких кластерах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует применение конфигураций в нескольких кластерах."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kured",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллер управляемой перезагрузки узлов Kubernetes",
+      "proposed_summary_ru": "Kured обнаруживает, что ОС узла требует перезагрузки, и координирует обслуживание через API Kubernetes. Он освобождает узел от рабочих нагрузок перед перезагрузкой и возвращает его в работу после неё.",
+      "evidence": [
+        {
+          "url": "https://kured.dev/",
+          "quote": "Utilises a lock in the API server to ensure only one node reboots at a time.",
+          "supports": "Координирует обслуживание узлов, учитывая размещение нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует обслуживание узлов, учитывая размещение нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nomad",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оркестратор контейнерных и других рабочих нагрузок",
+      "proposed_summary_ru": "Nomad распределяет задачи по узлам вычислительного кластера. В нём можно запускать контейнеры, обычные процессы и пакетные задания.",
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/nomad",
+          "quote": "can deploy a mix of microservice, batch, containerized, and non-containerized applications.",
+          "supports": "Планирует и сопровождает разнородные нагрузки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Планирует и сопровождает разнородные нагрузки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "open-cluster-management",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "компоненты управления несколькими кластерами Kubernetes",
+      "proposed_summary_ru": "Open Cluster Management связывает управляющий кластер с управляемыми кластерами. Правила размещения определяют, куда система передаёт объекты приложений и политики.",
+      "evidence": [
+        {
+          "url": "https://github.com/open-cluster-management-io/ocm",
+          "quote": "Dynamic placement of content and behavior across multiple clusters.",
+          "supports": "Размещение и распространение ресурсов по парку кластеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Размещение и распространение ресурсов по парку кластеров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openfunction",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа выполнения функций как услуги в Kubernetes",
+      "proposed_summary_ru": "OpenFunction позволяет упаковать и развернуть функцию в Kubernetes и связать её запуск с запросами или событиями. Платформа управляет жизненным циклом развёрнутых функций.",
+      "evidence": [
+        {
+          "url": "https://github.com/OpenFunction/OpenFunction",
+          "quote": "Cloud Native Function-as-a-Service Platform",
+          "supports": "В оркестрации управляет функциями. В Installable Platform разворачивается в кластере. В Embedded Functions предоставляет исполнение прикладных функций."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет функциями. В Installable Platform разворачивается в кластере. В Embedded Functions предоставляет исполнение прикладных функций."
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет функциями. В Installable Platform разворачивается в кластере. В Embedded Functions предоставляет исполнение прикладных функций."
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет функциями. В Installable Platform разворачивается в кластере. В Embedded Functions предоставляет исполнение прикладных функций."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opennebula",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления частным и периферийным облаком",
+      "proposed_summary_ru": "OpenNebula управляет виртуальными машинами, кластерами Kubernetes и вычислительными нагрузками в локальной или гибридной инфраструктуре. Команда выделяет через неё облачные ресурсы и сопровождает размещённые на них системы.",
+      "evidence": [
+        {
+          "url": "https://github.com/OpenNebula/one",
+          "quote": "manage Virtual Machines, Kubernetes Clusters, and GPU-accelerated workloads",
+          "supports": "Оркестрация инфраструктурных и вычислительных ресурсов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оркестрация инфраструктурных и вычислительных ресурсов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opensandbox",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления изолированными средами для ИИ-приложений",
+      "proposed_summary_ru": "OpenSandbox предоставляет интерфейс создания и управления изолированными средами. Приложения ИИ используют эти среды для запуска кода и инструментов отдельно от основной системы.",
+      "evidence": [
+        {
+          "url": "https://open-sandbox.ai/",
+          "quote": "Fast, high-density sandboxes on Kubernetes.",
+          "supports": "Управляет жизненным циклом изолированных сред."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет жизненным циклом изолированных сред."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "prefect",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/PrefectHQ/prefect",
+          "quote": "a workflow orchestration framework for building resilient data pipelines in Python.",
+          "supports": "Планирование и координация рабочих процессов обработки данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Планирование и координация рабочих процессов обработки данных."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

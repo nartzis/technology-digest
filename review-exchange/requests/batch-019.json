@@ -1,0 +1,1195 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-019",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "kubeblocks-by-apecloud",
+    "kubedb-by-appscode",
+    "libredb-studio",
+    "mariadb",
+    "microsoft-sql-server",
+    "mogdb",
+    "mongodb",
+    "multigres",
+    "mysql",
+    "nebulagraph",
+    "neo4j",
+    "nuodb",
+    "oceanbase",
+    "openeverest",
+    "opengauss",
+    "opengemini",
+    "oracle-ai-database",
+    "orientdb",
+    "panweidb",
+    "percona-server-for-mysql",
+    "polardb",
+    "postgresql",
+    "presto",
+    "qubole",
+    "rethinkdb",
+    "sap-hana",
+    "scalardb",
+    "schemahero",
+    "scylla",
+    "seata"
+  ],
+  "cards": [
+    {
+      "id": "kubeblocks-by-apecloud",
+      "source_name": "KubeBlocks by ApeCloud",
+      "current": {
+        "display_name": "KubeBlocks by ApeCloud",
+        "homepage_url": "https://www.kubeblocks.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "KubeBlocks — это оператор Kubernetes с открытым исходным кодом, который управляет реляционными, NoSQL, векторными и потоковыми базами данных в общедоступном облаке или локально.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubeblocks.io/",
+        "repository_url": "https://github.com/apecloud/kubeblocks",
+        "cncf_status": null,
+        "original_text": "KubeBlocks is an open-source Kubernetes operator that manages relational, NoSQL, vector, and streaming databases on the public cloud or on-premise.",
+        "fact_source": "https://www.kubeblocks.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeBlocks by ApeCloud",
+            "homepage_url": "https://www.kubeblocks.io/",
+            "repository_url": "https://github.com/apecloud/kubeblocks"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubedb-by-appscode",
+      "source_name": "KubeDB by AppsCode",
+      "current": {
+        "display_name": "KubeDB by AppsCode",
+        "homepage_url": "https://kubedb.com",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Документация КубебДБ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubedb.com",
+        "repository_url": "https://github.com/kubedb/docs",
+        "cncf_status": null,
+        "original_text": "KubeDB Docs.",
+        "fact_source": "https://github.com/kubedb/docs",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeDB by AppsCode",
+            "homepage_url": "https://kubedb.com",
+            "repository_url": "https://github.com/kubedb/docs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "libredb-studio",
+      "source_name": "LibreDB Studio",
+      "current": {
+        "display_name": "LibreDB Studio",
+        "homepage_url": "https://libredb.org",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Автономная среда разработки SQL, работающая в браузере и развертываемая рядом с запрашиваемыми данными, а не на ноутбуке каждого разработчика.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://libredb.org",
+        "repository_url": "https://github.com/libredb/libredb-studio",
+        "cncf_status": null,
+        "original_text": "Self-hosted SQL IDE that runs in the browser, deployed next to the data it queries instead of on each developer's laptop.",
+        "fact_source": "https://libredb.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LibreDB Studio",
+            "homepage_url": "https://libredb.org",
+            "repository_url": "https://github.com/libredb/libredb-studio"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mariadb",
+      "source_name": "MariaDB",
+      "current": {
+        "display_name": "MariaDB",
+        "homepage_url": "https://mariadb.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "MariaDB предоставляет корпоративные базы данных с открытым исходным кодом и службы баз данных для поддержки масштабируемости, критически важных развертываний и многого другого.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mariadb.com/",
+        "repository_url": "https://github.com/MariaDB/server",
+        "cncf_status": null,
+        "original_text": "MariaDB provides enterprise open source database and database services to support scalability, mission-critical deployments, and more.",
+        "fact_source": "https://mariadb.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MariaDB",
+            "homepage_url": "https://mariadb.com/",
+            "repository_url": "https://github.com/MariaDB/server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "microsoft-sql-server",
+      "source_name": "Microsoft SQL Server",
+      "current": {
+        "display_name": "Microsoft SQL Server",
+        "homepage_url": "https://www.microsoft.com/en-us/sql-server",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Управление данными. Более быстрая аналитика. Прорывное исполнение.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.microsoft.com/en-us/sql-server",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Data-Driven. Faster Insights. Breakthrough Performance. In-Memory Technology. Hybrid Data Platform.",
+        "fact_source": "https://www.microsoft.com/en-us/sql-server",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Microsoft SQL Server",
+            "homepage_url": "https://www.microsoft.com/en-us/sql-server",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mogdb",
+      "source_name": "MogDB",
+      "current": {
+        "display_name": "MogDB",
+        "homepage_url": "https://www.mogdb.io/en",
+        "type": "реляционная база данных на основе openGauss",
+        "summary_ru": "MogDB — система управления реляционными данными, построенная на ядре openGauss. Она поддерживает SQL-транзакции и корпоративные механизмы доступности и администрирования для локальных и облачных развёртываний.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.mogdb.io/en",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.mogdb.io/en",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MogDB",
+            "homepage_url": "https://www.mogdb.io/en",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mongodb",
+      "source_name": "MongoDB",
+      "current": {
+        "display_name": "MongoDB",
+        "homepage_url": "https://www.mongodb.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "База данных MongoDB.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.mongodb.com/",
+        "repository_url": "https://github.com/mongodb/mongo",
+        "cncf_status": null,
+        "original_text": "The MongoDB Database.",
+        "fact_source": "https://github.com/mongodb/mongo",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MongoDB",
+            "homepage_url": "https://www.mongodb.com/",
+            "repository_url": "https://github.com/mongodb/mongo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "multigres",
+      "source_name": "Multigres",
+      "current": {
+        "display_name": "Multigres",
+        "homepage_url": "https://multigres.com",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Скорость для Postgres.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://multigres.com",
+        "repository_url": "https://github.com/multigres/multigres",
+        "cncf_status": null,
+        "original_text": "Vitess for Postgres.",
+        "fact_source": "https://github.com/multigres/multigres",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Multigres",
+            "homepage_url": "https://multigres.com",
+            "repository_url": "https://github.com/multigres/multigres"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mysql",
+      "source_name": "MySQL",
+      "current": {
+        "display_name": "MySQL",
+        "homepage_url": "https://www.oracle.com/mysql/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Быстро разрабатывайте и развертывайте безопасные облачные приложения с помощью службы баз данных MySQL с открытым исходным кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.oracle.com/mysql/",
+        "repository_url": "https://github.com/mysql/mysql-server",
+        "cncf_status": null,
+        "original_text": "Quickly develop and deploy secure, cloud native applications with open source MySQL Database Service.",
+        "fact_source": "https://www.oracle.com/mysql/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MySQL",
+            "homepage_url": "https://www.oracle.com/mysql/",
+            "repository_url": "https://github.com/mysql/mysql-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nebulagraph",
+      "source_name": "NebulaGraph",
+      "current": {
+        "display_name": "NebulaGraph",
+        "homepage_url": "https://nebula-graph.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Распределенная, быстрая графовая база данных с открытым исходным кодом, отличающаяся горизонтальной масштабируемостью и высокой доступностью.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nebula-graph.io/",
+        "repository_url": "https://github.com/vesoft-inc/nebula",
+        "cncf_status": null,
+        "original_text": "A distributed, fast open-source graph database featuring horizontal scalability and high availability",
+        "fact_source": "https://github.com/vesoft-inc/nebula",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NebulaGraph",
+            "homepage_url": "https://nebula-graph.io/",
+            "repository_url": "https://github.com/vesoft-inc/nebula"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "neo4j",
+      "source_name": "Neo4j",
+      "current": {
+        "display_name": "Neo4j",
+        "homepage_url": "https://neo4j.com",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Подключайте данные в том виде, в каком они хранятся в Neo4j. Выполняйте мощные и сложные запросы в масштабе и скорости с помощью нашей платформы графовых данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://neo4j.com",
+        "repository_url": "https://github.com/neo4j/neo4j",
+        "cncf_status": null,
+        "original_text": "Connect data as it's stored with Neo4j. Perform powerful, complex queries at scale and speed with our graph data platform.",
+        "fact_source": "https://neo4j.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Neo4j",
+            "homepage_url": "https://neo4j.com",
+            "repository_url": "https://github.com/neo4j/neo4j"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "knowledge-graph",
+          "category": "AI Agent",
+          "subcategory": "Knowledge Graph",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nuodb",
+      "source_name": "NuoDB",
+      "current": {
+        "display_name": "NuoDB",
+        "homepage_url": "https://www.nuodb.com/",
+        "type": "распределённая SQL-база данных",
+        "summary_ru": "NuoDB распределяет обработку SQL-транзакций между несколькими узлами и позволяет изменять вычислительные ресурсы базы данных. Архитектура рассчитана на сохранение реляционной модели и транзакционной согласованности в распределённых развёртываниях.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.nuodb.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.nuodb.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NuoDB",
+            "homepage_url": "https://www.nuodb.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oceanbase",
+      "source_name": "OceanBase",
+      "current": {
+        "display_name": "OceanBase",
+        "homepage_url": "https://en.oceanbase.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "OceanBase — это унифицированная распределенная база данных эпохи искусственного интеллекта — многомодельная, с открытым исходным кодом, один движок для самых требовательных рабочих нагрузок.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://en.oceanbase.com/",
+        "repository_url": "https://github.com/oceanbase/oceanbase",
+        "cncf_status": null,
+        "original_text": "OceanBase is the unified distributed database for the AI era — open-source, multi-model, one engine for your most demanding workloads.",
+        "fact_source": "https://github.com/oceanbase/oceanbase",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OceanBase",
+            "homepage_url": "https://en.oceanbase.com/",
+            "repository_url": "https://github.com/oceanbase/oceanbase"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openeverest",
+      "source_name": "OpenEverest",
+      "current": {
+        "display_name": "OpenEverest",
+        "homepage_url": "https://openeverest.io/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Платформа с открытым исходным кодом для автоматического предоставления баз данных и управления ими. Он поддерживает несколько технологий баз данных и может размещаться в любой инфраструктуре Kubernetes, в облаке или локально.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openeverest.io/",
+        "repository_url": "https://github.com/openeverest/openeverest",
+        "cncf_status": "sandbox",
+        "original_text": "The open-source platform for automated database provisioning and management. It supports multiple database technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
+        "fact_source": "https://openeverest.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenEverest",
+            "homepage_url": "https://openeverest.io/",
+            "repository_url": "https://github.com/openeverest/openeverest"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opengauss",
+      "source_name": "openGauss",
+      "current": {
+        "display_name": "openGauss",
+        "homepage_url": "https://opengauss.org/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "openGauss — это многорежимная база данных с открытым исходным кодом корпоративного уровня, обладающая высокой производительностью, высоким уровнем безопасности и высокой надежностью. Он выпущен под свободной лицензией Mulan v2, поощряет вклад сообщества и сотрудничество, глубоко интегрирует опыт Huawei в области баз данных и продолжает повышать конкурентоспособность на уровне предприятия.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opengauss.org/",
+        "repository_url": "https://github.com/opengauss-mirror/openGauss-server",
+        "cncf_status": null,
+        "original_text": "openGauss是一款高性能、高安全、高可靠的企业级开源多模数据库。采用木兰宽松许可证v2发行，鼓励社区贡献与协作，深度融合华为数据库领域经验，持续构建企业级竞争力特性。",
+        "fact_source": "https://opengauss.org/zh/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "openGauss",
+            "homepage_url": "https://opengauss.org/",
+            "repository_url": "https://github.com/opengauss-mirror/openGauss-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opengemini",
+      "source_name": "openGemini",
+      "current": {
+        "display_name": "openGemini",
+        "homepage_url": "https://www.opengemini.org",
+        "type": "база данных или система управления данными",
+        "summary_ru": "openGemini — это распределенная СУБД временных рядов с открытым исходным кодом, обладающая высоким уровнем параллелизма, высокой производительностью и высокой масштабируемостью, ориентированная на хранение и анализ массивных данных наблюдения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.opengemini.org",
+        "repository_url": "https://github.com/openGemini/openGemini",
+        "cncf_status": "sandbox",
+        "original_text": "openGemini is an open source distributed time series DBMS with high concurrency, high performance, and high scalability, focusing on the storage and analysis of massive observability data.",
+        "fact_source": "https://www.opengemini.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "openGemini",
+            "homepage_url": "https://www.opengemini.org",
+            "repository_url": "https://github.com/openGemini/openGemini"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oracle-ai-database",
+      "source_name": "Oracle AI Database",
+      "current": {
+        "display_name": "Oracle AI Database",
+        "homepage_url": "https://www.oracle.com/database/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Oracle AI Database предоставляет проверенные временем критически важные функции, которые безопасно, производительно и надежно преобразуют ИИ в данные, где бы они ни находились — в общедоступном облаке, мультиоблачном, гибридном облаке, частном облаке или локально.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.oracle.com/database/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Oracle AI Database delivers time-tested mission-critical functionalities that bring AI to data securely, performantly, and reliably wherever it resides—in the public cloud, multicloud, hybrid cloud, private cloud, or on-premises.",
+        "fact_source": "https://www.oracle.com/database/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Oracle AI Database",
+            "homepage_url": "https://www.oracle.com/database/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "orientdb",
+      "source_name": "OrientDB",
+      "current": {
+        "display_name": "OrientDB",
+        "homepage_url": "https://orientdb.org/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "OrientDB — это наиболее универсальная СУБД, поддерживающая графические, документальные, реактивные, полнотекстовые и геопространственные модели в одном многомодельном продукте. OrientDB может работать распределенно (Multi-Master), поддерживает SQL, транзакции ACID, полнотекстовую индексацию и реактивные запросы.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://orientdb.org/",
+        "repository_url": "https://github.com/orientechnologies/orientdb",
+        "cncf_status": null,
+        "original_text": "OrientDB is the most versatile DBMS supporting Graph, Document, Reactive, Full-Text and Geospatial models in one Multi-Model product. OrientDB can run distributed (Multi-Master), supports SQL, ACID Transactions, Full-Text indexing and Reactive Queries.",
+        "fact_source": "https://github.com/orientechnologies/orientdb",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OrientDB",
+            "homepage_url": "https://orientdb.org/",
+            "repository_url": "https://github.com/orientechnologies/orientdb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "panweidb",
+      "source_name": "PanWeiDB",
+      "current": {
+        "display_name": "PanWeiDB",
+        "homepage_url": "https://open.10086.cn/panweidb/home",
+        "type": "база данных или система управления данными",
+        "summary_ru": "PanWeiDB — это реляционная база данных OLTP, разработанная China Mobile на основе ядра openGauss с открытым исходным кодом. Он поддерживает несколько основных бизнес-систем крупнейшего в мире оператора связи. После проверки в ходе долгосрочных деловых операций PanWeiDB занял лидирующие позиции с точки зрения полноты функций, высокой стабильной производительности и высокой безопасности по сравнению с аналогичными продуктами в отрасли.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://open.10086.cn/panweidb/home",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "PanWeiDB is an OLTP relational database developed by China Mobile based on the open-source kernel of openGauss. It supports multiple core business systems of the world's largest telecommunications operator. After being verified through long-term business operations, PanWeiDB has achieved leading positions in terms of feature completeness, high stable performance, and high security compared to similar products in the industry.",
+        "fact_source": "https://open.10086.cn/panweidb/home",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "PanWeiDB",
+            "homepage_url": "https://open.10086.cn/panweidb/home",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "percona-server-for-mysql",
+      "source_name": "Percona Server for MySQL",
+      "current": {
+        "display_name": "Percona Server for MySQL",
+        "homepage_url": "https://www.percona.com/software/mysql-database/percona-server",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Протестированное, безопасное программное обеспечение и услуги с открытым исходным кодом корпоративного уровня, которые улучшают масштабируемость и производительность ваших развертываний MySQL. Никаких корпоративных ограничений, лицензий или привязки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.percona.com/software/mysql-database/percona-server",
+        "repository_url": "https://github.com/percona/percona-server",
+        "cncf_status": null,
+        "original_text": "Tested, secure enterprise-grade open source software and services that improve the scalability and performance of your MySQL deployments. No enterprise limits, licenses, or lock-in.",
+        "fact_source": "https://www.percona.com/mysql/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Percona Server for MySQL",
+            "homepage_url": "https://www.percona.com/software/mysql-database/percona-server",
+            "repository_url": "https://github.com/percona/percona-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "polardb",
+      "source_name": "PolarDB",
+      "current": {
+        "display_name": "PolarDB",
+        "homepage_url": "https://openpolardb.com/home",
+        "type": "база данных или система управления данными",
+        "summary_ru": "PolarDB — это облачная база данных SQL.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openpolardb.com/home",
+        "repository_url": "https://github.com/polardb/polardbx-sql",
+        "cncf_status": null,
+        "original_text": "PolarDB is a cloud native SQL Database.",
+        "fact_source": "https://openpolardb.com/home",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "PolarDB",
+            "homepage_url": "https://openpolardb.com/home",
+            "repository_url": "https://github.com/polardb/polardbx-sql"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "postgresql",
+      "source_name": "PostgreSQL",
+      "current": {
+        "display_name": "PostgreSQL",
+        "homepage_url": "https://www.postgresql.org/",
+        "type": "объектно-реляционная база данных",
+        "summary_ru": "PostgreSQL хранит структурированные данные и обеспечивает SQL-запросы, транзакции и ограничения целостности. Расширяемая архитектура добавляет типы данных, индексы и функции для аналитических, геопространственных и других специализированных задач.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.postgresql.org/",
+        "repository_url": "https://github.com/postgres/postgres",
+        "cncf_status": null,
+        "original_text": "The official site for PostgreSQL, the world's most advanced open source database",
+        "fact_source": "https://www.postgresql.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "PostgreSQL",
+            "homepage_url": "https://www.postgresql.org/",
+            "repository_url": "https://github.com/postgres/postgres"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "presto",
+      "source_name": "Presto",
+      "current": {
+        "display_name": "Presto",
+        "homepage_url": "https://prestodb.io/",
+        "type": "распределённый движок SQL-запросов",
+        "summary_ru": "Presto выполняет аналитические SQL-запросы поверх больших наборов данных в разных хранилищах. Координатор распределяет вычисления между рабочими узлами, а коннекторы позволяют объединять источники без предварительного копирования всех данных в одну базу.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://prestodb.io/",
+        "repository_url": "https://github.com/prestodb/presto",
+        "cncf_status": null,
+        "original_text": "The official home of the Presto distributed SQL query engine for big data",
+        "fact_source": "https://github.com/prestodb/presto",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Presto",
+            "homepage_url": "https://prestodb.io/",
+            "repository_url": "https://github.com/prestodb/presto"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "qubole",
+      "source_name": "Qubole",
+      "current": {
+        "display_name": "Qubole",
+        "homepage_url": "https://www.qubole.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Qubole — компания, занимающаяся озером открытых данных. Открытые, простые и безопасные озера данных для машинного обучения, потоковой аналитики, исследования данных и специальной аналитики.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.qubole.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Qubole is the open data lake company . Open, simple and secure data lakes for machine learning, streaming analytics, data exploration, and ad-hoc analytics.",
+        "fact_source": "https://www.qubole.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Qubole",
+            "homepage_url": "https://www.qubole.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rethinkdb",
+      "source_name": "RethinkDB",
+      "current": {
+        "display_name": "RethinkDB",
+        "homepage_url": "https://rethinkdb.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "База данных с открытым исходным кодом для Интернета в реальном времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://rethinkdb.com/",
+        "repository_url": "https://github.com/rethinkdb/rethinkdb",
+        "cncf_status": null,
+        "original_text": "The open-source database for the realtime web.",
+        "fact_source": "https://github.com/rethinkdb/rethinkdb",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "RethinkDB",
+            "homepage_url": "https://rethinkdb.com/",
+            "repository_url": "https://github.com/rethinkdb/rethinkdb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sap-hana",
+      "source_name": "SAP HANA",
+      "current": {
+        "display_name": "SAP HANA",
+        "homepage_url": "https://community.sap.com/topics/hana",
+        "type": "база данных или система управления данными",
+        "summary_ru": "SAP HANA — это оперативная система управления реляционными базами данных, ориентированная на столбцы.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://community.sap.com/topics/hana",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "SAP HANA is an in-memory, column-oriented, relational database management system",
+        "fact_source": "https://community.sap.com/topics/hana",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SAP HANA",
+            "homepage_url": "https://community.sap.com/topics/hana",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "scalardb",
+      "source_name": "ScalarDB",
+      "current": {
+        "display_name": "ScalarDB",
+        "homepage_url": "https://scalar-labs.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Универсальный HTAP-движок.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://scalar-labs.com/",
+        "repository_url": "https://github.com/scalar-labs/scalardb",
+        "cncf_status": null,
+        "original_text": "Universal HTAP Engine.",
+        "fact_source": "https://github.com/scalar-labs/scalardb",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ScalarDB",
+            "homepage_url": "https://scalar-labs.com/",
+            "repository_url": "https://github.com/scalar-labs/scalardb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "schemahero",
+      "source_name": "SchemaHero",
+      "current": {
+        "display_name": "SchemaHero",
+        "homepage_url": "https://schemahero.io",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Оператор Kubernetes для декларативного управления схемой базы данных (gitops для схем базы данных).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://schemahero.io",
+        "repository_url": "https://github.com/schemahero/schemahero",
+        "cncf_status": "sandbox",
+        "original_text": "A Kubernetes operator for declarative database schema management (gitops for database schemas)",
+        "fact_source": "https://schemahero.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SchemaHero",
+            "homepage_url": "https://schemahero.io",
+            "repository_url": "https://github.com/schemahero/schemahero"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "scylla",
+      "source_name": "Scylla",
+      "current": {
+        "display_name": "Scylla",
+        "homepage_url": "https://www.scylladb.com/",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Получите непревзойденную производительность с низкой задержкой и высокой пропускной способностью для масштабных рабочих нагрузок ИИ — от хранилищ функций с миллионами операций в секунду до векторного поиска в миллиардах масштабов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.scylladb.com/",
+        "repository_url": "https://github.com/scylladb/scylladb",
+        "cncf_status": null,
+        "original_text": "Get unbreakable low-latency, high-throughput performance for massive AI workloads — from million-OPS feature stores to billion-scale vector search.",
+        "fact_source": "https://www.scylladb.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Scylla",
+            "homepage_url": "https://www.scylladb.com/",
+            "repository_url": "https://github.com/scylladb/scylladb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "seata",
+      "source_name": "Seata",
+      "current": {
+        "display_name": "Seata",
+        "homepage_url": "https://seata.apache.org",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Apache Seata™ (инкубационный) — это решение для распределенных транзакций с открытым исходным кодом, которое обеспечивает высокую производительность и простоту использования служб распределенных транзакций в рамках микросервисной архитектуры.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://seata.apache.org",
+        "repository_url": "https://github.com/apache/incubator-seata",
+        "cncf_status": null,
+        "original_text": "Apache Seata™ (incubating) is an open source distributed transaction solution that delivers high performance and easy to use distributed transaction services under a microservices architecture.",
+        "fact_source": "https://seata.apache.org",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Seata",
+            "homepage_url": "https://seata.apache.org",
+            "repository_url": "https://github.com/apache/incubator-seata"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

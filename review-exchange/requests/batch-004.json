@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-004",
+  "status": "assigned",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "terranetes",
+    "tinkerbell",
+    "updatecli",
+    "vmware-vsphere",
+    "xoap",
+    "alibaba-cloud-container-registry-acr",
+    "amazon-elastic-container-registry-ecr",
+    "azure-registry",
+    "distribution",
+    "dragonfly",
+    "harbor",
+    "ibm-cloud-container-registry",
+    "jfrog-artifactory",
+    "kraken",
+    "quay",
+    "spegel",
+    "zot",
+    "airlock",
+    "alcide",
+    "apiclarity",
+    "apolicy",
+    "aqua",
+    "armo",
+    "aserto",
+    "authelia",
+    "authentik",
+    "bank-vaults",
+    "black-duck",
+    "bloombase",
+    "bouncy-castle"
+  ],
+  "cards": [
+    {
+      "id": "terranetes",
+      "source_name": "Terranetes",
+      "current": {
+        "display_name": "Terranetes",
+        "homepage_url": "https://www.appvia.io/terranetes",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Контроллер Appvia Terranetes управляет жизненным циклом ресурсов Terraform и OpenTofu, определенных и построенных внутри Kubernetes. Это позволяет командам, выполняющим рабочие нагрузки внутри кластера, самостоятельно обслуживать зависимости приложений и повторно использовать богатство уже написанных модулей Terraform.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.appvia.io/terranetes",
+        "repository_url": "https://github.com/appvia/terranetes-controller",
+        "cncf_status": null,
+        "original_text": "The Appvia Terranetes Controller manages the life-cycle of Terraform and OpenTofu resources defined and built inside Kubernetes. This allows teams running workloads inside the cluster to self-serve application dependencies and reuse the wealth of Terraform modules already written.",
+        "fact_source": "https://www.appvia.io/terranetes",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Terranetes",
+            "homepage_url": "https://www.appvia.io/terranetes",
+            "repository_url": "https://github.com/appvia/terranetes-controller"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tinkerbell",
+      "source_name": "Tinkerbell",
+      "current": {
+        "display_name": "Tinkerbell",
+        "homepage_url": "https://tinkerbell.org/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Механизм подготовки «голого железа», поддерживающий сетевую загрузку и загрузку ISO, взаимодействие BMC, службу метаданных и механизм рабочего процесса.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tinkerbell.org/",
+        "repository_url": "https://github.com/tinkerbell/tinkerbell",
+        "cncf_status": "sandbox",
+        "original_text": "Bare metal provisioning engine, supporting network and ISO booting, BMC interactions, metadata service, and workflow engine.",
+        "fact_source": "https://tinkerbell.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tinkerbell",
+            "homepage_url": "https://tinkerbell.org/",
+            "repository_url": "https://github.com/tinkerbell/tinkerbell"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "updatecli",
+      "source_name": "Updatecli",
+      "current": {
+        "display_name": "Updatecli",
+        "homepage_url": "https://www.updatecli.io/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Updatecli — это инструмент декларативного управления зависимостями для репозиториев Git.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.updatecli.io/",
+        "repository_url": "https://github.com/updatecli/updatecli",
+        "cncf_status": null,
+        "original_text": "Updatecli is a declarative dependency management tool for Git repositories.",
+        "fact_source": "https://www.updatecli.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Updatecli",
+            "homepage_url": "https://www.updatecli.io/",
+            "repository_url": "https://github.com/updatecli/updatecli"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vmware-vsphere",
+      "source_name": "VMware vSphere",
+      "current": {
+        "display_name": "VMware vSphere",
+        "homepage_url": "https://www.vmware.com/products/vsphere.html",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "vSphere — это ведущее в отрасли программное обеспечение для виртуализации серверов и сердце современного программно-определяемого ЦОД, помогающее запускать, управлять, подключать и защищать ваши приложения в общей операционной среде в облаках.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.vmware.com/products/vsphere.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "vSphere is the industry-leading server virtualization software and the heart of a modern SDDC, helping you run, manage, connect, and secure your applications in a common operating environment across clouds.",
+        "fact_source": "https://www.vmware.com/products/vsphere.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "VMware vSphere",
+            "homepage_url": "https://www.vmware.com/products/vsphere.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "xoap",
+      "source_name": "XOAP",
+      "current": {
+        "display_name": "XOAP",
+        "homepage_url": "https://xoap.io/",
+        "type": "инструмент автоматизации и управления конфигурацией",
+        "summary_ru": "Гибридная ИТ-инфраструктура и платформа автоматизации рабочих мест",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://xoap.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Hybrid IT infrastructure and workplace automation platform",
+        "fact_source": "https://xoap.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "XOAP",
+            "homepage_url": "https://xoap.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cloud-container-registry-acr",
+      "source_name": "Alibaba Cloud Container Registry (ACR)",
+      "current": {
+        "display_name": "Alibaba Cloud Container Registry (ACR)",
+        "homepage_url": "https://www.alibabacloud.com/zh/product/container-registry",
+        "type": "управляемый реестр контейнерных образов и артефактов",
+        "summary_ru": "Alibaba Cloud Container Registry хранит и распространяет контейнерные образы. Сервис также проверяет образы на уязвимости и управляет доступом к артефактам.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.alibabacloud.com/zh/product/container-registry",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Alibaba Cloud Container Registry (ACR) is a cloud-native artifacts management platform that helps your team build, manage, and ship containerized applications,\n\n\n\n\n also provides vulnerability analysis, global synchronization, content trust, and more functionalities out of the box.",
+        "fact_source": "https://www.alibabacloud.com/zh/product/container-registry",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Alibaba Cloud Container Registry (ACR)",
+            "homepage_url": "https://www.alibabacloud.com/zh/product/container-registry",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "amazon-elastic-container-registry-ecr",
+      "source_name": "Amazon Elastic Container Registry (ECR)",
+      "current": {
+        "display_name": "Amazon Elastic Container Registry (ECR)",
+        "homepage_url": "https://aws.amazon.com/ecr/",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Amazon Elastic Container Registry (ECR) — это полностью управляемый реестр контейнеров Docker, который позволяет разработчикам легко хранить, управлять и развертывать образы контейнеров Docker.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/ecr/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Amazon Elastic Container Registry (ECR) is a fully-managed Docker container registry that makes it easy for developers to store, manage, and deploy Docker container images.",
+        "fact_source": "https://aws.amazon.com/ecr/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Amazon Elastic Container Registry (ECR)",
+            "homepage_url": "https://aws.amazon.com/ecr/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "azure-registry",
+      "source_name": "Azure Registry",
+      "current": {
+        "display_name": "Azure Registry",
+        "homepage_url": "https://azure.microsoft.com/en-us/services/container-registry/",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Реестр контейнеров Azure позволяет хранить образы для всех типов развертываний контейнеров, включая DC/OS, Docker Swarm, Kubernetes и службы Azure, такие как служба приложений, пакетная служба, Service Fabric и другие.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://azure.microsoft.com/en-us/services/container-registry/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Azure Container Registry allows you to store images for all types of container deployments including DC/OS, Docker Swarm, Kubernetes, and Azure services such as App Service, Batch, Service Fabric, and others.",
+        "fact_source": "https://azure.microsoft.com/en-us/services/container-registry/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Azure Registry",
+            "homepage_url": "https://azure.microsoft.com/en-us/services/container-registry/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "distribution",
+      "source_name": "Distribution",
+      "current": {
+        "display_name": "Distribution",
+        "homepage_url": "https://github.com/distribution/distribution",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Набор инструментов для упаковки, отправки, хранения и доставки контейнерного содержимого.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/distribution/distribution",
+        "repository_url": "https://github.com/distribution/distribution",
+        "cncf_status": "sandbox",
+        "original_text": "The toolkit to pack, ship, store, and deliver container content",
+        "fact_source": "https://github.com/distribution/distribution",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Distribution",
+            "homepage_url": "https://github.com/distribution/distribution",
+            "repository_url": "https://github.com/distribution/distribution"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dragonfly",
+      "source_name": "Dragonfly",
+      "current": {
+        "display_name": "Dragonfly",
+        "homepage_url": "https://d7y.io/",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Обеспечивает эффективное, стабильное и безопасное распределение и ускорение данных на основе технологии P2P с дополнительной файловой системой с адресацией по содержимому, которая ускоряет запуск контейнера OCI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://d7y.io/",
+        "repository_url": "https://github.com/dragonflyoss/dragonfly",
+        "cncf_status": "graduated",
+        "original_text": "Delivers efficient, stable, and secure data distribution and acceleration powered by P2P technology, with an optional content‑addressable filesystem that accelerates OCI container launch.",
+        "fact_source": "https://d7y.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dragonfly",
+            "homepage_url": "https://d7y.io/",
+            "repository_url": "https://github.com/dragonflyoss/dragonfly"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "harbor",
+      "source_name": "Harbor",
+      "current": {
+        "display_name": "Harbor",
+        "homepage_url": "https://goharbor.io/",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Доверенный облачный проект реестра с открытым исходным кодом, который хранит, подписывает и сканирует контент.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://goharbor.io/",
+        "repository_url": "https://github.com/goharbor/harbor",
+        "cncf_status": "graduated",
+        "original_text": "An open source trusted cloud native registry project that stores, signs, and scans content",
+        "fact_source": "https://goharbor.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Harbor",
+            "homepage_url": "https://goharbor.io/",
+            "repository_url": "https://github.com/goharbor/harbor"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ibm-cloud-container-registry",
+      "source_name": "IBM Cloud Container Registry",
+      "current": {
+        "display_name": "IBM Cloud Container Registry",
+        "homepage_url": "https://www.ibm.com/cloud/container-registry",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Обнаруживайте уязвимости еще до того, как образы будут развернуты в контейнерах. Храните и распространяйте образы Docker в своем управляемом частном реестре.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.ibm.com/cloud/container-registry",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Detect vulnerabilities before images are ever deployed to containers. Store and distribute Docker images in your managed private registry.",
+        "fact_source": "https://www.ibm.com/cloud/container-registry",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "IBM Cloud Container Registry",
+            "homepage_url": "https://www.ibm.com/cloud/container-registry",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "jfrog-artifactory",
+      "source_name": "JFrog Artifactory",
+      "current": {
+        "display_name": "JFrog Artifactory",
+        "homepage_url": "https://jfrog.com/artifactory/",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Постоянная и автоматическая доставка обновлений стала важнейшим элементом любой успешной операции. JFrog совершает революцию в мире программного обеспечения с помощью практики непрерывного обновления, обеспечивающей скорость и непрерывность, которые навсегда меняют способы управления и выпуска программного обеспечения в организациях.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://jfrog.com/artifactory/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Shipping updates continuously and automatically has become a critical element of any successful operation. JFrog is revolutionizing the software world with the practice of Continuous Update, with a speed and continuity that forever changes the way organizations manage and release software.",
+        "fact_source": "https://jfrog.com/artifactory/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "JFrog Artifactory",
+            "homepage_url": "https://jfrog.com/artifactory/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kraken",
+      "source_name": "Kraken",
+      "current": {
+        "display_name": "Kraken",
+        "homepage_url": "https://eng.uber.com/introducing-kraken/",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Реестр P2P Docker, способный распределять терабайты данных за секунды",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://eng.uber.com/introducing-kraken/",
+        "repository_url": "https://github.com/uber/kraken",
+        "cncf_status": null,
+        "original_text": "P2P Docker registry capable of distributing TBs of data in seconds",
+        "fact_source": "https://github.com/uber/kraken",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kraken",
+            "homepage_url": "https://eng.uber.com/introducing-kraken/",
+            "repository_url": "https://github.com/uber/kraken"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "quay",
+      "source_name": "Quay",
+      "current": {
+        "display_name": "Quay",
+        "homepage_url": "https://quay.io/",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Набережная — лучшее место для сборки, хранения и распространения контейнеров. Публичные репозитории всегда бесплатны.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://quay.io/",
+        "repository_url": "https://github.com/quay/quay",
+        "cncf_status": null,
+        "original_text": "Quay is the best place to build, store, and distribute your containers. Public repositories are always free.",
+        "fact_source": "https://quay.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Quay",
+            "homepage_url": "https://quay.io/",
+            "repository_url": "https://github.com/quay/quay"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spegel",
+      "source_name": "Spegel",
+      "current": {
+        "display_name": "Spegel",
+        "homepage_url": "https://spegel.dev/",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Зеркало локального реестра OCI кластера без сохранения состояния. Spegel позволяет каждому узлу в кластере Kubernetes действовать как локальное зеркало реестра, позволяя узлам обмениваться изображениями между собой. Любое изображение, уже полученное узлом, будет доступно для извлечения любому другому узлу в кластере.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://spegel.dev/",
+        "repository_url": "https://github.com/spegel-org/spegel",
+        "cncf_status": null,
+        "original_text": "Stateless cluster local OCI registry mirror. Spegel enables each node in a Kubernetes cluster to act as a local registry mirror, allowing nodes to share images between themselves. Any image already pulled by a node will be available for any other node in the cluster to pull.",
+        "fact_source": "https://spegel.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Spegel",
+            "homepage_url": "https://spegel.dev/",
+            "repository_url": "https://github.com/spegel-org/spegel"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "zot",
+      "source_name": "zot",
+      "current": {
+        "display_name": "zot",
+        "homepage_url": "https://zotregistry.dev/",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Zot — это собственный реестр контейнеров OCI для распространения образов контейнеров и артефактов OCI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://zotregistry.dev/",
+        "repository_url": "https://github.com/project-zot/zot",
+        "cncf_status": "sandbox",
+        "original_text": "Zot is an OCI-native container registry for distributing container images and OCI artifacts.",
+        "fact_source": "https://zotregistry.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "zot",
+            "homepage_url": "https://zotregistry.dev/",
+            "repository_url": "https://github.com/project-zot/zot"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "airlock",
+      "source_name": "Airlock",
+      "current": {
+        "display_name": "Airlock",
+        "homepage_url": "https://www.airlock.com/",
+        "type": "платформа защиты приложений и управления доступом",
+        "summary_ru": "Airlock объединяет фильтрацию веб-трафика, защиту API и механизмы аутентификации. Решение помогает контролировать доступ пользователей к приложениям и отсекать нежелательные запросы до их обработки приложением.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.airlock.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.airlock.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Airlock",
+            "homepage_url": "https://www.airlock.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "alcide",
+      "source_name": "Alcide",
+      "current": {
+        "display_name": "Alcide",
+        "homepage_url": "https://github.com/alcideio",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Alcide обеспечивает безопасность от разработки до производства для рабочих нагрузок, выполняемых в Kubernetes и Istio.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/alcideio",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Alcide provides dev-to-production security for workloads running in Kubernetes & Istio",
+        "fact_source": "https://github.com/alcideio",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Alcide",
+            "homepage_url": "https://github.com/alcideio",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apiclarity",
+      "source_name": "APIClarity",
+      "current": {
+        "display_name": "APIClarity",
+        "homepage_url": "https://openclarity.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "APIClarity — это проект с открытым исходным кодом для наблюдения за облачными API, который предоставляет функциональные возможности для обнаружения и мониторинга любого трафика API, который взаимодействует с современными приложениями, и сообщает о предполагаемых недостатках безопасности или возможных злоупотреблениях.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openclarity.io/",
+        "repository_url": "https://github.com/openclarity/apiclarity",
+        "cncf_status": null,
+        "original_text": "APIClarity is a cloud API observability open-source project that provides functionality to discover and monitor any API traffic that interacts with modern applications and report suspected security weaknesses or possible abuses. Once an OpenAPI spec is either uploaded or reconstructed by APIClarity, it monitors for shadow and zombie APIs, Broken Functional-Level Authorization (BFLA), Broken Object-Level Authorization (BOLA), weak authentication, sensitive data leaks and data injection risks.",
+        "fact_source": "https://openclarity.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "APIClarity",
+            "homepage_url": "https://openclarity.io/",
+            "repository_url": "https://github.com/openclarity/apiclarity"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apolicy",
+      "source_name": "Apolicy",
+      "current": {
+        "display_name": "Apolicy",
+        "homepage_url": "https://www.apolicy.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Apolicy объединяет безопасность и соответствие требованиям в вашем собственном облачном конвейере разработки. Используя политику как код, мы автоматизируем риски, политики и меры по устранению рисков от источника до производства.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.apolicy.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Apolicy fuses security and compliance into your cloud native development pipeline. Using policy-as-code,  we automate risk, policy and remediation from source to production",
+        "fact_source": "https://www.apolicy.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apolicy",
+            "homepage_url": "https://www.apolicy.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aqua",
+      "source_name": "Aqua",
+      "current": {
+        "display_name": "Aqua",
+        "homepage_url": "https://www.aquasec.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Aquasec отслеживает код и выполняемые рабочие нагрузки, обнаруживает реальные угрозы и применяет политику во время выполнения, превращая глубокий контекст времени выполнения в мощный контроль.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.aquasec.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Aquasec monitors code and running workloads, detects real threats, and enforces policy at runtime, turning deep runtime context into powerful control.",
+        "fact_source": "https://www.aquasec.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Aqua",
+            "homepage_url": "https://www.aquasec.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "armo",
+      "source_name": "ARMO",
+      "current": {
+        "display_name": "ARMO",
+        "homepage_url": "https://www.armosec.io",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Защита «нулевого дня» и ежедневная защита ваших облачных приложений с помощью полной объяснимой и отслеживаемой истории безопасности во время выполнения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.armosec.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Zero-day and every day protection for your cloud applications with a complete explainable & traceable runtime security story.",
+        "fact_source": "https://www.armosec.io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ARMO",
+            "homepage_url": "https://www.armosec.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aserto",
+      "source_name": "Aserto",
+      "current": {
+        "display_name": "Aserto",
+        "homepage_url": "https://www.aserto.com",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Детализированная авторизация на основе политик в реальном времени для API и микросервисов. Aserto является сопровождающим проектов Topaz и Open Policy Containers OSS.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.aserto.com",
+        "repository_url": "https://github.com/aserto-dev/runtime",
+        "cncf_status": null,
+        "original_text": "Fine-grained, policy-based, real-time authorization for APIs and microservices. Aserto is the maintainer of the Topaz and Open Policy Containers OSS projects.",
+        "fact_source": "https://www.aserto.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Aserto",
+            "homepage_url": "https://www.aserto.com",
+            "repository_url": "https://github.com/aserto-dev/runtime"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "authelia",
+      "source_name": "Authelia",
+      "current": {
+        "display_name": "Authelia",
+        "homepage_url": "https://www.authelia.com",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Authelia — это сервер аутентификации и авторизации с открытым исходным кодом, обеспечивающий единый вход и многофакторную аутентификацию для веб-приложений, включая поддержку поставщика OpenID Connect 1.0 и интеграцию с распространенными обратными прокси-серверами, включая большинство контроллеров входа Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.authelia.com",
+        "repository_url": "https://github.com/authelia/authelia",
+        "cncf_status": null,
+        "original_text": "Authelia is an open-source authentication and authorization server providing single sign-on and multi-factor authentication for web apps, including OpenID Connect 1.0 provider support and integration with common reverse proxies including most Kubernetes ingress controllers.",
+        "fact_source": "https://www.authelia.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Authelia",
+            "homepage_url": "https://www.authelia.com",
+            "repository_url": "https://github.com/authelia/authelia"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "authentik",
+      "source_name": "authentik",
+      "current": {
+        "display_name": "authentik",
+        "homepage_url": "https://goauthentik.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "authentik — это поставщик удостоверений с открытым исходным кодом, который подчеркивает гибкость и универсальность и поддерживает широкий набор протоколов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://goauthentik.io/",
+        "repository_url": "https://github.com/goauthentik/authentik",
+        "cncf_status": null,
+        "original_text": "authentik is an open-source Identity Provider that emphasizes flexibility and versatility, with support for a wide set of protocols.",
+        "fact_source": "https://goauthentik.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "authentik",
+            "homepage_url": "https://goauthentik.io/",
+            "repository_url": "https://github.com/goauthentik/authentik"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bank-vaults",
+      "source_name": "Bank-Vaults",
+      "current": {
+        "display_name": "Bank-Vaults",
+        "homepage_url": "https://bank-vaults.dev/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Bank-Vaults — это швейцарский армейский нож Vault: оператор K8s, клиент Go с автоматическим продлением токенов, автоматической настройкой, множеством вариантов распечатки и многим другим. Инструмент CLI для инициализации, распечатывания и настройки Vault (методы аутентификации, секретные механизмы). Прямая секретная инъекция в поды.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://bank-vaults.dev/",
+        "repository_url": "https://github.com/bank-vaults/bank-vaults",
+        "cncf_status": "sandbox",
+        "original_text": "Bank-Vaults is a Vault swiss-army knife: a K8s operator, Go client with automatic token renewal, automatic configuration, multiple unseal options and more. A CLI tool to init, unseal and configure Vault (auth methods, secret engines). Direct secret injection into Pods.",
+        "fact_source": "https://bank-vaults.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Bank-Vaults",
+            "homepage_url": "https://bank-vaults.dev/",
+            "repository_url": "https://github.com/bank-vaults/bank-vaults"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "black-duck",
+      "source_name": "Black Duck",
+      "current": {
+        "display_name": "Black Duck",
+        "homepage_url": "https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Black Duck предоставляет комплексное решение для анализа состава программного обеспечения (SCA) для управления рисками безопасности, качества и соответствия лицензиям, возникающими в результате использования открытого исходного кода и стороннего кода в приложениях и контейнерах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Black Duck provides a comprehensive software composition analysis (SCA) solution for managing security, quality, and license compliance risk that comes from the use of open source and third-party code in applications and containers.",
+        "fact_source": "https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Black Duck",
+            "homepage_url": "https://www.synopsys.com/software-integrity/security-testing/software-composition-analysis.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bloombase",
+      "source_name": "Bloombase",
+      "current": {
+        "display_name": "Bloombase",
+        "homepage_url": "https://www.bloombase.com",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Bloombase — компания, занимающаяся интеллектуальными межсетевыми экранами для хранения данных, обеспечивающая безопасность с ускорением искусственного интеллекта и PQC-шифрование облака данных с высокой пропускной способностью и малой задержкой от периферийных вычислений, физических/виртуальных центров обработки данных через HCI и CDI до облака.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.bloombase.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Bloombase is an intelligent storage firewall company providing AI-accelerated security and PQC encryption of high-bandwidth, low-latency data cloud from edge computing, physical/virtual datacenters, through HCI and CDI, to the cloud.",
+        "fact_source": "https://www.bloombase.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Bloombase",
+            "homepage_url": "https://www.bloombase.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bouncy-castle",
+      "source_name": "Bouncy Castle",
+      "current": {
+        "display_name": "Bouncy Castle",
+        "homepage_url": "https://www.bouncycastle.org/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Bouncy Castle — один из наиболее широко используемых криптографических API с открытым исходным кодом, сертифицированных по стандарту FIPS, для Java и C#, позволяющий разработчикам легко интегрировать безопасность PKI в свои приложения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.bouncycastle.org/",
+        "repository_url": "https://github.com/bcgit/bc-java",
+        "cncf_status": null,
+        "original_text": "Bouncy Castle is one of the most widely used FIPS-certified open-source cryptographic APIs for Java and C#, allowing developers to easily integrate  PKI security into their applications.",
+        "fact_source": "https://www.bouncycastle.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Bouncy Castle",
+            "homepage_url": "https://www.bouncycastle.org/",
+            "repository_url": "https://github.com/bcgit/bc-java"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

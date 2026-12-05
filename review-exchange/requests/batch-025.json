@@ -1,0 +1,1188 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-025",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "caepe",
+    "cartographer",
+    "circleci",
+    "cloud-66-skycap",
+    "cloudbees-codeship",
+    "codefresh",
+    "concourse",
+    "devtron",
+    "flagger",
+    "flux",
+    "fortio",
+    "github-actions",
+    "gitlab",
+    "gitness",
+    "gocd",
+    "google-cloud-build",
+    "harness-io",
+    "helmwave",
+    "hyscale",
+    "jenkins",
+    "jenkinsx",
+    "k6",
+    "keploy",
+    "kube-burner",
+    "liquibase",
+    "mergify",
+    "mockserver",
+    "northflank",
+    "octopus-deploy",
+    "omnistrate-member"
+  ],
+  "cards": [
+    {
+      "id": "caepe",
+      "source_name": "CAEPE",
+      "current": {
+        "display_name": "CAEPE",
+        "homepage_url": "https://caepe.sh/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "CAEPE — это платформа непрерывного развертывания для Kubernetes. С помощью CAEPE можно уверенно развертывать приложения в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://caepe.sh/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "CAEPE is a Continuous Deployment platform for Kubernetes. With CAEPE, deploy applications on Kubernetes with confidence.",
+        "fact_source": "https://caepe.sh/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CAEPE",
+            "homepage_url": "https://caepe.sh/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cartographer",
+      "source_name": "Cartographer",
+      "current": {
+        "display_name": "Cartographer",
+        "homepage_url": "https://cartographer.sh/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Cartographer — это хореограф, основанный на Kubernetes, обеспечивающий более высокую модульность и масштабируемость цепочки поставок программного обеспечения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cartographer.sh/",
+        "repository_url": "https://github.com/vmware-tanzu/cartographer",
+        "cncf_status": null,
+        "original_text": "Cartographer is a Kubernetes-native Choreographer providing higher modularity and scalability for the software supply chain.",
+        "fact_source": "https://cartographer.sh/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cartographer",
+            "homepage_url": "https://cartographer.sh/",
+            "repository_url": "https://github.com/vmware-tanzu/cartographer"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "circleci",
+      "source_name": "CircleCI",
+      "current": {
+        "display_name": "CircleCI",
+        "homepage_url": "https://circleci.com/",
+        "type": "платформа непрерывной интеграции и доставки",
+        "summary_ru": "CircleCI автоматизирует сборку, тестирование и развёртывание изменений из систем контроля версий. Рабочие процессы CI/CD запускаются в управляемой или самостоятельно размещённой среде и связывают проверку кода с выпуском приложения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://circleci.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://circleci.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CircleCI",
+            "homepage_url": "https://circleci.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloud-66-skycap",
+      "source_name": "Cloud 66 Skycap",
+      "current": {
+        "display_name": "Cloud 66 Skycap",
+        "homepage_url": "https://www.cloud66.com",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Skycap — это самый простой способ развертывания и запуска приложений в любом существующем кластере Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cloud66.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Skycap is the easiest way to deploy and run applications on any existing Kubernetes cluster.",
+        "fact_source": "https://www.cloud66.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cloud 66 Skycap",
+            "homepage_url": "https://www.cloud66.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudbees-codeship",
+      "source_name": "Cloudbees Codeship",
+      "current": {
+        "display_name": "Cloudbees Codeship",
+        "homepage_url": "https://www.cloudbees.com/products/codeship/overview",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Поставка быстрее с CI/CD как услуга",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cloudbees.com/products/codeship/overview",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Ship faster with CI/CD as a Service",
+        "fact_source": "https://www.cloudbees.com/products/codeship/overview",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cloudbees Codeship",
+            "homepage_url": "https://www.cloudbees.com/products/codeship/overview",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "codefresh",
+      "source_name": "Codefresh",
+      "current": {
+        "display_name": "Codefresh",
+        "homepage_url": "https://codefresh.io/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Octopus приобрела Codefresh в феврале 2024 года. Мы полностью интегрировали бренд, людей и знания Codefresh в Octopus, где мы сосредоточены на решении серьезных задач, связанных с непрерывной доставкой для Kubernetes и Argo CD в масштабе предприятия.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://codefresh.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Octopus acquired Codefresh in February 2024. We have fully integrated the Codefresh brand, people, and knowledge into Octopus, where we are focused on solving the big challenges around Continuous Delivery for Kubernetes and Argo CD at enterprise scale.",
+        "fact_source": "https://octopus.com/codefresh",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Codefresh",
+            "homepage_url": "https://codefresh.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "concourse",
+      "source_name": "Concourse",
+      "current": {
+        "display_name": "Concourse",
+        "homepage_url": "https://concourse-ci.org/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Concourse — это контейнерная система автоматизации, написанная на Go. В основном он используется для CI/CD.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://concourse-ci.org/",
+        "repository_url": "https://github.com/concourse/concourse",
+        "cncf_status": null,
+        "original_text": "Concourse is a container-based automation system written in Go. It's mostly used for CI/CD.",
+        "fact_source": "https://github.com/concourse/concourse",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Concourse",
+            "homepage_url": "https://concourse-ci.org/",
+            "repository_url": "https://github.com/concourse/concourse"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "devtron",
+      "source_name": "Devtron",
+      "current": {
+        "display_name": "Devtron",
+        "homepage_url": "https://devtron.ai",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Рабочий процесс доставки программного обеспечения с открытым исходным кодом для Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://devtron.ai",
+        "repository_url": "https://github.com/devtron-labs/devtron",
+        "cncf_status": null,
+        "original_text": "Open source Software delivery workflow for Kubernetes",
+        "fact_source": "https://devtron.ai",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Devtron",
+            "homepage_url": "https://devtron.ai",
+            "repository_url": "https://github.com/devtron-labs/devtron"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flagger",
+      "source_name": "Flagger",
+      "current": {
+        "display_name": "Flagger",
+        "homepage_url": "https://docs.flagger.app",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Flagger — оператор Kubernetes с прогрессивной доставкой.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.flagger.app",
+        "repository_url": "https://github.com/fluxcd/flagger",
+        "cncf_status": null,
+        "original_text": "Flagger is a progressive delivery Kubernetes operator",
+        "fact_source": "https://docs.flagger.app",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Flagger",
+            "homepage_url": "https://docs.flagger.app",
+            "repository_url": "https://github.com/fluxcd/flagger"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flux",
+      "source_name": "Flux",
+      "current": {
+        "display_name": "Flux",
+        "homepage_url": "https://fluxcd.io/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Открытое и расширяемое решение непрерывной доставки для Kubernetes. На базе набора инструментов GitOps",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://fluxcd.io/",
+        "repository_url": "https://github.com/fluxcd/flux2",
+        "cncf_status": "graduated",
+        "original_text": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit",
+        "fact_source": "https://fluxcd.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Flux",
+            "homepage_url": "https://fluxcd.io/",
+            "repository_url": "https://github.com/fluxcd/flux2"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "fortio",
+      "source_name": "Fortio",
+      "current": {
+        "display_name": "Fortio",
+        "homepage_url": "https://fortio.org/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Fortio — это библиотека нагрузочного тестирования с открытым исходным кодом, инструмент командной строки и серверное приложение, написанное на Go. Созданный как инструмент Istio для определения характеристик производительности (в частности, накладных расходов прокси-сервера), Fortio превратился в универсальный инструмент для нагрузочного тестирования и сравнительного анализа производительности служб HTTP, gRPC и TCP.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://fortio.org/",
+        "repository_url": "https://github.com/fortio/fortio",
+        "cncf_status": null,
+        "original_text": "Fortio is an open source load testing library, command-line tool, and server application written in Go. Originated as Istio's performance characterization tool (in particular proxy overhead), Fortio has evolved into a versatile tool for load testing and performance benchmarking of HTTP, gRPC, and TCP services. Among other options it enables users to generate a specified query-per-second (QPS) load and records detailed latency histograms, facilitating the analysis of performance metrics. The server component offers a straightforward web UI and REST API, allowing users to initiate tests and visualize results through graphical representations. Beyond load testing, Fortio provides server-side features akin to httpbin, including request echoing with headers, configurable latency or error responses, TCP echoing and proxying, HTTP fan-out, and support for gRPC echo and health checks. These capabilities make Fortio a versatile tool for debugging and testing high-performance services in cloud-native environments. As an organization set of git repositories, is also a growing set of reusable libraries for writing Cloud Native Go code and CLIs.",
+        "fact_source": "https://fortio.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Fortio",
+            "homepage_url": "https://fortio.org/",
+            "repository_url": "https://github.com/fortio/fortio"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "github-actions",
+      "source_name": "GitHub Actions",
+      "current": {
+        "display_name": "GitHub Actions",
+        "homepage_url": "https://github.com/features/actions",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "GitHub Actions упрощает автоматизацию всех рабочих процессов с программным обеспечением, теперь с помощью CI/CD мирового класса. Создавайте, тестируйте и развертывайте свой код прямо с GitHub. Сделайте проверки кода, управление ветвями и сортировку проблем так, как вы хотите.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/features/actions",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "GitHub Actions makes it easy to automate all your software workflows, now with world-class CI/CD. Build, test, and deploy your code right from GitHub. Make code reviews, branch management, and issue triaging work the way you want.",
+        "fact_source": "https://github.com/features/actions",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "GitHub Actions",
+            "homepage_url": "https://github.com/features/actions",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gitlab",
+      "source_name": "GitLab",
+      "current": {
+        "display_name": "GitLab",
+        "homepage_url": "https://about.gitlab.com/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Команды и агенты быстрее поставляют надежное программное обеспечение с помощью GitLab, интеллектуальной платформы оркестрации с контекстом и управлением на протяжении всего жизненного цикла программного обеспечения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://about.gitlab.com/",
+        "repository_url": "https://github.com/gitlabhq/gitlabhq",
+        "cncf_status": null,
+        "original_text": "Teams and agents ship trusted software faster with GitLab, the intelligent orchestration platform with context and governance for the entire software lifecycle.",
+        "fact_source": "https://about.gitlab.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "GitLab",
+            "homepage_url": "https://about.gitlab.com/",
+            "repository_url": "https://github.com/gitlabhq/gitlabhq"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gitness",
+      "source_name": "Gitness",
+      "current": {
+        "display_name": "Gitness",
+        "homepage_url": "https://gitness.com/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Harness Open Source — это комплексная платформа разработки с управлением исходным кодом, конвейерами CI/CD, размещенными средами разработки и реестрами артефактов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gitness.com/",
+        "repository_url": "https://github.com/harness/gitness",
+        "cncf_status": null,
+        "original_text": "Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries.",
+        "fact_source": "https://github.com/harness/harness",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Gitness",
+            "homepage_url": "https://gitness.com/",
+            "repository_url": "https://github.com/harness/gitness"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gocd",
+      "source_name": "GoCD",
+      "current": {
+        "display_name": "GoCD",
+        "homepage_url": "https://www.gocd.org/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "GoCD — это инструмент для сборки и выпуска с открытым исходным кодом, изначально задуманный и созданный компанией Thoughtworks. GoCD поддерживает современную инфраструктуру и помогает корпоративным предприятиям доставлять программное обеспечение быстрее, безопаснее и надежнее.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.gocd.org/",
+        "repository_url": "https://github.com/gocd/gocd",
+        "cncf_status": null,
+        "original_text": "GoCD is an open source build and release tool originally conceived and built by Thoughtworks. GoCD supports modern infrastructure and helps enterprise businesses get software delivered faster, safer, and more reliably.",
+        "fact_source": "https://www.gocd.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "GoCD",
+            "homepage_url": "https://www.gocd.org/",
+            "repository_url": "https://github.com/gocd/gocd"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "google-cloud-build",
+      "source_name": "Google Cloud Build",
+      "current": {
+        "display_name": "Google Cloud Build",
+        "homepage_url": "https://cloud.google.com/build",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Cloud Build позволяет быстро создавать программное обеспечение на всех языках. Получите полный контроль над определением пользовательских рабочих процессов для сборки, тестирования и развертывания в нескольких средах, таких как виртуальные машины, бессерверные среды, Kubernetes или Firebase.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloud.google.com/build",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Cloud Build lets you build software quickly across all languages. Get complete control over defining custom workflows for building, testing, and deploying across multiple environments such as VMs, serverless, Kubernetes, or Firebase.",
+        "fact_source": "https://cloud.google.com/build",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Google Cloud Build",
+            "homepage_url": "https://cloud.google.com/build",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "harness-io",
+      "source_name": "Harness.io",
+      "current": {
+        "display_name": "Harness.io",
+        "homepage_url": "https://harness.io",
+        "type": "платформа непрерывной доставки и автоматизации разработки",
+        "summary_ru": "Harness автоматизирует сборку, проверку и развёртывание приложений, а также связанные процессы управления релизами. Платформа связывает конвейеры CI/CD с инфраструктурой, функциональными флагами, контролем стоимости и правилами безопасности.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://harness.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://harness.io",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Harness.io",
+            "homepage_url": "https://harness.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "helmwave",
+      "source_name": "Helmwave",
+      "current": {
+        "display_name": "Helmwave",
+        "homepage_url": "https://helmwave.app",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Новая 🌊 волна для @helm.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://helmwave.app",
+        "repository_url": "https://github.com/helmwave/helmwave",
+        "cncf_status": null,
+        "original_text": "New 🌊 wave for @helm.",
+        "fact_source": "https://github.com/helmwave/helmwave",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Helmwave",
+            "homepage_url": "https://helmwave.app",
+            "repository_url": "https://github.com/helmwave/helmwave"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hyscale",
+      "source_name": "HyScale",
+      "current": {
+        "display_name": "HyScale",
+        "homepage_url": "https://github.com/hyscale/hyscale#readme",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Платформа абстракции, ориентированная на приложения, на базе K8 и корпоративная платформа для ускорения развертывания в мультиоблачных Kubernetes. Предлагает самостоятельное развертывание приложений, управление разрастанием контейнеров в кластерах и DevSecOps.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/hyscale/hyscale#readme",
+        "repository_url": "https://github.com/hyscale/hyscale",
+        "cncf_status": null,
+        "original_text": "An app-centric abstraction framework over K8s and an enterprise platform for accelerating deployments to multi-cloud Kubernetes. Offers self-service app deployments, container sprawl management across clusters, and DevSecOps.",
+        "fact_source": "https://github.com/hyscale/hyscale#readme",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "HyScale",
+            "homepage_url": "https://github.com/hyscale/hyscale#readme",
+            "repository_url": "https://github.com/hyscale/hyscale"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "jenkins",
+      "source_name": "Jenkins",
+      "current": {
+        "display_name": "Jenkins",
+        "homepage_url": "https://jenkins.io/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Jenkins — сервер автоматизации с открытым исходным кодом, который позволяет разработчикам по всему миру надежно создавать, тестировать и развертывать свое программное обеспечение.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://jenkins.io/",
+        "repository_url": "https://github.com/jenkinsci/jenkins",
+        "cncf_status": null,
+        "original_text": "Jenkins – an open source automation server which enables developers around the world to reliably build, test, and deploy their software",
+        "fact_source": "https://www.jenkins.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Jenkins",
+            "homepage_url": "https://jenkins.io/",
+            "repository_url": "https://github.com/jenkinsci/jenkins"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "jenkinsx",
+      "source_name": "JenkinsX",
+      "current": {
+        "display_name": "JenkinsX",
+        "homepage_url": "https://jenkins-x.io/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Документация, руководства и поддержка JayeX",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://jenkins-x.io/",
+        "repository_url": "https://github.com/jenkins-x/jx",
+        "cncf_status": null,
+        "original_text": "Documentation, guides and support for JayeX",
+        "fact_source": "https://jayex.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "JenkinsX",
+            "homepage_url": "https://jenkins-x.io/",
+            "repository_url": "https://github.com/jenkins-x/jx"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "k6",
+      "source_name": "k6",
+      "current": {
+        "display_name": "k6",
+        "homepage_url": "https://k6.io",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "k6 — это ориентированный на разработчиков бесплатный инструмент нагрузочного тестирования с открытым исходным кодом, созданный для того, чтобы сделать тестирование производительности продуктивным и приятным занятием. Используя k6, вы сможете раньше обнаружить снижение производительности и проблемы, что позволит вам создавать отказоустойчивые системы и надежные приложения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://k6.io",
+        "repository_url": "https://github.com/grafana/k6",
+        "cncf_status": null,
+        "original_text": "k6 is a developer-centric, free and open-source load testing tool built for making performance testing a productive and enjoyable experience. Using k6, you'll be able to catch performance regression and problems earlier, allowing you to build resilient systems and robust applications.",
+        "fact_source": "https://k6.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "k6",
+            "homepage_url": "https://k6.io",
+            "repository_url": "https://github.com/grafana/k6"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "keploy",
+      "source_name": "Keploy",
+      "current": {
+        "display_name": "Keploy",
+        "homepage_url": "https://keploy.io",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Платформа с открытым исходным кодом для создания безопасных изолированных производственных «песочниц» для тестирования API, интеграции и E2E.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://keploy.io",
+        "repository_url": "https://github.com/keploy/keploy",
+        "cncf_status": null,
+        "original_text": "Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.",
+        "fact_source": "https://github.com/keploy/keploy",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Keploy",
+            "homepage_url": "https://keploy.io",
+            "repository_url": "https://github.com/keploy/keploy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kube-burner",
+      "source_name": "Kube-burner",
+      "current": {
+        "display_name": "Kube-burner",
+        "homepage_url": "https://kube-burner.github.io/kube-burner/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Платформа оркестрации тестов производительности и масштабирования Kubernetes, написанная на golang",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kube-burner.github.io/kube-burner/",
+        "repository_url": "https://github.com/kube-burner/kube-burner",
+        "cncf_status": "sandbox",
+        "original_text": "Kubernetes performance and scale test orchestration framework written in golang",
+        "fact_source": "https://kube-burner.github.io/kube-burner/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kube-burner",
+            "homepage_url": "https://kube-burner.github.io/kube-burner/",
+            "repository_url": "https://github.com/kube-burner/kube-burner"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "liquibase",
+      "source_name": "Liquibase",
+      "current": {
+        "display_name": "Liquibase",
+        "homepage_url": "https://www.liquibase.com/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Liquibase помогает быстрее выпускать программное обеспечение, перенося DevOps в базу данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.liquibase.com/",
+        "repository_url": "https://github.com/liquibase/liquibase",
+        "cncf_status": null,
+        "original_text": "Liquibase helps release software faster by bringing DevOps to the database",
+        "fact_source": "https://www.liquibase.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Liquibase",
+            "homepage_url": "https://www.liquibase.com/",
+            "repository_url": "https://github.com/liquibase/liquibase"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mergify",
+      "source_name": "Mergify",
+      "current": {
+        "display_name": "Mergify",
+        "homepage_url": "https://mergify.com/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Оптимизируйте свой конвейер CI/CD с помощью автоматизации и очередей слияния.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mergify.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Optimize your CI/CD pipeline using automation and merge queues",
+        "fact_source": "https://mergify.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mergify",
+            "homepage_url": "https://mergify.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mockserver",
+      "source_name": "MockServer",
+      "current": {
+        "display_name": "MockServer",
+        "homepage_url": "https://www.mock-server.com",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Издевательство, отладка прокси-серверов и разработка хаоса для HTTP, gRPC, GraphQL, LLM, MCP, Kafka, TCP и других.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.mock-server.com",
+        "repository_url": "https://github.com/mock-server/mockserver-monorepo",
+        "cncf_status": null,
+        "original_text": "Mocking, debugging proxy and chaos engineering for HTTP, gRPC, GraphQL, LLM, MCP, Kafka, TCP and more.",
+        "fact_source": "https://www.mock-server.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MockServer",
+            "homepage_url": "https://www.mock-server.com",
+            "repository_url": "https://github.com/mock-server/mockserver-monorepo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "northflank",
+      "source_name": "Northflank",
+      "current": {
+        "display_name": "Northflank",
+        "homepage_url": "https://www.northflank.com/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Northflank — это единая платформа разработки для создания, развертывания и управления приложениями в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.northflank.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Northflank is a unified developer platform for building, deploying, and managing applications on Kubernetes.",
+        "fact_source": "https://www.northflank.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Northflank",
+            "homepage_url": "https://www.northflank.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "octopus-deploy",
+      "source_name": "Octopus Deploy",
+      "current": {
+        "display_name": "Octopus Deploy",
+        "homepage_url": "https://octopus.com/",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Octopus Deploy устанавливает стандарт автоматизации развертывания для DevOps. Мы помогаем командам разработчиков программного обеспечения свободно развертывать приложения — когда и где им нужно, обычным способом. Octopus организует доставку программного обеспечения в центры обработки данных, мультиоблачную и гибридную ИТ-инфраструктуру — от современных контейнеров и микросервисов до надежных устаревших приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://octopus.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Octopus Deploy sets the standard for deployment automation for DevOps. We help software teams deploy freely - when and where they need, in a routine way. From modern containers and microservices to trusted legacy applications, Octopus orchestrates software delivery in data centers, multi-cloud, and hybrid IT infrastructure.",
+        "fact_source": "https://octopus.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Octopus Deploy",
+            "homepage_url": "https://octopus.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "omnistrate-member",
+      "source_name": "Omnistrate (member)",
+      "current": {
+        "display_name": "Omnistrate (member)",
+        "homepage_url": "https://omnistrate.ai",
+        "type": "инструмент непрерывной интеграции или доставки",
+        "summary_ru": "Omnistrate — это облачная платформа управления, которая позволяет поставщикам программного обеспечения доставлять и эксплуатировать контейнерные приложения в качестве управляемых сервисов. Он автоматизирует самообслуживание, оркестрацию инфраструктуры, настройку, обновления, наблюдение, измерение, управление и операции второго дня в публичных облаках и локальных средах. Поставщики определяют свое приложение и жизненный цикл один раз, а затем последовательно управляют развертыванием в распределенном парке клиентов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://omnistrate.ai",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Omnistrate is a cloud-native control plane platform that enables software vendors to deliver and operate containerized applications as managed services. It automates self-service provisioning, infrastructure orchestration, configuration, upgrades, observability, metering, governance, and day-2 operations across public clouds, and on-premises environments. Vendors define their application and lifecycle once, then manage deployments consistently across a distributed customer fleet. Omnistrate supports multi-tenant/cellular SaaS, dedicated single-tenant SaaS, BYOC (Bring Your Own Cloud), and air-gapped models while providing customer-facing and administrative APIs and portals for deployment and ongoing operations, without requiring separate tooling for each target environment. Omnistrate integrates directly with the CNCF ecosystem, including Kubernetes, Helm, Operators, Kustomize, Prometheus, OpenTelemetry, Argo Workflows, cert-manager, CoreDNS, KEDA, and other cloud-native technologies.",
+        "fact_source": "https://omnistrate.ai",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Omnistrate (member)",
+            "homepage_url": "https://omnistrate.ai",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

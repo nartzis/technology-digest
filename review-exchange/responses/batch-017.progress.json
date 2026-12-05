@@ -1,0 +1,762 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-017",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T07:52:40.906402+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "gloo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API-шлюз на основе Envoy",
+      "proposed_summary_ru": "Gloo Gateway принимает запросы и маршрутизирует их к прикладным API и сервисам моделей. Он служит общей точкой настройки правил обработки трафика.",
+      "evidence": [
+        {
+          "url": "https://github.com/solo-io/gloo",
+          "quote": "The Cloud-Native API Gateway and AI Gateway",
+          "supports": "Шлюз API. Репозиторий идентифицирует Gloo Gateway, а не весь портфель Solo.io."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Шлюз API. Репозиторий идентифицирует Gloo Gateway, а не весь портфель Solo.io."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gravitee-io",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления API и шлюз",
+      "proposed_summary_ru": "Gravitee помогает публиковать API и применять политики обработки запросов. Приложения регистрируются как потребители API, а шлюз проверяет запросы и передаёт их сервисам.",
+      "evidence": [
+        {
+          "url": "https://github.com/gravitee-io/gravitee-api-management",
+          "quote": "document, discover, and publish your APIs.",
+          "supports": "Управление публикацией API и трафиком на шлюзе."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управление публикацией API и трафиком на шлюзе."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hango",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://github.com/hango-io/hango-gateway",
+      "proposed_type": "API-шлюз на основе Envoy и Istio",
+      "proposed_summary_ru": "Hango управляет входящим API-трафиком. Istio формирует конфигурацию, по которой Envoy направляет запросы к прикладным сервисам.",
+      "evidence": [
+        {
+          "url": "https://github.com/hango-io/hango-gateway",
+          "quote": "Hango API Gateway, build on Envoy & Istio.",
+          "supports": "Шлюз API с отдельной плоскостью управления."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Шлюз API с отдельной плоскостью управления."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "higress",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/higress-group/higress",
+          "quote": "a cloud-native API gateway based on Istio and Envoy",
+          "supports": "В базовом размещении маршрутизирует API-трафик. В ИИ-рубрике служит точкой входа для запросов к моделям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В базовом размещении маршрутизирует API-трафик. В ИИ-рубрике служит точкой входа для запросов к моделям."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В базовом размещении маршрутизирует API-трафик. В ИИ-рубрике служит точкой входа для запросов к моделям."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kgateway",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллер API-шлюзов на основе Envoy",
+      "proposed_summary_ru": "Kgateway преобразует ресурсы Kubernetes Gateway API в конфигурацию Envoy. Через эту конфигурацию команда задаёт маршруты и политики для входящего трафика API и запросов к моделям.",
+      "evidence": [
+        {
+          "url": "https://github.com/kgateway-dev/kgateway",
+          "quote": "implements the",
+          "supports": "В первой рубрике настраивает шлюзы API. В ИИ-рубрике настраивает обработку модельного трафика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В первой рубрике настраивает шлюзы API. В ИИ-рубрике настраивает обработку модельного трафика."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В первой рубрике настраивает шлюзы API. В ИИ-рубрике настраивает обработку модельного трафика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kong",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/Kong/kong",
+          "quote": "Kong AI Gateway capabilities including LLM and MCP features",
+          "supports": "Управляемая точка входа для API с модулями обработки запросов, включая модельный трафик."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемая точка входа для API с модулями обработки запросов, включая модельный трафик."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "krakend",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API-шлюз агрегации запросов",
+      "proposed_summary_ru": "KrakenD принимает запрос к API, обращается к одному или нескольким внутренним сервисам и формирует ответ клиенту. Его ядро основано на библиотеке Lura.",
+      "evidence": [
+        {
+          "url": "https://github.com/luraproject/lura",
+          "quote": "formerly known as KrakenD framework",
+          "supports": "Шлюз между клиентами и несколькими сервисами. Репозиторий относится к ядру Lura."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Шлюз между клиентами и несколькими сервисами. Репозиторий относится к ядру Lura."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kuadrant",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система политик для шлюзов Kubernetes",
+      "proposed_summary_ru": "Kuadrant добавляет к шлюзам Kubernetes политики TLS, DNS, авторизации и ограничения запросов. Политики прикрепляются к ресурсам Gateway API.",
+      "evidence": [
+        {
+          "url": "https://github.com/kuadrant/kuadrant-operator",
+          "quote": "enhance gateway providers like",
+          "supports": "Дополняет управляемые шлюзы политиками доступа и обработки трафика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Дополняет управляемые шлюзы политиками доступа и обработки трафика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubegateway",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "прикладной шлюз для Kubernetes API",
+      "proposed_summary_ru": "KubeGateway распределяет запросы между экземплярами kube-apiserver. Правила позволяют направлять и ограничивать запросы по их типу и другим атрибутам Kubernetes API.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/kubegateway",
+          "quote": "Specific Layer7 Gateway for kube-apiserver",
+          "supports": "Прокси перед управляющим API кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прокси перед управляющим API кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kusk-gateway",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubeshop/kusk-gateway",
+          "quote": "configure your APIs from single OpenAPI manifest",
+          "supports": "Настраивает маршруты шлюза Kubernetes по описанию OpenAPI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Настраивает маршруты шлюза Kubernetes по описанию OpenAPI."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "lunar-dev",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "шлюз управления исходящими вызовами API",
+      "proposed_summary_ru": "Lunar пропускает обращения к сторонним API через общую точку контроля. Команды могут применять политики и измерять задержки, ошибки и расход ресурсов, включая токены моделей.",
+      "evidence": [
+        {
+          "url": "https://github.com/TheLunarCompany/lunar",
+          "quote": "across all outbound traffic, including LLM and agent calls.",
+          "supports": "Контроль исходящего API-трафика приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контроль исходящего API-трафика приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "membrane",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API-шлюз с преобразованием веб-интерфейсов",
+      "proposed_summary_ru": "Membrane принимает запросы к API и может преобразовывать сообщения между форматами. Например, шлюз помогает представить существующий SOAP-сервис как REST API и сформировать описание OpenAPI из WSDL.",
+      "evidence": [
+        {
+          "url": "https://github.com/membrane/api-gateway",
+          "quote": "turns this",
+          "supports": "Прокси и преобразование интерфейсов на границе приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прокси и преобразование интерфейсов на границе приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mulesoft",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения интеграций и API",
+      "proposed_summary_ru": "Mule принимает сообщения из подключённых систем и обрабатывает их по заданным потокам. Платформа маршрутизирует данные, преобразует форматы и связывает сервисы и API.",
+      "evidence": [
+        {
+          "url": "https://github.com/mulesoft/mule",
+          "quote": "Mule is a lightweight integration platform",
+          "supports": "Интеграционный слой для API. В репозитории представлен Mule, а не весь портфель MuleSoft."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Интеграционный слой для API. В репозитории представлен Mule, а не весь портфель MuleSoft."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ngrok",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис публикации и маршрутизации входящего трафика",
+      "proposed_summary_ru": "ngrok предоставляет внешние адреса для приложений и передаёт входящие запросы к целевой системе. Команды настраивают точки входа и правила обработки трафика централизованно.",
+      "evidence": [
+        {
+          "url": "https://ngrok.com/docs/",
+          "quote": "Configure endpoints in the dashboard, API, or Terraform",
+          "supports": "Управляемая точка входа для API и приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемая точка входа для API и приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "reactive-interaction-gateway",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В https://github.com/accenture/reactive-interaction-gateway и https://accenture.github.io/reactive-interaction-gateway/ не удалось получить проверяемое описание каналов передачи событий и текущего статуса проекта."
+        }
+      ],
+      "comment": "В https://github.com/accenture/reactive-interaction-gateway и https://accenture.github.io/reactive-interaction-gateway/ не удалось получить проверяемое описание каналов передачи событий и текущего статуса проекта."
+    },
+    {
+      "id": "traefik",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "обратный прокси и балансировщик для приложений",
+      "proposed_summary_ru": "Traefik получает сведения о сервисах от Kubernetes и других поставщиков конфигурации. Он обновляет маршруты и распределяет входящие запросы между доступными экземплярами.",
+      "evidence": [
+        {
+          "url": "https://github.com/traefik/traefik",
+          "quote": "configures itself automatically and dynamically.",
+          "supports": "Динамически настраиваемый прокси на входе в приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Динамически настраиваемый прокси на входе в приложения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tyk",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API-шлюз и платформа управления API",
+      "proposed_summary_ru": "Tyk принимает запросы к API и применяет политики доступа и ограничения трафика. Платформа управления дополняет шлюз средствами публикации и анализа использования API.",
+      "evidence": [
+        {
+          "url": "https://github.com/TykTechnologies/tyk",
+          "quote": "Protecting, securing, and processing APIs",
+          "supports": "Проверка и маршрутизация запросов между клиентами и сервисами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка и маршрутизация запросов между клиентами и сервисами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wso2-api-microgateway",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://github.com/wso2/product-microgateway",
+      "proposed_type": "API-шлюз для микросервисов",
+      "proposed_summary_ru": "WSO2 Choreo Connect публикует микросервисы как API на основе описаний OpenAPI. Шлюз применяет правила безопасности и ограничения частоты запросов.",
+      "evidence": [
+        {
+          "url": "https://github.com/wso2/product-microgateway",
+          "quote": "expose heterogeneous microservices as APIs to end consumers",
+          "supports": "Репозиторий описывает Choreo Connect. Удалить фрагмент CSS и использовать название, указанное первоисточником."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает Choreo Connect. Удалить фрагмент CSS и использовать название, указанное первоисточником."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "aws-app-mesh",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "снятая с поддержки управляемая сервисная сеть AWS",
+      "proposed_summary_ru": "AWS App Mesh управлял связью сервисов через сетевые прокси. AWS прекратила поддержку и доступ к ресурсам сервиса 30 сентября 2026 года.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/app-mesh/latest/userguide/what-is-app-mesh.html",
+          "quote": "After September 30, 2026, you will no longer be able to access the AWS App Mesh console or AWS App Mesh resources.",
+          "supports": "Историческая технология сервисной сети AWS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Историческая технология сервисной сети AWS."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "consul",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система обнаружения сервисов и сервисная сеть",
+      "proposed_summary_ru": "Consul регистрирует сервисы и помогает приложениям находить их. В режиме сервисной сети он управляет соединениями через прокси и применяет шифрование и правила доступа по удостоверениям.",
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/consul",
+          "quote": "enables secure service-to-service communication with automatic TLS encryption and identity-based authorization.",
+          "supports": "Защищённая связь между сервисами через прокси."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защищённая связь между сервисами через прокси."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "easemesh",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/megaease/easemesh",
+          "quote": "Compatible with popular Java Spring Cloud ecosystem's Service registry/discovery.",
+          "supports": "Подключает приложения Spring Cloud к сетевому управлению и наблюдаемости."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подключает приложения Spring Cloud к сетевому управлению и наблюдаемости."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "flomesh-service-mesh-fsm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервисная сеть для Kubernetes",
+      "proposed_summary_ru": "Flomesh Service Mesh настраивает прокси Pipy, которые обрабатывают трафик рядом с приложениями. Прокси применяют правила маршрутизации и доступа и собирают метрики запросов.",
+      "evidence": [
+        {
+          "url": "https://github.com/flomesh-io/fsm",
+          "quote": "works by injecting a",
+          "supports": "Управляет межсервисным и входящим трафиком Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет межсервисным и входящим трафиком Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "glasnostic",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В профиле https://www.linkedin.com/company/glasnostic/ и на https://www.glasnostic.com/ не удалось получить проверяемое описание продукта и подтвердить механизм сетевого управления."
+        }
+      ],
+      "comment": "В профиле https://www.linkedin.com/company/glasnostic/ и на https://www.glasnostic.com/ не удалось получить проверяемое описание продукта и подтвердить механизм сетевого управления."
+    },
+    {
+      "id": "gloo-mesh",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления сервисными сетями Istio",
+      "proposed_summary_ru": "Gloo Mesh централизует настройку маршрутов и политик трафика в одной или нескольких сетях Istio. Команды могут просматривать здоровье нагрузок, метрики, журналы и трассировки.",
+      "evidence": [
+        {
+          "url": "https://docs.solo.io/gloo-mesh-enterprise/latest",
+          "quote": "Use Gloo policies to secure the traffic within your service mesh environment.",
+          "supports": "Управляющий слой над сервисной сетью в нескольких кластерах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляющий слой над сервисной сетью в нескольких кластерах."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "greymatter-io",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://greymatter.io",
+          "quote": "SPIRE for identity, and has a CRD-based origin",
+          "supports": "Применяет правила межсервисной связи и наблюдает за состоянием приложений через сервисную сеть."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Применяет правила межсервисной связи и наблюдает за состоянием приложений через сервисную сеть."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "istio",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://istio.io/latest/docs/concepts/what-is-istio/",
+          "quote": "generates telemetry within the service mesh",
+          "supports": "Управляет межсервисными соединениями и наблюдаемостью на уровне инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет межсервисными соединениями и наблюдаемостью на уровне инфраструктуры."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kmesh",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "тракт обработки трафика сервисной сети на eBPF",
+      "proposed_summary_ru": "Kmesh обрабатывает часть межсервисного трафика в ядре Linux с помощью eBPF. Для отдельных прикладных функций он использует прокси на маршруте трафика.",
+      "evidence": [
+        {
+          "url": "https://github.com/kmesh-net/kmesh",
+          "quote": "ServiceMesh Data Plane Based on eBPF and Programmable Kernel",
+          "supports": "Обрабатывает трафик сервисной сети на уровне узла без обязательного прокси в каждом поде."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обрабатывает трафик сервисной сети на уровне узла без обязательного прокси в каждом поде."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kuma",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервисная сеть для Kubernetes и виртуальных машин",
+      "proposed_summary_ru": "Kuma настраивает прокси Envoy для связи между сервисами. Команды задают маршруты, шифрование и сетевые политики для нагрузок в разных зонах.",
+      "evidence": [
+        {
+          "url": "https://github.com/kumahq/kuma",
+          "quote": "The multi-zone service mesh for containers, Kubernetes and VMs.",
+          "supports": "Управляет межсервисной связью через прокси Envoy."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет межсервисной связью через прокси Envoy."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "linkerd",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервисная сеть для Kubernetes",
+      "proposed_summary_ru": "Linkerd добавляет прокси к приложениям Kubernetes. Прокси защищают соединения между сервисами и собирают метрики запросов, не требуя изменения кода приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/linkerd/linkerd2",
+          "quote": "a service mesh for Kubernetes",
+          "supports": "Защита и наблюдаемость межсервисных соединений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита и наблюдаемость межсервисных соединений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opensergo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "спецификация управления микросервисами",
+      "proposed_summary_ru": "OpenSergo определяет общие форматы правил управления микросервисами. Реализации используют эти форматы для согласованной настройки трафика и устойчивости приложений.",
+      "evidence": [
+        {
+          "url": "https://github.com/opensergo/opensergo-specification",
+          "quote": "Universal cloud-native microservice governance specification",
+          "supports": "Спецификация для сетевых и прикладных инструментов управления микросервисами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Спецификация для сетевых и прикладных инструментов управления микросервисами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

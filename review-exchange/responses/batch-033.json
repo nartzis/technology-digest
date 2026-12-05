@@ -1,0 +1,748 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-033",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T14:24:24.396647+00:00",
+  "completed_at": "2026-12-04T14:27:52.947577+00:00",
+  "results": [
+    {
+      "id": "stateful-functions",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк распределённых функций с состоянием",
+      "proposed_summary_ru": "Apache Flink Stateful Functions предоставляет API и среду выполнения для распределённых функций с состоянием. Функции обмениваются сообщениями, а среда управляет их состоянием и масштабированием.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/flink-statefun",
+          "quote": "an API that simplifies the building of distributed stateful applications",
+          "supports": "README подтверждает наличие API и среды для распределённых приложений с состоянием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает наличие API и среды для распределённых приложений с состоянием."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "webiny",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "самостоятельно размещаемая CMS",
+      "proposed_summary_ru": "Webiny — CMS для размещения в собственном аккаунте AWS. Она использует бессерверные сервисы AWS и включает инструменты TypeScript для расширения платформы.",
+      "evidence": [
+        {
+          "url": "https://github.com/webiny/webiny-js",
+          "quote": "Open-source, self-hosted CMS platform on AWS serverless",
+          "supports": "Репозиторий различает CMS и встроенный фреймворк. Размещение в категории фреймворков отражает только одну часть продукта."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "verdict": "revise",
+          "proposed_role_ru": "Фреймворк TypeScript предназначен для расширения Webiny и интеграции с его бессерверной средой.",
+          "comment": "Репозиторий различает CMS и встроенный фреймворк. Размещение в категории фреймворков отражает только одну часть продукта."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "alibaba-cloud-function-compute",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемая среда исполнения функций",
+      "proposed_summary_ru": "Alibaba Cloud Function Compute запускает функции по запросам и облачным событиям. Alibaba Cloud обслуживает среду исполнения, а разработчик загружает код обработчиков и задаёт триггеры.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/product/function-compute",
+          "quote": "Route events to Function Compute by using event rules.",
+          "supports": "Официальная страница подтверждает связь с облачными источниками событий и роль управляемой среды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает связь с облачными источниками событий и роль управляемой среды."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "alibaba-cloud-serverless-app-engine",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.alibabacloud.com/help/en/sae",
+      "proposed_type": "управляемая бессерверная PaaS",
+      "proposed_summary_ru": "Alibaba Cloud Serverless App Engine (SAE) развёртывает и масштабирует приложения и задания. Сервис предоставляет управляемую среду исполнения, в том числе для веб-приложений и микросервисов.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/sae",
+          "quote": "a general-purpose PaaS platform that is fully managed",
+          "supports": "Документация подтверждает PaaS общего назначения и перечисляет поддерживаемые виды приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает PaaS общего назначения и перечисляет поддерживаемые виды приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "aws-lambda",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемая среда исполнения функций",
+      "proposed_summary_ru": "AWS Lambda выполняет функции по запросу и в ответ на события. AWS обслуживает серверы и масштабирует исполнение. Тарификация зависит от запросов, ресурсов и выбранного режима, включая заранее выделенную ёмкость.",
+      "evidence": [
+        {
+          "url": "https://aws.amazon.com/lambda/pricing/",
+          "quote": "Provisioned Concurrency charges",
+          "supports": "Тарифная страница прямо указывает отдельные начисления за Provisioned Concurrency."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Тарифная страница прямо указывает отдельные начисления за Provisioned Concurrency."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "azure-functions",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемая среда исполнения функций",
+      "proposed_summary_ru": "Azure Functions запускает код по запросам и событиям. Триггеры и привязки соединяют функции с облачными ресурсами, а Durable Functions позволяет выстраивать из функций многошаговые процессы.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview",
+          "quote": "Azure Functions is a serverless solution",
+          "supports": "Документация подтверждает бессерверную модель и выделяет Durable Functions для оркестрации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает бессерверную модель и выделяет Durable Functions для оркестрации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "baidu-cloud-function-compute",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемая среда исполнения функций",
+      "proposed_summary_ru": "Baidu Cloud Function Compute (CFC) запускает код по облачным событиям и запросам. Сервис выделяет вычислительные ресурсы при вызове, а триггеры связывают функции с другими сервисами Baidu AI Cloud.",
+      "evidence": [
+        {
+          "url": "https://cloud.baidu.com/doc/CFC/s/yk42g2l29",
+          "quote": "提供基于事件触发、全托管的云端计算能力",
+          "supports": "Документация подтверждает управляемые вычисления и событийные триггеры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает управляемые вычисления и событийные триггеры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "catalyst-by-zoho",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://catalyst.zoho.com/",
+          "quote": "Serverless",
+          "supports": "Официальный сайт Zoho описывает Catalyst как платформу разработки с бессерверными компонентами и средами развёртывания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт Zoho описывает Catalyst как платформу разработки с бессерверными компонентами и средами развёртывания."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "cloudflare-workers",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "бессерверная среда исполнения",
+      "proposed_summary_ru": "Cloudflare Workers запускает прикладной код в сети Cloudflare без управления серверами. Сервис используется для обработки запросов и расширения приложений и поддерживает JavaScript, TypeScript, Python и другие языки.",
+      "evidence": [
+        {
+          "url": "https://developers.cloudflare.com/workers/",
+          "quote": "Use your preferred language, including",
+          "supports": "Документация перечисляет несколько языков и отдельные варианты для Wasm."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация перечисляет несколько языков и отдельные варианты для Wasm."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "google-cloud-run",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://cloud.google.com/run/docs/overview/what-is-cloud-run",
+          "quote": "a fully managed application platform for running your code, function, or container",
+          "supports": "Документация подтверждает управляемое выполнение контейнеров, кода и функций на инфраструктуре Google."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает управляемое выполнение контейнеров, кода и функций на инфраструктуре Google."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "huawei-functionstage",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Huawei Cloud сейчас документирует FunctionGraph. По общему URL карточки и найденным материалам не удалось подтвердить, что FunctionStage было прежним именем именно этого сервиса."
+        }
+      ],
+      "comment": "Huawei Cloud сейчас документирует FunctionGraph. По общему URL карточки и найденным материалам не удалось подтвердить, что FunctionStage было прежним именем именно этого сервиса."
+    },
+    {
+      "id": "ibm-cloud-code-engine",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.ibm.com/products/code-engine",
+      "proposed_type": "управляемая бессерверная платформа",
+      "proposed_summary_ru": "IBM Cloud Code Engine запускает веб-приложения, контейнеры, пакетные задания и функции в IBM Cloud. Провайдер обслуживает инфраструктуру и масштабирует вычисления.",
+      "evidence": [
+        {
+          "url": "https://www.ibm.com/products/code-engine",
+          "quote": "IBM Cloud® Code Engine is a fully managed, serverless platform.",
+          "supports": "Страница продукта подтверждает управляемую среду и перечисляет поддерживаемые виды нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница продукта подтверждает управляемую среду и перечисляет поддерживаемые виды нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ibm-cloud-functions",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "бывший сервис исполнения функций",
+      "proposed_summary_ru": "IBM Cloud Functions был бессерверным сервисом на Apache OpenWhisk. Он запускал код по HTTP-запросам и облачным событиям. IBM прекратила поддержку сервиса в октябре 2024 года.",
+      "evidence": [
+        {
+          "url": "https://cloud.ibm.com/docs/cloud-object-storage?topic=cloud-object-storage-functions",
+          "quote": "Existing Functions entities are supported until October 2024.",
+          "supports": "IBM сообщает о прекращении поддержки и удалении оставшихся ресурсов. Размещение имеет историческое значение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "revise",
+          "proposed_role_ru": "Исторический FaaS IBM Cloud. Поддержка завершена в октябре 2024 года.",
+          "comment": "IBM сообщает о прекращении поддержки и удалении оставшихся ресурсов. Размещение имеет историческое значение."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "koyeb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемая платформа приложений",
+      "proposed_summary_ru": "Koyeb — управляемая платформа для запуска контейнеров, веб-приложений и API. Она развёртывает приложения из репозиториев и образов и масштабирует их экземпляры.",
+      "evidence": [
+        {
+          "url": "https://www.koyeb.com/docs",
+          "quote": "a developer-friendly serverless platform designed to let businesses and developers easily deploy reliable and scalable applications globally",
+          "supports": "Документация подтверждает размещение приложений на бессерверной платформе."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает размещение приложений на бессерверной платформе."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "netlify-functions",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.netlify.com/build/functions/overview/",
+          "quote": "A function is a file in your project that contains server-side code for responding to an event.",
+          "supports": "Документация подтверждает серверный код рядом с приложением и вызов функций по событиям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает серверный код рядом с приложением и вызов функций по событиям."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "nimbella",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "бессерверная облачная платформа",
+      "proposed_summary_ru": "Nimbella была платформой для размещения бессерверных функций. DigitalOcean приобрела её в 2021 году и в следующем году выпустила собственный сервис DigitalOcean Functions.",
+      "evidence": [
+        {
+          "url": "https://www.digitalocean.com/blog/introducing-digitalocean-functions-serverless-computing",
+          "quote": "DigitalOcean acquired Nimbella to accelerate our introduction of serverless computing",
+          "supports": "DigitalOcean подтверждает связь приобретения с запуском интегрированного продукта."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "DigitalOcean подтверждает связь приобретения с запуском интегрированного продукта."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nuweba",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт Nuweba не дал доступного описания FaaS. Текущая доступность, архитектура и заявленные преимущества по первоисточнику не установлены."
+        }
+      ],
+      "comment": "Сайт Nuweba не дал доступного описания FaaS. Текущая доступность, архитектура и заявленные преимущества по первоисточнику не установлены."
+    },
+    {
+      "id": "oracle-functions",
+      "verdict": "revise",
+      "proposed_display_name": "OCI Functions (ранее Oracle Functions)",
+      "proposed_homepage_url": "https://docs.oracle.com/en-us/iaas/Content/Functions/Concepts/functionsoverview.htm",
+      "proposed_type": "управляемый сервис исполнения функций",
+      "proposed_summary_ru": "OCI Functions, ранее Oracle Functions, — управляемая среда для запуска функций по запросу в Oracle Cloud Infrastructure. Сервис использует открытый движок Fn Project.",
+      "evidence": [
+        {
+          "url": "https://docs.oracle.com/en-us/iaas/Content/Functions/Concepts/functionsoverview.htm",
+          "quote": "and formerly known as Oracle Functions",
+          "supports": "Oracle подтверждает действующее название, модель FaaS и связь с Fn Project."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Oracle подтверждает действующее название, модель FaaS и связь с Fn Project."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pubnub-functions",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемые обработчики событий",
+      "proposed_summary_ru": "PubNub Functions запускает пользовательские обработчики сообщений в инфраструктуре PubNub. Обработчики могут изменять, фильтровать и перенаправлять сообщения, проходящие через каналы.",
+      "evidence": [
+        {
+          "url": "https://www.pubnub.com/docs/serverless/functions/overview/",
+          "quote": "Forward messages to secondary channels",
+          "supports": "Документация описывает обработку сообщений до и после публикации, а также пересылку в другие каналы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает обработку сообщений до и после публикации, а также пересылку в другие каналы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "second-state-functions",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемая среда исполнения WebAssembly",
+      "proposed_summary_ru": "Second State Functions позволяет размещать функции Rust, скомпилированные в WebAssembly. Средой исполнения служит WasmEdge.",
+      "evidence": [
+        {
+          "url": "https://www.secondstate.io/articles/getting-started-with-function-as-a-service-in-rust/",
+          "quote": "The Second State FaaS is a service built on the WasmEdge Runtime.",
+          "supports": "Руководство подтверждает движок и пользовательский сценарий Rust. Страница продукта использует историческое имя SSVM."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Руководство подтверждает движок и пользовательский сценарий Rust. Страница продукта использует историческое имя SSVM."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "standard-library",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "бывшая облачная платформа функций",
+      "proposed_summary_ru": "Standard Library была связана с Autocode, облачной платформой для публикации функций и интеграций в виде API. Организация Autocode помечает сервис как закрытый.",
+      "evidence": [
+        {
+          "url": "https://github.com/acode",
+          "quote": "Open Source Contributions for Autocode (defunct)",
+          "supports": "Официальная организация GitHub подтверждает связь с инструментами Standard Library и прекращение работы Autocode."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "revise",
+          "proposed_role_ru": "Историческая облачная платформа функций и интеграций. Autocode прекратил работу.",
+          "comment": "Официальная организация GitHub подтверждает связь с инструментами Standard Library и прекращение работы Autocode."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tencent-cloud-serverless-cloud-function",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://cloud.tencent.com/product/scf",
+          "quote": "您可以将业务代码部署为函数，并通过事件或 HTTP 请求触发执行。",
+          "supports": "Tencent Cloud подтверждает развёртывание функций, вызов по HTTP и событиям и управление инфраструктурой провайдером."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Tencent Cloud подтверждает развёртывание функций, вызов по HTTP и событиям и управление инфраструктурой провайдером."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "twilio-functions",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемая среда исполнения функций",
+      "proposed_summary_ru": "Twilio Functions запускает пользовательский код в ответ на события и запросы к приложениям Twilio. Сервис размещает обработчики коммуникационных сценариев и обслуживает среду исполнения.",
+      "evidence": [
+        {
+          "url": "https://www.twilio.com/docs/serverless/functions-assets/functions",
+          "quote": "a serverless environment that lets you create event-driven Twilio applications",
+          "supports": "Документация подтверждает событийные приложения и разделение ответственности за код и инфраструктуру."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает событийные приложения и разделение ответственности за код и инфраструктуру."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vercel",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа веб-приложений",
+      "proposed_summary_ru": "Vercel — управляемая платформа развёртывания веб-приложений. Она размещает статические ресурсы и запускает серверные обработчики в Vercel Functions.",
+      "evidence": [
+        {
+          "url": "https://vercel.com/docs/functions",
+          "quote": "Set regions, memory, timeouts, and other function options.",
+          "supports": "Документация Vercel Functions подтверждает настраиваемую облачную среду исполнения функций."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Vercel Functions подтверждает настраиваемую облачную среду исполнения функций."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apache-openserverless",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://openserverless.apache.org/",
+          "quote": "a distribution, running in any Kubernetes Clusters or even plain Linux Virtual Machine",
+          "supports": "Сайт подтверждает самостоятельную установку бессерверной платформы поверх Kubernetes, а также вариант для Linux VM."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает самостоятельную установку бессерверной платформы поверх Kubernetes, а также вариант для Linux VM."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apache-openwhisk",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "бессерверная платформа с открытым кодом",
+      "proposed_summary_ru": "Apache OpenWhisk — устанавливаемая платформа для запуска функций по событиям и HTTP-запросам. Триггеры связывают источники событий с функциями.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/openwhisk",
+          "quote": "run in response to associated events",
+          "supports": "Сайт подтверждает исполнение функций и связь с внешними событиями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает исполнение функций и связь с внешними событиями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "appscale",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.appscale.com/product-overview/",
+      "proposed_type": "платформа частного облака",
+      "proposed_summary_ru": "AppScale ATS — платформа частного и гибридного облака на базе Eucalyptus. Она предоставляет совместимые реализации ряда AWS API, включая вычисления и хранилища, на инфраструктуре заказчика.",
+      "evidence": [
+        {
+          "url": "https://www.appscale.com/product-overview/",
+          "quote": "AppScale is based on Eucalyptus, an open-source platform",
+          "supports": "На сайте показана совместимая IaaS на базе Eucalyptus, а связанный репозиторий GTS описывает другой продукт с API Google App Engine."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "revise",
+          "proposed_role_ru": "Устанавливаемая облачная инфраструктура с поддержкой ряда AWS API. Репозиторий GTS относится к другому продукту.",
+          "comment": "На сайте показана совместимая IaaS на базе Eucalyptus, а связанный репозиторий GTS описывает другой продукт с API Google App Engine."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "direktiv",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оркестратор рабочих процессов",
+      "proposed_summary_ru": "Direktiv исполняет событийные рабочие процессы. Он связывает шаги и контейнерные задачи, которые могут запускаться в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://www.direktiv.io/",
+          "quote": "Build and react with event-driven workflows",
+          "supports": "Сайт подтверждает событийную оркестрацию, а официальный репозиторий указывает Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает событийную оркестрацию, а официальный репозиторий указывает Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "fission",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа исполнения функций на Kubernetes",
+      "proposed_summary_ru": "Fission добавляет в Kubernetes запуск функций по HTTP и событиям. Платформа развёртывает обработчики, маршрутизирует вызовы и масштабирует их экземпляры.",
+      "evidence": [
+        {
+          "url": "https://fission.io/",
+          "quote": "It works on a Kubernetes cluster anywhere",
+          "supports": "Официальный сайт подтверждает установку поверх Kubernetes и связь функций с HTTP-маршрутами и событиями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает установку поверх Kubernetes и связь функций с HTTP-маршрутами и событиями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "knix",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/knix-microfunctions/knix",
+          "quote": "an open source serverless computing platform for Knative as well as bare metal or virtual machine-based environments.",
+          "supports": "README подтверждает устанавливаемую платформу, перечисленные среды и сочетание изоляции контейнерами с исполнением функций в процессах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает устанавливаемую платформу, перечисленные среды и сочетание изоляции контейнерами с исполнением функций в процессах."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

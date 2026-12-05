@@ -1,0 +1,802 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-039",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T14:43:04.674905+00:00",
+  "completed_at": "2026-12-04T23:06:20.095366+00:00",
+  "results": [
+    {
+      "id": "m3",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая платформа метрик",
+      "proposed_summary_ru": "M3 собирает и агрегирует метрики, хранит их в распределённой базе временных рядов и обслуживает запросы. Платформа интегрируется с Prometheus и поддерживает совместимость с Graphite.",
+      "evidence": [
+        {
+          "url": "https://github.com/m3db/m3",
+          "quote": "Distributed TSDB, Aggregator and Query Engine, Prometheus Sidecar, Graphite Compatible, Metrics Platform",
+          "supports": "README перечисляет хранилище, агрегатор и движок запросов. «Графит» заменён названием Graphite."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README перечисляет хранилище, агрегатор и движок запросов. «Графит» заменён названием Graphite."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mackerel",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный сервис мониторинга серверов",
+      "proposed_summary_ru": "Mackerel собирает показатели серверов и облачных ресурсов. Сервис группирует хосты по ролям и сервисам, отображает метрики и формирует оповещения.",
+      "evidence": [
+        {
+          "url": "https://en.mackerel.io/",
+          "quote": "A SaaS server monitoring service",
+          "supports": "Официальный сайт подтверждает SaaS, а документация описывает агентов и правила оповещений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает SaaS, а документация описывает агентов и правила оповещений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mermin",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "агент сетевой наблюдаемости Kubernetes",
+      "proposed_summary_ru": "Mermin собирает сведения о сетевых потоках Kubernetes через eBPF и экспортирует их в виде трассировок OpenTelemetry через OTLP. Он работает на узлах, а анализ происходит в подключённой системе наблюдаемости.",
+      "evidence": [
+        {
+          "url": "https://github.com/elastiflow/mermin",
+          "quote": "Flows are converted to OpenTelemetry trace spans and exported via OTLP",
+          "supports": "README подтверждает сетевые потоки, модель агента и экспорт в систему наблюдаемости."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает сетевые потоки, модель агента и экспорт в систему наблюдаемости."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mezmo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа телеметрии и диагностики",
+      "proposed_summary_ru": "Mezmo предоставляет конвейеры обработки телеметрии и инструменты для расследования сбоев с ИИ-агентами. В текущем предложении AURA и подключённые агенты используют общий контекст, согласование действий и журнал операций.",
+      "evidence": [
+        {
+          "url": "https://www.mezmo.com/",
+          "quote": "investigations build memory, and every step is on the record.",
+          "supports": "Сайт подтверждает агентное предложение и названные механизмы. Документация Mezmo отдельно подтверждает конвейеры телеметрии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает агентное предложение и названные механизмы. Документация Mezmo отдельно подтверждает конвейеры телеметрии."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "micrometer",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека инструментирования приложений",
+      "proposed_summary_ru": "Micrometer предоставляет приложениям JVM единый API для метрик с атрибутами и интеграции с системами наблюдаемости. Библиотека приложения может использовать этот API, а конкретную систему приёма данных выбирают при развёртывании.",
+      "evidence": [
+        {
+          "url": "https://github.com/micrometer-metrics/micrometer",
+          "quote": "instrument your code with a vendor-neutral interface",
+          "supports": "Документация подтверждает независимый интерфейс инструментирования и возможность нескольких систем приёма."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает независимый интерфейс инструментирования и возможность нескольких систем приёма."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "middleware",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа наблюдаемости",
+      "proposed_summary_ru": "Middleware объединяет метрики, журналы и распределённые трассировки в одном интерфейсе. Платформа помогает диагностировать проблемы приложений, контейнеров и инфраструктуры.",
+      "evidence": [
+        {
+          "url": "https://docs.middleware.io/",
+          "quote": "Distributed tracing, profiling and endpoints",
+          "supports": "Документация перечисляет APM, журналы и мониторинг инфраструктуры. Middleware сохранено как название продукта."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация перечисляет APM, журналы и мониторинг инфраструктуры. Middleware сохранено как название продукта."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "monocle",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий наблюдаемости ИИ-приложений",
+      "proposed_summary_ru": "Monocle инструментирует генеративные и агентные ИИ-приложения и помогает отслеживать их выполнение. Проект имеет статус Incubating в LF AI & Data.",
+      "evidence": [
+        {
+          "url": "https://lfaidata.foundation/blog/2026/09/01/monocle2ai-advances-to-incubating-status-at-lf-ai-data/",
+          "quote": "has advanced from Sandbox to Incubating status",
+          "supports": "Фонд прямо подтверждает переход из Sandbox в Incubating."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Фонд прямо подтверждает переход из Sandbox в Incubating."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nagios",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система мониторинга инфраструктуры",
+      "proposed_summary_ru": "Nagios Core проверяет доступность хостов и сетевых сервисов, отслеживает ресурсы и формирует оповещения. Дополнительные проверки подключаются как плагины.",
+      "evidence": [
+        {
+          "url": "https://github.com/NagiosEnterprises/nagioscore",
+          "quote": "A plugin interface to allow for user-developed service monitoring methods.",
+          "supports": "Связанный репозиторий описывает Nagios Core. Пробный период коммерческих продуктов к нему не относится."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связанный репозиторий описывает Nagios Core. Пробный период коммерческих продуктов к нему не относится."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "netdata",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая система мониторинга",
+      "proposed_summary_ru": "Netdata собирает и анализирует показатели приложений и инфраструктуры с секундным разрешением. Агенты работают у источников данных, а Netdata Parent и Netdata Cloud объединяют результаты мониторинга.",
+      "evidence": [
+        {
+          "url": "https://github.com/netdata/netdata",
+          "quote": "Netdata Agents collect, store and analyze data where it is generated, per second",
+          "supports": "README различает агенты, родительские узлы и облачный интерфейс. Размещение и передача данных зависят от конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README различает агенты, родительские узлы и облачный интерфейс. Размещение и передача данных зависят от конфигурации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "netis",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://github.com/Netis/packet-agent",
+      "proposed_type": null,
+      "proposed_summary_ru": "Netis Packet Agent — программный зонд, который захватывает сетевые пакеты и передаёт их в системы анализа. Он используется в облачных, виртуализированных средах и Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/Netis/packet-agent",
+          "quote": "A Software Probe for network packet capturing and forwarding in Cloud/Kubernetes and Virtualized environment.",
+          "supports": "Официальный репозиторий подтверждает назначение. Адрес WordPress Browse Happy не относится к продукту."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает назначение. Адрес WordPress Browse Happy не относится к продукту."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "netobserv",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор сетевой наблюдаемости",
+      "proposed_summary_ru": "NetObserv собирает и анализирует данные о сетевых потоках Kubernetes. Сбор выполняют агенты eBPF, а настройки наблюдаемых интерфейсов могут зависеть от сетевого плагина.",
+      "evidence": [
+        {
+          "url": "https://github.com/netobserv/network-observability-operator",
+          "quote": "the interface names may vary according to the CNI used.",
+          "supports": "README описывает агентов и нюансы работы с различными CNI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README описывает агентов и нюансы работы с различными CNI."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "new-relic",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости",
+      "proposed_summary_ru": "New Relic собирает и сопоставляет телеметрию приложений и инфраструктуры. Команды используют её для мониторинга, поиска сбоев и анализа их причин.",
+      "evidence": [
+        {
+          "url": "https://newrelic.com/platform",
+          "quote": "Use OpenTelemetry, Prometheus, StatsD, eBPF, and the telemetry pipelines your teams already have.",
+          "supports": "Официальная страница подтверждает приём сигналов из нескольких систем и анализ телеметрии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает приём сигналов из нескольких систем и анализ телеметрии."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nexclipper",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий мониторинга Prometheus",
+      "proposed_summary_ru": "NexClipper помогает настраивать сбор метрик Prometheus и подключать экспортёры для наблюдения за инфраструктурой.",
+      "evidence": [
+        {
+          "url": "https://github.com/NexClipper/NexClipper",
+          "quote": "Metrics Pipeline for interoperability and Enterprise Prometheus",
+          "supports": "Официальный репозиторий описывает конвейер метрик и средства подключения экспортёров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий описывает конвейер метрик и средства подключения экспортёров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nightingale",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/didi/nightingale",
+          "quote": "Nightingale brings alert rules, event processing, and notification routing into one place.",
+          "supports": "README подтверждает единый слой оповещений для нескольких источников и описывает агентные интеграции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает единый слой оповещений для нескольких источников и описывает агентные интеграции."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "nodesource",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструменты диагностики Node.js",
+      "proposed_summary_ru": "N|Solid DevTools показывает телеметрию работающих приложений Node.js в редакторе и подключает её к инструментам разработки. Телеметрию предоставляет N|Solid.",
+      "evidence": [
+        {
+          "url": "https://nodesource.com/",
+          "quote": "Node.js production telemetry without the context switch",
+          "supports": "Сайт подтверждает связь инструментария редактора с производственной телеметрией Node.js."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает связь инструментария редактора с производственной телеметрией Node.js."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "odigos",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа автоматического инструментирования",
+      "proposed_summary_ru": "Odigos автоматически инструментирует приложения и передаёт телеметрию в формате OpenTelemetry. Он работает рядом с нагрузками и помогает получить распределённые трассировки без правок прикладного кода.",
+      "evidence": [
+        {
+          "url": "https://odigos.io/technology",
+          "quote": "Everything exports as OpenTelemetry.",
+          "supports": "Документация описывает инструментирование и экспорт телеметрии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает инструментирование и экспорт телеметрии."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "okahu",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа наблюдаемости ИИ",
+      "proposed_summary_ru": "Okahu помогает наблюдать за работой приложений на основе языковых моделей. Платформа использует Monocle2AI для получения трассировок и помогает исследовать действия приложений и агентов.",
+      "evidence": [
+        {
+          "url": "https://docs.okahu.ai/monocle_overview/",
+          "quote": "Okahu AI Observability platform uses Monocle2AI to generate Otel compliant traces",
+          "supports": "Документация связывает продукт с Monocle2AI и трассировками."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Собирает трассировки для исследования поведения приложений."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Трассировки охватывают вызовы моделей и шаги агентных приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "oodle-ai",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости",
+      "proposed_summary_ru": "Oodle AI принимает телеметрию OpenTelemetry и позволяет анализировать метрики, журналы и трассировки инфраструктуры, приложений и ИИ-агентов.",
+      "evidence": [
+        {
+          "url": "https://oodle.ai",
+          "quote": "PromQL and Grafana-compatible metrics · TraceQL for traces · Lucene-compatible logs · OpenTelemetry native",
+          "supports": "Поставщик перечисляет совместимые интерфейсы запросов. Полная взаимозаменяемость инструментов не установлена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предлагает общий поиск и анализ телеметрии приложений и инфраструктуры."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поддерживает наблюдаемость ИИ-агентов в той же системе сбора телеметрии."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openlit",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости ИИ с открытым кодом",
+      "proposed_summary_ru": "OpenLIT собирает телеметрию вызовов моделей и действий ИИ-агентов через OpenTelemetry. Платформа поддерживает оценку результатов, управление промптами и мониторинг затрат и GPU.",
+      "evidence": [
+        {
+          "url": "https://github.com/openlit/openlit",
+          "quote": "OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management",
+          "supports": "Репозиторий подтверждает открытый код, самостоятельное размещение и функции наблюдаемости."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Собирает и экспортирует сигналы OpenTelemetry."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Отслеживает работу моделей и агентов, затраты и использование GPU."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openllmetry",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/traceloop/openllmetry",
+          "quote": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
+          "supports": "Репозиторий подтверждает расширения инструментирования OpenTelemetry."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Расширяет инструментирование приложений OpenTelemetry."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Инструментирует обращения к поставщикам моделей и векторным базам."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "openobserve",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://openobserve.ai/",
+      "proposed_type": "платформа наблюдаемости с открытым кодом",
+      "proposed_summary_ru": "OpenObserve собирает, хранит и анализирует журналы, метрики и трассировки. Платформа поддерживает панели, оповещения и конвейеры обработки телеметрии.",
+      "evidence": [
+        {
+          "url": "https://github.com/openobserve/openobserve",
+          "quote": "logs, metrics, traces, dashboards, alerts, pipelines",
+          "supports": "README подтверждает функции. Маркетинговое сравнение затрат исключено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает функции. Маркетинговое сравнение затрат исключено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opensearch",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/opensearch-project/opensearch",
+          "quote": "OpenSearch Vector Engine",
+          "supports": "Официальный сайт описывает поиск и аналитику, а также отдельные возможности векторного поиска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Индексирует и анализирует данные наблюдаемости."
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Индексирует векторы и позволяет находить близкие по смыслу записи."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "opentelemetry",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий сбора телеметрии",
+      "proposed_summary_ru": "OpenTelemetry определяет общий способ инструментирования приложений и передачи метрик, журналов и трассировок. SDK создают сигналы, а Collector принимает, обрабатывает и передаёт их системам наблюдаемости.",
+      "evidence": [
+        {
+          "url": "https://opentelemetry.io/docs/what-is-opentelemetry/",
+          "quote": "An observability framework and toolkit designed to facilitate the",
+          "supports": "Документация подтверждает инструментарий, SDK и обработку телеметрии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Стандартизирует инструментирование и экспорт сигналов."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Общие механизмы инструментирования и экспорта применимы и к ИИ-сервисам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opentsdb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/OpenTSDB/opentsdb",
+          "quote": "A scalable, distributed Time Series Database.",
+          "supports": "Репозиторий подтверждает распределённую базу временных рядов для хранения метрик."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает распределённую базу временных рядов для хранения метрик."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "overops",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа диагностики ошибок выполнения",
+      "proposed_summary_ru": "OverOps фиксирует исключения и другие ошибки в работающих приложениях. Он связывает событие со стеком вызовов, исходным кодом и состоянием среды выполнения.",
+      "evidence": [
+        {
+          "url": "https://doc.overops.com/docs/jvm-view",
+          "quote": "the state, stack, and source code that led to it",
+          "supports": "Документация подтверждает сбор контекста ошибок. В служебном каталоге Harness прежний OverOps указан как Error Tracking FirstGen."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает сбор контекста ошибок. В служебном каталоге Harness прежний OverOps указан как Error Tracking FirstGen."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pandora2-0",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.qiniu.com/en/products/pdr",
+          "quote": "机器数据分析平台",
+          "supports": "Страница Qiniu подтверждает платформу анализа машинных данных и описывает её в контексте обработки журналов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница Qiniu подтверждает платформу анализа машинных данных и описывает её в контексте обработки журналов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "parseable",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа хранения и анализа телеметрии",
+      "proposed_summary_ru": "Parseable хранит данные наблюдаемости в колоночном формате Apache Parquet в объектном хранилище и позволяет исследовать их через SQL. Платформа также предоставляет панели и оповещения.",
+      "evidence": [
+        {
+          "url": "https://www.parseable.com/docs/architecture",
+          "quote": "We chose SQL as the query language for Parseable",
+          "supports": "Архитектурная документация подтверждает хранение Parquet и SQL. Дополнительные возможности зависят от редакции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Архитектурная документация подтверждает хранение Parquet и SQL. Дополнительные возможности зависят от редакции."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "perses",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://perses.dev/blog/2026/07/29/release-v0540/",
+          "quote": "you can run trace queries against Jaeger from Perses dashboards or explorer.",
+          "supports": "Документация подтверждает панели, Prometheus и возможность подключить Jaeger через плагин."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает панели, Prometheus и возможность подключить Jaeger через плагин."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "pinpoint",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа мониторинга приложений",
+      "proposed_summary_ru": "Pinpoint использует распределённые трассировки для наблюдения за запросами между сервисами. Карта вызовов и сведения о выполняемом коде помогают находить ошибки и узкие места.",
+      "evidence": [
+        {
+          "url": "https://github.com/pinpoint-apm/pinpoint",
+          "quote": "Gain code-level visibility to every transaction in a distributed environment",
+          "supports": "README подтверждает APM и анализ распределённых транзакций."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает APM и анализ распределённых транзакций."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pixie",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент наблюдаемости Kubernetes",
+      "proposed_summary_ru": "Pixie собирает сведения о работе приложений и ресурсов Kubernetes. Он показывает карту сервисов, трафик, состояние подов и профили, которые помогают расследовать сбои.",
+      "evidence": [
+        {
+          "url": "https://github.com/pixie-io/pixie",
+          "quote": "an open-source observability tool for Kubernetes applications.",
+          "supports": "README подтверждает наблюдаемость в Kubernetes и перечисляет доступные представления."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает наблюдаемость в Kubernetes и перечисляет доступные представления."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

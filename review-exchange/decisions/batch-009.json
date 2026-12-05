@@ -1,0 +1,605 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-009",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-009.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 34,
+    "revise": 23,
+    "confirmed": 5,
+    "uncertain": 2,
+    "deferred": 2,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "zitadel",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/zitadel/zitadel",
+          "quote": "Strict multi-tenant hierarchy — Identity System → Organizations → Projects",
+          "supports": "Централизованный вход и управление учётными записями."
+        }
+      ]
+    },
+    {
+      "id": "athenz",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/AthenZ/athenz",
+          "quote": "Open source platform for X.509 certificate based service authentication and fine grained access control in dynamic infrastructures.",
+          "supports": "Управляет удостоверениями сервисов и разрешениями на их вызовы."
+        }
+      ]
+    },
+    {
+      "id": "authing",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/Authing/Authing",
+          "quote": "provides a developer API to support other applications to use IDaaS's identity authentication capabilities.",
+          "supports": "Размещение относится к удостоверениям и контролю доступа."
+        }
+      ]
+    },
+    {
+      "id": "cyberark-conjur",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/cyberark/conjur",
+          "quote": "Conjur provides secrets management and application identity for modern infrastructure:",
+          "supports": "Контролирует получение секретов рабочими нагрузками."
+        }
+      ]
+    },
+    {
+      "id": "openbao",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/openbao/openbao",
+          "quote": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
+          "supports": "Хранение и выдача секретов приложениям."
+        }
+      ]
+    },
+    {
+      "id": "ory-hydra",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/ory/hydra",
+          "quote": "It connects to your existing identity provider through a login and consent app",
+          "supports": "Выдаёт токены приложений и связывает их с внешней системой входа."
+        }
+      ]
+    },
+    {
+      "id": "pinniped",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/vmware-tanzu/pinniped",
+          "quote": "Easily plug in external identity providers into Kubernetes clusters",
+          "supports": "Аутентификация пользователей при доступе к кластеру."
+        }
+      ]
+    },
+    {
+      "id": "spiffe",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/spiffe/spiffe",
+          "quote": "a framework and set of standards for identifying and securing communications between application services.",
+          "supports": "Стандартизирует удостоверения сервисов."
+        }
+      ]
+    },
+    {
+      "id": "spire",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/spiffe/spire",
+          "quote": "which can attest running software systems",
+          "supports": "Управляет жизненным циклом удостоверений нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "vault",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/vault",
+          "quote": "A tool for secrets management, encryption as a service, and privileged access management",
+          "supports": "Хранение и контролируемая выдача секретов, управление ключами и криптографическими операциями."
+        }
+      ]
+    },
+    {
+      "id": "afi-ai",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://afi.ai/kubernetes-backup",
+          "quote": "install an Afi backup agent and grant it access to the K8s infrastructure",
+          "supports": "Резервное копирование и восстановление данных приложений."
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cloud-file-storage",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/nas/product-overview/what-is-nas",
+          "quote": "After you store data in File Storage NAS",
+          "supports": "Общий доступ к файлам из нескольких экземпляров приложений."
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cloud-file-storage-cpfs",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/cpfs/product-overview/what-is-cpfs",
+          "quote": "a fully managed, scalable parallel file system",
+          "supports": "Файловое хранилище для распределённых вычислений."
+        }
+      ]
+    },
+    {
+      "id": "alluxio",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/alluxio/alluxio",
+          "quote": "It bridges the gap between computation frameworks and storage systems",
+          "supports": "Ускоряет доступ к данным существующих хранилищ. В архитектуре данных может обслуживать аналитические движки, например Spark и Trino."
+        }
+      ]
+    },
+    {
+      "id": "amazon-elastic-block-store-ebs",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html",
+          "quote": "block storage resources that can be used with Amazon Elastic Compute Cloud (Amazon EC2) instances",
+          "supports": "Постоянные блочные тома для вычислительных экземпляров."
+        }
+      ]
+    },
+    {
+      "id": "arrikto",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.arrikto.com/rok-data-management-platform/",
+          "quote": "Rok is the missing storage layer between Kubernetes, directly-attached local disks (NVMe), and Object Storage.",
+          "supports": "Rok соответствует размещению в хранении. Текст про Enterprise Kubeflow описывает другой продукт поставщика."
+        }
+      ]
+    },
+    {
+      "id": "azure-disk-storage",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview",
+          "quote": "block-level storage volumes managed by Azure and used with Azure Virtual Machines.",
+          "supports": "Постоянные блочные тома для виртуальных машин."
+        }
+      ]
+    },
+    {
+      "id": "carina",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/carina-io/carina",
+          "quote": "local storage for kubernetes",
+          "supports": "Выделение локальных томов рабочим нагрузкам."
+        }
+      ]
+    },
+    {
+      "id": "ceph",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/ceph/ceph",
+          "quote": "Ceph is a distributed object, block, and file storage platform",
+          "supports": "Основное размещение описывает общую платформу. В ИИ-инфраструктуре предоставляет хранилище наборов данных, моделей и контрольных точек."
+        }
+      ]
+    },
+    {
+      "id": "cloudcasa-by-catalogic-software",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://cloudcasa.io/",
+          "quote": "automating application-aware, consistent backups and restores across clusters, clouds, and hybrid environments.",
+          "supports": "Резервное копирование и восстановление приложений Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "commvault",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://www.commvault.com/platform",
+          "quote": "Backup success rate processing one million jobs monthly across hybrid cloud and edge environments",
+          "supports": "Защита данных приложений резервным копированием и восстановлением. Количественные заявления поставщика не переносить в карточку."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://www.commvault.com/platform"
+      }
+    },
+    {
+      "id": "container-storage-interface-csi",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/storage/volumes/",
+          "quote": "attach or mount the volumes exposed by the CSI driver.",
+          "supports": "В обеих рубриках CSI описывает интерфейс драйвера; в ИИ-инфраструктуре через него подключают тома к заданиям и сервисам."
+        }
+      ]
+    },
+    {
+      "id": "cubefs",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/cubeFS/cubefs",
+          "quote": "providing cache acceleration and file system semantics on top of public cloud storage such as S3.",
+          "supports": "Предоставляет распределённый доступ к данным. В ИИ-инфраструктуре файловый интерфейс может обслуживать вычислительные узлы, работающие с одним набором данных."
+        }
+      ]
+    },
+    {
+      "id": "curvine",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/CurvineIO/curvine",
+          "quote": "The data plane is a set of workers that serve data from a memory → SSD → HDD cache",
+          "supports": "Файловый доступ поверх объектного хранилища и распределённый кэш."
+        }
+      ]
+    },
+    {
+      "id": "datacore-puls8",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.datacore.com/products/puls8/",
+          "quote": "Persistent Storage for Stateful Kubernetes Applications.",
+          "supports": "Хранение данных приложений с состоянием."
+        }
+      ]
+    },
+    {
+      "id": "datenlord",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/datenlord/datenlord",
+          "quote": "an application-orientated, cloud-native distributed storage system",
+          "supports": "Хранение данных приложений в распределённой среде."
+        }
+      ]
+    },
+    {
+      "id": "datera",
+      "reviewer_verdict": "uncertain",
+      "decision": "accepted_after_coordinator_source_check",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "additional_official_source_check",
+      "verification": "Повторная проверка официального источника сняла неопределённость в основном назначении; спорные свойства и статус продукта не утверждаются.",
+      "evidence": [],
+      "additional_evidence": {
+        "url": "https://github.com/Datera/datera-csi"
+      }
+    },
+    {
+      "id": "dell-emc",
+      "reviewer_verdict": "revise",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "official_source_unavailable_or_insufficient",
+      "verification": "Автоматическое совпадение цитаты отсутствует; повторная проверка официального источника не дала достаточного подтверждения.",
+      "evidence": [
+        {
+          "url": "https://www.dell.com/en-us/dt/storage/data-storage.htm",
+          "quote": "Dell PowerStore, Dell PowerScale & Dell PowerProtect",
+          "supports": "Рубрика охватывает несколько семейств поставщика. Карточку лучше описывать как портфель."
+        }
+      ]
+    },
+    {
+      "id": "diamanti",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://diamanti.com/products/ultima-enterprise/",
+          "quote": "Intelligent, Persistent Storage for Kubernetes",
+          "supports": "Постоянные тома в платформе Kubernetes. Официальное описание связывает возможности с продуктом Ultima Enterprise."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://diamanti.com/products/ultima-enterprise/"
+      }
+    },
+    {
+      "id": "drivescale",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-005",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T05:44:52.968571+00:00",
+  "completed_at": "2026-12-04T05:47:55.367007+00:00",
+  "results": [
+    {
+      "id": "boundary",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления доступом к инфраструктуре",
+      "proposed_summary_ru": "Boundary предоставляет пользователям доступ к инфраструктурным ресурсам по удостоверениям и правилам. Репозиторий Community Edition архивирован в октябре 2026 года. Разработка продолжается в HCP Boundary и Boundary Enterprise.",
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/boundary",
+          "quote": "Boundary enables identity-based access management for dynamic infrastructure.",
+          "supports": "Управляет доступом к инфраструктуре по удостоверениям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет доступом к инфраструктуре по удостоверениям."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bpfman",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "менеджер программ eBPF",
+      "proposed_summary_ru": "bpfman управляет загрузкой программ eBPF на узлах Linux. В Kubernetes его используют для развёртывания таких программ на узлах кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/bpfman/bpfman",
+          "quote": "using the CLI to install eBPF programs on the host",
+          "supports": "Управляет компонентами eBPF на узлах, в том числе для задач безопасности."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет компонентами eBPF на узлах, в том числе для задач безопасности."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bunkerweb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "межсетевой экран веб-приложений и обратный прокси",
+      "proposed_summary_ru": "BunkerWeb принимает входящие веб-запросы и применяет правила фильтрации, прежде чем передать трафик приложению. Его можно развернуть перед веб-сервисами, в том числе в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/bunkerity/bunkerweb",
+          "quote": "as a reverse proxy and is fully configurable",
+          "supports": "Защита приложений на входе."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита приложений на входе."
+        },
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита приложений на входе."
+        },
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита приложений на входе."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "capsule8",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система обнаружения угроз на работающих серверах Linux",
+      "proposed_summary_ru": "Capsule8 наблюдала за работой серверов Linux и контейнеров, чтобы выявлять угрозы после запуска. Sophos приобрела разработчика в 2021 году для интеграции технологии в свою платформу безопасности.",
+      "evidence": [
+        {
+          "url": "https://www.sophos.com/en-us/press/press-releases/2021/07/sophos-acquires-capsule8",
+          "quote": "runtime visibility, detection and response for Linux production servers and containers",
+          "supports": "Историческая технология защиты работающих нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Историческая технология защиты работающих нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cartography",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент инвентаризации инфраструктуры в графе",
+      "proposed_summary_ru": "Cartography собирает сведения об инфраструктурных ресурсах и их связях в Neo4j. Команда безопасности может запрашивать этот граф, чтобы понять, как ресурсы связаны друг с другом.",
+      "evidence": [
+        {
+          "url": "https://github.com/cartography-cncf/cartography",
+          "quote": "pulls infrastructure assets and their relationships into a Neo4j graph database.",
+          "supports": "Граф активов и связей для анализа инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Граф активов и связей для анализа инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "casdoor",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер аутентификации и единого входа",
+      "proposed_summary_ru": "Casdoor управляет входом пользователей в приложения из общей службы удостоверений. Приложения подключаются к сервису через поддерживаемые протоколы, например OpenID Connect или SAML.",
+      "evidence": [
+        {
+          "url": "https://github.com/casdoor/casdoor",
+          "quote": "Casdoor is a single sign-on (SSO) and authentication server with a web console.",
+          "supports": "Централизует вход и управление учётными записями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Централизует вход и управление учётными записями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cedar",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "язык политик авторизации и движок проверки доступа",
+      "proposed_summary_ru": "Cedar позволяет описывать правила доступа отдельно от кода приложения. При запросе приложение обращается к движку Cedar, который определяет, разрешено ли действие по этим правилам.",
+      "evidence": [
+        {
+          "url": "https://github.com/cedar-policy/cedar",
+          "quote": "Your applications then authorize access requests by calling Cedar's authorization engine.",
+          "supports": "Управляет разрешениями на уровне приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет разрешениями на уровне приложения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cerbos",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления правилами авторизации",
+      "proposed_summary_ru": "Cerbos хранит разрешения в политиках. Когда пользователь или сервис запрашивает действие, приложение передаёт контекст движку Cerbos и получает решение о доступе.",
+      "evidence": [
+        {
+          "url": "https://github.com/cerbos/cerbos",
+          "quote": "Cerbos is an open-core authorization management platform",
+          "supports": "Вычисляет решения о доступе для приложений и сервисов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Вычисляет решения о доступе для приложений и сервисов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cert-manager",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллер выпуска и обновления сертификатов для Kubernetes",
+      "proposed_summary_ru": "cert-manager запрашивает сертификаты у настроенных центров сертификации и обновляет их до истечения срока. Сервисы Kubernetes используют эти сертификаты, например для TLS на входе в кластер.",
+      "evidence": [
+        {
+          "url": "https://github.com/cert-manager/cert-manager",
+          "quote": "cert-manager also ensures certificates remain valid and up to date",
+          "supports": "Автоматизирует управление сертификатами в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует управление сертификатами в Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "chaitin-tech",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/chaitin",
+          "quote": "SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy",
+          "supports": "Запись обозначает поставщика. SafeLine служит конкретным примером его средств защиты веб-приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запись обозначает поставщика. SafeLine служит конкретным примером его средств защиты веб-приложений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "check-point",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Главная страница https://www.checkpoint.com/ и раздел https://www.checkpoint.com/about-us/ не дали доступного подтверждения того, какой конкретно продукт представляет запись. Текущий текст описывает поставщика и приводит непроверенное число клиентов."
+        }
+      ],
+      "comment": "Главная страница https://www.checkpoint.com/ и раздел https://www.checkpoint.com/about-us/ не дали доступного подтверждения того, какой конкретно продукт представляет запись. Текущий текст описывает поставщика и приводит непроверенное число клиентов."
+    },
+    {
+      "id": "checkov",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "статический анализатор инфраструктурных конфигураций",
+      "proposed_summary_ru": "Checkov проверяет описания инфраструктуры, например Terraform и Kubernetes, по правилам безопасности и соответствия требованиям. Его запускают до развёртывания, в том числе в конвейере сборки.",
+      "evidence": [
+        {
+          "url": "https://github.com/bridgecrewio/checkov",
+          "quote": "detects security and compliance misconfigurations using graph-based scanning",
+          "supports": "Проверка деклараций инфраструктуры до применения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка деклараций инфраструктуры до применения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "chef-inspec",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "средство проверок конфигурации и соответствия требованиям",
+      "proposed_summary_ru": "Chef InSpec описывает требования к системе как исполняемые проверки. Команда запускает их на целевой среде и получает отчёт о соответствии настроек правилам.",
+      "evidence": [
+        {
+          "url": "https://github.com/inspec/inspec",
+          "quote": "InSpec: Auditing and Testing Framework",
+          "supports": "Аудит настроек и проверка выполнения требований."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аудит настроек и проверка выполнения требований."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "china-mobile-cloud-cloud-native-application-security",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "На официальном адресе https://ecloud.10086.cn/portal/product/cnappsec не удалось получить проверяемое описание функций. Конкретный механизм обнаружения и защиты не подтверждён."
+        }
+      ],
+      "comment": "На официальном адресе https://ecloud.10086.cn/portal/product/cnappsec не удалось получить проверяемое описание функций. Конкретный механизм обнаружения и защиты не подтверждён."
+    },
+    {
+      "id": "clair",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сканер уязвимостей контейнерных образов",
+      "proposed_summary_ru": "Clair анализирует содержимое контейнерных образов и сопоставляет обнаруженные компоненты с данными об известных уязвимостях. Такой анализ можно выполнять в реестре до запуска образа.",
+      "evidence": [
+        {
+          "url": "https://github.com/quay/clair",
+          "quote": "static analysis",
+          "supports": "Статический анализ образов на этапе хранения и доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Статический анализ образов на этапе хранения и доставки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cloudmatos",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент анализа безопасности облачной инфраструктуры",
+      "proposed_summary_ru": "CloudMatos разрабатывает Matos, инструмент проверки безопасности инфраструктуры в нескольких облаках. Команда использует его для оценки конфигурации облачных ресурсов.",
+      "evidence": [
+        {
+          "url": "https://github.com/cloudmatos/matos",
+          "quote": "Matos is an open-source cloud security tool for analyzing multi-cloud infrastructure security.",
+          "supports": "Проверка безопасности инфраструктуры. Репозиторий описывает Matos. Возможности MatosSphere требуют отдельного источника."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка безопасности инфраструктуры. Репозиторий описывает Matos. Возможности MatosSphere требуют отдельного источника."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "confidential-containers",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "проект конфиденциального выполнения контейнеров",
+      "proposed_summary_ru": "Confidential Containers позволяет запускать контейнерные нагрузки в доверенных средах выполнения. Такой слой защищает код и данные во время обработки.",
+      "evidence": [
+        {
+          "url": "https://github.com/confidential-containers/confidential-containers",
+          "quote": "to protect containers and data and to deliver cloud native confidential computing.",
+          "supports": "Защита контейнерных нагрузок на уровне среды выполнения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита контейнерных нагрузок на уровне среды выполнения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "containerssh",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/containerssh/containerssh",
+          "quote": "ContainerSSH: Launch containers on demand",
+          "supports": "Изолирует удалённые сеансы путём запуска контейнеров по запросу."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Изолирует удалённые сеансы путём запуска контейнеров по запросу."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "copa",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "утилита исправления уязвимых пакетов в контейнерных образах",
+      "proposed_summary_ru": "copa обновляет уязвимые пакеты в существующем контейнерном образе по результатам сканирования. В конвейере доставки инструмент готовит исправленный образ без полной пересборки.",
+      "evidence": [
+        {
+          "url": "https://github.com/project-copacetic/copacetic",
+          "quote": "can be used to directly patch container images without full rebuilds",
+          "supports": "Исправление уязвимых пакетов до публикации и развёртывания образа."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Исправление уязвимых пакетов до публикации и развёртывания образа."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cordum",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система политик и согласования действий ИИ-агентов",
+      "proposed_summary_ru": "Cordum проверяет действия ИИ-агентов по политикам и может приостановить выполнение до согласования человеком. Платформа сохраняет сведения о принятых решениях для аудита.",
+      "evidence": [
+        {
+          "url": "https://cordum.io/",
+          "quote": "The policy and approval firewall for AI-agent actions.",
+          "supports": "Контроль действий агентов на границе с их инструментами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контроль действий агентов на границе с их инструментами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "datica",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В профиле https://www.linkedin.com/company/datica-inc/about/ и на https://www.datica.com/ не удалось получить проверяемое описание продукта. Его статус и модель развёртывания требуют дополнительного подтверждения."
+        }
+      ],
+      "comment": "В профиле https://www.linkedin.com/company/datica-inc/about/ и на https://www.datica.com/ не удалось получить проверяемое описание продукта. Его статус и модель развёртывания требуют дополнительного подтверждения."
+    },
+    {
+      "id": "dex",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "посредник аутентификации OpenID Connect",
+      "proposed_summary_ru": "Dex предоставляет приложениям единый интерфейс OpenID Connect. Через подключаемые модули он обращается к внешним источникам удостоверений, например LDAP или SAML.",
+      "evidence": [
+        {
+          "url": "https://github.com/dexidp/dex",
+          "quote": "A \"connector\" is a strategy used by dex for authenticating a user against another identity provider.",
+          "supports": "Связывает приложения с существующими системами удостоверений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает приложения с существующими системами удостоверений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dosec",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "На указанном сайте https://www.dosec.cn/ не удалось получить официальное описание перечисленных возможностей и установить границы продукта."
+        }
+      ],
+      "comment": "На указанном сайте https://www.dosec.cn/ не удалось получить официальное описание перечисленных возможностей и установить границы продукта."
+    },
+    {
+      "id": "ejbca-community",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "программный центр сертификации и платформа PKI",
+      "proposed_summary_ru": "EJBCA Community выпускает и сопровождает цифровые сертификаты. Организация может использовать её как центр сертификации для сервисов, устройств и рабочих нагрузок.",
+      "evidence": [
+        {
+          "url": "https://github.com/Keyfactor/ejbca-ce",
+          "quote": "covers the full certificate lifecycle, from enrollment and management to validation.",
+          "supports": "Выпуск сертификатов и управление их жизненным циклом."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выпуск сертификатов и управление их жизненным циклом."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "external-secrets",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/external-secrets/external-secrets",
+          "quote": "automatically injects the values as Kubernetes Secrets.",
+          "supports": "Переносит значения из внешнего хранилища в объекты Secret Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Переносит значения из внешнего хранилища в объекты Secret Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "fairwinds-insights",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа проверки конфигураций и ресурсов Kubernetes",
+      "proposed_summary_ru": "Fairwinds Insights выявляет ошибки конфигурации и помогает подобрать размеры ресурсов для контейнеров в нескольких кластерах Kubernetes. Проверки можно применять как в конвейере доставки, так и в работающем кластере.",
+      "evidence": [
+        {
+          "url": "https://www.fairwinds.com/insights",
+          "quote": "Manage costs, right-size containers, and fix misconfigurations across multiple clusters and teams.",
+          "supports": "Контроль конфигурации Kubernetes на разных этапах доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контроль конфигурации Kubernetes на разных этапах доставки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "falco",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система обнаружения подозрительного поведения в Linux",
+      "proposed_summary_ru": "Falco сравнивает события работающей Linux-системы с правилами и выдаёт оповещения о подозрительном поведении. Его можно применять на узлах Kubernetes для наблюдения за контейнерными нагрузками.",
+      "evidence": [
+        {
+          "url": "https://github.com/falcosecurity/falco",
+          "quote": "a cloud native runtime security tool for Linux operating systems",
+          "supports": "Выявляет подозрительные события после запуска нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выявляет подозрительные события после запуска нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ferriskey",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер управления удостоверениями и доступом",
+      "proposed_summary_ru": "FerrisKey управляет пользователями, ролями и клиентами приложений. Приложения подключаются к серверу через OpenID Connect или OAuth 2.0.",
+      "evidence": [
+        {
+          "url": "https://github.com/ferriskey/ferriskey",
+          "quote": "FerrisKey is an identity and access management (IAM) server written in Rust.",
+          "supports": "Обеспечивает централизованную идентификацию и выдачу разрешений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обеспечивает централизованную идентификацию и выдачу разрешений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "fossa",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис анализа программных зависимостей и лицензий",
+      "proposed_summary_ru": "FOSSA анализирует зависимости проекта и проверяет их лицензии и известные уязвимости. Утилита FOSSA CLI собирает сведения о зависимостях из кода или сборки и передаёт их сервису.",
+      "evidence": [
+        {
+          "url": "https://github.com/fossas/fossa-cli",
+          "quote": "integrates with",
+          "supports": "Проверяет сторонние компоненты в процессе сборки и выпуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверяет сторонние компоненты в процессе сборки и выпуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "fossid",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент анализа состава исходного кода",
+      "proposed_summary_ru": "FossID сканирует исходный код и помогает обнаруживать фрагменты стороннего или закрытого кода. Результаты используют для аудита происхождения компонентов и соблюдения лицензионных требований.",
+      "evidence": [
+        {
+          "url": "https://fossid.com/",
+          "quote": "FossID helps teams identify proprietary code fragments before they leave your environment",
+          "supports": "Поддерживает аудит кода перед выпуском и передачей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поддерживает аудит кода перед выпуском и передачей."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

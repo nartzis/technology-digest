@@ -1,0 +1,775 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-031",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T14:19:15.059217+00:00",
+  "completed_at": "2026-12-04T14:21:43.404769+00:00",
+  "results": [
+    {
+      "id": "kiac",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент запуска локальных кластеров Kubernetes",
+      "proposed_summary_ru": "kiac запускает локальные кластеры Kubernetes на компьютерах с Apple Silicon. Он использует apple/container и помещает каждый узел в отдельную облегчённую виртуальную машину.",
+      "evidence": [
+        {
+          "url": "https://github.com/saiyam1814/kiac",
+          "quote": "Local Kubernetes on Apple's container framework - every node is its own lightweight VM.",
+          "supports": "README подтверждает локальный запуск и отдельную виртуальную машину для каждого узла."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает локальный запуск и отдельную виртуальную машину для каждого узла."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kind",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://kind.sigs.k8s.io/",
+          "quote": "a tool for running local Kubernetes clusters using Docker container “nodes”.",
+          "supports": "Официальная документация подтверждает локальный Kubernetes с контейнерами в роли узлов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная документация подтверждает локальный Kubernetes с контейнерами в роли узлов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kops",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://kops.sigs.k8s.io/",
+          "quote": "create, destroy, upgrade and maintain production-grade, highly available, Kubernetes cluster",
+          "supports": "Документация подтверждает установку и эксплуатацию кластеров, включая подготовку инфраструктуры. Статус AI Conformance требует проверки по опубликованной конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает установку и эксплуатацию кластеров, включая подготовку инфраструктуры. Статус AI Conformance требует проверки по опубликованной конфигурации."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает установку и эксплуатацию кластеров, включая подготовку инфраструктуры. Статус AI Conformance требует проверки по опубликованной конфигурации."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeasz",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/easzlab/kubeasz",
+          "quote": "基于二进制方式部署和利用`ansible-playbook`实现自动化",
+          "supports": "README подтверждает установку Kubernetes из бинарных компонентов и автоматизацию через Ansible."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает установку Kubernetes из бинарных компонентов и автоматизацию через Ansible."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeaver",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "установщик Kubernetes",
+      "proposed_summary_ru": "Kubeaver развёртывает высокодоступные кластеры Kubernetes в подключённых и изолированных средах. Для установки без доступа к интернету он использует предварительно загруженные пакеты.",
+      "evidence": [
+        {
+          "url": "https://github.com/eb-k8s/kubeaver",
+          "quote": "Deploy a highly available Kubernetes cluster in online and offline environments",
+          "supports": "Официальный репозиторий подтверждает два режима установки и описывает импорт автономных пакетов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает два режима установки и описывает импорт автономных пакетов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubeclipper",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент управления кластерами Kubernetes",
+      "proposed_summary_ru": "KubeClipper создаёт кластеры Kubernetes и позволяет управлять ими через веб-интерфейс и командную строку.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeclipper/kubeclipper",
+          "quote": "Once the cluster enter the `Running` state , it means that the creation is complete.",
+          "supports": "README показывает создание кластера и просмотр его состояния через API."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README показывает создание кластера и просмотр его состояния через API."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubekey",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubesphere/kubekey",
+          "quote": "It provides a flexible and fast way to install Kubernetes.",
+          "supports": "README описывает установку Kubernetes и содержит отдельные процедуры добавления узлов и обновления кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README описывает установку Kubernetes и содержит отдельные процедуры добавления узлов и обновления кластера."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeops",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов для эксплуатации Kubernetes",
+      "proposed_summary_ru": "KubeOps — набор средств для развёртывания и сопровождения Kubernetes. В его составе kubeopsctl создаёт кластер и устанавливает инфраструктурные компоненты по конфигурации YAML.",
+      "evidence": [
+        {
+          "url": "https://kubeops.net/blog/kubeopsctl-seamlessly-master-kubernetes-clusters-without-downtime",
+          "quote": "With kubeopsctl, you can bring up an entire Kubernetes cluster",
+          "supports": "Установочную роль выполняет kubeopsctl. KOSI предназначен для установки пакетов в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Установочную роль выполняет kubeopsctl. KOSI предназначен для установки пакетов в Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubermatic-kubeone",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент управления жизненным циклом Kubernetes",
+      "proposed_summary_ru": "Kubermatic KubeOne устанавливает, обновляет и восстанавливает кластеры Kubernetes. Он сверяет состояние кластера с декларативной конфигурацией и вносит необходимые изменения.",
+      "evidence": [
+        {
+          "url": "https://docs.kubermatic.com/kubeone/v1.15/architecture/cluster-reconciliation/",
+          "quote": "capable of automatically installing, upgrading, and repairing the cluster",
+          "supports": "Документация прямо подтверждает установку и дальнейшее сопровождение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация прямо подтверждает установку и дальнейшее сопровождение."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubernetes-the-easier-way",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "установщик Kubernetes",
+      "proposed_summary_ru": "Kubernetes — The Easier Way (k8s-tew) — инструмент командной строки для развёртывания кластеров Kubernetes на физических серверах. Он устанавливает компоненты кластера и запускает их на узлах.",
+      "evidence": [
+        {
+          "url": "https://github.com/darxkies/k8s-tew",
+          "quote": "k8s-tew is a CLI tool to install a",
+          "supports": "README описывает установку локальных, одноузловых и высокодоступных кластеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README описывает установку локальных, одноузловых и высокодоступных кластеров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubespray",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "установщик Kubernetes",
+      "proposed_summary_ru": "Kubespray использует Ansible для развёртывания кластеров Kubernetes на физических серверах и в облаках.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubernetes-sigs/kubespray",
+          "quote": "Deploy a Production Ready Kubernetes Cluster",
+          "supports": "Репозиторий описывает установку и перечисляет поддерживаемые инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает установку и перечисляет поддерживаемые инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kwok",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий симуляции нагрузки на Kubernetes",
+      "proposed_summary_ru": "KWOK создаёт тестовые кластеры Kubernetes с имитируемыми узлами и подами. Такие кластеры используют для проверки поведения контура управления при большом числе объектов.",
+      "evidence": [
+        {
+          "url": "https://kwok.sigs.k8s.io/",
+          "quote": "all Nodes are simulated to behave like real ones",
+          "supports": "Документация описывает запуск тестового кластера с имитацией узлов, а не имитацию тысяч независимых кластеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает запуск тестового кластера с имитацией узлов, а не имитацию тысяч независимых кластеров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "minikube",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://minikube.sigs.k8s.io/docs/",
+          "quote": "sets up a local Kubernetes cluster on macOS, Linux, and Windows.",
+          "supports": "Документация подтверждает локальный запуск и перечисленные ОС."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает локальный запуск и перечисленные ОС."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "nkd-nestos-kubernetes-deployer",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "установщик и инструмент сопровождения Kubernetes",
+      "proposed_summary_ru": "NestOS Kubernetes Deployer (NKD) автоматизирует установку и обслуживание кластеров Kubernetes. Он развёртывает и обновляет основные компоненты и поддерживает несколько сред исполнения контейнеров.",
+      "evidence": [
+        {
+          "url": "https://github.com/openeuler-mirror/nestos-kubernetes-deployer",
+          "quote": "面向容器云场景开发的集群部署运维工具",
+          "supports": "README команды NestOS описывает установку и обновления и указывает совместимость с несколькими платформами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README команды NestOS описывает установку и обновления и указывает совместимость с несколькими платформами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nvidia-kubernetes-engine-nvke",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления GPU-кластерами Kubernetes",
+      "proposed_summary_ru": "NVIDIA Kubernetes Engine (NVKE) — контур управления для создания и сопровождения кластеров Kubernetes на физических GPU-серверах. Оператор развёртывает его на собственной инфраструктуре.",
+      "evidence": [
+        {
+          "url": "https://github.com/dsx-ai-factory/nvke",
+          "quote": "A management plane for GPU Kubernetes on bare metal.",
+          "supports": "Репозиторий подтверждает управление Kubernetes на физических GPU-серверах. Статус AI Conformance требует проверки по опубликованной конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает управление Kubernetes на физических GPU-серверах. Статус AI Conformance требует проверки по опубликованной конфигурации."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает управление Kubernetes на физических GPU-серверах. Статус AI Conformance требует проверки по опубликованной конфигурации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sidero-talos-linux",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "операционная система для Kubernetes",
+      "proposed_summary_ru": "Talos Linux — специализированная неизменяемая ОС для узлов Kubernetes. Она разворачивает Kubernetes и управляет настройками узлов через API без интерактивной оболочки.",
+      "evidence": [
+        {
+          "url": "https://github.com/siderolabs/talos",
+          "quote": "Talos is a modern OS for running Kubernetes: secure, immutable, and minimal.",
+          "supports": "Репозиторий описывает ОС как основу развёртывания Kubernetes. Статус AI Conformance требует проверки по опубликованной конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает ОС как основу развёртывания Kubernetes. Статус AI Conformance требует проверки по опубликованной конфигурации."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает ОС как основу развёртывания Kubernetes. Статус AI Conformance требует проверки по опубликованной конфигурации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nvidia-nim-on-eks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "схема развёртывания инференса на Kubernetes",
+      "proposed_summary_ru": "NVIDIA NIM on EKS — способ развернуть контейнерные микросервисы инференса NVIDIA NIM на GPU-узлах Amazon EKS. Кластер Kubernetes предоставляет Amazon EKS.",
+      "evidence": [
+        {
+          "url": "https://docs.nvidia.com/nim/large-language-models/deployment/csp-deployment/aws",
+          "quote": "deploying NIM LLM and VLM on Amazon Elastic Kubernetes Service (EKS) with GPU-accelerated nodes",
+          "supports": "Документация описывает развёртывание NIM поверх существующего EKS. Самостоятельная AI Conformance этого комплекта требует подтверждения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает развёртывание NIM поверх существующего EKS. Самостоятельная AI Conformance этого комплекта требует подтверждения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "akka",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://akka.io/",
+          "quote": "Agent SDK Everything an agentic system needs",
+          "supports": "Akka описывает средства для агентных систем. В документации Akka Core описана модель акторов. Для размещения среди контейнерных PaaS нужно различать инструментарий приложения и его управляемую среду выполнения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Akka описывает средства для агентных систем. В документации Akka Core описана модель акторов. Для размещения среди контейнерных PaaS нужно различать инструментарий приложения и его управляемую среду выполнения."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "application-platform-for-lke",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа самообслуживания разработчиков",
+      "proposed_summary_ru": "Application Platform for LKE — платформа для самостоятельного развёртывания приложений командами разработки в Linode Kubernetes Engine. Она работает поверх кластера Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/linode/apl-core",
+          "quote": "Developers - With easy self-service.",
+          "supports": "README описывает платформу для разработчиков и указывает LKE и GitOps."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README описывает платформу для разработчиков и указывает LKE и GitOps."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "atomist",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт atomist.com перенаправляет на Docker Scout. Официальное сообщение Docker о приобретении описывает Atomist как интеграционную платформу автоматизации. Основание считать Atomist действующей контейнерной PaaS не найдено."
+        }
+      ],
+      "comment": "Сайт atomist.com перенаправляет на Docker Scout. Официальное сообщение Docker о приобретении описывает Atomist как интеграционную платформу автоматизации. Основание считать Atomist действующей контейнерной PaaS не найдено."
+    },
+    {
+      "id": "choreo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "внутренняя платформа разработчиков",
+      "proposed_summary_ru": "WSO2 Choreo — внутренняя платформа разработчиков для сборки, развёртывания и сопровождения приложений. Она предоставляет командам среду самообслуживания и автоматизирует операции с инфраструктурой.",
+      "evidence": [
+        {
+          "url": "https://wso2.com/choreo/",
+          "quote": "empowers development teams to build, deploy, and manage cloud native applications independently",
+          "supports": "WSO2 описывает слой самообслуживания команд и доставку приложений в управляемую среду."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "WSO2 описывает слой самообслуживания команд и доставку приложений в управляемую среду."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "clever-cloud",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа приложений",
+      "proposed_summary_ru": "Clever Cloud — облачная PaaS для запуска приложений. Она развёртывает приложения из репозиториев и обслуживает среду выполнения, включая мониторинг и перезапуски.",
+      "evidence": [
+        {
+          "url": "https://www.clever-cloud.com",
+          "quote": "a simple git push triggers a full deployment",
+          "supports": "Сайт подтверждает механизм доставки приложений и автоматизацию эксплуатации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает механизм доставки приложений и автоматизацию эксплуатации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cloud-foundry-application-runtime",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://docs.cloudfoundry.org/concepts/overview.html",
+      "proposed_type": "платформа выполнения приложений",
+      "proposed_summary_ru": "Cloud Foundry Application Runtime — PaaS для развёртывания и запуска приложений в контейнерах. В классическом Application Runtime система Diego распределяет экземпляры приложений по узлам.",
+      "evidence": [
+        {
+          "url": "https://docs.cloudfoundry.org/concepts/overview.html",
+          "quote": "the Diego system distributes the hosted app load over all of the host VMs",
+          "supports": "Архитектурная документация описывает Diego как планировщик классического Application Runtime. Kubernetes относится к другим вариантам Cloud Foundry."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Архитектурная документация описывает Diego как планировщик классического Application Runtime. Kubernetes относится к другим вариантам Cloud Foundry."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "heroku",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа приложений",
+      "proposed_summary_ru": "Heroku — облачная PaaS для развёртывания и эксплуатации приложений. Она запускает процессы в контейнерах dyno, число которых можно менять при масштабировании.",
+      "evidence": [
+        {
+          "url": "https://devcenter.heroku.com/articles/how-heroku-works",
+          "quote": "an application involves varying the number of dynos of each process type.",
+          "supports": "Документация описывает приложение, dyno и масштабирование через количество экземпляров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает приложение, dyno и масштабирование через количество экземпляров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "jhipster",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "генератор приложений",
+      "proposed_summary_ru": "JHipster генерирует основу веб-приложений и микросервисов, включая конфигурацию сборки и варианты развёртывания.",
+      "evidence": [
+        {
+          "url": "https://github.com/kelseyhightower/nocode",
+          "quote": "JHipster is a development platform to quickly generate, develop, & deploy modern web applications & microservice architectures.",
+          "supports": "Репозиторий описывает генерацию проектов. Для размещения среди контейнерных PaaS необходимо отдельное основание."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает генерацию проектов. Для размещения среди контейнерных PaaS необходимо отдельное основание."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubero",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubero-dev/kubero",
+          "quote": "a self-hosted PaaS (Platform as a Service) that allows any developer to deploy their application on Kubernetes",
+          "supports": "README подтверждает самостоятельное размещение PaaS и развёртывание приложений поверх Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает самостоятельное размещение PaaS и развёртывание приложений поверх Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kyma",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kyma-project/kyma",
+          "quote": "an opinionated set of Kubernetes-based modular building blocks",
+          "supports": "Сайт подтверждает модульное расширение Kubernetes для разработки и запуска приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает модульное расширение Kubernetes для разработки и запуска приложений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "no-code",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сатирический репозиторий",
+      "proposed_summary_ru": "No Code — сатирический репозиторий Келси Хайтауэра. Он обыгрывает идею надёжного приложения без кода и без развёртывания.",
+      "evidence": [
+        {
+          "url": "https://github.com/kelseyhightower/nocode",
+          "quote": "Write nothing; deploy nowhere.",
+          "supports": "README прямо формулирует шутку. У проекта нет функции контейнерной PaaS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "revise",
+          "proposed_role_ru": "Сатирическая запись в разделе. Контейнерную платформу как услугу проект не предоставляет.",
+          "comment": "README прямо формулирует шутку. У проекта нет функции контейнерной PaaS."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "paasta",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая платформа приложений",
+      "proposed_summary_ru": "PaaSTA — распределённая PaaS от Yelp для развёртывания и запуска сервисов. Она автоматизирует доставку приложений в кластер.",
+      "evidence": [
+        {
+          "url": "https://github.com/Yelp/paasta",
+          "quote": "An open, distributed platform as a service",
+          "supports": "Репозиторий даёт определение PaaS. Текущая карточка воспроизводит заголовок, подпись и вступление статьи."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий даёт определение PaaS. Текущая карточка воспроизводит заголовок, подпись и вступление статьи."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "platform-sh",
+      "verdict": "revise",
+      "proposed_display_name": "Upsun Cloud (ранее Platform.sh)",
+      "proposed_homepage_url": "https://upsun.com/",
+      "proposed_type": "облачная платформа приложений",
+      "proposed_summary_ru": "Upsun Cloud, ранее Platform.sh, — облачная PaaS для развёртывания и эксплуатации приложений. Она поддерживает доставку из Git, предварительные среды и размещение у нескольких облачных провайдеров.",
+      "evidence": [
+        {
+          "url": "https://upsun.com/platform-sh-is-now-upsun/",
+          "quote": "Platform.sh is now Upsun",
+          "supports": "Официальное сообщение подтверждает продолжение платформы под новым брендом. Upsun Dispatch — отдельный продукт."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальное сообщение подтверждает продолжение платформы под новым брендом. Upsun Dispatch — отдельный продукт."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

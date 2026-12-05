@@ -1,0 +1,145 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-001",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_one_rejected_proposal",
+  "scope": {
+    "cards": 30,
+    "placements": 35,
+    "confirmed": 14,
+    "revise": 16,
+    "uncertain": 0,
+    "proposals_total": 24,
+    "proposals_accepted": 23,
+    "proposals_rejected": 1
+  },
+  "note": "Формальная полнота ответа проверена. Координатор проверял доказательства и предложения revise; 14 вердиктов confirmed приняты без самостоятельной повторной фактпроверки каждой карточки.",
+  "confirmed_cards": [
+    "airship",
+    "bootc",
+    "google-container-registry",
+    "rbg",
+    "triton",
+    "lunatic",
+    "docling",
+    "containerd-wasm",
+    "envoy",
+    "kafka",
+    "chroma",
+    "apache-carbondata",
+    "agola",
+    "aeraki-mesh"
+  ],
+  "decisions": [
+    {
+      "id": "aks-engine-for-azure-stack",
+      "decision": "accepted",
+      "applied_fields": ["summary_ru", "fact_source"],
+      "verification": "Цитата Microsoft Learn найдена; создание, обновление и масштабирование кластера подтверждены."
+    },
+    {
+      "id": "apache-camel-k",
+      "decision": "accepted",
+      "applied_fields": ["homepage_url", "fact_source"],
+      "verification": "Официальная страница Camel K доступна, цитата найдена."
+    },
+    {
+      "id": "algorithmia",
+      "decision": "partially_rejected",
+      "rejected_fields": ["homepage_url"],
+      "applied_fields": ["fact_source"],
+      "reason": "Пресс-релиз DataRobot подтверждает приобретение, но не является домашней страницей продукта. Текущий homepage_url сохранён."
+    },
+    {
+      "id": "deepflow",
+      "decision": "accepted",
+      "applied_fields": ["placement_roles.ai-native-infra/observability"],
+      "verification": "Цитата официального репозитория найдена; повторное размещение получило локальную роль."
+    },
+    {
+      "id": "hyperopt",
+      "decision": "accepted",
+      "applied_fields": ["summary_ru", "fact_source"],
+      "verification": "Официальная документация содержит Random Search; новое описание не сводит библиотеку к байесовскому поиску."
+    },
+    {
+      "id": "prisma-cloud-by-palo-alto-networks",
+      "decision": "accepted_with_replacement_evidence",
+      "applied_fields": ["role_ru", "fact_source"],
+      "original_evidence_status": "Указанный PDF возвращает HTTP 404.",
+      "replacement_evidence": {
+        "url": "https://docs.prismacloud.io/admin-guide/33/install/deploy-defender/serverless/install-serverless-defender-layer",
+        "quote": "Prisma Cloud Serverless Defenders protect serverless functions at runtime. Currently, Prisma Cloud supports AWS Lambda functions."
+      }
+    },
+    {
+      "id": "redis",
+      "decision": "accepted",
+      "applied_fields": ["placement_roles.data/data-architecture"],
+      "verification": "Официальная страница Redis Lists получена; цитата Implement stacks and queues найдена."
+    },
+    {
+      "id": "google-kubernetes-engine-gke",
+      "decision": "accepted",
+      "applied_fields": ["placement_roles.platform/certified-kubernetes-ai-platform"],
+      "verification": "Обе цитаты официальной документации Google Cloud найдены."
+    },
+    {
+      "id": "guardrails-ai",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Цитата официального репозитория подтверждает проверку входов и ответов."
+    },
+    {
+      "id": "etcd",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Определение на официальном сайте подтверждает распределённое согласованное хранилище ключей и значений."
+    },
+    {
+      "id": "avro",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Официальная документация подтверждает сериализацию и RPC."
+    },
+    {
+      "id": "docker-compose",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Определение Docker Compose в официальной документации найдено."
+    },
+    {
+      "id": "apache-ignite",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Официальный сайт подтверждает memory-first distributed SQL database."
+    },
+    {
+      "id": "logstash",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Цитата о входах, фильтрах и выходах найдена в документации Elastic."
+    },
+    {
+      "id": "cloudsmith",
+      "decision": "accepted_with_additional_evidence",
+      "applied_fields": ["summary_ru", "fact_source"],
+      "verification": "Исходная цитата подтверждает только образы. Дополнительная официальная страница Artifact Management подтверждает публикацию и загрузку пакетов, образов и других артефактов.",
+      "additional_evidence": {
+        "url": "https://docs.cloudsmith.com/artifact-management",
+        "quote": "Cloudsmith is a universal artifact management platform supporting 28+ formats"
+      }
+    },
+    {
+      "id": "qdrant",
+      "decision": "accepted_with_replacement_evidence",
+      "applied_fields": ["type", "summary_ru", "fact_source", "placement_roles.ai-agent/vector-database"],
+      "original_evidence_status": "Точная цитата combined vector similarity and metadata filtering in a single pass на текущей версии страницы не найдена.",
+      "replacement_evidence": {
+        "url": "https://qdrant.tech/documentation/overview/",
+        "quote": "A unique aspect of the payload index is that it extends the HNSW graph, allowing filtering criteria to be applied during the semantic search phase."
+      },
+      "verification": "Та же страница описывает преобразование запроса в вектор, поиск ближайших объектов и фильтрацию по атрибутам; этого достаточно для принятого текста."
+    }
+  ]
+}

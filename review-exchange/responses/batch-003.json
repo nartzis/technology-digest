@@ -1,0 +1,767 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-003",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T05:33:38.444537+00:00",
+  "completed_at": "2026-12-04T05:39:39.259649+00:00",
+  "results": [
+    {
+      "id": "kratix",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас внутренних платформ для разработчиков",
+      "proposed_summary_ru": "Kratix помогает платформенной команде описывать услуги и предоставлять их разработчикам по запросу. Он связывает запрос на ресурс с процессом его подготовки.",
+      "evidence": [
+        {
+          "url": "https://github.com/syntasso/kratix",
+          "quote": "Kratix is an open-source framework for building platforms",
+          "supports": "Подготовка ресурсов платформы по запросу."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка ресурсов платформы по запросу."
+        }
+      ],
+      "comment": "Уточнены тип инструмента и его место в инфраструктуре."
+    },
+    {
+      "id": "kubara",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "утилита и менеджер пакетов для платформ Kubernetes",
+      "proposed_summary_ru": "kubara подготавливает и развёртывает платформенные компоненты в кластерах Kubernetes. Конфигурация окружений управляется через GitOps.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubara-io/kubara",
+          "quote": "A CLI and package manager for building, distributing, and bootstrapping multi-cluster Kubernetes platforms via pure GitOps.",
+          "supports": "Начальная настройка платформы Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Начальная настройка платформы Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип инструмента и его место в инфраструктуре."
+    },
+    {
+      "id": "kubean",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов сопровождения кластеров Kubernetes",
+      "proposed_summary_ru": "Kubean использует Kubespray для операций жизненного цикла кластеров Kubernetes. Он запускает задания развёртывания и сопровождения и позволяет следить за их состоянием.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubean-io/kubean",
+          "quote": "run the kubespray job",
+          "supports": "Автоматизация операций с кластерами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизация операций с кластерами."
+        }
+      ],
+      "comment": "Уточнены тип инструмента и его место в инфраструктуре."
+    },
+    {
+      "id": "kubectl-mcp-server",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер MCP для операций Kubernetes",
+      "proposed_summary_ru": "kubectl-mcp-server предоставляет клиенту MCP инструменты для работы с ресурсами Kubernetes. ИИ-приложение может вызывать операции с кластером через этот сервер.",
+      "evidence": [
+        {
+          "url": "https://github.com/rohitg00/kubectl-mcp-server",
+          "quote": "translating natural language requests into kubectl operations",
+          "supports": "Предоставляет операции сопровождения кластера клиенту MCP."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет операции сопровождения кластера клиенту MCP."
+        }
+      ],
+      "comment": "Уточнены тип инструмента и его место в инфраструктуре."
+    },
+    {
+      "id": "kubeedge",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "расширение Kubernetes для периферийных вычислений",
+      "proposed_summary_ru": "KubeEdge расширяет управление контейнерными приложениями и устройствами на периферийные узлы. Облачные и периферийные компоненты синхронизируют метаданные и поддерживают развёртывание приложений.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeedge/kubeedge",
+          "quote": "extends native containerized application orchestration and device management to hosts at the Edge",
+          "supports": "Автоматизирует развёртывание и управление на периферийных узлах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует развёртывание и управление на периферийных узлах."
+        }
+      ],
+      "comment": "Уточнены тип инструмента и его место в инфраструктуре."
+    },
+    {
+      "id": "kubefirst",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "утилита развёртывания GitOps-платформ",
+      "proposed_summary_ru": "Kubefirst развёртывает платформу Kubernetes и подключает инструменты GitOps. Платформенная команда использует его для начальной настройки среды доставки приложений.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubefirst/kubefirst",
+          "quote": "The Kubefirst CLI creates instant GitOps platforms",
+          "supports": "Подготовка платформы Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка платформы Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubezoo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "многопользовательский шлюз API Kubernetes",
+      "proposed_summary_ru": "KubeZoo преобразует запросы и ответы Kubernetes API, чтобы команды могли пользоваться одним кластером и видеть свои ресурсы в отдельном представлении.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/kubezoo",
+          "quote": "KubeZoo provides view-level isolation among tenants by capturing and transforming the requests and responses.",
+          "supports": "Поддерживает совместное использование кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поддерживает совместное использование кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kusionstack",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оркестратор внутренней платформы разработчиков",
+      "proposed_summary_ru": "Kusion использует декларативную спецификацию приложения для подготовки его развёртывания и связанных ресурсов. Он работает на уровне внутренней платформы разработчиков.",
+      "evidence": [
+        {
+          "url": "https://github.com/KusionStack/kusion",
+          "quote": "your developers only need to write a single application specification",
+          "supports": "Автоматизирует подготовку ресурсов приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует подготовку ресурсов приложения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "linuxkit",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов для сборки минимальных Linux-систем",
+      "proposed_summary_ru": "LinuxKit собирает минимальные неизменяемые образы Linux из заданных компонентов. Такие образы служат основой среды для запуска контейнеров.",
+      "evidence": [
+        {
+          "url": "https://github.com/linuxkit/linuxkit",
+          "quote": "a toolkit for building custom minimal, immutable Linux distributions",
+          "supports": "Подготавливает ОС для контейнерной среды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготавливает ОС для контейнерной среды."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "maas",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система подготовки физических серверов",
+      "proposed_summary_ru": "MAAS автоматизирует подготовку физических серверов и установку операционной системы. Команда использует его на уровне управления оборудованием центра обработки данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/canonical/maas",
+          "quote": "provision bare metal with the same workflows you use for the cloud",
+          "supports": "Автоматизирует выделение и подготовку физических узлов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует выделение и подготовку физических узлов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "manageiq",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления облачной и виртуальной инфраструктурой",
+      "proposed_summary_ru": "ManageIQ объединяет управление ресурсами разных провайдеров. Оператор использует его для подготовки ресурсов и координации операций с рабочими нагрузками.",
+      "evidence": [
+        {
+          "url": "https://github.com/ManageIQ/manageiq",
+          "quote": "Provisioning, Workload Management and Orchestration.",
+          "supports": "Автоматизация инфраструктурных операций у разных поставщиков."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизация инфраструктурных операций у разных поставщиков."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "massdriver",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа самообслуживания для развёртывания инфраструктуры",
+      "proposed_summary_ru": "Команда публикует в Massdriver утверждённые компоненты инфраструктуры, например модули Terraform. Разработчики запрашивают их развёртывание через общий каталог с заданными правилами и согласованиями.",
+      "evidence": [
+        {
+          "url": "https://www.massdriver.cloud/",
+          "quote": "Developers, CI, automation, business workflows, and AI agents request changes through the same control plane.",
+          "supports": "Организует подготовку инфраструктуры по запросу."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Организует подготовку инфраструктуры по запросу."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "meshery",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа проектирования и управления конфигурацией Kubernetes",
+      "proposed_summary_ru": "Meshery позволяет моделировать инфраструктуру и приложения Kubernetes и управлять их развёртыванием в нескольких кластерах. Команды могут совместно редактировать конфигурацию через визуальный интерфейс.",
+      "evidence": [
+        {
+          "url": "https://github.com/meshery/meshery",
+          "quote": "the design and management of all Kubernetes-based infrastructure and applications",
+          "supports": "Проектирование и сопровождение конфигураций Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проектирование и сопровождение конфигураций Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "metal3-io",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор компонентов подготовки физических серверов через Kubernetes",
+      "proposed_summary_ru": "Metal³ управляет физическими серверами через API Kubernetes. Bare Metal Operator ведёт учёт хостов как ресурсов BareMetalHost и координирует их подготовку.",
+      "evidence": [
+        {
+          "url": "https://github.com/metal3-io/baremetal-operator",
+          "quote": "The Bare Metal Operator implements a Kubernetes API for managing bare metal hosts.",
+          "supports": "Подготовка физических узлов через декларативные ресурсы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка физических узлов через декларативные ресурсы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mist-io",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления ресурсами нескольких облаков",
+      "proposed_summary_ru": "Mist объединяет операции с ресурсами разных облаков. Через единый интерфейс оператор может выделять ресурсы, наблюдать за ними и анализировать затраты.",
+      "evidence": [
+        {
+          "url": "https://github.com/mistio/mist-ce",
+          "quote": "With Mist you can perform common management tasks like provisioning, orchestration, monitoring, automation and cost analysis.",
+          "supports": "Подготовка и сопровождение ресурсов нескольких облаков."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка и сопровождение ресурсов нескольких облаков."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nmstate",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека и утилита декларативной настройки сети узлов",
+      "proposed_summary_ru": "Nmstate описывает состояние сетевых интерфейсов, маршрутов и других параметров узла. Библиотека применяет настройки, а отдельный Kubernetes NMState Operator позволяет задавать их через API кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/nmstate/nmstate",
+          "quote": "Nmstate is a library with an accompanying command line tool that manages host networking settings in a declarative manner.",
+          "supports": "Автоматизирует настройку сети узлов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует настройку сети узлов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "omni",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления кластерами Kubernetes на Talos Linux",
+      "proposed_summary_ru": "Omni создаёт и сопровождает кластеры Kubernetes на Talos Linux. Платформа управляет физическими и виртуальными узлами в собственных центрах обработки данных и в облаке.",
+      "evidence": [
+        {
+          "url": "https://github.com/siderolabs/omni",
+          "quote": "Omni manages Kubernetes on bare metal, virtual machines, or in a cloud.",
+          "supports": "Автоматизация жизненного цикла кластеров и ОС узлов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизация жизненного цикла кластеров и ОС узлов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openstack",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа облачной инфраструктуры",
+      "proposed_summary_ru": "OpenStack объединяет вычислительные ресурсы, сети и хранилища центра обработки данных. Команды выделяют эти ресурсы и управляют ими через API.",
+      "evidence": [
+        {
+          "url": "https://www.openstack.org/software/",
+          "quote": "controls large pools of compute, storage, and networking resources throughout a datacenter",
+          "supports": "Подготовка инфраструктуры через облачные API."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка инфраструктуры через облачные API."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opentofu",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент инфраструктуры как кода",
+      "proposed_summary_ru": "OpenTofu создаёт и сопровождает инфраструктуру по декларативной конфигурации. Это ответвление Terraform, развиваемое сообществом.",
+      "evidence": [
+        {
+          "url": "https://opentofu.org/",
+          "quote": "OpenTofu is a Terraform fork",
+          "supports": "Декларативная подготовка и сопровождение инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Декларативная подготовка и сопровождение инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openyurt",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "расширение Kubernetes для периферийных узлов",
+      "proposed_summary_ru": "OpenYurt расширяет управление Kubernetes на периферийные узлы. Команда может группировать удалённые узлы и управлять размещёнными на них рабочими нагрузками из общего кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/openyurtio/openyurt",
+          "quote": "Extending your native Kubernetes to edge",
+          "supports": "Автоматизирует управление инфраструктурой на периферии сети."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует управление инфраструктурой на периферии сети."
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует управление инфраструктурой на периферии сети."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "project-syn",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов управления конфигурацией Kubernetes",
+      "proposed_summary_ru": "Project Syn собирает конфигурации для управления кластерами Kubernetes. Его компонент Commodore получает нужные шаблоны и параметры, а Kapitan формирует из них манифесты.",
+      "evidence": [
+        {
+          "url": "https://github.com/projectsyn/commodore",
+          "quote": "Commodore fetches any components that are required for a given configuration before running Kapitan",
+          "supports": "Автоматизирует сборку конфигурации. Репозиторий описывает компонент Commodore."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует сборку конфигурации. Репозиторий описывает компонент Commodore."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pulumi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент инфраструктуры как кода",
+      "proposed_summary_ru": "Pulumi позволяет описывать ресурсы инфраструктуры на поддерживаемых языках программирования. Движок использует это описание для создания и обновления ресурсов через провайдеры.",
+      "evidence": [
+        {
+          "url": "https://github.com/pulumi/pulumi",
+          "quote": "Pulumi Infrastructure as Code is the easiest way to build and deploy infrastructure",
+          "supports": "Декларативная подготовка ресурсов из программного описания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Декларативная подготовка ресурсов из программного описания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "puppet",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления конфигурацией узлов",
+      "proposed_summary_ru": "Puppet описывает желаемые настройки узлов. Агент получает каталог ресурсов и применяет изменения, например настраивает службы или устанавливает пакеты.",
+      "evidence": [
+        {
+          "url": "https://github.com/puppetlabs/puppet",
+          "quote": "Puppet Enterprise (PE)",
+          "supports": "Конфигурация узлов. В репозитории Puppet Enterprise обозначен отдельно."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Конфигурация узлов. В репозитории Puppet Enterprise обозначен отдельно."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "rundeck",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис автоматизации эксплуатационных процедур",
+      "proposed_summary_ru": "Rundeck оформляет эксплуатационные процедуры как повторно запускаемые задания. Сотрудник запускает разрешённое задание через интерфейс, а сервис выполняет его на выбранных узлах.",
+      "evidence": [
+        {
+          "url": "https://github.com/rundeck/rundeck",
+          "quote": "Rundeck by PagerDuty is an open source runbook automation service",
+          "supports": "Автоматизация типовых операций эксплуатации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизация типовых операций эксплуатации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "runme-notebooks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент запуска эксплуатационных инструкций из Markdown",
+      "proposed_summary_ru": "Runme запускает команды из блоков кода в Markdown. Команда хранит описание процедуры и выполняемые шаги в одном документе.",
+      "evidence": [
+        {
+          "url": "https://github.com/runmedev/runme",
+          "quote": "Runme persists your runbooks in markdown",
+          "supports": "Связывает эксплуатационную документацию с выполнением команд."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает эксплуатационную документацию с выполнением команд."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "salt-project",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления конфигурацией и удалённого выполнения",
+      "proposed_summary_ru": "Salt применяет заданное состояние к узлам и запускает команды на группах машин. Операторы используют его для установки и сопровождения систем и приложений.",
+      "evidence": [
+        {
+          "url": "https://github.com/saltstack/salt",
+          "quote": "Salt has many possible uses, including configuration management",
+          "supports": "Настройка узлов и повторяемые административные операции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Настройка узлов и повторяемые административные операции."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sdc",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления конфигурацией сетевых устройств по схемам",
+      "proposed_summary_ru": "SDC использует схемы для описания и проверки настроек сетевых устройств. Контроллеры Kubernetes управляют схемами и целевыми устройствами, а сервер данных связывает интерфейс управления с устройствами.",
+      "evidence": [
+        {
+          "url": "https://docs.sdcio.dev/",
+          "quote": "Manages the lifecycle of schemas using Schema Custom Resources (CR).",
+          "supports": "Декларативная подготовка и применение сетевой конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Декларативная подготовка и применение сетевой конфигурации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "shifu",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа интеграции устройств Интернета вещей с Kubernetes",
+      "proposed_summary_ru": "Shifu подключает устройства Интернета вещей к Kubernetes. В кластере устройство представляет под DeviceShifu, который содержит драйвер и даёт приложению доступ к устройству.",
+      "evidence": [
+        {
+          "url": "https://github.com/edgenesis/shifu",
+          "quote": "a Kubernetes CRD for integrating IoT devices into the cluster.",
+          "supports": "Представляет внешние устройства как управляемые компоненты кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Представляет внешние устройства как управляемые компоненты кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spinifex",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа частного облака с AWS-совместимыми API",
+      "proposed_summary_ru": "Spinifex предоставляет облачные сервисы на собственных серверах и реализует интерфейсы AWS, в том числе EC2 и S3. Команда может использовать существующие инструменты AWS для операций, которые поддерживает реализация.",
+      "evidence": [
+        {
+          "url": "https://github.com/mulgadc/spinifex",
+          "quote": "Open-source, AWS-compatible cloud for bare-metal, edge and on-premise.",
+          "supports": "Подготовка собственной облачной инфраструктуры через совместимые API."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка собственной облачной инфраструктуры через совместимые API."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "terraform",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/terraform",
+          "quote": "codifies APIs into declarative configuration files that can be shared amongst team members",
+          "supports": "Подготовка и сопровождение инфраструктуры по декларативному описанию."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка и сопровождение инфраструктуры по декларативному описанию."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

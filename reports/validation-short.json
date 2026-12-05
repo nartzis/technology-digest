@@ -1,0 +1,21 @@
+{
+  "validated_at": "2026-12-05T04:59:43.626581+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "technologies": 312,
+  "placements": 338,
+  "full_cards": 312,
+  "article_words": 15963,
+  "estimated_audio_minutes_at_130_wpm": 122.8,
+  "review_statuses": {
+    "reviewed": 312
+  },
+  "description_sources": {
+    "landscape": 194,
+    "homepage_metadata": 110,
+    "unavailable": 8
+  },
+  "duplicate_description_groups": [],
+  "language_review_candidates": {},
+  "errors": [],
+  "warnings": []
+}

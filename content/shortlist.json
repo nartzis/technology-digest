@@ -1,0 +1,492 @@
+{
+  "version": 1,
+  "limit_per_subcategory": 5,
+  "document_title": "Технологический инструментальный дайджест — краткий вариант",
+  "note_ru": "**Как устроен краткий вариант.** Сохранены все разделы и подкатегории полного дайджеста. В каждой подкатегории выбраны до пяти технологий: сначала обязательные для понимания архитектуры, затем наиболее известные и распространённые решения. Это редакционный шорт-лист, а не объективный рейтинг качества. Полный каталог находится в `article.md`.",
+  "placements": {
+    "provisioning/automation-configuration": [
+      "terraform",
+      "ansible",
+      "pulumi",
+      "opentofu",
+      "aws-cloudformation"
+    ],
+    "provisioning/container-registry": [
+      "harbor",
+      "amazon-elastic-container-registry-ecr",
+      "azure-registry",
+      "jfrog-artifactory",
+      "quay"
+    ],
+    "provisioning/security-compliance": [
+      "open-policy-agent-opa",
+      "falco",
+      "trivy",
+      "kyverno",
+      "keycloak"
+    ],
+    "provisioning/key-management": [
+      "vault",
+      "spiffe",
+      "spire",
+      "openbao",
+      "cyberark-conjur"
+    ],
+    "runtime/cloud-native-storage": [
+      "container-storage-interface-csi",
+      "ceph",
+      "rook",
+      "longhorn",
+      "minio"
+    ],
+    "runtime/container-runtime": [
+      "containerd",
+      "runc",
+      "cri-o",
+      "podman-container-tools",
+      "kata-containers"
+    ],
+    "runtime/cloud-native-network": [
+      "cilium",
+      "container-network-interface-cni",
+      "project-calico",
+      "flannel",
+      "multus"
+    ],
+    "orchestration-management/scheduling-orchestration": [
+      "kubernetes",
+      "keda",
+      "crossplane",
+      "nomad",
+      "karmada"
+    ],
+    "orchestration-management/coordination-service-discovery": [
+      "etcd",
+      "coredns",
+      "apache-zookeeper",
+      "nacos",
+      "netflix-eureka"
+    ],
+    "orchestration-management/remote-procedure-call": [
+      "grpc",
+      "apache-thrift",
+      "avro",
+      "dubbo",
+      "connect-rpc"
+    ],
+    "orchestration-management/service-proxy": [
+      "envoy",
+      "nginx",
+      "haproxy",
+      "caddy",
+      "contour"
+    ],
+    "orchestration-management/api-gateway": [
+      "kong",
+      "traefik",
+      "apisix",
+      "envoy-gateway",
+      "azure-api-management"
+    ],
+    "orchestration-management/service-mesh": [
+      "istio",
+      "linkerd",
+      "consul",
+      "kuma",
+      "gloo-mesh"
+    ],
+    "app-definition-and-development/database": [
+      "postgresql",
+      "mysql",
+      "mongodb",
+      "redis",
+      "clickhouse"
+    ],
+    "app-definition-and-development/streaming-messaging": [
+      "kafka",
+      "rabbitmq",
+      "nats",
+      "flink",
+      "apache-spark"
+    ],
+    "app-definition-and-development/application-definition-image-build": [
+      "helm",
+      "docker-compose",
+      "backstage",
+      "dapr",
+      "buildpacks"
+    ],
+    "app-definition-and-development/continuous-integration-delivery": [
+      "github-actions",
+      "gitlab",
+      "jenkins",
+      "argo",
+      "flux"
+    ],
+    "platform/certified-kubernetes-distribution": [
+      "red-hat-openshift",
+      "rancher-kubernetes",
+      "k3s",
+      "microk8s",
+      "talos-linux"
+    ],
+    "platform/certified-kubernetes-hosted": [
+      "amazon-elastic-container-service-for-kubernetes-eks",
+      "azure-kubernetes-service-aks",
+      "google-kubernetes-engine-gke",
+      "alibaba-cloud-container-service-for-kubernetes",
+      "digitalocean-kubernetes"
+    ],
+    "platform/certified-kubernetes-installer": [
+      "minikube",
+      "kind",
+      "kubespray",
+      "kops",
+      "gardener"
+    ],
+    "platform/certified-kubernetes-ai-platform": [
+      "google-kubernetes-engine-gke",
+      "amazon-elastic-container-service-for-kubernetes-eks",
+      "azure-kubernetes-service-aks",
+      "coreweave-kubernetes-service-cks",
+      "red-hat-openshift"
+    ],
+    "platform/paas-container-service": [
+      "heroku",
+      "cloud-foundry-application-runtime",
+      "portainer",
+      "platform-sh",
+      "scalingo"
+    ],
+    "serverless/security": [
+      "prisma-cloud-by-palo-alto-networks",
+      "protego",
+      "threat-stack"
+    ],
+    "serverless/tools": [
+      "hasura-graphql-engine",
+      "dashbird",
+      "lumigo",
+      "serverless-devs",
+      "stackery"
+    ],
+    "serverless/framework": [
+      "serverless",
+      "sst",
+      "aws-server-application-model-sam",
+      "dapr",
+      "spring-cloud-function"
+    ],
+    "serverless/hosted-platform": [
+      "aws-lambda",
+      "azure-functions",
+      "cloudflare-workers",
+      "google-cloud-run",
+      "vercel"
+    ],
+    "serverless/installable-platform": [
+      "knative",
+      "openfaas",
+      "keda",
+      "fission",
+      "apache-openwhisk"
+    ],
+    "serverless/embedded-functions": [
+      "open-policy-agent-opa"
+    ],
+    "observability-and-analysis/feature-flagging": [
+      "launchdarkly",
+      "unleash",
+      "flagsmith",
+      "openfeature",
+      "flipt"
+    ],
+    "observability-and-analysis/chaos-engineering": [
+      "chaos-mesh",
+      "litmus",
+      "gremlin",
+      "chaos-toolkit",
+      "steadybit"
+    ],
+    "observability-and-analysis/continuous-optimization": [
+      "karpenter",
+      "kubecost",
+      "opencost",
+      "cast-ai",
+      "ibm-turbonomic"
+    ],
+    "observability-and-analysis/observability": [
+      "prometheus",
+      "grafana",
+      "opentelemetry",
+      "datadog",
+      "elastic"
+    ],
+    "special/certified-cnfs": [
+      "6wind-virtual-service-router-vsr",
+      "big-ip-next-edge-firewall-cnf",
+      "containerized-routing-protocol-daemon",
+      "containerized-security-router-and-switch-csrx",
+      "matrixx-digital-commerce"
+    ],
+    "wasm/languages": [
+      "rust",
+      "golang",
+      "c-398a3a7c",
+      "tinygo",
+      "net"
+    ],
+    "wasm/runtimes": [
+      "wasmtime",
+      "wasmer",
+      "wasmedge-runtime",
+      "wamr",
+      "wazero"
+    ],
+    "wasm/application-frameworks": [
+      "spin",
+      "extism",
+      "wasmcloud-wasm",
+      "wasix",
+      "wasmedge-runtime"
+    ],
+    "wasm/edge-bare-metal": [
+      "flatcar-container-linux",
+      "genode",
+      "sel4",
+      "unikraft"
+    ],
+    "wasm/ai-machine-learning": [
+      "apache-tvm",
+      "ffmpeg",
+      "opencv",
+      "wasi-nn-for-pytorch",
+      "wasi-nn-for-tensorflow-lite"
+    ],
+    "wasm/embedded-functions": [
+      "envoy-wasm",
+      "istio-wasm",
+      "nginx-wasm",
+      "dapr",
+      "kubewarden"
+    ],
+    "wasm/tooling": [
+      "emscripten",
+      "binaryen",
+      "wasm-bindgen",
+      "llvm",
+      "wabt"
+    ],
+    "wasm/orchestration-management": [
+      "kubernetes",
+      "containerd-wasm",
+      "runwasi",
+      "spinkube",
+      "crun"
+    ],
+    "wasm/hosted-platforms": [
+      "cloudflare-workers-wasm",
+      "fastly-compute-edge",
+      "wasmer-edge",
+      "fermyon-cloud",
+      "golem-cloud-wasm"
+    ],
+    "wasm/decentralized-platforms": [
+      "near",
+      "cosmwasm",
+      "dfinity",
+      "eos",
+      "filecoin"
+    ],
+    "wasm/debugging-observability": [
+      "modsurfer",
+      "observe-sdk",
+      "wasi-logging"
+    ],
+    "wasm/packaging-registries-application-delivery": [
+      "crates-io",
+      "docker-hub",
+      "harbor-wasm",
+      "warg",
+      "wasmer-registry"
+    ],
+    "ai-agent/agent-framework": [
+      "langchain",
+      "langgraph",
+      "crew-ai",
+      "semantic-kernel",
+      "agent-development-kit"
+    ],
+    "ai-agent/agent-tool": [
+      "browser-use",
+      "composio",
+      "firecrawl",
+      "jina-reader",
+      "selenium-grid"
+    ],
+    "ai-agent/evaluation": [
+      "agent-evaluation",
+      "deepeval",
+      "promptfoo",
+      "ragas",
+      "trulens"
+    ],
+    "ai-agent/guardrail": [
+      "guardrails-ai",
+      "llm-guard",
+      "nemo-guardrails"
+    ],
+    "ai-agent/knowledge-graph": [
+      "apache-age",
+      "falkordb",
+      "neo4j"
+    ],
+    "ai-agent/protocol": [
+      "agent2agent",
+      "modelcontextprotocol"
+    ],
+    "ai-agent/rag": [
+      "docling",
+      "haystack",
+      "llamaindex",
+      "txtai",
+      "unstructured"
+    ],
+    "ai-agent/state-and-memory": [
+      "apache-hbase",
+      "mem0"
+    ],
+    "ai-agent/structured-output": [
+      "guidance",
+      "instructor",
+      "lmql",
+      "outlines"
+    ],
+    "ai-agent/vector-database": [
+      "qdrant",
+      "milvus",
+      "weaviate",
+      "pgvector",
+      "chroma"
+    ],
+    "ai-agent/workflow-orchestration": [
+      "dify",
+      "temporal",
+      "inngest",
+      "hatchet",
+      "astron-agent"
+    ],
+    "inference/framework": [
+      "kserve",
+      "llm-d",
+      "aibrix",
+      "kaito",
+      "rbg"
+    ],
+    "inference/runtime": [
+      "vllm",
+      "sglang",
+      "llama-cpp",
+      "openvino",
+      "text-generation-inference-tgi"
+    ],
+    "data/data-architecture": [
+      "kafka",
+      "apache-spark",
+      "apache-flink",
+      "trino",
+      "feast"
+    ],
+    "data/data-science": [
+      "project-jupyter",
+      "pytorch",
+      "tensorflow",
+      "xgboost",
+      "kubeflow-notebooks"
+    ],
+    "training/distributed-training": [
+      "deepspeed",
+      "megatron-lm",
+      "pytorch-distributeddataparallel-ddp",
+      "kubeflow-training-operator",
+      "horovod"
+    ],
+    "training/post-training": [
+      "llamafactory",
+      "unsloth",
+      "axolotl",
+      "verl",
+      "optuna"
+    ],
+    "training/evaluation": [
+      "deepeval",
+      "lm-evaluation-harness",
+      "opencompass"
+    ],
+    "ai-native-infra/orchestration-and-scheduling": [
+      "kubernetes",
+      "kueue",
+      "kuberay",
+      "volcano",
+      "slurm"
+    ],
+    "ai-native-infra/workload-runtime": [
+      "containerd",
+      "runc",
+      "kata-containers",
+      "firecracker",
+      "e2b"
+    ],
+    "ai-native-infra/accelerator-and-superpod": [
+      "cann",
+      "nccl",
+      "topograph",
+      "triton"
+    ],
+    "ai-native-infra/storage": [
+      "ceph",
+      "container-storage-interface-csi",
+      "cubefs",
+      "juicefs",
+      "nokv"
+    ],
+    "ai-native-infra/network": [
+      "cilium",
+      "container-network-interface-cni"
+    ],
+    "ai-native-infra/gateway": [
+      "agentgateway",
+      "envoy-ai-gateway",
+      "kgateway",
+      "higress",
+      "mcp-gateway-registry"
+    ],
+    "ai-native-infra/model-asset-and-registry": [
+      "kubeflow-model-registry",
+      "llmman",
+      "matrixhub",
+      "modelpack"
+    ],
+    "ai-native-infra/governance-policy-and-security": [
+      "keycloak",
+      "kyverno",
+      "opa-gatekeeper",
+      "spicedb",
+      "opea"
+    ],
+    "ai-native-infra/observability": [
+      "prometheus",
+      "grafana",
+      "opentelemetry",
+      "langfuse",
+      "weight-and-biases-wandb"
+    ],
+    "ai-native-infra/continuous-integration-and-delivery": [
+      "bentoml",
+      "kubeflow-pipelines",
+      "mlflow",
+      "mlrun",
+      "tensorflow-extended-tfx"
+    ]
+  }
+}

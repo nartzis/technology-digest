@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-032",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "portainer",
+    "salad",
+    "scalingo",
+    "sogou-c-workflow",
+    "tsuru",
+    "yellowdog",
+    "protego",
+    "threat-stack",
+    "cloud-native-landscape",
+    "dashbird",
+    "hasura-graphql-engine",
+    "lumigo",
+    "node-lambda",
+    "scar",
+    "sigma",
+    "stackery",
+    "thundra",
+    "architect",
+    "aws-server-application-model-sam",
+    "chalice",
+    "encore",
+    "eventmesh",
+    "flogo",
+    "layotto",
+    "midway-serverless",
+    "nitric",
+    "serverless",
+    "sparta",
+    "spring-cloud-function",
+    "sst"
+  ],
+  "cards": [
+    {
+      "id": "portainer",
+      "source_name": "Portainer",
+      "current": {
+        "display_name": "Portainer",
+        "homepage_url": "https://www.portainer.io/",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Упрощение управления Docker и Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.portainer.io/",
+        "repository_url": "https://github.com/portainer/portainer",
+        "cncf_status": null,
+        "original_text": "Making Docker and Kubernetes management easy.",
+        "fact_source": "https://github.com/portainer/portainer",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Portainer",
+            "homepage_url": "https://www.portainer.io/",
+            "repository_url": "https://github.com/portainer/portainer"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "salad",
+      "source_name": "Salad",
+      "current": {
+        "display_name": "Salad",
+        "homepage_url": "https://www.salad.com",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Развертывайте контейнеры на 10 000 узлах с поддержкой графических процессоров на крупнейшей в мире платформе распределенных вычислений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.salad.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Deploy containers across 10,000s of GPU powered nodes on the world's largest distributed computing platform.",
+        "fact_source": "https://www.salad.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Salad",
+            "homepage_url": "https://www.salad.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "scalingo",
+      "source_name": "Scalingo",
+      "current": {
+        "display_name": "Scalingo",
+        "homepage_url": "https://scalingo.com/",
+        "type": "управляемая PaaS для развёртывания приложений",
+        "summary_ru": "Scalingo принимает код приложения и берёт на себя сборку, запуск контейнеров и базовые эксплуатационные операции. Разработчик управляет приложением и масштабированием через платформенный интерфейс, не администрируя отдельные серверы.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://scalingo.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://scalingo.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Scalingo",
+            "homepage_url": "https://scalingo.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sogou-c-workflow",
+      "source_name": "Sogou C++ Workflow",
+      "current": {
+        "display_name": "Sogou C++ Workflow",
+        "homepage_url": "https://github.com/sogou/workflow",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Механизм параллельных вычислений и асинхронной сети C++.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/sogou/workflow",
+        "repository_url": "https://github.com/sogou/workflow",
+        "cncf_status": null,
+        "original_text": "C++ Parallel Computing and Asynchronous Networking Engine.",
+        "fact_source": "https://github.com/sogou/workflow",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sogou C++ Workflow",
+            "homepage_url": "https://github.com/sogou/workflow",
+            "repository_url": "https://github.com/sogou/workflow"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tsuru",
+      "source_name": "Tsuru",
+      "current": {
+        "display_name": "Tsuru",
+        "homepage_url": "https://tsuru.io/",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Tsuru — это расширяемая платформа как услуга с открытым исходным кодом (Paas), которая использует Docker для простого и быстрого развертывания.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tsuru.io/",
+        "repository_url": "https://github.com/tsuru/tsuru",
+        "cncf_status": null,
+        "original_text": "Tsuru is an extensible and open source Platform as a Service (Paas) that uses Docker to make deploys simple and fast.",
+        "fact_source": "https://tsuru.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tsuru",
+            "homepage_url": "https://tsuru.io/",
+            "repository_url": "https://github.com/tsuru/tsuru"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "yellowdog",
+      "source_name": "YellowDog",
+      "current": {
+        "display_name": "YellowDog",
+        "homepage_url": "https://yellowdog.co/",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Менеджер динамической рабочей нагрузки YellowDog планирует и распределяет вычисления в AWS, Azure, Google Cloud, Oracle и локально для высокопроизводительных вычислений, GenAI и финансов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://yellowdog.co/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "YellowDog's Dynamic Workload Manager schedules and provisions compute across AWS, Azure, Google Cloud, Oracle and on-prem for HPC, GenAI and finance.",
+        "fact_source": "https://yellowdog.ai/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "YellowDog",
+            "homepage_url": "https://yellowdog.co/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "protego",
+      "source_name": "Protego",
+      "current": {
+        "display_name": "Protego",
+        "homepage_url": "https://www.checkpoint.com",
+        "type": "инструмент безопасности serverless-нагрузок",
+        "summary_ru": "Check Point Software Technologies Ltd. — ведущий поставщик решений кибербезопасности для корпоративных предприятий и правительств во всем мире.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.checkpoint.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Check Point Software Technologies Ltd. is a leading provider of cyber security solutions to corporate enterprises and governments globally.",
+        "fact_source": "https://www.checkpoint.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Protego",
+            "homepage_url": "https://www.checkpoint.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "security",
+          "category": "Serverless",
+          "subcategory": "Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "threat-stack",
+      "source_name": "Threat Stack",
+      "current": {
+        "display_name": "Threat Stack",
+        "homepage_url": "https://www.threatstack.com/",
+        "type": "платформа защиты облачных рабочих нагрузок",
+        "summary_ru": "Threat Stack собирает события хостов и облачной инфраструктуры для обнаружения подозрительного поведения. Правила, оповещения и данные аудита помогают контролировать безопасность серверов, контейнеров и соответствующих конфигураций.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.threatstack.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.threatstack.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Threat Stack",
+            "homepage_url": "https://www.threatstack.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "security",
+          "category": "Serverless",
+          "subcategory": "Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloud-native-landscape",
+      "source_name": "Cloud Native Landscape",
+      "current": {
+        "display_name": "Cloud Native Landscape",
+        "homepage_url": "https://landscape.cncf.io/",
+        "type": "инструмент разработки или эксплуатации serverless-приложений",
+        "summary_ru": "🌄Приложение для создания ландшафта вверх по течению.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://landscape.cncf.io/",
+        "repository_url": "https://github.com/cncf/landscapeapp",
+        "cncf_status": null,
+        "original_text": "🌄Upstream landscape generation application.",
+        "fact_source": "https://github.com/cncf/landscapeapp",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cloud Native Landscape",
+            "homepage_url": "https://landscape.cncf.io/",
+            "repository_url": "https://github.com/cncf/landscapeapp"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "category": "Serverless",
+          "subcategory": "Tools",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dashbird",
+      "source_name": "Dashbird",
+      "current": {
+        "display_name": "Dashbird",
+        "homepage_url": "https://dashbird.io/",
+        "type": "инструмент наблюдаемости serverless-приложений",
+        "summary_ru": "Dashbird собирает метрики, журналы и сведения об ошибках бессерверных функций и связанных облачных ресурсов. Он помогает отслеживать холодные старты, длительность вызовов, сбои и стоимость без ручной сборки отдельных панелей мониторинга.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://dashbird.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://dashbird.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dashbird",
+            "homepage_url": "https://dashbird.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "category": "Serverless",
+          "subcategory": "Tools",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hasura-graphql-engine",
+      "source_name": "Hasura GraphQL Engine",
+      "current": {
+        "display_name": "Hasura GraphQL Engine",
+        "homepage_url": "https://hasura.io/event-triggers",
+        "type": "инструмент разработки или эксплуатации serverless-приложений",
+        "summary_ru": "Быстродействующие и мгновенные API-интерфейсы GraphQL в реальном времени для всех ваших данных с детальным контролем доступа, а также запуск веб-перехватчиков при событиях базы данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://hasura.io/event-triggers",
+        "repository_url": "https://github.com/hasura/graphql-engine",
+        "cncf_status": null,
+        "original_text": "Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events.",
+        "fact_source": "https://github.com/hasura/graphql-engine",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hasura GraphQL Engine",
+            "homepage_url": "https://hasura.io/event-triggers",
+            "repository_url": "https://github.com/hasura/graphql-engine"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "category": "Serverless",
+          "subcategory": "Tools",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lumigo",
+      "source_name": "Lumigo",
+      "current": {
+        "display_name": "Lumigo",
+        "homepage_url": "https://lumigo.io/",
+        "type": "инструмент разработки или эксплуатации serverless-приложений",
+        "summary_ru": "Lumigo — это платформа для мониторинга и устранения неполадок в микросервисных средах, созданная для разработчиков.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://lumigo.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Lumigo is a monitoring and troubleshooting platform for microservice environments, built for developers.",
+        "fact_source": "https://lumigo.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Lumigo",
+            "homepage_url": "https://lumigo.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "category": "Serverless",
+          "subcategory": "Tools",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "node-lambda",
+      "source_name": "Node Lambda",
+      "current": {
+        "display_name": "Node Lambda",
+        "homepage_url": "https://github.com/motdotla/node-lambda",
+        "type": "инструмент разработки или эксплуатации serverless-приложений",
+        "summary_ru": "Инструмент командной строки для локального запуска и развертывания приложения node.js в Amazon Lambda.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/motdotla/node-lambda",
+        "repository_url": "https://github.com/motdotla/node-lambda",
+        "cncf_status": null,
+        "original_text": "Command line tool to locally run and deploy your node.js application to Amazon Lambda",
+        "fact_source": "https://github.com/motdotla/node-lambda",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Node Lambda",
+            "homepage_url": "https://github.com/motdotla/node-lambda",
+            "repository_url": "https://github.com/motdotla/node-lambda"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "category": "Serverless",
+          "subcategory": "Tools",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "scar",
+      "source_name": "SCAR",
+      "current": {
+        "display_name": "SCAR",
+        "homepage_url": "https://scar.readthedocs.io/en/latest/",
+        "type": "инструмент разработки или эксплуатации serverless-приложений",
+        "summary_ru": "Бессерверные AR-архитектуры с поддержкой контейнеров (например, Docker в AWS Lambda)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://scar.readthedocs.io/en/latest/",
+        "repository_url": "https://github.com/grycap/scar",
+        "cncf_status": null,
+        "original_text": "Serverless Container-aware ARchitectures (e.g. Docker in AWS Lambda)",
+        "fact_source": "https://github.com/grycap/scar",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SCAR",
+            "homepage_url": "https://scar.readthedocs.io/en/latest/",
+            "repository_url": "https://github.com/grycap/scar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "category": "Serverless",
+          "subcategory": "Tools",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sigma",
+      "source_name": "Sigma",
+      "current": {
+        "display_name": "Sigma",
+        "homepage_url": "https://slappforge.github.io/sigma/",
+        "type": "инструмент разработки или эксплуатации serverless-приложений",
+        "summary_ru": "Sigma — инструмент для разработки бессерверных приложений; облачная IDE, которая помогает быстро создавать, тестировать и развертывать бессерверные приложения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://slappforge.github.io/sigma/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Sigma is a serverless application developer tool; a cloud IDE, which helps you rapidly build, test and deploy serverless applications.",
+        "fact_source": "https://slappforge.github.io/sigma/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sigma",
+            "homepage_url": "https://slappforge.github.io/sigma/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "category": "Serverless",
+          "subcategory": "Tools",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stackery",
+      "source_name": "Stackery",
+      "current": {
+        "display_name": "Stackery",
+        "homepage_url": "https://www.stackery.io/",
+        "type": "инструмент разработки и развёртывания serverless-приложений",
+        "summary_ru": "Stackery помогает описывать serverless-архитектуру, связывать функции с ресурсами и управлять конфигурацией сред. Инструмент предоставляет рабочий процесс сборки и доставки событийных приложений, дополняя облачные сервисы выполнения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.stackery.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.stackery.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Stackery",
+            "homepage_url": "https://www.stackery.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "category": "Serverless",
+          "subcategory": "Tools",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "thundra",
+      "source_name": "Thundra",
+      "current": {
+        "display_name": "Thundra",
+        "homepage_url": "https://www.thundra.io/",
+        "type": "инструмент разработки или эксплуатации serverless-приложений",
+        "summary_ru": "Thundra помогает ответить на самые сложные вопросы о работоспособности вашей бессерверной инфраструктуры, предоставляя бесценную информацию о функциях AWS Lambda.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.thundra.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Thundra helps answer your toughest questions about the health of your Serverless infrastructure by giving you invaluable insights into your AWS Lambda functions.",
+        "fact_source": "https://www.thundra.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Thundra",
+            "homepage_url": "https://www.thundra.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "category": "Serverless",
+          "subcategory": "Tools",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "architect",
+      "source_name": "Architect",
+      "current": {
+        "display_name": "Architect",
+        "homepage_url": "https://arc.codes/docs/en/get-started/quickstart",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Помощники среды выполнения AWS Lambda Node для приложений Architect",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://arc.codes/docs/en/get-started/quickstart",
+        "repository_url": "https://github.com/architect/functions",
+        "cncf_status": null,
+        "original_text": "AWS Lambda Node runtime helpers for Architect apps",
+        "fact_source": "https://github.com/architect/functions",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Architect",
+            "homepage_url": "https://arc.codes/docs/en/get-started/quickstart",
+            "repository_url": "https://github.com/architect/functions"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aws-server-application-model-sam",
+      "source_name": "AWS Server Application Model (SAM)",
+      "current": {
+        "display_name": "AWS Server Application Model (SAM)",
+        "homepage_url": "https://aws.amazon.com/serverless/sam/",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Преобразование модели бессерверных приложений AWS (AWS SAM) — это макрос AWS CloudFormation, который преобразует шаблоны SAM в шаблоны CloudFormation.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/serverless/sam/",
+        "repository_url": "https://github.com/aws/serverless-application-model",
+        "cncf_status": null,
+        "original_text": "The AWS Serverless Application Model (AWS SAM) transform is a AWS CloudFormation macro that transforms SAM templates into CloudFormation templates.",
+        "fact_source": "https://github.com/aws/serverless-application-model",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AWS Server Application Model (SAM)",
+            "homepage_url": "https://aws.amazon.com/serverless/sam/",
+            "repository_url": "https://github.com/aws/serverless-application-model"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chalice",
+      "source_name": "Chalice",
+      "current": {
+        "display_name": "Chalice",
+        "homepage_url": "https://aws.amazon.com/blogs/developer/chalice-1-0-0-ga-release/",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Бессерверная микроинфраструктура Python для AWS.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/blogs/developer/chalice-1-0-0-ga-release/",
+        "repository_url": "https://github.com/aws/chalice",
+        "cncf_status": null,
+        "original_text": "Python Serverless Microframework for AWS.",
+        "fact_source": "https://github.com/aws/chalice",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Chalice",
+            "homepage_url": "https://aws.amazon.com/blogs/developer/chalice-1-0-0-ga-release/",
+            "repository_url": "https://github.com/aws/chalice"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "encore",
+      "source_name": "Encore",
+      "current": {
+        "display_name": "Encore",
+        "homepage_url": "https://encore.dev",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Encore позволяет агентам искусственного интеллекта безопасно доставлять их в производство в любом масштабе в вашем собственном облаке.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://encore.dev",
+        "repository_url": "https://github.com/encoredev/encore",
+        "cncf_status": null,
+        "original_text": "Encore lets AI agents ship to production safely, at scale, in your own cloud.",
+        "fact_source": "https://github.com/encoredev/encore",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Encore",
+            "homepage_url": "https://encore.dev",
+            "repository_url": "https://github.com/encoredev/encore"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "eventmesh",
+      "source_name": "EventMesh",
+      "current": {
+        "display_name": "EventMesh",
+        "homepage_url": "https://eventmesh.apache.org/",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "EventMesh — это бессерверное промежуточное программное обеспечение нового поколения для создания распределенных приложений, управляемых событиями.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://eventmesh.apache.org/",
+        "repository_url": "https://github.com/apache/eventmesh",
+        "cncf_status": null,
+        "original_text": "EventMesh is a new generation serverless event middleware for building distributed event-driven applications.",
+        "fact_source": "https://eventmesh.apache.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "EventMesh",
+            "homepage_url": "https://eventmesh.apache.org/",
+            "repository_url": "https://github.com/apache/eventmesh"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flogo",
+      "source_name": "Flogo",
+      "current": {
+        "display_name": "Flogo",
+        "homepage_url": "https://www.flogo.io",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Упрощение интеграции устройств Интернета вещей со шлюзами и облачными сервисами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.flogo.io",
+        "repository_url": "https://github.com/TIBCOSoftware/flogo",
+        "cncf_status": null,
+        "original_text": "Simplifying the integration of IoT devices with gateways and cloud services",
+        "fact_source": "https://www.flogo.io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Flogo",
+            "homepage_url": "https://www.flogo.io",
+            "repository_url": "https://github.com/TIBCOSoftware/flogo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "layotto",
+      "source_name": "Layotto",
+      "current": {
+        "display_name": "Layotto",
+        "homepage_url": "https://mosn.io/layotto",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Конвейер конвертации Layotto 🌊",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mosn.io/layotto",
+        "repository_url": "https://github.com/mosn/layotto",
+        "cncf_status": null,
+        "original_text": "Layotto Env Pipeline 🌊",
+        "fact_source": "https://mosn.io/layotto/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Layotto",
+            "homepage_url": "https://mosn.io/layotto",
+            "repository_url": "https://github.com/mosn/layotto"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "midway-serverless",
+      "source_name": "Midway Serverless",
+      "current": {
+        "display_name": "Midway Serverless",
+        "homepage_url": "https://github.com/midwayjs/midway",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "🍔 Бессерверная платформа Node.js для разработчиков интерфейсов и полного стека. Создайте приложение для следующего десятилетия. Работает на AWS, Alibaba Cloud, Tencent Cloud и традиционных виртуальных машинах/контейнерах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/midwayjs/midway",
+        "repository_url": "https://github.com/midwayjs/midway",
+        "cncf_status": null,
+        "original_text": "🍔 A Node.js Serverless Framework for front-end/full-stack developers. Build the application for next decade. Works on AWS, Alibaba Cloud, Tencent Cloud and traditional VM/Container. Super easy integrate with React and Vue. 🌈",
+        "fact_source": "https://github.com/midwayjs/midway",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Midway Serverless",
+            "homepage_url": "https://github.com/midwayjs/midway",
+            "repository_url": "https://github.com/midwayjs/midway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nitric",
+      "source_name": "Nitric",
+      "current": {
+        "display_name": "Nitric",
+        "homepage_url": "https://nitric.io/",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Nitric — это многоязычная платформа для облачных приложений с инфраструктурой из кода.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nitric.io/",
+        "repository_url": "https://github.com/nitrictech/nitric",
+        "cncf_status": null,
+        "original_text": "Nitric is a multi-language framework for cloud applications with infrastructure from code.",
+        "fact_source": "https://github.com/nitrictech/nitric",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nitric",
+            "homepage_url": "https://nitric.io/",
+            "repository_url": "https://github.com/nitrictech/nitric"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "serverless",
+      "source_name": "Serverless",
+      "current": {
+        "display_name": "Serverless",
+        "homepage_url": "https://serverless.com/",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "⚡ Бессерверная платформа: с помощью AWS Lambda и других управляемых облачных сервисов можно легко создавать приложения, которые автоматически масштабируются, не несут нулевых затрат в режиме простоя и требуют минимального обслуживания.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://serverless.com/",
+        "repository_url": "https://github.com/serverless/serverless",
+        "cncf_status": null,
+        "original_text": "⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services.",
+        "fact_source": "https://github.com/serverless/serverless",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Serverless",
+            "homepage_url": "https://serverless.com/",
+            "repository_url": "https://github.com/serverless/serverless"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sparta",
+      "source_name": "Sparta",
+      "current": {
+        "display_name": "Sparta",
+        "homepage_url": "https://gosparta.io/",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "микросервисы go на базе AWS Lambda.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gosparta.io/",
+        "repository_url": "https://github.com/mweagle/Sparta",
+        "cncf_status": null,
+        "original_text": "go microservices, powered by AWS Lambda.",
+        "fact_source": "https://github.com/mweagle/Sparta",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sparta",
+            "homepage_url": "https://gosparta.io/",
+            "repository_url": "https://github.com/mweagle/Sparta"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spring-cloud-function",
+      "source_name": "Spring Cloud Function",
+      "current": {
+        "display_name": "Spring Cloud Function",
+        "homepage_url": "https://spring.io/projects/spring-cloud-function",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Внесите свой вклад в разработку Spring-cloud/spring-cloud-function, создав учетную запись на GitHub.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://spring.io/projects/spring-cloud-function",
+        "repository_url": "https://github.com/spring-cloud/spring-cloud-function",
+        "cncf_status": null,
+        "original_text": "Contribute to spring-cloud/spring-cloud-function development by creating an account on GitHub.",
+        "fact_source": "https://github.com/spring-cloud/spring-cloud-function",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Spring Cloud Function",
+            "homepage_url": "https://spring.io/projects/spring-cloud-function",
+            "repository_url": "https://github.com/spring-cloud/spring-cloud-function"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sst",
+      "source_name": "SST",
+      "current": {
+        "display_name": "SST",
+        "homepage_url": "https://sst.dev/",
+        "type": "каркас для разработки serverless-приложений",
+        "summary_ru": "Создавайте полнофункциональные приложения в собственной инфраструктуре.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sst.dev/",
+        "repository_url": "https://github.com/sst/sst",
+        "cncf_status": null,
+        "original_text": "Build full-stack apps on your own infrastructure.",
+        "fact_source": "https://github.com/anomalyco/sst",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SST",
+            "homepage_url": "https://sst.dev/",
+            "repository_url": "https://github.com/sst/sst"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "framework",
+          "category": "Serverless",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

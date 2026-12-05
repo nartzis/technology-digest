@@ -1,0 +1,742 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-008",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T05:53:29.305788+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "signserver-community",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер цифровой подписи на основе PKI",
+      "proposed_summary_ru": "SignServer Community выполняет криптографическое подписание кода и документов и может выпускать метки времени. Системы сборки обращаются к серверу на этапе выпуска артефактов.",
+      "evidence": [
+        {
+          "url": "https://github.com/Keyfactor/signserver-ce",
+          "quote": "PKI-based signing software to sign code, documents, timestamps and more.",
+          "supports": "Централизованное подписание на этапе выпуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Централизованное подписание на этапе выпуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sigstore",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инфраструктура подписи и проверки программных артефактов",
+      "proposed_summary_ru": "Sigstore связывает цифровую подпись артефакта с удостоверением подписавшего и записывает событие в журнал прозрачности. Потребитель проверяет подпись до использования артефакта.",
+      "evidence": [
+        {
+          "url": "https://docs.sigstore.dev/",
+          "quote": "By recording the signing information in a permanent transparency log (Rekor).",
+          "supports": "Проверка подлинности артефактов в цепочке поставок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка подлинности артефактов в цепочке поставок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "slimtoolkit",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов анализа и оптимизации контейнерных образов",
+      "proposed_summary_ru": "SlimToolkit анализирует образ и поведение приложения, чтобы определить, какие компоненты ему требуются. Он может сформировать уменьшенный образ для последующей доставки.",
+      "evidence": [
+        {
+          "url": "https://github.com/slimtoolkit/slim",
+          "quote": "allows developers to inspect, optimize and debug their containers",
+          "supports": "Уменьшает состав образа перед выпуском и помогает его исследовать."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Уменьшает состав образа перед выпуском и помогает его исследовать."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "snyk",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/snyk/cli",
+          "quote": "Snyk CLI scans and monitors your projects for security vulnerabilities.",
+          "supports": "Проверки безопасности в процессе разработки и сборки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверки безопасности в процессе разработки и сборки."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "sonatype",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "менеджер репозиториев программных артефактов",
+      "proposed_summary_ru": "Sonatype Nexus Repository хранит внутренние и сторонние пакеты и результаты сборки. Инструменты сборки получают зависимости из централизованных репозиториев.",
+      "evidence": [
+        {
+          "url": "https://github.com/sonatype/nexus-public",
+          "quote": "centralized binary repository manager",
+          "supports": "В контексте безопасности цепочки поставок служит контролируемой точкой получения зависимостей. Репозиторий в задании идентифицирует Nexus Repository."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В контексте безопасности цепочки поставок служит контролируемой точкой получения зависимостей. Репозиторий в задании идентифицирует Nexus Repository."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sonobuoy",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/vmware-tanzu/sonobuoy",
+          "quote": "by running a set of plugins",
+          "supports": "Запускает тесты соответствия и другие диагностические проверки в кластере."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запускает тесты соответствия и другие диагностические проверки в кластере."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "sops",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/getsops/sops",
+          "quote": "SOPS is an editor of encrypted files that supports YAML, JSON, ENV, INI and BINARY formats",
+          "supports": "Защита секретных значений в файлах конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита секретных значений в файлах конфигурации."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "spyderbat",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система наблюдения и расследования событий безопасности",
+      "proposed_summary_ru": "Spyderbat связывает события работающих нагрузок с облачным контекстом, например ролями доступа. Команда безопасности использует связи между событиями для расследования инцидентов на узлах и в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://www.spyderbat.com/",
+          "quote": "Runtime activity joined with cloud context such as IAM roles and tags.",
+          "supports": "Анализ телеметрии работающих систем."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Анализ телеметрии работающих систем."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sso",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "прокси единого входа для внутренних сервисов",
+      "proposed_summary_ru": "BuzzFeed sso предоставлял единый вход перед внутренними веб-сервисами. Репозиторий проекта архивирован в октябре 2026 года.",
+      "evidence": [
+        {
+          "url": "https://github.com/buzzfeed/sso",
+          "quote": "This repository was archived by the owner on Oct 7, 2026.",
+          "supports": "Историческая технология аутентификации для внутренних сервисов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Историческая технология аутентификации для внутренних сервисов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stackhawk",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система динамической проверки приложений и API",
+      "proposed_summary_ru": "StackHawk запускает проверки против работающего приложения или API. Проверку можно включить в конвейер доставки, чтобы получать результаты до выпуска приложения.",
+      "evidence": [
+        {
+          "url": "https://docs.stackhawk.com/",
+          "quote": "Automate scans in your pipeline.",
+          "supports": "Автоматизированные проверки приложений до выпуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизированные проверки приложений до выпуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stackrox",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа безопасности Kubernetes",
+      "proposed_summary_ru": "StackRox оценивает риски контейнерной среды и сообщает о событиях безопасности в работающих нагрузках. Команды используют его при сборке, развёртывании и эксплуатации в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/stackrox/stackrox",
+          "quote": "StackRox integrates with every stage of container lifecycle: build, deploy and runtime.",
+          "supports": "Оценка безопасности контейнеров и ресурсов кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оценка безопасности контейнеров и ресурсов кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "syft",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "генератор перечня компонентов ПО",
+      "proposed_summary_ru": "Syft определяет компоненты, обнаруженные в контейнерном образе или файловой системе, и формирует перечень компонентов ПО (SBOM). Такой перечень используют в цепочке поставок для аудита и последующих проверок.",
+      "evidence": [
+        {
+          "url": "https://github.com/anchore/syft",
+          "quote": "A CLI tool and Go library for generating a Software Bill of Materials (SBOM) from container images and filesystems.",
+          "supports": "Инвентаризация зависимостей в программных артефактах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Инвентаризация зависимостей в программных артефактах."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sysdig-secure",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.sysdig.com/",
+          "quote": "unifies prevention, detection, and response across containers and Kubernetes",
+          "supports": "Защита Kubernetes и контейнеров на этапах предотвращения, обнаружения и реагирования."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита Kubernetes и контейнеров на этапах предотвращения, обнаружения и реагирования."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "teleport",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления доступом к инфраструктуре",
+      "proposed_summary_ru": "Teleport проверяет удостоверения и управляет доступом к серверам, кластерам Kubernetes, базам данных и другим ресурсам. Он работает между клиентом и инфраструктурой, к которой клиент запрашивает доступ.",
+      "evidence": [
+        {
+          "url": "https://github.com/gravitational/teleport",
+          "quote": "including Linux servers, Windows desktops, Kubernetes clusters, databases",
+          "supports": "Управляемый доступ к инфраструктурным ресурсам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемый доступ к инфраструктурным ресурсам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tensor-security",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт https://www.tensorsecurity.cn не дал доступного первичного описания продукта. Формулировка о компании не позволяет установить конкретный инструмент и его место в архитектуре."
+        }
+      ],
+      "comment": "Сайт https://www.tensorsecurity.cn не дал доступного первичного описания продукта. Формулировка о компании не позволяет установить конкретный инструмент и его место в архитектуре."
+    },
+    {
+      "id": "terrascan",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "статический анализатор инфраструктуры как кода",
+      "proposed_summary_ru": "Terrascan проверял декларативные конфигурации инфраструктуры по правилам безопасности и соответствия требованиям до развёртывания. Репозиторий проекта архивирован в ноябре 2025 года.",
+      "evidence": [
+        {
+          "url": "https://github.com/tenable/terrascan",
+          "quote": "This project is no longer maintained.",
+          "supports": "Исторический инструмент проверки деклараций инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Исторический инструмент проверки деклараций инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tesseral",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис управления удостоверениями для B2B-приложений",
+      "proposed_summary_ru": "Tesseral предоставляет приложениям интерфейсы входа и управления доступом для нескольких организаций. Он обслуживает пользователей и ключи API клиентов приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/tesseral-labs/tesseral",
+          "quote": "Tesseral is a multi-tenant, API-first service designed to run on the cloud.",
+          "supports": "Аутентификация и разграничение доступа в многопользовательских приложениях."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аутентификация и разграничение доступа в многопользовательских приложениях."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tetragon",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система наблюдения и применения политик безопасности на основе eBPF",
+      "proposed_summary_ru": "Tetragon наблюдает за системными событиями работающих нагрузок и применяет правила безопасности. Он использует eBPF на узлах Linux, в том числе в кластерах Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/cilium/tetragon",
+          "quote": "eBPF-based Security Observability and Runtime Enforcement",
+          "supports": "Наблюдение и применение правил после запуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Наблюдение и применение правил после запуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "the-update-framework-tuf",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "спецификация безопасной доставки обновлений",
+      "proposed_summary_ru": "TUF определяет, как клиент проверяет подписанные метаданные и подлинность обновлений до установки. python-tuf служит эталонной реализацией спецификации.",
+      "evidence": [
+        {
+          "url": "https://github.com/theupdateframework/python-tuf",
+          "quote": "Python reference implementation of The Update Framework (TUF)",
+          "supports": "Проверка доверия в канале доставки обновлений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка доверия в канале доставки обновлений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "threatmapper",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система поиска рисков в облачных нагрузках",
+      "proposed_summary_ru": "ThreatMapper выявляет уязвимости в работающих приложениях и проверяет конфигурацию облака и узлов. Команда безопасности использует результаты для оценки рисков после развёртывания.",
+      "evidence": [
+        {
+          "url": "https://github.com/deepfence/ThreatMapper",
+          "quote": "continues to monitor running applications against emerging software vulnerabilities",
+          "supports": "Аудит работающих приложений и инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аудит работающих приложений и инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tigera",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система наблюдения и изоляции ИИ-агентов в Kubernetes",
+      "proposed_summary_ru": "Tigera Lynx обнаруживает агенты на узлах Kubernetes, регистрирует их действия и может изолировать агента при нарушении политики. Команда безопасности использует журнал для аудита.",
+      "evidence": [
+        {
+          "url": "https://www.tigera.io/",
+          "quote": "Lynx watches from the kernel on every node and finds the AI agents running across your clusters",
+          "supports": "Защита работающих агентов. Карточку целесообразно подписать Tigera Lynx."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита работающих агентов. Карточку целесообразно подписать Tigera Lynx."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tokenetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис токенов транзакций для микросервисов",
+      "proposed_summary_ru": "Tokenetes выдаёт токены транзакций, с помощью которых сервисы передают контекст запроса по цепочке вызовов. Получатель использует этот контекст для проверки обращения.",
+      "evidence": [
+        {
+          "url": "https://github.com/tokenetes/tokenetes",
+          "quote": "Tokenetes is an open source Transaction Tokens (TraTs) Service.",
+          "supports": "Передача контекста безопасности в распределённой транзакции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Передача контекста безопасности в распределённой транзакции."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "topaz",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис авторизации приложений",
+      "proposed_summary_ru": "Topaz использует Open Policy Agent для вычисления решений о доступе. Встроенный каталог хранит связи между субъектами и ресурсами по модели, вдохновлённой Zanzibar.",
+      "evidence": [
+        {
+          "url": "https://github.com/aserto-dev/topaz",
+          "quote": "as its decision engine, and provides a built-in directory",
+          "supports": "Вычисляет и возвращает решения о доступе."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Вычисляет и возвращает решения о доступе."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tracee",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система наблюдения за безопасностью работающих систем Linux",
+      "proposed_summary_ru": "Tracee собирает события Linux с помощью eBPF и анализирует поведение процессов и контейнеров. Команда безопасности использует события для обнаружения и расследования подозрительной активности.",
+      "evidence": [
+        {
+          "url": "https://github.com/aquasecurity/tracee",
+          "quote": "tap into your system and expose that information as events that you can consume.",
+          "supports": "Наблюдение за работающими нагрузками на уровне узла."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Наблюдение за работающими нагрузками на уровне узла."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "trend-micro-cloud-one",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница https://www.trendmicro.com/en_us/business/campaigns/cloud-one-services.html и проверенные адреса документации Cloud One не дали доступного подтверждения текущего состава и статуса перечисленных сервисов."
+        }
+      ],
+      "comment": "Официальная страница https://www.trendmicro.com/en_us/business/campaigns/cloud-one-services.html и проверенные адреса документации Cloud One не дали доступного подтверждения текущего состава и статуса перечисленных сервисов."
+    },
+    {
+      "id": "trivy",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/aquasecurity/trivy",
+          "quote": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+          "supports": "Проверяет артефакты и конфигурацию на разных этапах доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверяет артефакты и конфигурацию на разных этапах доставки."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "varmor",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система ограничения действий контейнеров в Kubernetes",
+      "proposed_summary_ru": "vArmor применяет правила доступа к контейнерам Kubernetes. Для ограничения системных действий он использует механизмы Linux, а для части сетевых правил может подключать NetworkProxy.",
+      "evidence": [
+        {
+          "url": "https://github.com/bytedance/vArmor",
+          "quote": "vArmor abstracts AppArmor, BPF, Seccomp, and NetworkProxy as enforcers",
+          "supports": "Применение политик безопасности к работающим нагрузкам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Применение политик безопасности к работающим нагрузкам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "veinmind-tools",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов анализа безопасности контейнеров",
+      "proposed_summary_ru": "VeinMind Tools — набор инструментов Chaitin Tech для проверки безопасности контейнерной среды на основе VeinMind SDK. Команды используют эти утилиты для анализа контейнеров и образов.",
+      "evidence": [
+        {
+          "url": "https://github.com/chaitin/veinmind-tools",
+          "quote": "veinmind-tools 是由长亭科技自研，基于 veinmind-sdk 打造的容器安全工具集",
+          "supports": "Проверка безопасности контейнеров. Исправить написание VeinMind."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка безопасности контейнеров. Исправить написание VeinMind."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "whitesource",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис анализа состава программного обеспечения",
+      "proposed_summary_ru": "WhiteSource, ныне Mend, выявляет сторонние зависимости, известные уязвимости и лицензионные риски. Проверки состава ПО можно включать в процесс сборки и выпуска.",
+      "evidence": [
+        {
+          "url": "https://docs.mend.io/wsk/whitesource-rebrand-to-mend-faq",
+          "quote": "name change from WhiteSource to Mend",
+          "supports": "Анализ зависимостей в цепочке поставок ПО."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Анализ зависимостей в цепочке поставок ПО."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "zettaset",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт https://www.zettaset.com/ и адрес https://zettaset.com/ не дали доступного подтверждения текущего продукта и заявленной независимости от системы хранения."
+        }
+      ],
+      "comment": "Сайт https://www.zettaset.com/ и адрес https://zettaset.com/ не дали доступного подтверждения текущего продукта и заявленной независимости от системы хранения."
+    }
+  ]
+}

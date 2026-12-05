@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-043",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "apache-tvm",
+    "ffmpeg",
+    "llama-2",
+    "opencv",
+    "wasi-nn-for-openvino",
+    "wasi-nn-for-pytorch",
+    "wasi-nn-for-tensorflow-lite",
+    "ekuiper",
+    "envoy-wasm",
+    "infinyon",
+    "istio-wasm",
+    "kube-scheduler",
+    "libsql",
+    "nginx-wasm",
+    "opengauss-960243b2",
+    "redpanda-wasm",
+    "shopify",
+    "singlestore-wasm",
+    "yomo",
+    "asyncify",
+    "binaryen",
+    "cargo",
+    "elfconv",
+    "emscripten",
+    "llvm",
+    "vscode-wasm-extension",
+    "wabt",
+    "wai",
+    "wasm-bindgen",
+    "wasm-pack"
+  ],
+  "cards": [
+    {
+      "id": "apache-tvm",
+      "source_name": "Apache TVM",
+      "current": {
+        "display_name": "Apache TVM",
+        "homepage_url": "https://tvm.apache.org/",
+        "type": "инструмент машинного обучения или ИИ для WebAssembly",
+        "summary_ru": "Открытая платформа компилятора машинного обучения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tvm.apache.org/",
+        "repository_url": "https://github.com/apache/tvm",
+        "cncf_status": null,
+        "original_text": "Open Machine Learning Compiler Framework.",
+        "fact_source": "https://github.com/apache/tvm",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache TVM",
+            "homepage_url": "https://tvm.apache.org/",
+            "repository_url": "https://github.com/apache/tvm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "category": "Wasm",
+          "subcategory": "AI/Machine Learning",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ffmpeg",
+      "source_name": "FFmpeg",
+      "current": {
+        "display_name": "FFmpeg",
+        "homepage_url": "https://ffmpeg.org/",
+        "type": "инструмент машинного обучения или ИИ для WebAssembly",
+        "summary_ru": "Зеркало https://git.ffmpeg.org/ffmpeg.git.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ffmpeg.org/",
+        "repository_url": "https://github.com/FFmpeg/FFmpeg",
+        "cncf_status": null,
+        "original_text": "Mirror of https://git.ffmpeg.org/ffmpeg.git.",
+        "fact_source": "https://github.com/FFmpeg/FFmpeg",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "FFmpeg",
+            "homepage_url": "https://ffmpeg.org/",
+            "repository_url": "https://github.com/FFmpeg/FFmpeg"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "category": "Wasm",
+          "subcategory": "AI/Machine Learning",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "llama-2",
+      "source_name": "Llama 2",
+      "current": {
+        "display_name": "Llama 2",
+        "homepage_url": "https://ai.meta.com/llama/",
+        "type": "инструмент машинного обучения или ИИ для WebAssembly",
+        "summary_ru": "Портал разработчиков API метамодели",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ai.meta.com/llama/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Meta Model API Developer Portal",
+        "fact_source": "https://dev.meta.ai/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Llama 2",
+            "homepage_url": "https://ai.meta.com/llama/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "category": "Wasm",
+          "subcategory": "AI/Machine Learning",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opencv",
+      "source_name": "OpenCV",
+      "current": {
+        "display_name": "OpenCV",
+        "homepage_url": "https://opencv.org/",
+        "type": "инструмент машинного обучения или ИИ для WebAssembly",
+        "summary_ru": "OpenCV предоставляет оптимизированную в реальном времени библиотеку, инструменты и оборудование компьютерного зрения. Он также поддерживает выполнение моделей машинного обучения (ML) и искусственного интеллекта (AI).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opencv.org/",
+        "repository_url": "https://github.com/opencv/opencv",
+        "cncf_status": null,
+        "original_text": "OpenCV provides a real-time optimized Computer Vision library, tools, and hardware. It also supports model execution for Machine Learning (ML) and Artificial Intelligence (AI).",
+        "fact_source": "https://opencv.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenCV",
+            "homepage_url": "https://opencv.org/",
+            "repository_url": "https://github.com/opencv/opencv"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "category": "Wasm",
+          "subcategory": "AI/Machine Learning",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasi-nn-for-openvino",
+      "source_name": "WASI NN for OpenVINO",
+      "current": {
+        "display_name": "WASI NN for OpenVINO",
+        "homepage_url": "https://wasmedge.org/docs/develop/rust/wasinn/openvino",
+        "type": "backend OpenVINO для интерфейса WASI-NN",
+        "summary_ru": "WASI-NN for OpenVINO позволяет Wasm-приложению выполнять нейросетевые модели через стандартный интерфейс WASI-NN и движок OpenVINO. WebAssembly-код остаётся переносимым, а оптимизированные вычисления выполняет хостовый backend.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://wasmedge.org/docs/develop/rust/wasinn/openvino",
+        "repository_url": "https://github.com/WebAssembly/wasi-nn",
+        "cncf_status": null,
+        "original_text": "Neural Network proposal for WASI.",
+        "fact_source": "https://github.com/WebAssembly/wasi-nn",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WASI NN for OpenVINO",
+            "homepage_url": "https://wasmedge.org/docs/develop/rust/wasinn/openvino",
+            "repository_url": "https://github.com/WebAssembly/wasi-nn"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "category": "Wasm",
+          "subcategory": "AI/Machine Learning",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasi-nn-for-pytorch",
+      "source_name": "WASI NN for Pytorch",
+      "current": {
+        "display_name": "WASI NN for Pytorch",
+        "homepage_url": "https://wasmedge.org/docs/develop/rust/wasinn/pytorch",
+        "type": "backend PyTorch для интерфейса WASI-NN",
+        "summary_ru": "WASI-NN for PyTorch связывает стандартный Wasm-интерфейс нейросетевого вывода с PyTorch. Приложение обращается к модели через WASI-NN, а загрузку графа и вычисления на доступных устройствах выполняет PyTorch на стороне хоста.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://wasmedge.org/docs/develop/rust/wasinn/pytorch",
+        "repository_url": "https://github.com/WebAssembly/wasi-nn",
+        "cncf_status": null,
+        "original_text": "Neural Network proposal for WASI.",
+        "fact_source": "https://github.com/WebAssembly/wasi-nn",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WASI NN for Pytorch",
+            "homepage_url": "https://wasmedge.org/docs/develop/rust/wasinn/pytorch",
+            "repository_url": "https://github.com/WebAssembly/wasi-nn"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "category": "Wasm",
+          "subcategory": "AI/Machine Learning",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasi-nn-for-tensorflow-lite",
+      "source_name": "WASI NN for TensorFlow Lite",
+      "current": {
+        "display_name": "WASI NN for TensorFlow Lite",
+        "homepage_url": "https://wasmedge.org/docs/develop/rust/wasinn/tensorflow_lite",
+        "type": "backend TensorFlow Lite для интерфейса WASI-NN",
+        "summary_ru": "WASI-NN for TensorFlow Lite выполняет компактные модели TensorFlow Lite по запросам WebAssembly-приложения. Стандартный интерфейс отделяет Wasm-код от конкретного движка, а TFLite обеспечивает inference в поддерживаемой хостовой среде.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://wasmedge.org/docs/develop/rust/wasinn/tensorflow_lite",
+        "repository_url": "https://github.com/WebAssembly/wasi-nn",
+        "cncf_status": null,
+        "original_text": "Neural Network proposal for WASI.",
+        "fact_source": "https://github.com/WebAssembly/wasi-nn",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WASI NN for TensorFlow Lite",
+            "homepage_url": "https://wasmedge.org/docs/develop/rust/wasinn/tensorflow_lite",
+            "repository_url": "https://github.com/WebAssembly/wasi-nn"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "category": "Wasm",
+          "subcategory": "AI/Machine Learning",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ekuiper",
+      "source_name": "eKuiper",
+      "current": {
+        "display_name": "eKuiper",
+        "homepage_url": "https://ekuiper.org",
+        "type": "система встраиваемых функций или расширений WebAssembly",
+        "summary_ru": "Облегченный механизм обработки потоков данных для периферии Интернета вещей",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ekuiper.org",
+        "repository_url": "https://github.com/lf-edge/ekuiper",
+        "cncf_status": null,
+        "original_text": "Lightweight data stream processing engine for IoT edge",
+        "fact_source": "https://github.com/lf-edge/ekuiper",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "eKuiper",
+            "homepage_url": "https://ekuiper.org",
+            "repository_url": "https://github.com/lf-edge/ekuiper"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "envoy-wasm",
+      "source_name": "Envoy (Wasm)",
+      "current": {
+        "display_name": "Envoy (Wasm)",
+        "homepage_url": "https://www.envoyproxy.io",
+        "type": "система встраиваемых функций или расширений WebAssembly",
+        "summary_ru": "Облачный высокопроизводительный периферийный/средний/служебный прокси-сервер",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.envoyproxy.io",
+        "repository_url": "https://github.com/envoyproxy/envoy",
+        "cncf_status": null,
+        "original_text": "Cloud-native high-performance edge/middle/service proxy",
+        "fact_source": "https://github.com/envoyproxy/envoy",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Envoy (Wasm)",
+            "homepage_url": "https://www.envoyproxy.io",
+            "repository_url": "https://github.com/envoyproxy/envoy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "infinyon",
+      "source_name": "Infinyon",
+      "current": {
+        "display_name": "Infinyon",
+        "homepage_url": "https://www.fluvio.io/",
+        "type": "облачная платформа потоковой обработки на основе Fluvio",
+        "summary_ru": "InfinyOn развивает Fluvio и предоставляет облачные средства для построения потоковых приложений. В разделе встраиваемых Wasm-функций запись обозначает использование WebAssembly для программируемых преобразований данных внутри потокового конвейера.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.fluvio.io/",
+        "repository_url": "https://github.com/infinyon/fluvio",
+        "cncf_status": null,
+        "original_text": "Documentation for Fluvio, InfinyOn Cloud and everything else Fluvio.",
+        "fact_source": "https://www.fluvio.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Infinyon",
+            "homepage_url": "https://www.fluvio.io/",
+            "repository_url": "https://github.com/infinyon/fluvio"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "istio-wasm",
+      "source_name": "Istio (Wasm)",
+      "current": {
+        "display_name": "Istio (Wasm)",
+        "homepage_url": "https://istio.io/",
+        "type": "механизм WebAssembly-расширений для Istio",
+        "summary_ru": "Istio поддерживает расширение прокси Envoy модулями WebAssembly для дополнительной обработки трафика. Wasm позволяет добавлять фильтры и политики изолированно от основного кода прокси и распространять их как отдельные модули.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://istio.io/",
+        "repository_url": "https://github.com/istio/istio",
+        "cncf_status": null,
+        "original_text": "Simplify observability, traffic management, security, and policy with the Istio service mesh.",
+        "fact_source": "https://istio.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Istio (Wasm)",
+            "homepage_url": "https://istio.io/",
+            "repository_url": "https://github.com/istio/istio"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kube-scheduler",
+      "source_name": "Kube-scheduler",
+      "current": {
+        "display_name": "Kube-scheduler",
+        "homepage_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/",
+        "type": "система встраиваемых функций или расширений WebAssembly",
+        "summary_ru": "В Kubernetes под планированием подразумевается соответствие подов узлам, чтобы Kubelet мог их запускать. Обзор планирования Планировщик отслеживает вновь созданные модули, которым не назначен ни один узел. Для каждого пода, обнаруженного планировщиком, планировщик становится ответственным за поиск лучшего узла для запуска этого пода.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/",
+        "repository_url": "https://github.com/kubernetes-sigs/scheduler-plugins",
+        "cncf_status": null,
+        "original_text": "In Kubernetes, scheduling refers to making sure that Pods are matched to Nodes so that Kubelet can run them. Scheduling overviewA scheduler watches for newly created Pods that have no Node assigned. For every Pod that the scheduler discovers, the scheduler becomes responsible for finding the best Node for that Pod to run on. The scheduler reaches this placement decision taking into account the scheduling principles described below.",
+        "fact_source": "https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kube-scheduler",
+            "homepage_url": "https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/",
+            "repository_url": "https://github.com/kubernetes-sigs/scheduler-plugins"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "libsql",
+      "source_name": "libSQL",
+      "current": {
+        "display_name": "libSQL",
+        "homepage_url": "https://libsql.org/",
+        "type": "система встраиваемых функций или расширений WebAssembly",
+        "summary_ru": "libSQL — это ответвление SQLite, которое является как открытым исходным кодом, так и открытым вкладом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://libsql.org/",
+        "repository_url": "https://github.com/tursodatabase/libsql",
+        "cncf_status": null,
+        "original_text": "libSQL is a fork of SQLite that is both Open Source, and Open Contributions.",
+        "fact_source": "https://github.com/tursodatabase/libsql",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "libSQL",
+            "homepage_url": "https://libsql.org/",
+            "repository_url": "https://github.com/tursodatabase/libsql"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nginx-wasm",
+      "source_name": "NGINX (Wasm)",
+      "current": {
+        "display_name": "NGINX (Wasm)",
+        "homepage_url": "https://www.nginx.com",
+        "type": "расширение NGINX с помощью WebAssembly",
+        "summary_ru": "NGINX может расширяться WebAssembly-модулями для дополнительной обработки запросов и ответов. Такой подход отделяет пользовательскую логику от основного процесса и позволяет распространять переносимые расширения для прокси.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.nginx.com",
+        "repository_url": "https://github.com/nginx/nginx",
+        "cncf_status": null,
+        "original_text": "Deliver modern applications with NGINX. Explore high-performance load balancing, API gateways, and web server solutions trusted by top global enterprises.",
+        "fact_source": "https://www.f5.com/products/nginx",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NGINX (Wasm)",
+            "homepage_url": "https://www.nginx.com",
+            "repository_url": "https://github.com/nginx/nginx"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opengauss-960243b2",
+      "source_name": "OpenGauss",
+      "current": {
+        "display_name": "OpenGauss",
+        "homepage_url": "https://opengauss.org/en/",
+        "type": "система встраиваемых функций или расширений WebAssembly",
+        "summary_ru": "Посетите официальный веб-сайт сообщества openGauss, чтобы найти ресурсы, документацию и многое другое.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opengauss.org/en/",
+        "repository_url": "https://github.com/opengauss-mirror/openGauss-server",
+        "cncf_status": null,
+        "original_text": "Visit the official openGauss community website for resources, documentation, and more.",
+        "fact_source": "https://opengauss.org/en/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenGauss",
+            "homepage_url": "https://opengauss.org/en/",
+            "repository_url": "https://github.com/opengauss-mirror/openGauss-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "redpanda-wasm",
+      "source_name": "Redpanda (Wasm)",
+      "current": {
+        "display_name": "Redpanda (Wasm)",
+        "homepage_url": "https://redpanda.com/",
+        "type": "система встраиваемых функций или расширений WebAssembly",
+        "summary_ru": "Redpanda обеспечивает платформу агентной плоскости данных и потоковой передачи данных для обеспечения производительности в реальном времени, инноваций в области искусственного интеллекта и упрощения операций.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://redpanda.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Redpanda powers an Agentic Data Plane and Data Streaming platform for real-time performance, AI innovation, and simplified operations.",
+        "fact_source": "https://www.redpanda.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Redpanda (Wasm)",
+            "homepage_url": "https://redpanda.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "shopify",
+      "source_name": "Shopify",
+      "current": {
+        "display_name": "Shopify",
+        "homepage_url": "https://www.shopify.com/",
+        "type": "система встраиваемых функций или расширений WebAssembly",
+        "summary_ru": "Попробуйте Shopify бесплатно. Быстро создавайте или развивайте свой бизнес с помощью ИИ. Получите больше, чем просто программное обеспечение для электронной коммерции, с инструментами для управления всеми аспектами вашего бизнеса.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.shopify.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Try Shopify free. Build or grow your business fast with AI. Get more than ecommerce software with tools to manage every part of your business.",
+        "fact_source": "https://www.shopify.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Shopify",
+            "homepage_url": "https://www.shopify.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "singlestore-wasm",
+      "source_name": "SingleStore (Wasm)",
+      "current": {
+        "display_name": "SingleStore (Wasm)",
+        "homepage_url": "https://www.singlestore.com/",
+        "type": "механизм пользовательских WebAssembly-функций в базе данных",
+        "summary_ru": "SingleStore поддерживает выполнение пользовательских функций WebAssembly внутри системы обработки данных. Это позволяет переносить специализированную логику ближе к хранимым данным и использовать переносимые изолированные модули в запросах.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.singlestore.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.singlestore.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SingleStore (Wasm)",
+            "homepage_url": "https://www.singlestore.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "yomo",
+      "source_name": "YOMO",
+      "current": {
+        "display_name": "YOMO",
+        "homepage_url": "https://yomo.run/",
+        "type": "система встраиваемых функций или расширений WebAssembly",
+        "summary_ru": "🦖 Бессерверная платформа AI Agent с геораспределенной Edge AI Infra.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://yomo.run/",
+        "repository_url": "https://github.com/yomorun/yomo",
+        "cncf_status": null,
+        "original_text": "🦖 Serverless AI Agent Framework with Geo-distributed Edge AI Infra.",
+        "fact_source": "https://github.com/yomorun/yomo",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "YOMO",
+            "homepage_url": "https://yomo.run/",
+            "repository_url": "https://github.com/yomorun/yomo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "asyncify",
+      "source_name": "Asyncify",
+      "current": {
+        "display_name": "Asyncify",
+        "homepage_url": "https://github.com/GoogleChromeLabs/asyncify",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Автономный помощник Asyncify для Binaryen.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/GoogleChromeLabs/asyncify",
+        "repository_url": "https://github.com/GoogleChromeLabs/asyncify",
+        "cncf_status": null,
+        "original_text": "Standalone Asyncify helper for Binaryen.",
+        "fact_source": "https://github.com/GoogleChromeLabs/asyncify",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Asyncify",
+            "homepage_url": "https://github.com/GoogleChromeLabs/asyncify",
+            "repository_url": "https://github.com/GoogleChromeLabs/asyncify"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "binaryen",
+      "source_name": "Binaryen",
+      "current": {
+        "display_name": "Binaryen",
+        "homepage_url": "https://github.com/WebAssembly/binaryen",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Оптимизатор и компилятор/библиотека инструментов для WebAssembly",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/WebAssembly/binaryen",
+        "repository_url": "https://github.com/WebAssembly/binaryen",
+        "cncf_status": null,
+        "original_text": "Optimizer and compiler/toolchain library for WebAssembly",
+        "fact_source": "https://github.com/WebAssembly/binaryen",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Binaryen",
+            "homepage_url": "https://github.com/WebAssembly/binaryen",
+            "repository_url": "https://github.com/WebAssembly/binaryen"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cargo",
+      "source_name": "cargo",
+      "current": {
+        "display_name": "cargo",
+        "homepage_url": "https://doc.rust-lang.org/cargo/",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Менеджер пакетов Rust.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://doc.rust-lang.org/cargo/",
+        "repository_url": "https://github.com/rust-lang/cargo",
+        "cncf_status": null,
+        "original_text": "The Rust package manager.",
+        "fact_source": "https://github.com/rust-lang/cargo",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "cargo",
+            "homepage_url": "https://doc.rust-lang.org/cargo/",
+            "repository_url": "https://github.com/rust-lang/cargo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "elfconv",
+      "source_name": "elfconv",
+      "current": {
+        "display_name": "elfconv",
+        "homepage_url": "https://yomaytk.github.io/elfconv-demo/",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Двоичный транслятор AOT, конвертирующий двоичные файлы Linux/ELF в WebAssembly.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://yomaytk.github.io/elfconv-demo/",
+        "repository_url": "https://github.com/yomaytk/elfconv",
+        "cncf_status": null,
+        "original_text": "An AOT binary translator that converts Linux/ELF binaries to WebAssembly",
+        "fact_source": "https://yomaytk.github.io/elfconv-demo/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "elfconv",
+            "homepage_url": "https://yomaytk.github.io/elfconv-demo/",
+            "repository_url": "https://github.com/yomaytk/elfconv"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "emscripten",
+      "source_name": "emscripten",
+      "current": {
+        "display_name": "emscripten",
+        "homepage_url": "https://emscripten.org",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Emscripten: компилятор LLVM-WebAssembly.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://emscripten.org",
+        "repository_url": "https://github.com/emscripten-core/emscripten",
+        "cncf_status": null,
+        "original_text": "Emscripten: An LLVM-to-WebAssembly Compiler.",
+        "fact_source": "https://github.com/emscripten-core/emscripten",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "emscripten",
+            "homepage_url": "https://emscripten.org",
+            "repository_url": "https://github.com/emscripten-core/emscripten"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "llvm",
+      "source_name": "llvm",
+      "current": {
+        "display_name": "llvm",
+        "homepage_url": "https://llvm.org",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Проект LLVM представляет собой набор модульных и многократно используемых технологий компилятора и набора инструментов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://llvm.org",
+        "repository_url": "https://github.com/llvm/llvm-project",
+        "cncf_status": null,
+        "original_text": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
+        "fact_source": "https://github.com/llvm/llvm-project",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "llvm",
+            "homepage_url": "https://llvm.org",
+            "repository_url": "https://github.com/llvm/llvm-project"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vscode-wasm-extension",
+      "source_name": "VSCode Wasm Extension",
+      "current": {
+        "display_name": "VSCode Wasm Extension",
+        "homepage_url": "https://github.com/wasmerio/vscode-wasm",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Расширение WebAssembly для VSCode.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/wasmerio/vscode-wasm",
+        "repository_url": "https://github.com/wasmerio/vscode-wasm",
+        "cncf_status": null,
+        "original_text": "WebAssembly extension for VSCode.",
+        "fact_source": "https://github.com/wasmerio/vscode-wasm",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "VSCode Wasm Extension",
+            "homepage_url": "https://github.com/wasmerio/vscode-wasm",
+            "repository_url": "https://github.com/wasmerio/vscode-wasm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wabt",
+      "source_name": "Wabt",
+      "current": {
+        "display_name": "Wabt",
+        "homepage_url": "https://github.com/WebAssembly/wabt",
+        "type": "набор инструментов для бинарного формата WebAssembly",
+        "summary_ru": "WABT преобразует модули между текстовым WAT и бинарным Wasm-форматами и предоставляет утилиты анализа и проверки. Инструментарий помогает исследовать структуру модулей и выполнять низкоуровневые задачи разработки WebAssembly.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/WebAssembly/wabt",
+        "repository_url": "https://github.com/WebAssembly/wabt",
+        "cncf_status": null,
+        "original_text": "The WebAssembly Binary Toolkit.",
+        "fact_source": "https://github.com/WebAssembly/wabt",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Wabt",
+            "homepage_url": "https://github.com/WebAssembly/wabt",
+            "repository_url": "https://github.com/WebAssembly/wabt"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wai",
+      "source_name": "WAI",
+      "current": {
+        "display_name": "WAI",
+        "homepage_url": "https://github.com/wasmerio/wai",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Генератор привязки языка для wai (предшественник типов интерфейса WebAssembly).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/wasmerio/wai",
+        "repository_url": "https://github.com/wasmerio/wai",
+        "cncf_status": null,
+        "original_text": "A language binding generator for `wai` (a precursor to WebAssembly interface types)",
+        "fact_source": "https://github.com/wasmerio/wai",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WAI",
+            "homepage_url": "https://github.com/wasmerio/wai",
+            "repository_url": "https://github.com/wasmerio/wai"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasm-bindgen",
+      "source_name": "wasm-bindgen",
+      "current": {
+        "display_name": "wasm-bindgen",
+        "homepage_url": "https://rustwasm.github.io/wasm-bindgen/",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Содействие высокоуровневому взаимодействию между модулями Wasm и JavaScript.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://rustwasm.github.io/wasm-bindgen/",
+        "repository_url": "https://github.com/rustwasm/wasm-bindgen",
+        "cncf_status": null,
+        "original_text": "Facilitating high-level interactions between Wasm modules and JavaScript",
+        "fact_source": "https://github.com/wasm-bindgen/wasm-bindgen",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "wasm-bindgen",
+            "homepage_url": "https://rustwasm.github.io/wasm-bindgen/",
+            "repository_url": "https://github.com/rustwasm/wasm-bindgen"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasm-pack",
+      "source_name": "wasm-pack",
+      "current": {
+        "display_name": "wasm-pack",
+        "homepage_url": "https://rustwasm.github.io/wasm-pack/",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "📦✨ ваш любимый инструмент Rust -> Wasm Workflow!",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://rustwasm.github.io/wasm-pack/",
+        "repository_url": "https://github.com/rustwasm/wasm-pack",
+        "cncf_status": null,
+        "original_text": "📦✨ your favorite rust -> wasm workflow tool!",
+        "fact_source": "https://github.com/wasm-bindgen/wasm-pack",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "wasm-pack",
+            "homepage_url": "https://rustwasm.github.io/wasm-pack/",
+            "repository_url": "https://github.com/rustwasm/wasm-pack"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

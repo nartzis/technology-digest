@@ -1,0 +1,742 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-016",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T07:50:10.441333+00:00",
+  "completed_at": "2026-12-04T07:51:35.899143+00:00",
+  "results": [
+    {
+      "id": "caddy",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "веб-сервер и обратный прокси",
+      "proposed_summary_ru": "Caddy обслуживает HTTP-запросы и может передавать их внутренним сервисам как обратный прокси. Он поддерживает автоматическую настройку HTTPS.",
+      "evidence": [
+        {
+          "url": "https://caddyserver.com/docs/quick-starts/reverse-proxy",
+          "quote": "a production-ready reverse proxy with or without HTTPS",
+          "supports": "Принимает запросы на границе приложения и передаёт их сервисам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Принимает запросы на границе приложения и передаёт их сервисам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "citrix-adc-formerly-netscaler-adc",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.netscaler.com/",
+      "proposed_type": "балансировщик нагрузки и контроллер доставки приложений",
+      "proposed_summary_ru": "NetScaler, ранее Citrix ADC, принимает клиентский трафик и распределяет запросы между экземплярами приложений. Он используется перед прикладными сервисами.",
+      "evidence": [
+        {
+          "url": "https://www.netscaler.com/",
+          "quote": "Why NetScaler for application delivery?",
+          "supports": "Балансировка и проксирование входящего трафика. Текущий сайт использует имя NetScaler."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Балансировка и проксирование входящего трафика. Текущий сайт использует имя NetScaler."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "contour",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллер входящего трафика Kubernetes для Envoy",
+      "proposed_summary_ru": "Contour преобразует правила входящего трафика Kubernetes в конфигурацию Envoy. Envoy принимает, маршрутизирует и балансирует запросы к сервисам.",
+      "evidence": [
+        {
+          "url": "https://projectcontour.io/",
+          "quote": "providing the control plane for the Envoy edge and service proxy.",
+          "supports": "Контроллер настраивает прокси в тракте входящего трафика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контроллер настраивает прокси в тракте входящего трафика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "f5",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "портфель средств доставки и защиты приложений",
+      "proposed_summary_ru": "В этом размещении F5 представляет линейку BIG-IP. Она проксирует и балансирует трафик приложений и может применять правила защиты веб-запросов.",
+      "evidence": [
+        {
+          "url": "https://www.f5.com/products/big-ip-services",
+          "quote": "BIG-IP consolidates these critical L4–L7 services into a single, unified platform.",
+          "supports": "Уточнить продукт поставщика, соответствующий рубрике Service Proxy."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Уточнить продукт поставщика, соответствующий рубрике Service Proxy."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "haproxy",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "обратный прокси и балансировщик TCP и HTTP",
+      "proposed_summary_ru": "HAProxy принимает подключения и распределяет их между экземплярами приложения. Он работает перед сервисами и поддерживает балансировку TCP-соединений и HTTP-запросов.",
+      "evidence": [
+        {
+          "url": "https://www.haproxy.org/",
+          "quote": "proxying for TCP and HTTP-based applications.",
+          "supports": "Проксирование и балансировка трафика приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проксирование и балансировка трафика приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "inlets",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система туннелирования HTTP и TCP",
+      "proposed_summary_ru": "Inlets соединяет доступную извне точку входа с сервисом в закрытой сети. Клиент инициирует туннель, по которому входящие подключения передаются к приложению.",
+      "evidence": [
+        {
+          "url": "https://github.com/inlets/inlets-pro",
+          "quote": "Secure HTTP and TCP tunnels",
+          "supports": "Проксирует трафик через границу сети."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проксирует трафик через границу сети."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "loxilb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "балансировщик сетевого трафика на eBPF",
+      "proposed_summary_ru": "loxilb распределяет входящий трафик между экземплярами сервиса с помощью eBPF. Его можно подключить к Kubernetes как балансировщик сервисов.",
+      "evidence": [
+        {
+          "url": "https://github.com/loxilb-io/loxilb",
+          "quote": "eBPF based cloud-native load-balancer",
+          "supports": "Распределение входящего трафика между сервисными экземплярами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределение входящего трафика между сервисными экземплярами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "metallb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/metallb/metallb",
+          "quote": "load-balancer implementation for bare metal",
+          "supports": "Предоставляет внешние адреса сервисам Kubernetes и объявляет маршруты к ним."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет внешние адреса сервисам Kubernetes и объявляет маршруты к ним."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "mosn",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/mosn/mosn",
+          "quote": "The Cloud-Native Network Proxy Platform",
+          "supports": "Проксирует сетевой трафик между сервисами и на границе приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проксирует сетевой трафик между сервисами и на границе приложений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "netflix-zuul",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "шлюз и обратный прокси для сервисов",
+      "proposed_summary_ru": "Zuul принимает запросы на входе в систему и маршрутизирует их к нужному сервису. Фильтры позволяют добавлять проверки и наблюдение за трафиком.",
+      "evidence": [
+        {
+          "url": "https://github.com/Netflix/zuul",
+          "quote": "a gateway service that provides dynamic routing",
+          "supports": "Маршрутизация входящих запросов и применение фильтров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Маршрутизация входящих запросов и применение фильтров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nginx",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://nginx.org/en/",
+          "quote": "HTTP web server, reverse proxy, content cache, load balancer",
+          "supports": "Проксирует и балансирует запросы, может кэшировать ответы и завершать TLS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проксирует и балансирует запросы, может кэшировать ответы и завершать TLS."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "openresty",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа программируемых веб-шлюзов на NGINX и LuaJIT",
+      "proposed_summary_ru": "OpenResty объединяет NGINX и LuaJIT. Разработчики добавляют на Lua обработку запросов и правила, выполняемые на веб-шлюзе.",
+      "evidence": [
+        {
+          "url": "https://openresty.org/en/",
+          "quote": "integrates an enhanced Nginx core with LuaJIT",
+          "supports": "Программируемая обработка прикладного трафика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Программируемая обработка прикладного трафика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pipy",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "программируемый сетевой прокси",
+      "proposed_summary_ru": "Pipy принимает и передаёт сетевой трафик по правилам, заданным сценариями PipyJS. Его можно разместить на границе приложения или между сервисами.",
+      "evidence": [
+        {
+          "url": "https://github.com/flomesh-io/pipy",
+          "quote": "fully programmable by using PipyJS",
+          "supports": "Программируемая маршрутизация и обработка трафика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Программируемая маршрутизация и обработка трафика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "praxis",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас разработки сетевых прокси на Rust",
+      "proposed_summary_ru": "Praxis предоставляет компоненты для построения прокси на Rust. Разработчик настраивает обработку и передачу трафика, а функции для ИИ входят в отдельный репозиторий проекта.",
+      "evidence": [
+        {
+          "url": "https://github.com/praxis-proxy/praxis",
+          "quote": "AI features live in a separate repository:",
+          "supports": "Каркас построения прокси, используемых в тракте трафика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Каркас построения прокси, используемых в тракте трафика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sangfor-cnad",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступном тексте официальной страницы https://www.sangfor.com.cn/product-and-solution/sangfor-its/5 не удалось подтвердить, что продукт CNAD реализует перечисленные режимы балансировки и интеграцию Kubernetes."
+        }
+      ],
+      "comment": "В доступном тексте официальной страницы https://www.sangfor.com.cn/product-and-solution/sangfor-its/5 не удалось подтвердить, что продукт CNAD реализует перечисленные режимы балансировки и интеграцию Kubernetes."
+    },
+    {
+      "id": "sentinel",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека управления потоком вызовов и отказоустойчивостью сервисов",
+      "proposed_summary_ru": "Alibaba Sentinel ограничивает частоту и параллельность вызовов и временно прекращает обращения к нестабильным зависимостям. Правила помогают сервису сдерживать перегрузку и каскадные отказы.",
+      "evidence": [
+        {
+          "url": "https://github.com/alibaba/Sentinel",
+          "quote": "flow control, traffic shaping, concurrency limiting, circuit breaking",
+          "supports": "В рубрике Service Proxy дополняет обработку запросов политиками устойчивости на уровне приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике Service Proxy дополняет обработку запросов политиками устойчивости на уровне приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "skipper",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/zalando/skipper",
+          "quote": "an HTTP router and reverse proxy for service composition.",
+          "supports": "Маршрутизирует HTTP-запросы к сервисам и поддерживает сценарий Kubernetes Ingress."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Маршрутизирует HTTP-запросы к сервисам и поддерживает сценарий Kubernetes Ingress."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "snapt-nova",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В официальной организации https://github.com/snapt найдены вспомогательные репозитории и CLI Nova. Они не подтверждают полный состав или текущую доступность продукта."
+        }
+      ],
+      "comment": "В официальной организации https://github.com/snapt найдены вспомогательные репозитории и CLI Nova. Они не подтверждают полный состав или текущую доступность продукта."
+    },
+    {
+      "id": "stunner",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "медиашлюз WebRTC для Kubernetes",
+      "proposed_summary_ru": "STUNner принимает медиатрафик WebRTC снаружи кластера и передаёт его приложениям Kubernetes. Он служит сетевой точкой входа для потокового обмена медиа.",
+      "evidence": [
+        {
+          "url": "https://github.com/l7mp/stunner",
+          "quote": "A Kubernetes media gateway for WebRTC.",
+          "supports": "Проксирует медиатрафик к сервисам кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проксирует медиатрафик к сервисам кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tengine",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "веб-сервер и обратный прокси на базе NGINX",
+      "proposed_summary_ru": "Tengine обслуживает HTTP и проксирует запросы к прикладным сервисам. Проект основан на NGINX и добавляет модули для управления трафиком.",
+      "evidence": [
+        {
+          "url": "https://github.com/alibaba/tengine",
+          "quote": "A high-performance web server and reverse proxy",
+          "supports": "Проксирование и балансировка прикладных запросов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проксирование и балансировка прикладных запросов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "3scale",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления API и шлюз",
+      "proposed_summary_ru": "Red Hat 3scale управляет публикацией API и правилами доступа к ним. Шлюз APIcast принимает запросы и применяет эти правила перед передачей трафика к сервисам.",
+      "evidence": [
+        {
+          "url": "https://github.com/3scale/apicast",
+          "quote": "APIcast is an API gateway built on top of",
+          "supports": "Управляет API через шлюз APIcast на пути прикладных запросов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет API через шлюз APIcast на пути прикладных запросов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "akana",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления API",
+      "proposed_summary_ru": "Akana помогает публиковать API, управлять доступом и собирать сведения об их использовании. Команды задают правила безопасности и наблюдают за запросами централизованно.",
+      "evidence": [
+        {
+          "url": "https://www.akana.com/",
+          "quote": "from security and authentication to automation and analytics.",
+          "supports": "Управление публикацией, доступом и телеметрией API."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управление публикацией, доступом и телеметрией API."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apioak",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API-шлюз с управлением маршрутами",
+      "proposed_summary_ru": "APIOAK принимает запросы к API и направляет их в прикладные сервисы по заданным маршрутам. К маршрутам можно подключать плагины обработки трафика.",
+      "evidence": [
+        {
+          "url": "https://github.com/apioak/apioak",
+          "quote": "Full Lifecycle Management API Gateway.",
+          "supports": "Прокси на входе в API."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прокси на входе в API."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apisix",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "программируемый API-шлюз",
+      "proposed_summary_ru": "Apache APISIX направляет запросы к API и распределяет их между сервисами. Плагины добавляют аутентификацию, ограничения скорости и обработку запросов к моделям.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/apisix",
+          "quote": "load balancing, dynamic upstream, canary release, circuit breaking, authentication, observability",
+          "supports": "Маршрутизация и применение правил к API-трафику."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Маршрутизация и применение правил к API-трафику."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "avap",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://avapsphere.com и https://avapsphere.com/ не удалось подтвердить, какой компонент AVAP выполняет роль API-шлюза и как он связан с заявленными средствами ИИ."
+        }
+      ],
+      "comment": "В доступных материалах https://avapsphere.com и https://avapsphere.com/ не удалось подтвердить, какой компонент AVAP выполняет роль API-шлюза и как он связан с заявленными средствами ИИ."
+    },
+    {
+      "id": "azure-api-management",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/api-management/api-management-key-concepts",
+          "quote": "manage APIs hosted on-premises and across clouds from a single API Management service in Azure.",
+          "supports": "Управляемая плоскость управления API и развёртываемые шлюзы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемая плоскость управления API и развёртываемые шлюзы."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "easegress",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API-шлюз с программируемой обработкой трафика",
+      "proposed_summary_ru": "Easegress принимает HTTP-запросы и передаёт их сервисам по заданным маршрутам. Для трафика можно настраивать цепочки фильтров и балансировку.",
+      "evidence": [
+        {
+          "url": "https://github.com/easegress-io/easegress",
+          "quote": "A Cloud Native traffic orchestration system.",
+          "supports": "Маршрутизирует трафик API и выполняет фильтры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Маршрутизирует трафик API и выполняет фильтры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "emissary-ingress",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API-шлюз и контроллер входящего трафика Kubernetes",
+      "proposed_summary_ru": "Emissary-ingress настраивает Envoy по ресурсам Kubernetes. Envoy принимает запросы и маршрутизирует их к сервисам внутри кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/emissary-ingress/emissary",
+          "quote": "it relies on Kubernetes for scaling and resiliency.",
+          "supports": "Управляет конфигурацией прокси на входе в кластер."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет конфигурацией прокси на входе в кластер."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "enroute-onestep-ingress",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API-шлюз на основе Envoy",
+      "proposed_summary_ru": "EnRoute настраивает маршруты и правила обработки запросов в Envoy. Его можно использовать как входной шлюз Kubernetes или как самостоятельный компонент перед сервисами.",
+      "evidence": [
+        {
+          "url": "https://github.com/saarasio/enroute",
+          "quote": "works for both Kubernetes Ingress and Standalone use-cases.",
+          "supports": "Маршрутизация API и управление входящим трафиком."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Маршрутизация API и управление входящим трафиком."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "envoy-gateway",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления шлюзами Envoy по Gateway API",
+      "proposed_summary_ru": "Envoy Gateway преобразует ресурсы Gateway API в конфигурацию прокси Envoy. Он управляет развёртыванием и настройкой прокси, которые принимают прикладной трафик.",
+      "evidence": [
+        {
+          "url": "https://github.com/envoyproxy/gateway",
+          "quote": "resources are used to dynamically provision and configure the managed Envoy Proxies.",
+          "supports": "Плоскость управления шлюзом Envoy."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Плоскость управления шлюзом Envoy."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

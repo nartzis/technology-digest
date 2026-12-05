@@ -1,0 +1,776 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-006",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T05:48:24.902119+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "fugue",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система оценки безопасности облачных конфигураций",
+      "proposed_summary_ru": "Fugue проверяла конфигурацию облачной инфраструктуры и связывала результаты с её декларативным описанием. Snyk объявила о приобретении Fugue в 2022 году.",
+      "evidence": [
+        {
+          "url": "https://snyk.io/news/snyk-acquires-fugue-enters-cloud-security-market/",
+          "quote": "connect cloud posture back to configuration code",
+          "supports": "Историческая технология непрерывной проверки облачной конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Историческая технология непрерывной проверки облачной конфигурации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gitguardian",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа обнаружения утечек секретов",
+      "proposed_summary_ru": "GitGuardian ищет секреты, например ключи API, в подключённых репозиториях и отслеживает их появление в публичных источниках. Команды используют предупреждения, чтобы найти и отозвать раскрытые учётные данные.",
+      "evidence": [
+        {
+          "url": "https://www.gitguardian.com/",
+          "quote": "Internal Secrets Monitoring",
+          "supports": "Обнаруживает раскрытие секретов в процессе разработки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обнаруживает раскрытие секретов в процессе разработки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "goldilocks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент подбора ресурсов для контейнеров Kubernetes",
+      "proposed_summary_ru": "Goldilocks создаёт объекты Vertical Pod Autoscaler в режиме рекомендаций и показывает предлагаемые настройки CPU и памяти. Команда использует эти данные для настройки ресурсов контейнеров.",
+      "evidence": [
+        {
+          "url": "https://github.com/FairwindsOps/goldilocks",
+          "quote": "This tool creates a VPA for each workload in a namespace and then queries them for information.",
+          "supports": "Анализ ресурсов Kubernetes входит в операционный контроль конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Анализ ресурсов Kubernetes входит в операционный контроль конфигурации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "grafeas",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API метаданных программных артефактов",
+      "proposed_summary_ru": "Grafeas определяет единый API для записи и поиска метаданных об артефактах. Системы сборки и аудита используют его для обмена сведениями о компонентах и результатах проверок.",
+      "evidence": [
+        {
+          "url": "https://github.com/grafeas/grafeas",
+          "quote": "an open-source artifact metadata API that provides a uniform way to audit and govern your software supply chain.",
+          "supports": "Обмен метаданными проверок в цепочке поставок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обмен метаданными проверок в цепочке поставок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "grype",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/anchore/grype",
+          "quote": "A vulnerability scanner for container images and filesystems",
+          "supports": "Проверяет образы и файловые системы на известные уязвимости."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверяет образы и файловые системы на известные уязвимости."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "in-toto",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система проверки целостности цепочки поставок ПО",
+      "proposed_summary_ru": "in-toto задаёт ожидаемые этапы выпуска и участников, уполномоченных их выполнять. Система проверяет свидетельства выполнения этапов и связь между входными и выходными файлами.",
+      "evidence": [
+        {
+          "url": "https://github.com/in-toto/in-toto",
+          "quote": "steps correspond to steps carried out by a functionary as part of the software supply chain",
+          "supports": "Проверяет целостность процесса сборки и выпуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверяет целостность процесса сборки и выпуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kaimon",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система аудита файловых изменений ИИ-агентов",
+      "proposed_summary_ru": "kaimon фиксирует на уровне ядра изменения файлов, внесённые ИИ-агентами, и связывает их с агентом и его инструментами. Команда использует эти записи для аудита действий агентов.",
+      "evidence": [
+        {
+          "url": "https://kaimon.co/",
+          "quote": "Every source file an agent edits, attributed to the agent and the tools behind it.",
+          "supports": "Контроль изменений файлов агентами. Текущий сайт описывает это назначение вместо общего обещания доказательств соответствия разным регламентам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контроль изменений файлов агентами. Текущий сайт описывает это назначение вместо общего обещания доказательств соответствия разным регламентам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "keycloak",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер управления удостоверениями и доступом",
+      "proposed_summary_ru": "Keycloak предоставляет приложениям единый вход и может подключать существующих поставщиков удостоверений. В ИИ-системах к нему можно подключить веб-интерфейсы и API, которым требуется аутентификация.",
+      "evidence": [
+        {
+          "url": "https://www.keycloak.org/",
+          "quote": "authenticate users with existing OpenID Connect or SAML 2.0 Identity Providers",
+          "supports": "Централизованный вход в приложения, включая веб-интерфейсы и API ИИ-систем."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Централизованный вход в приложения, включая веб-интерфейсы и API ИИ-систем."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Централизованный вход в приложения, включая веб-интерфейсы и API ИИ-систем."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "keylime",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система удалённой аттестации узлов",
+      "proposed_summary_ru": "Keylime проверяет состояние удалённых машин по аппаратно защищённым измерениям. Оператор может отслеживать целостность системы и реагировать на несоответствие ожидаемому состоянию.",
+      "evidence": [
+        {
+          "url": "https://github.com/keylime/keylime",
+          "quote": "bootstrapping hardware rooted cryptographic trust for remote machines",
+          "supports": "Устанавливает и проверяет доверие к инфраструктурным узлам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Устанавливает и проверяет доверие к инфраструктурным узлам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kics",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "статический анализатор инфраструктуры как кода",
+      "proposed_summary_ru": "KICS проверяет файлы инфраструктуры как кода по правилам безопасности и соответствия требованиям. Его запускают до развёртывания, чтобы выявить ошибочные настройки.",
+      "evidence": [
+        {
+          "url": "https://github.com/Checkmarx/kics",
+          "quote": "infrastructure misconfigurations early in the development cycle of your infrastructure-as-code",
+          "supports": "Проверка инфраструктурных деклараций до применения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка инфраструктурных деклараций до применения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kube-bench",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/aquasecurity/kube-bench",
+          "quote": "Checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark",
+          "supports": "Аудит конфигурации развёрнутого Kubernetes по CIS Benchmark."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аудит конфигурации развёрнутого Kubernetes по CIS Benchmark."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kube-hunter",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент аудита безопасности кластеров Kubernetes",
+      "proposed_summary_ru": "kube-hunter проверяет работающий кластер Kubernetes на признаки слабой конфигурации безопасности. Команда использует результаты при аудите своей среды.",
+      "evidence": [
+        {
+          "url": "https://github.com/aquasecurity/kube-hunter",
+          "quote": "kube-hunter hunts for security weaknesses in Kubernetes clusters.",
+          "supports": "Проверка безопасности развёрнутого кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка безопасности развёрнутого кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubearmor",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система применения политик к работающим нагрузкам",
+      "proposed_summary_ru": "KubeArmor применяет правила безопасности к работающим подам, контейнерам и узлам. Правила ограничивают системные действия, например запуск процессов или доступ к файлам.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubearmor/kubearmor",
+          "quote": "restricts the behavior (such as process execution, file access, and networking operations)",
+          "supports": "Применение политик безопасности после запуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Применение политик безопасности после запуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubelinter",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "статический анализатор манифестов Kubernetes",
+      "proposed_summary_ru": "KubeLinter проверяет манифесты Kubernetes и чарты Helm по правилам безопасности и эксплуатации. Его можно запускать до применения конфигурации к кластеру.",
+      "evidence": [
+        {
+          "url": "https://github.com/stackrox/kube-linter",
+          "quote": "a static analysis tool that checks Kubernetes YAML files and Helm charts",
+          "supports": "Проверка деклараций в процессе сборки и доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка деклараций в процессе сборки и доставки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubescape",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор средств аудита безопасности Kubernetes",
+      "proposed_summary_ru": "Kubescape проверяет конфигурацию кластеров и манифесты Kubernetes по правилам безопасности. Средства проекта также помогают выявлять уязвимости контейнерных образов и устранять ошибки конфигурации.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubescape/kubescape",
+          "quote": "Automatically fix misconfigurations in Kubernetes manifests",
+          "supports": "Контроль безопасности конфигураций, образов и работающих кластеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контроль безопасности конфигураций, образов и работающих кластеров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubewarden",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа применения политик безопасности Kubernetes",
+      "proposed_summary_ru": "Kubewarden проверяет запросы к API Kubernetes при допуске ресурсов. Платформа также включает компоненты для контроля безопасности уже запущенных нагрузок.",
+      "evidence": [
+        {
+          "url": "https://www.kubewarden.io",
+          "quote": "Kubernetes security, from admission to runtime.",
+          "supports": "Политики допуска и защиты в эксплуатации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Политики допуска и защиты в эксплуатации."
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Политики допуска и защиты в эксплуатации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kvantumci",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис проверки мер безопасности в CI/CD",
+      "proposed_summary_ru": "KvantumCI проверяет, применяются ли в конвейере согласования, сканирование и правила защиты репозиториев. Сервис сохраняет результаты проверок для аудита разработки программного обеспечения и ИИ.",
+      "evidence": [
+        {
+          "url": "https://kvantumci.com/",
+          "quote": "continuously verifies that the approval gates, security scans and repo protections behind your software and AI are actually enforced",
+          "supports": "Контролирует применение правил безопасности в конвейерах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контролирует применение правил безопасности в конвейерах."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kyverno",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок политик для Kubernetes",
+      "proposed_summary_ru": "Kyverno проверяет ресурсы Kubernetes по политикам и может применять правила при их допуске в кластер. Так команда платформы задаёт требования к конфигурации рабочих нагрузок.",
+      "evidence": [
+        {
+          "url": "https://github.com/kyverno/kyverno",
+          "quote": "RBAC controls access while Kyverno enforces policy compliance.",
+          "supports": "Применяет правила к ресурсам Kubernetes, в том числе к ресурсам ИИ-нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Применяет правила к ресурсам Kubernetes, в том числе к ресурсам ИИ-нагрузок."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Применяет правила к ресурсам Kubernetes, в том числе к ресурсам ИИ-нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "matano",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа хранения и анализа событий безопасности",
+      "proposed_summary_ru": "Matano собирает данные безопасности в озере данных на AWS. Команды могут запрашивать эти данные через системы, совместимые с Apache Iceberg.",
+      "evidence": [
+        {
+          "url": "https://github.com/matanolabs/matano",
+          "quote": "Query your security lake directly from any Iceberg-compatible engine",
+          "supports": "Хранение телеметрии для расследований и анализа."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение телеметрии для расследований и анализа."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "metarget",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас тестовых стендов облачной безопасности",
+      "proposed_summary_ru": "Metarget создаёт учебные среды с заранее заданными уязвимостями. Такие изолированные стенды используют для обучения и оценки средств защиты облачной инфраструктуры.",
+      "evidence": [
+        {
+          "url": "https://github.com/Metarget/metarget",
+          "quote": "Metarget is a framework providing automatic constructions of vulnerable infrastructures.",
+          "supports": "Воспроизводимые учебные среды для проверки защиты."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Воспроизводимые учебные среды для проверки защиты."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mondoo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа выявления и устранения рисков инфраструктуры",
+      "proposed_summary_ru": "Mondoo выявляет уязвимости и ошибки конфигурации в облаках, кластерах и на серверах. Команды используют результаты для приоритизации исправлений и проверки их выполнения.",
+      "evidence": [
+        {
+          "url": "https://mondoo.com/",
+          "quote": "find, prioritize and fix vulnerabilities and misconfigurations",
+          "supports": "Аудит и исправление конфигураций инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аудит и исправление конфигураций инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "moresec",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "На официальном сайте https://www.moresec.cn/ не удалось получить проверяемое описание именно Shangfu Cloud Native Protection Platform. Покрытие перечисленных стадий жизненного цикла не установлено."
+        }
+      ],
+      "comment": "На официальном сайте https://www.moresec.cn/ не удалось получить проверяемое описание именно Shangfu Cloud Native Protection Platform. Покрытие перечисленных стадий жизненного цикла не установлено."
+    },
+    {
+      "id": "neuvector",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа защиты контейнерных нагрузок",
+      "proposed_summary_ru": "NeuVector проверяет контейнерные образы до развёртывания и наблюдает за рабочими нагрузками после запуска. Команды могут применять политики защиты в работающем кластере.",
+      "evidence": [
+        {
+          "url": "https://open-docs.neuvector.com/",
+          "quote": "Scan images as part of a CI/CD pipeline",
+          "supports": "Проверка образов и применение политик защиты в эксплуатации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка образов и применение политик защиты в эксплуатации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nirmata-cloud-native-policy-manager",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления политиками для облачной инфраструктуры",
+      "proposed_summary_ru": "Nirmata помогает централизованно применять политики к ресурсам Kubernetes и облачной инфраструктуры. Команды проверяют конфигурации в CI/CD и используют контроллеры для соблюдения правил при эксплуатации.",
+      "evidence": [
+        {
+          "url": "https://docs.nirmata.io/",
+          "quote": "Shift-left policy checks in GitHub Actions, GitLab CI, Jenkins, and Bitbucket pipelines using nctl.",
+          "supports": "Управляет проверкой инфраструктурных политик до и после развёртывания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет проверкой инфраструктурных политик до и после развёртывания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "notary-project",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/notaryproject/notation",
+          "quote": "A CLI tool to sign and verify artifacts",
+          "supports": "Подписи артефактов и проверка доверия в цепочке поставок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подписи артефактов и проверка доверия в цепочке поставок."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "oauth2-proxy",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "обратный прокси для аутентификации веб-запросов",
+      "proposed_summary_ru": "OAuth2 Proxy проверяет сеанс пользователя перед передачей запроса приложению. Если требуется вход, прокси направляет пользователя к настроенному поставщику удостоверений.",
+      "evidence": [
+        {
+          "url": "https://github.com/oauth2-proxy/oauth2-proxy",
+          "quote": "it intercepts requests to your application and redirects users to an OAuth2 provider for authentication.",
+          "supports": "Аутентификация на входе в веб-приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аутентификация на входе в веб-приложения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "onam-security",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа проверки безопасности облачной инфраструктуры",
+      "proposed_summary_ru": "Onam проверяет конфигурацию облачных ресурсов и объектов Kubernetes. Команды используют результаты для выявления рискованных настроек кластера, в том числе избыточных прав.",
+      "evidence": [
+        {
+          "url": "https://www.onamsecurity.com/solutions/kubernetes",
+          "quote": "Onam audits every cluster object without deploying a sidecar or daemonset.",
+          "supports": "Проверка работающей инфраструктуры и конфигурации доступа."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка работающей инфраструктуры и конфигурации доступа."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "open-policy-administration-layer-opal",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система доставки политик авторизации и связанных данных",
+      "proposed_summary_ru": "OPAL распространяет изменения правил и связанных данных в движки политик, например OPA. Система помогает держать сведения о разрешениях актуальными в нескольких экземплярах движка.",
+      "evidence": [
+        {
+          "url": "https://github.com/permitio/opal",
+          "quote": "Policy and data administration, distribution, and real-time updates on top of Policy Agents",
+          "supports": "Синхронизация конфигурации движков авторизации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Синхронизация конфигурации движков авторизации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "open-policy-agent-opa",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок политик общего назначения",
+      "proposed_summary_ru": "OPA принимает входные данные и вычисляет решение по правилам политики. Приложение или инфраструктурный компонент использует это решение, например для проверки допуска ресурсов.",
+      "evidence": [
+        {
+          "url": "https://github.com/open-policy-agent/opa",
+          "quote": "general-purpose policy engine that enables unified, context-aware policy enforcement across the entire stack.",
+          "supports": "Вычисляет решения по политикам безопасности и допуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Вычисляет решения по политикам безопасности и допуска."
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Вычисляет решения по политикам безопасности и допуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "open-policy-containers",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "По https://openpolicycontainers.com и https://github.com/opcr-io/policy не удалось подтвердить перечисленные операции именно этого CLI по доступному тексту первоисточника."
+        }
+      ],
+      "comment": "По https://openpolicycontainers.com и https://github.com/opcr-io/policy не удалось подтвердить перечисленные операции именно этого CLI по доступному тексту первоисточника."
+    }
+  ]
+}

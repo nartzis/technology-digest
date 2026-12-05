@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-05T04:59:43.512125+00:00",
+  "technologies": 312,
+  "review_statuses": {
+    "reviewed": 312
+  },
+  "description_sources": {
+    "landscape": 194,
+    "homepage_metadata": 110,
+    "unavailable": 8
+  },
+  "summary_words": 6587,
+  "missing_descriptions": []
+}

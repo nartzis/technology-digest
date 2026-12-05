@@ -1,0 +1,767 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-048",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T23:32:19.700689+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "tensorflow",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк машинного обучения",
+      "proposed_summary_ru": "TensorFlow предоставляет тензорные операции и средства построения и обучения моделей. Его используют для вычислительных экспериментов, обучения и развёртывания моделей.",
+      "evidence": [
+        {
+          "url": "https://www.tensorflow.org",
+          "quote": "An end-to-end platform for machine learning",
+          "supports": "Официальный сайт подтверждает комплексный инструментарий машинного обучения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает комплексный инструментарий машинного обучения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "xgboost",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://xgboost.readthedocs.io/en/stable/",
+          "quote": "an optimized distributed gradient boosting library",
+          "supports": "Документация подтверждает библиотеку градиентного бустинга и распределённую обработку."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает библиотеку градиентного бустинга и распределённую обработку."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "deepspeed",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/microsoft/DeepSpeed",
+          "quote": "a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
+          "supports": "Официальный репозиторий подтверждает оптимизацию обучения и инференса, в том числе в распределённой среде."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает оптимизацию обучения и инференса, в том числе в распределённой среде."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "horovod",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/horovod/horovod",
+          "quote": "Distributed training framework for TensorFlow, Keras, PyTorch, and Apache MXNet.",
+          "supports": "Репозиторий подтверждает распределённое обучение и перечисленные фреймворки. Фактическая совместимость зависит от версий."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает распределённое обучение и перечисленные фреймворки. Фактическая совместимость зависит от версий."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeflow-mpi-operator",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubeflow/mpi-operator",
+          "quote": "Kubernetes Operator for MPI-based applications (distributed training, HPC, etc.)",
+          "supports": "README подтверждает запуск и сопровождение MPI-заданий, включая распределённое обучение и HPC."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает запуск и сопровождение MPI-заданий, включая распределённое обучение и HPC."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeflow-training-operator",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор распределённого обучения Kubernetes",
+      "proposed_summary_ru": "Kubeflow Training Operator управляет заданиями распределённого обучения в Kubernetes. Он создаёт рабочие процессы обучения и следит за их состоянием. Для старых API V1 проект описывает миграцию на Kubeflow Trainer.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeflow/training-operator",
+          "quote": "a distributed training operator for TensorFlow",
+          "supports": "Репозиторий подтверждает назначение и отдельно указывает путь миграции с V1."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает назначение и отдельно указывает путь миграции с V1."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "megatron-lm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор средств распределённого обучения",
+      "proposed_summary_ru": "NVIDIA Megatron-LM предоставляет компоненты для обучения трансформеров на нескольких ускорителях. Он разделяет данные и вычисления модели между устройствами, чтобы работать с крупными моделями.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/Megatron-LM",
+          "quote": "Ongoing research training transformer models at scale",
+          "supports": "Официальный репозиторий подтверждает масштабное обучение трансформеров и средства распараллеливания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает масштабное обучение трансформеров и средства распараллеливания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "open-mpi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.open-mpi.org/",
+      "proposed_type": null,
+      "proposed_summary_ru": "Open MPI — реализация стандарта MPI для обмена данными между процессами. Распределённые приложения, включая некоторые системы обучения моделей, используют её для координации вычислений на нескольких узлах.",
+      "evidence": [
+        {
+          "url": "https://www.open-mpi.org/",
+          "quote": "Message Passing Interface",
+          "supports": "Официальный сайт подтверждает реализацию MPI, а документация Kubeflow MPI Operator подтверждает сценарий распределённого обучения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает реализацию MPI, а документация Kubeflow MPI Operator подтверждает сценарий распределённого обучения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pytorch-distributeddataparallel-ddp",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.pytorch.org/docs/main/generated/torch.nn.parallel.DistributedDataParallel.html",
+          "quote": "This container provides data parallelism by synchronizing gradients across each model replica.",
+          "supports": "Документация PyTorch подтверждает параллелизм данных через синхронизацию градиентов реплик."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация PyTorch подтверждает параллелизм данных через синхронизацию градиентов реплик."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "tensorflow-distributed",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.tensorflow.org/guide/distributed_training",
+          "quote": "switch between GPUs, TPUs, and multiple machines simply by changing the strategy instance.",
+          "supports": "Документация подтверждает API стратегий для распределённого обучения и подходящие целевые среды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает API стратегий для распределённого обучения и подходящие целевые среды."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "torchx",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент запуска вычислительных заданий",
+      "proposed_summary_ru": "TorchX описывает и запускает задания PyTorch у поддерживаемых планировщиков. Он применяется, в частности, для распределённых запусков обучения и включения их в конвейеры машинного обучения.",
+      "evidence": [
+        {
+          "url": "https://pytorch.org/torchx/latest",
+          "quote": "a universal job launcher for PyTorch applications.",
+          "supports": "Документация подтверждает запуск заданий и выделяет распределённые компоненты."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает запуск заданий и выделяет распределённые компоненты."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "axolotl",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/axolotl-ai-cloud/axolotl/blob/main/README.md",
+          "quote": "designed to streamline post-training and fine-tuning for the latest large language models",
+          "supports": "README подтверждает подготовку настроек, дообучение и постобучение LLM."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает подготовку настроек, дообучение и постобучение LLM."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeflow-katib",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система подбора гиперпараметров Kubernetes",
+      "proposed_summary_ru": "Kubeflow Katib запускает серии экспериментов в Kubernetes для поиска гиперпараметров и архитектур моделей. Он может использовать задания обучения Kubeflow для оценки вариантов.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeflow/katib",
+          "quote": "Katib is integrated with Kubeflow Training Operator jobs such as PyTorchJob",
+          "supports": "Документация подтверждает AutoML и интеграцию заданий. Отдельная роль в конкретной методике постобучения не подтверждена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает AutoML и интеграцию заданий. Отдельная роль в конкретной методике постобучения не подтверждена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "llamafactory",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий дообучения языковых моделей",
+      "proposed_summary_ru": "LLaMA-Factory объединяет методы дообучения языковых и мультимодальных моделей. Он позволяет использовать полное дообучение или адаптеры вроде LoRA с настроенными наборами данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/hiyouga/LlamaFactory",
+          "quote": "Supervised Fine-Tuning",
+          "supports": "Документация перечисляет методы тонкой настройки и отдельно описывает LoRA."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация перечисляет методы тонкой настройки и отдельно описывает LoRA."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openrl",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/openrl-dev/openrl",
+          "quote": "runs a supervised and a reinforcement learning job against it from your machine.",
+          "supports": "README подтверждает самостоятельное размещение, поддержку Kubernetes, два типа обучения и совместимость клиента Tinker."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает самостоятельное размещение, поддержку Kubernetes, два типа обучения и совместимость клиента Tinker."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "optuna",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк подбора гиперпараметров",
+      "proposed_summary_ru": "Optuna организует серии экспериментов и подбирает настройки модели или алгоритма по целевой метрике. Подбор можно использовать с разными фреймворками обучения.",
+      "evidence": [
+        {
+          "url": "https://github.com/optuna/optuna",
+          "quote": "A hyperparameter optimization framework",
+          "supports": "README подтверждает общий подбор гиперпараметров. Роль в конкретной методике постобучения не установлена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает общий подбор гиперпараметров. Роль в конкретной методике постобучения не установлена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "unsloth",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://unsloth.ai/docs",
+          "quote": "A new open source, no-code web UI to train and run LLMs.",
+          "supports": "Документация подтверждает Unsloth Studio как интерфейс обучения и локального запуска моделей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает Unsloth Studio как интерфейс обучения и локального запуска моделей."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "verl",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк постобучения языковых моделей",
+      "proposed_summary_ru": "verl организует постобучение языковых моделей с подкреплением. Он связывает генерацию ответов, расчёт вознаграждений и обновление параметров модели.",
+      "evidence": [
+        {
+          "url": "https://verl.readthedocs.io/en/latest/",
+          "quote": "RL training framework designed for large language models (LLMs) post-training.",
+          "supports": "Документация подтверждает обучение с подкреплением. Ошибка машинного перевода имени и назначения устранена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает обучение с подкреплением. Ошибка машинного перевода имени и назначения устранена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "lm-evaluation-harness",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов оценки языковых моделей",
+      "proposed_summary_ru": "LM Evaluation Harness запускает стандартизированные задания для оценки языковых моделей, в том числе с несколькими примерами в запросе. Он позволяет сравнивать результаты разных моделей на одинаковых тестах.",
+      "evidence": [
+        {
+          "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+          "quote": "A framework for few-shot evaluation of language models.",
+          "supports": "Репозиторий подтверждает оценку few-shot и содержит наборы задач."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "evaluation",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает оценку few-shot и содержит наборы задач."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opencompass",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/open-compass/opencompass",
+          "quote": "OpenCompass is an LLM evaluation platform",
+          "supports": "README подтверждает платформу оценки, широкий набор моделей и более ста наборов данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "training",
+          "subcategory_id": "evaluation",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает платформу оценки, широкий набор моделей и более ста наборов данных."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "agent-sandbox",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллер Kubernetes",
+      "proposed_summary_ru": "Контроллер Kubernetes для управления изолированными рабочими нагрузками с сохранением состояния, в том числе средами выполнения ИИ-агентов.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox",
+          "quote": "isolated, stateful, singleton workloads",
+          "supports": "Управляет жизненным циклом изолированных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет жизненным циклом изолированных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kuberay",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kuberay-project/kuberay",
+          "quote": "A toolkit to run Ray applications on Kubernetes",
+          "supports": "Запускает приложения Ray в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запускает приложения Ray в Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kueue",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubernetes-sigs/kueue",
+          "quote": "Kubernetes-native Job Queueing",
+          "supports": "Работает на уровне очередей заданий Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Работает на уровне очередей заданий Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "leaderworkerset",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API Kubernetes",
+      "proposed_summary_ru": "API Kubernetes для развёртывания и репликации групп подов как единого целого, например для распределённого инференса.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubernetes-sigs/lws",
+          "quote": "An API for deploying a group of pods as a unit of replication",
+          "supports": "Управляет групповым развёртыванием подов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет групповым развёртыванием подов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nvidia-nemo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк",
+      "proposed_summary_ru": "Фреймворк NVIDIA для разработки моделей генеративного ИИ, включая языковые, мультимодальные и речевые модели.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/NeMo",
+          "quote": "A scalable generative AI framework built for researchers and developers",
+          "supports": "README подтверждает тип фреймворка. Из цитаты не следует собственная роль в оркестрации и планировании."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает тип фреймворка. Из цитаты не следует собственная роль в оркестрации и планировании."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sandboxsched",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "планировщик песочниц Kubernetes",
+      "proposed_summary_ru": "Планировщик песочниц для ИИ-агентов в Kubernetes. Его управляющий компонент распределяет песочницы по пулу исполнителей.",
+      "evidence": [
+        {
+          "url": "https://gitcode.com/openFuyao/SandboxSched",
+          "quote": "fleet orchestration, sandbox scheduling, intent-ledger state machine",
+          "supports": "Репозиторий описывает планирование песочниц как функцию управляющего компонента."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает планирование песочниц как функцию управляющего компонента."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "topograph",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.nvidia.com/topograph/getting-started/overview/",
+          "quote": "discovers the physical network topology of a cluster and exposes it to workload schedulers",
+          "supports": "Передаёт топологию кластера планировщикам, включая Kubernetes, Slurm и Slinky."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Передаёт топологию кластера планировщикам, включая Kubernetes, Slurm и Slinky."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "accelerator-and-superpod",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Передаёт топологию кластера планировщикам, включая Kubernetes, Slurm и Slinky."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "yunikorn",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "планировщик ресурсов Kubernetes",
+      "proposed_summary_ru": "Планировщик ресурсов для Kubernetes, который распределяет ресурсы между рабочими нагрузками, включая пакетные задания.",
+      "evidence": [
+        {
+          "url": "https://yunikorn.apache.org/",
+          "quote": "Resource Scheduler for K8s",
+          "supports": "Официальный сайт описывает замену штатного планировщика Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт описывает замену штатного планировщика Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cubesandbox",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда изолированного выполнения",
+      "proposed_summary_ru": "Среда для изолированного выполнения кода ИИ-агентов. Запускает каждую песочницу в отдельной микровиртуальной машине.",
+      "evidence": [
+        {
+          "url": "https://github.com/TencentCloud/CubeSandbox",
+          "quote": "Every sandbox runs a dedicated OS kernel in its own MicroVM.",
+          "supports": "Микровиртуальные машины образуют среду выполнения отдельных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Микровиртуальные машины образуют среду выполнения отдельных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "e2b",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инфраструктура песочниц",
+      "proposed_summary_ru": "Инфраструктура для запуска кода ИИ-агентов в изолированных виртуальных машинах Linux. Создаёт песочницы по запросу и позволяет приостанавливать и возобновлять их.",
+      "evidence": [
+        {
+          "url": "https://e2b.dev/docs",
+          "quote": "Linux VM created on demand for your agent",
+          "supports": "Документация описывает виртуальные машины как среду выполнения агентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает виртуальные машины как среду выполнения агентов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

@@ -1,0 +1,1209 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-046",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "agent-evaluation",
+    "deepeval",
+    "promptfoo",
+    "ragas",
+    "trulens",
+    "llm-guard",
+    "nemo-guardrails",
+    "apache-age",
+    "falkordb",
+    "agent2agent",
+    "modelcontextprotocol",
+    "haystack",
+    "llamaindex",
+    "txtai",
+    "unstructured",
+    "apache-hbase",
+    "mem0",
+    "guidance",
+    "instructor",
+    "lmql",
+    "outlines",
+    "lancedb",
+    "marqo",
+    "milvus",
+    "pgvector",
+    "astron-agent",
+    "dify",
+    "hatchet",
+    "hive-commons",
+    "inngest"
+  ],
+  "cards": [
+    {
+      "id": "agent-evaluation",
+      "source_name": "Agent Evaluation",
+      "current": {
+        "display_name": "Agent Evaluation",
+        "homepage_url": "https://awslabs.github.io/agent-evaluation/",
+        "type": "инструмент оценки качества ИИ-агентов",
+        "summary_ru": "Генеративная платформа на базе искусственного интеллекта для тестирования виртуальных агентов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://awslabs.github.io/agent-evaluation/",
+        "repository_url": "https://github.com/awslabs/agent-evaluation",
+        "cncf_status": null,
+        "original_text": "A generative AI-powered framework for testing virtual agents",
+        "fact_source": "https://awslabs.github.io/agent-evaluation/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Agent Evaluation",
+            "homepage_url": "https://awslabs.github.io/agent-evaluation/",
+            "repository_url": "https://github.com/awslabs/agent-evaluation"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "evaluation",
+          "category": "AI Agent",
+          "subcategory": "Evaluation",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "deepeval",
+      "source_name": "DeepEval",
+      "current": {
+        "display_name": "DeepEval",
+        "homepage_url": "https://deepeval.com/",
+        "type": "каркас автоматической оценки LLM-приложений",
+        "summary_ru": "DeepEval создаёт наборы тестов и метрики для ответов языковых моделей и агентных сценариев. Он помогает встраивать проверку качества, релевантности и других свойств LLM-приложения в процесс разработки.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://deepeval.com/",
+        "repository_url": "https://github.com/confident-ai/deepeval",
+        "cncf_status": null,
+        "original_text": "The LLM Evaluation Framework",
+        "fact_source": "https://deepeval.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DeepEval",
+            "homepage_url": "https://deepeval.com/",
+            "repository_url": "https://github.com/confident-ai/deepeval"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "evaluation",
+          "category": "AI Agent",
+          "subcategory": "Evaluation",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "training",
+          "subcategory_id": "evaluation",
+          "category": "Training",
+          "subcategory": "Evaluation",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "promptfoo",
+      "source_name": "Promptfoo",
+      "current": {
+        "display_name": "Promptfoo",
+        "homepage_url": "https://www.promptfoo.dev/",
+        "type": "инструмент оценки качества ИИ-агентов",
+        "summary_ru": "Проверьте свои подсказки, агенты и RAG. Красная команда/пентестирование/сканирование уязвимостей для ИИ. Сравните производительность GPT, Claude, Gemini, Llama и других.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.promptfoo.dev/",
+        "repository_url": "https://github.com/promptfoo/promptfoo",
+        "cncf_status": null,
+        "original_text": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
+        "fact_source": "https://www.promptfoo.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Promptfoo",
+            "homepage_url": "https://www.promptfoo.dev/",
+            "repository_url": "https://github.com/promptfoo/promptfoo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "evaluation",
+          "category": "AI Agent",
+          "subcategory": "Evaluation",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ragas",
+      "source_name": "Ragas",
+      "current": {
+        "display_name": "Ragas",
+        "homepage_url": "https://docs.ragas.io/en/stable/",
+        "type": "инструмент оценки качества ИИ-агентов",
+        "summary_ru": "Увеличьте эффективность оценки ваших заявок на LLM",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.ragas.io/en/stable/",
+        "repository_url": "https://github.com/vibrantlabsai/ragas",
+        "cncf_status": null,
+        "original_text": "Supercharge Your LLM Application Evaluations",
+        "fact_source": "https://docs.ragas.io/en/stable/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Ragas",
+            "homepage_url": "https://docs.ragas.io/en/stable/",
+            "repository_url": "https://github.com/vibrantlabsai/ragas"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "evaluation",
+          "category": "AI Agent",
+          "subcategory": "Evaluation",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "trulens",
+      "source_name": "TruLens",
+      "current": {
+        "display_name": "TruLens",
+        "homepage_url": "https://www.trulens.org/",
+        "type": "инструмент оценки качества ИИ-агентов",
+        "summary_ru": "Оценка и отслеживание экспериментов LLM и агентов искусственного интеллекта",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.trulens.org/",
+        "repository_url": "https://github.com/truera/trulens",
+        "cncf_status": null,
+        "original_text": "Evaluation and Tracking for LLM Experiments and AI Agents",
+        "fact_source": "https://www.trulens.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TruLens",
+            "homepage_url": "https://www.trulens.org/",
+            "repository_url": "https://github.com/truera/trulens"
+          },
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Trulens",
+            "homepage_url": "https://www.trulens.org/",
+            "repository_url": "https://github.com/truera/trulens"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "evaluation",
+          "category": "AI Agent",
+          "subcategory": "Evaluation",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "llm-guard",
+      "source_name": "LLM Guard",
+      "current": {
+        "display_name": "LLM Guard",
+        "homepage_url": "https://protectai.github.io/llm-guard/",
+        "type": "система защитных ограничений для ИИ-агентов",
+        "summary_ru": "Набор инструментов безопасности для взаимодействия с LLM",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://protectai.github.io/llm-guard/",
+        "repository_url": "https://github.com/protectai/llm-guard",
+        "cncf_status": null,
+        "original_text": "The Security Toolkit for LLM Interactions",
+        "fact_source": "https://protectai.github.io/llm-guard/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LLM Guard",
+            "homepage_url": "https://protectai.github.io/llm-guard/",
+            "repository_url": "https://github.com/protectai/llm-guard"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "guardrail",
+          "category": "AI Agent",
+          "subcategory": "Guardrail",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nemo-guardrails",
+      "source_name": "NeMo Guardrails",
+      "current": {
+        "display_name": "NeMo Guardrails",
+        "homepage_url": "https://docs.nvidia.com/nemo/guardrails/",
+        "type": "система защитных ограничений для ИИ-агентов",
+        "summary_ru": "NeMo Guardrails — это набор инструментов с открытым исходным кодом, позволяющий легко добавлять программируемые ограждения в диалоговые системы на основе LLM.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.nvidia.com/nemo/guardrails/",
+        "repository_url": "https://github.com/NVIDIA-NeMo/Guardrails",
+        "cncf_status": null,
+        "original_text": "NeMo Guardrails is an open-source toolkit for easily adding programmable guardrails to LLM-based conversational systems.",
+        "fact_source": "https://docs.nvidia.com/nemo/guardrails/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NeMo Guardrails",
+            "homepage_url": "https://docs.nvidia.com/nemo/guardrails/",
+            "repository_url": "https://github.com/NVIDIA-NeMo/Guardrails"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "guardrail",
+          "category": "AI Agent",
+          "subcategory": "Guardrail",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-age",
+      "source_name": "Apache AGE",
+      "current": {
+        "display_name": "Apache AGE",
+        "homepage_url": "https://age.apache.org/",
+        "type": "расширение PostgreSQL для графовых данных",
+        "summary_ru": "Apache AGE добавляет в PostgreSQL хранение графовых данных и запросы к ним. Оно позволяет представлять сущности и связи графом, сочетая их с возможностью реляционной базы.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://age.apache.org/",
+        "repository_url": "https://github.com/apache/age",
+        "cncf_status": null,
+        "original_text": "Graph database optimized for fast analysis and real-time data processing. It is provided as an extension to PostgreSQL.",
+        "fact_source": "https://age.apache.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache AGE",
+            "homepage_url": "https://age.apache.org/",
+            "repository_url": "https://github.com/apache/age"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "knowledge-graph",
+          "category": "AI Agent",
+          "subcategory": "Knowledge Graph",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "falkordb",
+      "source_name": "FalkorDB",
+      "current": {
+        "display_name": "FalkorDB",
+        "homepage_url": "https://www.falkordb.com/",
+        "type": "граф знаний или инструмент работы со связанными данными",
+        "summary_ru": "Сверхбыстрая база данных графов использует GraphBLAS под капотом для представления графов с разреженной матрицей смежности. Наша цель — предоставить лучший график знаний для LLM (GraphRAG).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.falkordb.com/",
+        "repository_url": "https://github.com/FalkorDB/FalkorDB",
+        "cncf_status": null,
+        "original_text": "A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goal is to provide the best Knowledge Graph for LLM (GraphRAG).",
+        "fact_source": "https://www.falkordb.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "FalkorDB",
+            "homepage_url": "https://www.falkordb.com/",
+            "repository_url": "https://github.com/FalkorDB/FalkorDB"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "knowledge-graph",
+          "category": "AI Agent",
+          "subcategory": "Knowledge Graph",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "agent2agent",
+      "source_name": "Agent2agent",
+      "current": {
+        "display_name": "Agent2Agent (A2A)",
+        "homepage_url": "https://a2a-protocol.org/",
+        "type": "протокол взаимодействия ИИ-агентов",
+        "summary_ru": "Agent2Agent (A2A) стандартизирует обмен задачами, сообщениями и результатами между независимо реализованными ИИ-агентами. Протокол позволяет им взаимодействовать без раскрытия внутренней реализации.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://a2a-protocol.org/",
+        "repository_url": "https://github.com/a2aproject/A2A",
+        "cncf_status": null,
+        "original_text": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
+        "fact_source": "https://a2a-protocol.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Agent2agent",
+            "homepage_url": "https://a2a-protocol.org/",
+            "repository_url": "https://github.com/a2aproject/A2A"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "protocol",
+          "category": "AI Agent",
+          "subcategory": "Protocol",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "modelcontextprotocol",
+      "source_name": "Modelcontextprotocol",
+      "current": {
+        "display_name": "Model Context Protocol (MCP)",
+        "homepage_url": "https://modelcontextprotocol.io/",
+        "type": "протокол подключения моделей к данным и инструментам",
+        "summary_ru": "Model Context Protocol стандартизирует обмен между ИИ-приложениями и внешними источниками контекста или инструментами. Через клиенты и серверы MCP приложение обнаруживает доступные возможности и вызывает их по согласованному протоколу.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://modelcontextprotocol.io/",
+        "repository_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+        "cncf_status": null,
+        "original_text": "Specification and documentation for the Model Context Protocol.",
+        "fact_source": "https://modelcontextprotocol.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Modelcontextprotocol",
+            "homepage_url": "https://modelcontextprotocol.io/",
+            "repository_url": "https://github.com/modelcontextprotocol/modelcontextprotocol"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "protocol",
+          "category": "AI Agent",
+          "subcategory": "Protocol",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "haystack",
+      "source_name": "Haystack",
+      "current": {
+        "display_name": "Haystack",
+        "homepage_url": "https://haystack.deepset.ai/",
+        "type": "инструмент поиска и передачи внешнего контекста модели",
+        "summary_ru": "Платформа оркестрации искусственного интеллекта с открытым исходным кодом для создания контекстно-инженерных, готовых к использованию приложений LLM. Создавайте модульные конвейеры и рабочие процессы агентов с явным контролем над извлечением, маршрутизацией, памятью и генерацией. Создан для масштабируемых агентов, RAG, мультимодальных приложений, семантического поиска и диалоговых систем.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://haystack.deepset.ai/",
+        "repository_url": "https://github.com/deepset-ai/haystack",
+        "cncf_status": null,
+        "original_text": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
+        "fact_source": "https://haystack.deepset.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Haystack",
+            "homepage_url": "https://haystack.deepset.ai/",
+            "repository_url": "https://github.com/deepset-ai/haystack"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "rag",
+          "category": "AI Agent",
+          "subcategory": "RAG",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "llamaindex",
+      "source_name": "LlamaIndex",
+      "current": {
+        "display_name": "LlamaIndex",
+        "homepage_url": "https://developers.llamaindex.ai/",
+        "type": "инструмент поиска и передачи внешнего контекста модели",
+        "summary_ru": "LlamaIndex — ведущий агент по работе с документами и платформа оптического распознавания символов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://developers.llamaindex.ai/",
+        "repository_url": "https://github.com/run-llama/llama_index",
+        "cncf_status": null,
+        "original_text": "LlamaIndex is the leading document agent and OCR platform",
+        "fact_source": "https://developers.llamaindex.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LlamaIndex",
+            "homepage_url": "https://developers.llamaindex.ai/",
+            "repository_url": "https://github.com/run-llama/llama_index"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "rag",
+          "category": "AI Agent",
+          "subcategory": "RAG",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "txtai",
+      "source_name": "txtai",
+      "current": {
+        "display_name": "txtai",
+        "homepage_url": "https://neuml.github.io/txtai/",
+        "type": "инструмент поиска и передачи внешнего контекста модели",
+        "summary_ru": "Универсальная платформа искусственного интеллекта для семантического поиска, оркестровки LLM и рабочих процессов языковых моделей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://neuml.github.io/txtai/",
+        "repository_url": "https://github.com/neuml/txtai",
+        "cncf_status": null,
+        "original_text": "All-in-one AI framework for semantic search, LLM orchestration and language model workflows.",
+        "fact_source": "https://neuml.github.io/txtai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "txtai",
+            "homepage_url": "https://neuml.github.io/txtai/",
+            "repository_url": "https://github.com/neuml/txtai"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "rag",
+          "category": "AI Agent",
+          "subcategory": "RAG",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "unstructured",
+      "source_name": "Unstructured",
+      "current": {
+        "display_name": "Unstructured",
+        "homepage_url": "https://unstructured.io/",
+        "type": "инструмент поиска и передачи внешнего контекста модели",
+        "summary_ru": "Преобразуйте документы в структурированные данные без особых усилий. Unstructured — это решение ETL с открытым исходным кодом для преобразования сложных документов в чистые структурированные форматы для языковых моделей. Посетите наш веб-сайт, чтобы узнать больше о нашей платформе корпоративного уровня для рабочих процессов производственного уровня, секционирования, обогащения, фрагментирования и внедрения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://unstructured.io/",
+        "repository_url": "https://github.com/Unstructured-IO/unstructured",
+        "cncf_status": null,
+        "original_text": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
+        "fact_source": "https://unstructured.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Unstructured",
+            "homepage_url": "https://unstructured.io/",
+            "repository_url": "https://github.com/Unstructured-IO/unstructured"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "rag",
+          "category": "AI Agent",
+          "subcategory": "RAG",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-hbase",
+      "source_name": "Apache HBase",
+      "current": {
+        "display_name": "Apache HBase",
+        "homepage_url": "https://hbase.apache.org/",
+        "type": "платформа архитектуры и обработки данных",
+        "summary_ru": "Распределенное хранилище с открытым исходным кодом и колонками, созданное по образцу Bigtable от Google.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://hbase.apache.org/",
+        "repository_url": "https://github.com/apache/hbase",
+        "cncf_status": null,
+        "original_text": "Open source, distributed, versioned, column-oriented store modeled after Google's Bigtable.",
+        "fact_source": "https://hbase.apache.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache HBase",
+            "homepage_url": "https://hbase.apache.org/",
+            "repository_url": "https://github.com/apache/hbase"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "state-and-memory",
+          "category": "AI Agent",
+          "subcategory": "State and Memory",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mem0",
+      "source_name": "Mem0",
+      "current": {
+        "display_name": "Mem0",
+        "homepage_url": "https://mem0.ai/",
+        "type": "система состояния или памяти для ИИ-агентов",
+        "summary_ru": "Универсальный уровень памяти для агентов ИИ",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mem0.ai/",
+        "repository_url": "https://github.com/mem0ai/mem0",
+        "cncf_status": null,
+        "original_text": "Universal memory layer for AI Agents",
+        "fact_source": "https://mem0.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mem0",
+            "homepage_url": "https://mem0.ai/",
+            "repository_url": "https://github.com/mem0ai/mem0"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "state-and-memory",
+          "category": "AI Agent",
+          "subcategory": "State and Memory",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "guidance",
+      "source_name": "Guidance",
+      "current": {
+        "display_name": "Guidance",
+        "homepage_url": "https://github.com/guidance-ai/guidance",
+        "type": "язык управления генерацией ответов модели",
+        "summary_ru": "Guidance позволяет задавать ход генерации ответа языковой модели и структуру результата. Программа связывает текстовые шаблоны, ограничения и вызовы модели в одном сценарии.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/guidance-ai/guidance",
+        "repository_url": "https://github.com/guidance-ai/guidance",
+        "cncf_status": null,
+        "original_text": "A guidance language for controlling large language models.",
+        "fact_source": "https://github.com/guidance-ai/guidance",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Guidance",
+            "homepage_url": "https://github.com/guidance-ai/guidance",
+            "repository_url": "https://github.com/guidance-ai/guidance"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "structured-output",
+          "category": "AI Agent",
+          "subcategory": "Structured Output",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "instructor",
+      "source_name": "Instructor",
+      "current": {
+        "display_name": "Instructor",
+        "homepage_url": "https://python.useinstructor.com/",
+        "type": "инструмент структурирования и проверки результатов моделей",
+        "summary_ru": "структурированные результаты для LLMS",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://python.useinstructor.com/",
+        "repository_url": "https://github.com/567-labs/instructor",
+        "cncf_status": null,
+        "original_text": "structured outputs for llms",
+        "fact_source": "https://python.useinstructor.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Instructor",
+            "homepage_url": "https://python.useinstructor.com/",
+            "repository_url": "https://github.com/567-labs/instructor"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "structured-output",
+          "category": "AI Agent",
+          "subcategory": "Structured Output",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lmql",
+      "source_name": "LMQL",
+      "current": {
+        "display_name": "LMQL",
+        "homepage_url": "https://lmql.ai/",
+        "type": "инструмент структурирования и проверки результатов моделей",
+        "summary_ru": "Язык для эффективного программирования LLM с учетом ограничений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://lmql.ai/",
+        "repository_url": "https://github.com/eth-sri/lmql",
+        "cncf_status": null,
+        "original_text": "A language for constraint-guided and efficient LLM programming",
+        "fact_source": "https://lmql.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LMQL",
+            "homepage_url": "https://lmql.ai/",
+            "repository_url": "https://github.com/eth-sri/lmql"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "structured-output",
+          "category": "AI Agent",
+          "subcategory": "Structured Output",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "outlines",
+      "source_name": "Outlines",
+      "current": {
+        "display_name": "Outlines",
+        "homepage_url": "https://dottxt-ai.github.io/outlines/",
+        "type": "инструмент структурирования и проверки результатов моделей",
+        "summary_ru": "Структурированные результаты",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://dottxt-ai.github.io/outlines/",
+        "repository_url": "https://github.com/dottxt-ai/outlines",
+        "cncf_status": null,
+        "original_text": "Structured Outputs",
+        "fact_source": "https://dottxt-ai.github.io/outlines/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Outlines",
+            "homepage_url": "https://dottxt-ai.github.io/outlines/",
+            "repository_url": "https://github.com/dottxt-ai/outlines"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "structured-output",
+          "category": "AI Agent",
+          "subcategory": "Structured Output",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lancedb",
+      "source_name": "LanceDB",
+      "current": {
+        "display_name": "LanceDB",
+        "homepage_url": "https://lancedb.com/",
+        "type": "векторная база данных или поисковый движок",
+        "summary_ru": "Удобная для разработчиков встроенная поисковая библиотека OSS для мультимодального ИИ. Ищите больше; Управляйте меньше.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://lancedb.com/",
+        "repository_url": "https://github.com/lancedb/lancedb",
+        "cncf_status": null,
+        "original_text": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
+        "fact_source": "https://lancedb.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LanceDB",
+            "homepage_url": "https://lancedb.com/",
+            "repository_url": "https://github.com/lancedb/lancedb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "category": "AI Agent",
+          "subcategory": "Vector Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "marqo",
+      "source_name": "marqo",
+      "current": {
+        "display_name": "marqo",
+        "homepage_url": "https://www.marqo.ai/",
+        "type": "векторная база данных или поисковый движок",
+        "summary_ru": "Поиск и обнаружение электронной торговли",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.marqo.ai/",
+        "repository_url": "https://github.com/marqo-ai/marqo",
+        "cncf_status": null,
+        "original_text": "Ecommerce Search and Discovery",
+        "fact_source": "https://www.marqo.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "marqo",
+            "homepage_url": "https://www.marqo.ai/",
+            "repository_url": "https://github.com/marqo-ai/marqo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "category": "AI Agent",
+          "subcategory": "Vector Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "milvus",
+      "source_name": "Milvus",
+      "current": {
+        "display_name": "Milvus",
+        "homepage_url": "https://milvus.io/",
+        "type": "векторная база данных или поисковый движок",
+        "summary_ru": "Облачная векторная база данных, хранилище для приложений искусственного интеллекта следующего поколения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://milvus.io/",
+        "repository_url": "https://github.com/milvus-io/milvus",
+        "cncf_status": null,
+        "original_text": "A cloud-native vector database, storage for next generation AI applications.",
+        "fact_source": "https://milvus.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Milvus",
+            "homepage_url": "https://milvus.io/",
+            "repository_url": "https://github.com/milvus-io/milvus"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "category": "AI Agent",
+          "subcategory": "Vector Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pgvector",
+      "source_name": "pgvector",
+      "current": {
+        "display_name": "pgvector",
+        "homepage_url": "https://github.com/pgvector/pgvector",
+        "type": "векторная база данных или поисковый движок",
+        "summary_ru": "Поиск сходства векторов с открытым исходным кодом для Postgres",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/pgvector/pgvector",
+        "repository_url": "https://github.com/pgvector/pgvector",
+        "cncf_status": null,
+        "original_text": "Open-source vector similarity search for Postgres",
+        "fact_source": "https://github.com/pgvector/pgvector",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "pgvector",
+            "homepage_url": "https://github.com/pgvector/pgvector",
+            "repository_url": "https://github.com/pgvector/pgvector"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "category": "AI Agent",
+          "subcategory": "Vector Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "astron-agent",
+      "source_name": "Astron Agent",
+      "current": {
+        "display_name": "Astron Agent",
+        "homepage_url": "http://astron.ai/",
+        "type": "оркестратор рабочих процессов ИИ и агентов",
+        "summary_ru": "Коммерческая платформа корпоративного уровня для создания агентов SuperAgent нового поколения с возможностями многоагентной оркестрации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "http://astron.ai/",
+        "repository_url": "https://github.com/iflytek/astron-agent",
+        "cncf_status": null,
+        "original_text": "Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents with multi-agent orchestration capabilities.",
+        "fact_source": "http://astron.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Astron Agent",
+            "homepage_url": "http://astron.ai/",
+            "repository_url": "https://github.com/iflytek/astron-agent"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "category": "AI Agent",
+          "subcategory": "Workflow Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dify",
+      "source_name": "Dify",
+      "current": {
+        "display_name": "Dify",
+        "homepage_url": "https://dify.ai/",
+        "type": "оркестратор рабочих процессов ИИ и агентов",
+        "summary_ru": "Готовая к производству платформа для разработки агентских рабочих процессов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://dify.ai/",
+        "repository_url": "https://github.com/langgenius/dify",
+        "cncf_status": null,
+        "original_text": "Production-ready platform for agentic workflow development.",
+        "fact_source": "https://dify.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dify",
+            "homepage_url": "https://dify.ai/",
+            "repository_url": "https://github.com/langgenius/dify"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "category": "AI Agent",
+          "subcategory": "Workflow Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hatchet",
+      "source_name": "Hatchet",
+      "current": {
+        "display_name": "Hatchet",
+        "homepage_url": "https://hatchet.run/",
+        "type": "оркестратор рабочих процессов ИИ и агентов",
+        "summary_ru": "Запускайте фоновые задачи в любом масштабе",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://hatchet.run/",
+        "repository_url": "https://github.com/hatchet-dev/hatchet",
+        "cncf_status": null,
+        "original_text": "Run Background Tasks at Scale",
+        "fact_source": "https://hatchet.run/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hatchet",
+            "homepage_url": "https://hatchet.run/",
+            "repository_url": "https://github.com/hatchet-dev/hatchet"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "category": "AI Agent",
+          "subcategory": "Workflow Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hive-commons",
+      "source_name": "Hive Commons",
+      "current": {
+        "display_name": "Hive Commons",
+        "homepage_url": "https://hivecommons.dev",
+        "type": "оркестратор рабочих процессов ИИ и агентов",
+        "summary_ru": "Собственная оркестровка Kubernetes для групп агентов ИИ-кодирования, которые автономно поддерживают репозитории программного обеспечения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://hivecommons.dev",
+        "repository_url": "https://github.com/hivecommons/hive",
+        "cncf_status": "sandbox",
+        "original_text": "Kubernetes-native orchestration for fleets of AI coding agents that autonomously maintain software repositories.",
+        "fact_source": "https://hivecommons.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hive Commons",
+            "homepage_url": "https://hivecommons.dev",
+            "repository_url": "https://github.com/hivecommons/hive"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "category": "AI Agent",
+          "subcategory": "Workflow Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "inngest",
+      "source_name": "Inngest",
+      "current": {
+        "display_name": "Inngest",
+        "homepage_url": "https://www.inngest.com/",
+        "type": "оркестратор рабочих процессов ИИ и агентов",
+        "summary_ru": "Ведущая платформа оркестрации рабочих процессов. Запускайте пошаговые функции с отслеживанием состояния и рабочие процессы искусственного интеллекта на бессерверных, серверных или периферийных устройствах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.inngest.com/",
+        "repository_url": "https://github.com/inngest/inngest",
+        "cncf_status": null,
+        "original_text": "The leading workflow orchestration platform. Run stateful step functions and AI workflows on serverless, servers, or the edge.",
+        "fact_source": "https://www.inngest.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Inngest",
+            "homepage_url": "https://www.inngest.com/",
+            "repository_url": "https://github.com/inngest/inngest"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "category": "AI Agent",
+          "subcategory": "Workflow Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

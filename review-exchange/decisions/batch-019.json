@@ -1,0 +1,605 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-019",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-019.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 32,
+    "confirmed": 8,
+    "revise": 21,
+    "uncertain": 1,
+    "deferred": 1,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "kubeblocks-by-apecloud",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/apecloud/kubeblocks",
+          "quote": "a Kubernetes Operator designed to manage a variety of databases and streaming systems",
+          "supports": "Управляет жизненным циклом баз и брокеров в Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "kubedb-by-appscode",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://kubedb.com/",
+          "quote": "automating full database lifecycle on Kubernetes",
+          "supports": "Автоматизирует эксплуатацию баз данных."
+        }
+      ]
+    },
+    {
+      "id": "libredb-studio",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/libredb/libredb-studio",
+          "quote": "An open-source SQL IDE with SSO, audit trail and AI-assisted queries",
+          "supports": "Браузерный клиент для запросов к существующим базам данных."
+        }
+      ]
+    },
+    {
+      "id": "mariadb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/MariaDB/server",
+          "quote": "open source relational databases",
+          "supports": "Прикладная реляционная база данных. Репозиторий обозначает MariaDB Server."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-sql-server",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/sql/sql-server/what-is-sql-server",
+          "quote": "Microsoft SQL Server is a relational database management system",
+          "supports": "Реляционное хранение прикладных данных."
+        }
+      ]
+    },
+    {
+      "id": "mogdb",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://www.mogdb.io/en",
+          "quote": "enhanced enterprise-ready database developed by Yunhe Enmo based on the openGauss open source database.",
+          "supports": "Поддерживает реляционное хранение. Продукт MogDB основан на openGauss."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://www.mogdb.io/en"
+      }
+    },
+    {
+      "id": "mongodb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.mongodb.com/docs/manual/core/document/",
+          "quote": "the `_id` field may contain values of any",
+          "supports": "Прикладное документное хранение."
+        }
+      ]
+    },
+    {
+      "id": "multigres",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/multigres/multigres",
+          "quote": "Multigres is a Vitess adaptation for Postgres. The project is currently in the early stages of development.",
+          "supports": "Инфраструктура масштабирования базы PostgreSQL."
+        }
+      ]
+    },
+    {
+      "id": "mysql",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://dev.mysql.com/doc/refman/8.4/en/what-is-mysql.html",
+          "quote": "MySQL databases are relational.",
+          "supports": "Прикладное SQL-хранилище. Репозиторий обозначает сервер MySQL."
+        }
+      ]
+    },
+    {
+      "id": "nebulagraph",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/vesoft-inc/nebula",
+          "quote": "NebulaGraph is a distributed graph database with multiple components.",
+          "supports": "Хранение и запросы к графовым данным."
+        }
+      ]
+    },
+    {
+      "id": "neo4j",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/neo4j/neo4j",
+          "quote": "a flexible network structure of nodes and relationships",
+          "supports": "В Database хранит графовые данные. В Knowledge Graph позволяет представлять сущности и семантические связи."
+        }
+      ]
+    },
+    {
+      "id": "nuodb",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://www.nuodb.com/",
+          "quote": "with a distributed SQL database.",
+          "supports": "Распределённая обработка прикладных SQL-запросов и транзакций."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://www.nuodb.com/"
+      }
+    },
+    {
+      "id": "oceanbase",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/oceanbase/oceanbase",
+          "quote": "OceanBase Database is a distributed relational database.",
+          "supports": "Распределённое хранение прикладных данных."
+        }
+      ]
+    },
+    {
+      "id": "openeverest",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/openeverest/openeverest",
+          "quote": "automated database, storage and LLMs provisioning and management.",
+          "supports": "В рубрике Database автоматизирует предоставление и сопровождение экземпляров баз."
+        }
+      ]
+    },
+    {
+      "id": "opengauss",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://docs.opengauss.org/en/docs/latest-lite/about_opengauss/basic_features.html",
+          "quote": "It has the basic features of relational databases as well as enhanced features.",
+          "supports": "Реляционное хранение и SQL-запросы."
+        }
+      ]
+    },
+    {
+      "id": "opengemini",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/openGemini/openGemini",
+          "quote": "distributed time series database, focusing on the storage and analysis of massive telemetry data.",
+          "supports": "Хранение и анализ временных рядов."
+        }
+      ]
+    },
+    {
+      "id": "oracle-ai-database",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.oracle.com/database/",
+          "quote": "JSON-Relational Duality Documentation",
+          "supports": "Транзакционное и многомодельное хранение прикладных данных."
+        }
+      ]
+    },
+    {
+      "id": "orientdb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/orientechnologies/orientdb",
+          "quote": "Multi-Model",
+          "supports": "Совмещает документную и графовую модели."
+        }
+      ]
+    },
+    {
+      "id": "panweidb",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "percona-server-for-mysql",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/percona/percona-server",
+          "quote": "open source drop-in replacement for any MySQL database.",
+          "supports": "Прикладная реляционная база с интерфейсом MySQL."
+        }
+      ]
+    },
+    {
+      "id": "polardb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/polardb/polardbx-sql",
+          "quote": "PolarDB-X is a cloud native distributed SQL Database",
+          "supports": "Распределённая база данных. Репозиторий указывает на PolarDB-X."
+        }
+      ]
+    },
+    {
+      "id": "postgresql",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://www.postgresql.org/about/",
+          "quote": "object-relational database system that uses and extends the SQL language",
+          "supports": "Хранение прикладных данных и транзакционные SQL-запросы."
+        }
+      ]
+    },
+    {
+      "id": "presto",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/prestodb/presto",
+          "quote": "Presto is a distributed SQL query engine for big data.",
+          "supports": "В Database относится к выполнению запросов, а в Data Architecture связывает вычисления с источниками данных через коннекторы."
+        }
+      ]
+    },
+    {
+      "id": "qubole",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.qubole.com/",
+          "quote": "Data Lake Platform for machine learning, streaming, and ad-hoc analytics.",
+          "supports": "Работа с данными озера и аналитическими вычислениями."
+        }
+      ]
+    },
+    {
+      "id": "rethinkdb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/rethinkdb/rethinkdb",
+          "quote": "continuously push updated query results to applications without polling for changes.",
+          "supports": "Оперативное хранение и доставка обновлений приложениям."
+        }
+      ]
+    },
+    {
+      "id": "sap-hana",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.sap.com/products/data-cloud/hana/what-is-sap-hana.html",
+          "quote": "a column-oriented, in-memory relational database that combines OLAP and OLTP operations into a single system.",
+          "supports": "Транзакционные и аналитические запросы к прикладным данным."
+        }
+      ]
+    },
+    {
+      "id": "scalardb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/scalar-labs/scalardb",
+          "quote": "ACID transactions and real-time analytics across diverse databases",
+          "supports": "Координирует операции над несколькими системами хранения."
+        }
+      ]
+    },
+    {
+      "id": "schemahero",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/schemahero/schemahero",
+          "quote": "A Kubernetes operator for declarative database schema management",
+          "supports": "Управляет схемами существующих баз данных через декларативные ресурсы Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "scylla",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/scylladb/scylladb",
+          "quote": "compatible with Apache Cassandra and its API - CQL.",
+          "supports": "Распределённое прикладное хранение."
+        }
+      ]
+    },
+    {
+      "id": "seata",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://seata.apache.org/",
+          "quote": "It helps applications maintain data consistency across services.",
+          "supports": "Транзакционная координация сервисов, работающих со своими хранилищами."
+        }
+      ]
+    }
+  ]
+}

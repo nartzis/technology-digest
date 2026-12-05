@@ -1,0 +1,781 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-046",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T23:27:45.868651+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "agent-evaluation",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк тестирования ИИ-агентов",
+      "proposed_summary_ru": "AWS Labs Agent Evaluation проверяет виртуальных агентов в диалоговых сценариях. Агент-оценщик ведёт разговор с тестируемым агентом и оценивает ответы.",
+      "evidence": [
+        {
+          "url": "https://github.com/awslabs/agent-evaluation",
+          "quote": "orchestrate conversations with your own agent (target) and evaluate the responses",
+          "supports": "README подтверждает двух участников теста и механизм оценки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "evaluation",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает двух участников теста и механизм оценки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "deepeval",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/confident-ai/deepeval",
+          "quote": "metrics such as G-Eval, task completion, answer relevancy, hallucination",
+          "supports": "README подтверждает тесты качества LLM-приложений и оценку выполнения задач."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "evaluation",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поддерживает оценку выполнения задач и качества ответов в агентных сценариях."
+        },
+        {
+          "category_id": "training",
+          "subcategory_id": "evaluation",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Проверена оценка LLM-приложений. Прямая роль в проверке обучения моделей не установлена."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "promptfoo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий оценки ИИ-приложений",
+      "proposed_summary_ru": "Promptfoo тестирует промпты, модели, агентные сценарии и системы RAG. Он прогоняет набор примеров и помогает сравнивать результаты по заданным критериям.",
+      "evidence": [
+        {
+          "url": "https://www.promptfoo.dev/docs/intro/",
+          "quote": "evaluate outputs across many prompts",
+          "supports": "Документация подтверждает матричное сравнение ответов и оценку промптов и RAG."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "evaluation",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает матричное сравнение ответов и оценку промптов и RAG."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ragas",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека оценки LLM-приложений",
+      "proposed_summary_ru": "Ragas измеряет качество ответов LLM-приложений и систем с поиском контекста. Библиотека помогает проводить повторяемые эксперименты с метриками и тестовыми данными.",
+      "evidence": [
+        {
+          "url": "https://docs.ragas.io/en/stable/",
+          "quote": "Ragas is a library that helps you move from",
+          "supports": "Документация подтверждает систематическую оценку LLM-приложений; специально проверенное основание для агентной подрубрики требует сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "evaluation",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает систематическую оценку LLM-приложений; специально проверенное основание для агентной подрубрики требует сверки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "trulens",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий оценки и трассировки ИИ",
+      "proposed_summary_ru": "TruLens записывает трассировки LLM-приложений и агентов и применяет к их работе функции оценки. Это позволяет исследовать отдельные шаги и сравнивать результаты экспериментов.",
+      "evidence": [
+        {
+          "url": "https://www.trulens.org/",
+          "quote": "Evals + tracing for AI agents",
+          "supports": "Официальный сайт прямо подтверждает оценку и трассировку ИИ-агентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "evaluation",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оценка результатов агентных сценариев."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Трассировка шагов агентов, в том числе вызовов MCP."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "llm-guard",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека проверок ввода и вывода LLM",
+      "proposed_summary_ru": "LLM Guard проверяет данные на входе и выходе приложений с языковыми моделями. Библиотека позволяет применять правила фильтрации и обработки чувствительных данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/protectai/llm-guard",
+          "quote": "Output scanners",
+          "supports": "Репозиторий описывает подключаемые проверки входных и выходных данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "guardrail",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает подключаемые проверки входных и выходных данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nemo-guardrails",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека защитных правил для ИИ",
+      "proposed_summary_ru": "NVIDIA NeMo Guardrails добавляет программируемые проверки и ограничения к приложениям на языковых моделях. Их можно применять к входным сообщениям, ответам и действиям агентов.",
+      "evidence": [
+        {
+          "url": "https://docs.nvidia.com/nemo/guardrails/",
+          "quote": "an open-source library for applying programmable safety and security controls",
+          "supports": "Документация подтверждает библиотеку и проверки для диалогов, RAG и агентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "guardrail",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает библиотеку и проверки для диалогов, RAG и агентов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apache-age",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://age.apache.org/",
+          "quote": "model their data as nodes and edges",
+          "supports": "Сайт подтверждает графовое расширение PostgreSQL для хранения сущностей и связей и запросов к ним."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "knowledge-graph",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает графовое расширение PostgreSQL для хранения сущностей и связей и запросов к ним."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "falkordb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "графовая база данных",
+      "proposed_summary_ru": "FalkorDB хранит сущности и связи и выполняет графовые запросы. Проект использует GraphBLAS и поддерживает сценарии графов знаний для GraphRAG.",
+      "evidence": [
+        {
+          "url": "https://github.com/FalkorDB/FalkorDB",
+          "quote": "uses GraphBLAS under the hood for its sparse adjacency matrix graph representation",
+          "supports": "README прямо подтверждает графовую модель и назначение для графов знаний."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "knowledge-graph",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README прямо подтверждает графовую модель и назначение для графов знаний."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "agent2agent",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/a2aproject/A2A",
+          "quote": "communication and interoperability between opaque agentic applications.",
+          "supports": "Репозиторий подтверждает открытый протокол взаимодействия автономных реализаций агентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "protocol",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает открытый протокол взаимодействия автономных реализаций агентов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "modelcontextprotocol",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+          "quote": "an open-source standard for connecting AI applications to external systems.",
+          "supports": "Спецификация подтверждает протокол подключения внешних данных, инструментов и рабочих процессов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "protocol",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Спецификация подтверждает протокол подключения внешних данных, инструментов и рабочих процессов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "haystack",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк оркестрации LLM-приложений",
+      "proposed_summary_ru": "Haystack объединяет поиск и индексирование данных, вызовы моделей и инструменты в модульных конвейерах. Команды используют его для построения RAG-приложений и агентных рабочих процессов.",
+      "evidence": [
+        {
+          "url": "https://github.com/deepset-ai/haystack",
+          "quote": "Use built-in components for retrieval, indexing, tool calling, memory, and evaluation",
+          "supports": "README подтверждает набор компонентов и явное применение в RAG."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "rag",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает набор компонентов и явное применение в RAG."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "llamaindex",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк работы с данными для LLM",
+      "proposed_summary_ru": "LlamaIndex подключает источники данных к приложениям на языковых моделях. Он помогает индексировать документы, находить релевантные фрагменты и передавать их модели в сценариях RAG.",
+      "evidence": [
+        {
+          "url": "https://github.com/run-llama/llama_index",
+          "quote": "LlamaIndex is a \"data framework\" to help you build LLM apps.",
+          "supports": "Репозиторий описывает фреймворк. Оптическое распознавание относится к отдельным инструментам обработки документов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "rag",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает фреймворк. Оптическое распознавание относится к отдельным инструментам обработки документов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "txtai",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/neuml/txtai",
+          "quote": "All-in-one AI framework for semantic search, LLM orchestration and language model workflows",
+          "supports": "README подтверждает фреймворк и содержит примеры RAG на основе семантического поиска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "rag",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает фреймворк и содержит примеры RAG на основе семантического поиска."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "unstructured",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий подготовки документов",
+      "proposed_summary_ru": "Unstructured извлекает и структурирует данные из документов, включая PDF, HTML и Word. Результат можно разбить на фрагменты и передать в конвейер индексирования для RAG.",
+      "evidence": [
+        {
+          "url": "https://github.com/Unstructured-IO/unstructured",
+          "quote": "open-source components for ingesting and pre-processing images and text documents",
+          "supports": "Репозиторий подтверждает входные форматы и подготовку данных для языковых моделей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "rag",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает входные форматы и подготовку данных для языковых моделей."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apache-hbase",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://hbase.apache.org/",
+          "quote": "distributed, and scalable big data store modeled after Google Bigtable.",
+          "supports": "Apache подтверждает распределённое хранилище по модели Bigtable."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Apache подтверждает распределённое хранилище по модели Bigtable."
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "state-and-memory",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальный обзор HBase не описывает применение в роли памяти ИИ-агента."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "mem0",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "слой долговременной памяти ИИ-агентов",
+      "proposed_summary_ru": "Mem0 сохраняет сведения из предыдущих взаимодействий и подбирает релевантный контекст для последующих запросов агента. Приложения подключают память через SDK или API.",
+      "evidence": [
+        {
+          "url": "https://github.com/mem0ai/mem0",
+          "quote": "Drop-in memory infrastructure for AI agents and apps.",
+          "supports": "Репозиторий подтверждает слой памяти агентов и интеграцию через SDK."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "state-and-memory",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает слой памяти агентов и интеграцию через SDK."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "guidance",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/guidance-ai/guidance",
+          "quote": "A JSON schema is actually a context free grammar, and hence it can be used to constrain an LLM using Guidance.",
+          "supports": "README показывает ограничение формата по JSON Schema во время генерации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "structured-output",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README показывает ограничение формата по JSON Schema во время генерации."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "instructor",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека структурированного вывода",
+      "proposed_summary_ru": "Instructor преобразует ответы языковой модели в структурированные данные по заданной схеме. Библиотека проверяет результат и позволяет повторить запрос при ошибке проверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/567-labs/instructor",
+          "quote": "Instructor is focused on one thing - structured extraction.",
+          "supports": "Репозиторий подтверждает структурированное извлечение и описывает проверку ответа."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "structured-output",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает структурированное извлечение и описывает проверку ответа."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "lmql",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "язык программирования запросов к LLM",
+      "proposed_summary_ru": "LMQL описывает запросы к моделям с помощью шаблонов и ограничений на результат. Его среда применяет ограничения при генерации.",
+      "evidence": [
+        {
+          "url": "https://lmql.ai/",
+          "quote": "LLM prompting using types, templates, constraints and an optimizing runtime.",
+          "supports": "Сайт подтверждает ограничения, типы и собственную среду исполнения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "structured-output",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает ограничения, типы и собственную среду исполнения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "outlines",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека структурированной генерации",
+      "proposed_summary_ru": "Outlines ограничивает вывод языковой модели заданным форматом. Приложение может получить ответ, соответствующий схеме, допустимым вариантам или регулярному выражению.",
+      "evidence": [
+        {
+          "url": "https://github.com/dottxt-ai/outlines",
+          "quote": "Our focus is on advancing structured generation technology",
+          "supports": "README подтверждает структурированную генерацию и перечисляет поддерживаемые ограничения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "structured-output",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает структурированную генерацию и перечисляет поддерживаемые ограничения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "lancedb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "векторная база данных",
+      "proposed_summary_ru": "LanceDB хранит векторы, связанные данные и метаданные. Она поддерживает поиск по сходству и полнотекстовый поиск по мультимодальным коллекциям.",
+      "evidence": [
+        {
+          "url": "https://github.com/lancedb/lancedb",
+          "quote": "Support for vector similarity search, full-text search and SQL.",
+          "supports": "Репозиторий подтверждает хранение и индексированный поиск векторов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает хранение и индексированный поиск векторов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "marqo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "поисковая платформа",
+      "proposed_summary_ru": "Marqo объединяет векторный и полнотекстовый поиск. Платформа специализируется на поиске товаров, в том числе по смыслу текста и изображений.",
+      "evidence": [
+        {
+          "url": "https://github.com/marqo-ai/marqo/blob/mainline/RELEASE.md",
+          "quote": "rerank hybrid search results using BM25 or vector closeness scores",
+          "supports": "Репозиторий подтверждает гибридный поиск. В рубрике векторных баз запись отражает векторный индекс поисковой платформы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает гибридный поиск. В рубрике векторных баз запись отражает векторный индекс поисковой платформы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "milvus",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "векторная база данных",
+      "proposed_summary_ru": "Milvus хранит и индексирует векторные представления. Он выполняет поиск по сходству и гибридный поиск, применяемые в рекомендациях и системах RAG.",
+      "evidence": [
+        {
+          "url": "https://milvus.io/docs/agents_overview_restful.md",
+          "quote": "Milvus is an open-source vector database for similarity search, hybrid search, and RAG.",
+          "supports": "Документация подтверждает тип базы и поддерживаемые сценарии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает тип базы и поддерживаемые сценарии."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pgvector",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "расширение PostgreSQL для векторного поиска",
+      "proposed_summary_ru": "pgvector добавляет в PostgreSQL типы векторов и операции сравнения. Расширение позволяет хранить векторные представления вместе с обычными таблицами и искать похожие записи.",
+      "evidence": [
+        {
+          "url": "https://github.com/pgvector/pgvector",
+          "quote": "Open-source vector similarity search for Postgres",
+          "supports": "README подтверждает поиск сходства в PostgreSQL и описывает индексацию."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает поиск сходства в PostgreSQL и описывает индексацию."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "astron-agent",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа агентных рабочих процессов",
+      "proposed_summary_ru": "Astron Agent позволяет создавать рабочие процессы с одним или несколькими ИИ-агентами. В сценарии можно объединять модели, вызовы инструментов и шаги роботизации.",
+      "evidence": [
+        {
+          "url": "https://github.com/iflytek/astron-agent",
+          "quote": "agentic workflow platform for building next-generation SuperAgents.",
+          "supports": "Репозиторий подтверждает агентные рабочие процессы и интеграцию RPA."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает агентные рабочие процессы и интеграцию RPA."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dify",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа агентных приложений",
+      "proposed_summary_ru": "Dify предоставляет визуальный редактор рабочих процессов для приложений на языковых моделях. В сценарии можно объединять агентов, инструменты и получение контекста из документов.",
+      "evidence": [
+        {
+          "url": "https://github.com/langgenius/dify",
+          "quote": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support",
+          "supports": "README подтверждает визуальную оркестрацию, агентные процессы и RAG."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает визуальную оркестрацию, агентные процессы и RAG."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hatchet",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок оркестрации фоновых задач",
+      "proposed_summary_ru": "Hatchet запускает фоновые задачи и рабочие процессы через очередь и управляемых исполнителей. Сохранение состояния позволяет возобновлять многошаговые задачи.",
+      "evidence": [
+        {
+          "url": "https://github.com/hatchet-dev/hatchet",
+          "quote": "An orchestration engine for background tasks, AI agents, and durable workflows",
+          "supports": "README подтверждает задачи, рабочие процессы и агентное применение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает задачи, рабочие процессы и агентное применение."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hive-commons",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оркестратор рабочих процессов агентов разработки",
+      "proposed_summary_ru": "Hive Commons координирует работу ИИ-агентов, которые обслуживают программные репозитории. Платформу можно развернуть в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/hivecommons/hive",
+          "quote": "Deployment guide",
+          "supports": "Официальный репозиторий указывает агентную оркестрацию и развёртывание в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий указывает агентную оркестрацию и развёртывание в Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "inngest",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок выполнения рабочих процессов",
+      "proposed_summary_ru": "Inngest запускает событийные функции и многошаговые рабочие процессы с сохранением состояния. Он берёт на себя планирование и повторное выполнение шагов, в том числе в агентных сценариях.",
+      "evidence": [
+        {
+          "url": "https://github.com/inngest/inngest",
+          "quote": "durable functions replace queues, state management, and scheduling",
+          "supports": "Репозиторий подтверждает устойчивое выполнение функций и управление состоянием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает устойчивое выполнение функций и управление состоянием."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-042",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T23:15:25.458277+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "wa-lang",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "язык программирования",
+      "proposed_summary_ru": "Wa — статически типизированный язык программирования, спроектированный для WebAssembly. Он компилирует код в Wasm и находится на экспериментальной стадии.",
+      "evidence": [
+        {
+          "url": "https://github.com/wa-lang/wa",
+          "quote": "a general-purpose programming language designed for for WebAssembly",
+          "supports": "README прямо подтверждает целевую платформу и стадию проекта."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README прямо подтверждает целевую платформу и стадию проекта."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasmedge-quickjs",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/second-state/wasmedge-quickjs",
+          "quote": "wasmedge_quickjs.wasm example_js/hello.js WasmEdge Runtime",
+          "supports": "README показывает запуск JavaScript через модуль QuickJS в WasmEdge и использование предоставленных хостом ресурсов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README показывает запуск JavaScript через модуль QuickJS в WasmEdge и использование предоставленных хостом ресурсов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "webassembly-language-runtimes-for-python-and-php-by-vmware-labs",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/vmware-labs/webassembly-language-runtimes",
+          "quote": "provides popular language runtimes (Ruby, Python, …) precompiled to WebAssembly",
+          "supports": "README подтверждает предварительно скомпилированные Wasm-сборки сред выполнения языков."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает предварительно скомпилированные Wasm-сборки сред выполнения языков."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "zig",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://ziglang.org/documentation/master/",
+          "quote": "Zig supports building for WebAssembly out of the box.",
+          "supports": "Руководство подтверждает компиляцию Wasm для браузера, Node.js и WASI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Руководство подтверждает компиляцию Wasm для браузера, Node.js и WASI."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "mewz",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "специализированное ядро для WebAssembly",
+      "proposed_summary_ru": "Mewz — unikernel для запуска одного приложения WebAssembly. Модуль связывают с ядром при сборке, а среда предоставляет приложению интерфейсы WASI.",
+      "evidence": [
+        {
+          "url": "https://github.com/mewz-project/mewz",
+          "quote": "a unikernel designed specifically for running Wasm applications and compatible with WASI",
+          "supports": "README подтверждает тип среды и исполнение Wasm-приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает тип среды и исполнение Wasm-приложения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "v8",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://v8.dev/",
+          "quote": "V8 is Google’s open source high-performance JavaScript and WebAssembly engine, written in C++.",
+          "supports": "Сайт подтверждает назначение и реализацию V8, в том числе выполнение Wasm в Chrome и Node.js."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает назначение и реализацию V8, в том числе выполнение Wasm в Chrome и Node.js."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "wamr",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения WebAssembly",
+      "proposed_summary_ru": "WebAssembly Micro Runtime (WAMR) выполняет Wasm-модули на устройствах с ограниченными ресурсами и в других средах. Его можно встраивать в приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/bytecodealliance/wasm-micro-runtime",
+          "quote": "a lightweight standalone WebAssembly (Wasm) runtime",
+          "supports": "README подтверждает компактную автономную среду исполнения для встраиваемых систем и облачных сред."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает компактную автономную среду исполнения для встраиваемых систем и облачных сред."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasm3",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "интерпретатор WebAssembly",
+      "proposed_summary_ru": "Wasm3 — интерпретатор Wasm для встраивания в приложения и устройства. Он выполняет байткод без JIT-компиляции.",
+      "evidence": [
+        {
+          "url": "https://github.com/wasm3/wasm3",
+          "quote": "A fast WebAssembly interpreter",
+          "supports": "Репозиторий описывает интерпретацию и встраивание в существующие проекты."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает интерпретацию и встраивание в существующие проекты."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasmer",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения WebAssembly",
+      "proposed_summary_ru": "Wasmer выполняет модули WebAssembly в изолированных средах. Его можно использовать из командной строки или встроить в приложение через программный интерфейс.",
+      "evidence": [
+        {
+          "url": "https://github.com/wasmerio/wasmer",
+          "quote": "the Wasmer runtime and CLI that power the sandbox experience",
+          "supports": "Репозиторий подтверждает среду, CLI и интерфейсы встраивания. Wasmer Edge является облачным предложением."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает среду, CLI и интерфейсы встраивания. Wasmer Edge является облачным предложением."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasmtime",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения WebAssembly",
+      "proposed_summary_ru": "Wasmtime выполняет Wasm-модули и компоненты. Его можно встраивать в приложения, которым нужно запускать изолированный код через определённые интерфейсы.",
+      "evidence": [
+        {
+          "url": "https://wasmtime.dev/",
+          "quote": "A fast and secure runtime for WebAssembly",
+          "supports": "Официальный сайт подтверждает тип инструмента и архитектуру встраивания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает тип инструмента и архитектуру встраивания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wavm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/WAVM/WAVM",
+          "quote": "a WebAssembly virtual machine, designed for use in non-browser applications.",
+          "supports": "README подтверждает среду выполнения Wasm для небраузерных приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает среду выполнения Wasm для небраузерных приложений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "wazero",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/tetratelabs/wazero",
+          "quote": "the zero dependency WebAssembly runtime for Go developers",
+          "supports": "Репозиторий подтверждает среду WebAssembly для встраивания в приложения Go."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает среду WebAssembly для встраивания в приложения Go."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "ambient",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа разработки многопользовательских игр",
+      "proposed_summary_ru": "Ambient предоставляет инструменты разработки и среду выполнения многопользовательских игр. Платформа использует WebAssembly для выполнения игровой логики.",
+      "evidence": [
+        {
+          "url": "https://github.com/AmbientRun/Ambient",
+          "quote": "an open-source cross-platform runtime and platform for building, deploying and sharing high-performance multiplayer games",
+          "supports": "README подтверждает игровые приложения и использование Wasm."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает игровые приложения и использование Wasm."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dapr-sdk",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/second-state/dapr-sdk-wasmedge",
+          "quote": "An experimental Dapr SDK in Rust. It is designed to run in WasmEdge applications.",
+          "supports": "Репозиторий подтверждает экспериментальную библиотеку Rust, связывающую приложения в WasmEdge с API Dapr."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает экспериментальную библиотеку Rust, связывающую приложения в WasmEdge с API Dapr."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "eunomia-bpf",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий сборки и загрузки eBPF",
+      "proposed_summary_ru": "eunomia-bpf помогает собирать, упаковывать и загружать программы eBPF. Он предоставляет инструменты для приложений WebAssembly, которые используют eBPF через доступные интерфейсы.",
+      "evidence": [
+        {
+          "url": "https://github.com/eunomia-bpf/eunomia-bpf",
+          "quote": "a dynamic loading library/runtime and a compile toolchain framework",
+          "supports": "README подтверждает инструментальную цепочку и прямо описывает использование Wasm для работы с eBPF."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает инструментальную цепочку и прямо описывает использование Wasm для работы с eBPF."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "extism",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система плагинов WebAssembly",
+      "proposed_summary_ru": "Extism позволяет встраивать Wasm-плагины в приложения. SDK хоста запускает плагины, а набор средств разработки помогает им обмениваться данными с приложением через заданный интерфейс.",
+      "evidence": [
+        {
+          "url": "https://github.com/extism/extism",
+          "quote": "Extism Hosts (running the SDK) must execute WebAssembly code",
+          "supports": "README подтверждает модель плагинов, хостовый SDK и требования к Wasm-модулю."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает модель плагинов, хостовый SDK и требования к Wasm-модулю."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "homestar",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения рабочих процессов WebAssembly",
+      "proposed_summary_ru": "Homestar — узел сети Everywhere Computer. Его среда выполняет рабочие процессы на основе функций WebAssembly.",
+      "evidence": [
+        {
+          "url": "https://github.com/ipvm-wg/homestar",
+          "quote": "Homestar is the individual node that makes up the Everywhere Computer network",
+          "supports": "README подтверждает роль узла. Основание считать реализацию узла фреймворком приложений остаётся неясным."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает роль узла. Основание считать реализацию узла фреймворком приложений остаётся неясным."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "metatype",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/metatypedev/metatype",
+          "quote": "Declarative API development platform. Build backend components with WASM, Typescript and Python",
+          "supports": "Репозиторий подтверждает декларативную платформу API и WebAssembly среди поддерживаемых технологий."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает декларативную платформу API и WebAssembly среди поддерживаемых технологий."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "scale",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк плагинов WebAssembly",
+      "proposed_summary_ru": "Scale предоставляет средства разработки и запуска плагинов WebAssembly. Репозиторий описывает плагины на Go, Rust и TypeScript для хостов на Go или TypeScript.",
+      "evidence": [
+        {
+          "url": "https://github.com/loopholelabs/scale",
+          "quote": "Currently, guest plugins can be written in",
+          "supports": "README перечисляет языки плагинов и хостов. Универсальность исходного описания ограничена этими средами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README перечисляет языки плагинов и хостов. Универсальность исходного описания ограничена этими средами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spiderlightning",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "архивированный набор интерфейсов WebAssembly",
+      "proposed_summary_ru": "SpiderLightning определял переносимые интерфейсы WIT для Wasm-приложений, например для хранения состояния и обработки событий. Репозиторий архивирован в июле 2025 года.",
+      "evidence": [
+        {
+          "url": "https://github.com/deislabs/spiderlightning",
+          "quote": "This repository was archived by the owner on Jul 14, 2025.",
+          "supports": "README подтверждает WIT-интерфейсы и дату архивации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "revise",
+          "proposed_role_ru": "Исторический набор прикладных интерфейсов WIT. Репозиторий доступен только для чтения.",
+          "comment": "README подтверждает WIT-интерфейсы и дату архивации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spin",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/spinframework/spin",
+          "quote": "open source developer tool for building and running serverless applications powered by WebAssembly.",
+          "supports": "README подтверждает фреймворк бессерверных приложений и применение Wasmtime."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает фреймворк бессерверных приложений и применение Wasmtime."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "vscode-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реализация WASI для VS Code",
+      "proposed_summary_ru": "vscode-wasm предоставляет WASI для WebAssembly в расширениях VS Code. Системные интерфейсы Wasm-модулей реализуются через хост расширений редактора.",
+      "evidence": [
+        {
+          "url": "https://github.com/microsoft/vscode-wasm",
+          "quote": "uses VS Code's extension host as the implementing API",
+          "supports": "README подтверждает реализацию WASI и слой интеграции с VS Code."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает реализацию WASI и слой интеграции с VS Code."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasix",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "расширение системного интерфейса WASI",
+      "proposed_summary_ru": "WASIX расширяет WASI системными интерфейсами для приложений WebAssembly. Он используется в средах выполнения, поддерживающих эти расширения.",
+      "evidence": [
+        {
+          "url": "https://wasix.org/",
+          "quote": "WASI, EXTENDED.",
+          "supports": "Официальный сайт определяет WASIX как расширение WASI. Основание для категории прикладных фреймворков не подтверждено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт определяет WASIX как расширение WASI. Основание для категории прикладных фреймворков не подтверждено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasm-workers-server",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://github.com/webassemblylabs/wasm-workers-server",
+      "proposed_type": "сервер приложений WebAssembly",
+      "proposed_summary_ru": "Wasm Workers Server запускает бессерверные приложения, собранные из модулей WebAssembly. Каждый модуль обрабатывает запросы к определённому HTTP-адресу. Разработка продолжена в независимом форке сообщества.",
+      "evidence": [
+        {
+          "url": "https://github.com/webassemblylabs/wasm-workers-server",
+          "quote": "The applications are composed by multiple modules called",
+          "supports": "README исходного проекта указывает форк, а README форка подтверждает архитектуру обработки запросов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README исходного проекта указывает форк, а README форка подтверждает архитектуру обработки запросов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasmcloud-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа развёртывания компонентов WebAssembly",
+      "proposed_summary_ru": "wasmCloud развёртывает приложения из компонентов WebAssembly и связывает их с инфраструктурными сервисами. Оператор позволяет управлять такими приложениями в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://wasmcloud.com/",
+          "quote": "Deploy the wasmCloud k8s Operator",
+          "supports": "Сайт подтверждает оператор Kubernetes. README описывает сборку и публикацию Wasm-компонентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает оператор Kubernetes. README описывает сборку и публикацию Wasm-компонентов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasmex",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека выполнения Wasm для Elixir",
+      "proposed_summary_ru": "Wasmex позволяет Elixir-приложениям загружать Wasm-модули и вызывать их функции. Библиотека связывает код Elixir с движком WebAssembly.",
+      "evidence": [
+        {
+          "url": "https://github.com/tessi/wasmex",
+          "quote": "Execute WebAssembly from Elixir",
+          "supports": "Репозиторий подтверждает выполнение Wasm из Elixir."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает выполнение Wasm из Elixir."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "winterjs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "серверная среда исполнения JavaScript",
+      "proposed_summary_ru": "WinterJS запускает JavaScript-обработчики по модели Service Workers. Сервер можно запускать через Wasmer и размещать в Wasmer Edge.",
+      "evidence": [
+        {
+          "url": "https://github.com/wasmerio/winterjs",
+          "quote": "JavaScript server that runs Service Workers scripts",
+          "supports": "Репозиторий подтверждает сервер и модель Service Workers. Wasmer Edge — один из вариантов размещения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает сервер и модель Service Workers. Wasmer Edge — один из вариантов размещения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "genode",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://codeberg.org/genodelabs/genode",
+      "proposed_type": "набор средств разработки операционных систем",
+      "proposed_summary_ru": "Genode OS Framework предоставляет компоненты для построения операционных систем. Основной репозиторий перенесён с GitHub на Codeberg.",
+      "evidence": [
+        {
+          "url": "https://github.com/genodelabs/genode",
+          "quote": "This repository has been migrated to",
+          "supports": "Репозиторий подтверждает перенос. Применение в Wasm-рубрике Edge / Bare Metal в доступных материалах не подтверждено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "edge-bare-metal",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает перенос. Применение в Wasm-рубрике Edge / Bare Metal в доступных материалах не подтверждено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sel4",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "микроядро",
+      "proposed_summary_ru": "seL4 — микроядро, которое отделяет компоненты системы друг от друга и предоставляет базовые механизмы управления потоками, памятью и межпроцессным взаимодействием.",
+      "evidence": [
+        {
+          "url": "https://sel4.systems/",
+          "quote": "The seL4 microkernel",
+          "supports": "Фонд подтверждает роль микроядра. Документация платформ не устанавливает отдельную связь с Wasm."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "edge-bare-metal",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Фонд подтверждает роль микроядра. Документация платформ не устанавливает отдельную связь с Wasm."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "unikraft",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий сборки unikernel",
+      "proposed_summary_ru": "Unikraft собирает приложение с нужными компонентами ОС в специализированный образ для запуска в виртуальной машине. Инструментарий включает библиотеки, систему сборки и поддержку исполнения.",
+      "evidence": [
+        {
+          "url": "https://unikraft.org/guides/internals",
+          "quote": "Unikraft is a unikernel SDK",
+          "supports": "Руководство подтверждает тип SDK. Документация не подтверждает самостоятельную роль продукта в Wasm-рубрике Edge / Bare Metal."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "edge-bare-metal",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Руководство подтверждает тип SDK. Документация не подтверждает самостоятельную роль продукта в Wasm-рубрике Edge / Bare Metal."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

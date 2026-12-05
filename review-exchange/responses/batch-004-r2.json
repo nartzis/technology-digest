@@ -1,0 +1,748 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-004",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T05:40:00.250212+00:00",
+  "completed_at": "2026-12-04T05:44:27.535454+00:00",
+  "results": [
+    {
+      "id": "terranetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллер Kubernetes для управления инфраструктурными ресурсами",
+      "proposed_summary_ru": "Terranetes выполняет операции Terraform или OpenTofu по декларациям в Kubernetes. Команды могут запрашивать инфраструктурные зависимости приложений по заранее заданным правилам.",
+      "evidence": [
+        {
+          "url": "https://github.com/appvia/terranetes-controller",
+          "quote": "The Terranetes Controller manages the lifecycle of an OpenTofu or Terraform resource",
+          "supports": "Подготовка инфраструктуры через Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка инфраструктуры через Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tinkerbell",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система подготовки физических серверов",
+      "proposed_summary_ru": "Tinkerbell автоматизирует подготовку физических серверов. Он запускает процедуры установки после сетевой загрузки или загрузки с ISO и может взаимодействовать с контроллерами управления серверами.",
+      "evidence": [
+        {
+          "url": "https://github.com/tinkerbell/tinkerbell",
+          "quote": "Tinkerbell is a bare metal provisioning engine.",
+          "supports": "Начальная подготовка физических узлов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Начальная подготовка физических узлов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "updatecli",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок декларативных политик обновления файлов",
+      "proposed_summary_ru": "Updatecli проверяет, нужно ли изменить файлы по заданной политике, и применяет обновления. Команды используют его, например, чтобы обновлять версии зависимостей в репозиториях.",
+      "evidence": [
+        {
+          "url": "https://github.com/updatecli/updatecli",
+          "quote": "each Updatecli \"run\" detects if a file needs to be updated using a tailored update policy then apply changes.",
+          "supports": "Автоматизирует сопровождение конфигураций и зависимостей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует сопровождение конфигураций и зависимостей."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vmware-vsphere",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа серверной виртуализации",
+      "proposed_summary_ru": "VMware vSphere позволяет запускать виртуальные машины на физических серверах и управлять ими. В архитектуре центра обработки данных она предоставляет вычислительную среду для гостевых операционных систем.",
+      "evidence": [
+        {
+          "url": "https://www.vmware.com/products/vsphere.html",
+          "quote": "Basic server virtualization for smaller scale environments.",
+          "supports": "Подготовка виртуальной вычислительной инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка виртуальной вычислительной инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "xoap",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа автоматизации подготовки систем",
+      "proposed_summary_ru": "XOAP помогает собирать образы систем и пакеты приложений, создавать конфигурации и запускать сценарии из общей консоли. Эти операции применяются при подготовке серверов и рабочих мест.",
+      "evidence": [
+        {
+          "url": "https://xoap.io/",
+          "quote": "building images, configurations, packages and scripted actions from one console.",
+          "supports": "Подготовка образов и настройка систем."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка образов и настройка систем."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "alibaba-cloud-container-registry-acr",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/en/product/container-registry",
+          "quote": "Allows you to easily scan the image security status",
+          "supports": "Управляемый реестр образов с проверкой безопасности."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемый реестр образов с проверкой безопасности."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "amazon-elastic-container-registry-ecr",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый реестр контейнерных образов и артефактов OCI",
+      "proposed_summary_ru": "Amazon ECR хранит контейнерные образы и совместимые артефакты OCI. Системы сборки публикуют их в реестре, а среды выполнения загружают при развёртывании.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html",
+          "quote": "Docker images, Open Container Initiative (OCI) images, and OCI compatible artifacts",
+          "supports": "Хранение и доставка образов в AWS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и доставка образов в AWS."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "azure-registry",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый реестр контейнерных образов и артефактов",
+      "proposed_summary_ru": "Azure Container Registry хранит контейнерные образы и связанные артефакты. Системы сборки публикуют их, а среды запуска загружают при развёртывании.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro",
+          "quote": "Azure Container Registry is a managed registry service",
+          "supports": "Реестр между сборкой и развёртыванием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Реестр между сборкой и развёртыванием."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "distribution",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер реестра и библиотеки для распространения артефактов OCI",
+      "proposed_summary_ru": "Distribution реализует сервер реестра по спецификации OCI Distribution. Клиенты публикуют и загружают образы и другие артефакты через API реестра.",
+      "evidence": [
+        {
+          "url": "https://github.com/distribution/distribution",
+          "quote": "An implementation of the",
+          "supports": "Реализация API реестра OCI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Реализация API реестра OCI."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dragonfly",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система одноранговой доставки образов и других данных",
+      "proposed_summary_ru": "Dragonfly ускоряет скачивание образов и других артефактов, распределяя передачу данных между узлами. В цепочке доставки он разгружает исходный реестр или хранилище.",
+      "evidence": [
+        {
+          "url": "https://github.com/dragonflyoss/dragonfly",
+          "quote": "data distribution and acceleration powered by P2P technology",
+          "supports": "Ускоряет доставку содержимого реестра к потребителям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Ускоряет доставку содержимого реестра к потребителям."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "harbor",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реестр контейнерных образов и артефактов OCI",
+      "proposed_summary_ru": "Harbor хранит контейнерные образы и артефакты OCI, управляет доступом и проверяет образы на уязвимости. Системы доставки публикуют артефакты в реестре, а среды запуска получают их оттуда.",
+      "evidence": [
+        {
+          "url": "https://github.com/goharbor/harbor",
+          "quote": "container registry to manage container images and other OCI artifacts",
+          "supports": "Реестр с проверками безопасности."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Реестр с проверками безопасности."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ibm-cloud-container-registry",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый частный реестр контейнерных образов",
+      "proposed_summary_ru": "IBM Cloud Container Registry хранит контейнерные образы и позволяет делиться ими с пользователями учётной записи IBM Cloud. Среда развёртывания загружает нужные образы из этого реестра.",
+      "evidence": [
+        {
+          "url": "https://cloud.ibm.com/docs/Registry?topic=Registry-getting-started",
+          "quote": "provides a multi-tenant private image",
+          "supports": "Хранение и доставка образов в IBM Cloud."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и доставка образов в IBM Cloud."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "jfrog-artifactory",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "универсальный репозиторий программных артефактов",
+      "proposed_summary_ru": "JFrog Artifactory хранит пакеты и результаты сборки. Инструменты сборки получают из него зависимости и публикуют готовые артефакты для дальнейшей доставки.",
+      "evidence": [
+        {
+          "url": "https://jfrog.com/artifactory/",
+          "quote": "your build tools or package managers will be configured to resolve dependencies from your Artifactory repositories",
+          "supports": "Хранение артефактов на пути от сборки к развёртыванию."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение артефактов на пути от сборки к развёртыванию."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kraken",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "одноранговая система распространения контейнерных образов",
+      "proposed_summary_ru": "Kraken распределяет загрузку образов между узлами. Он может работать как слой доставки для существующего контейнерного реестра.",
+      "evidence": [
+        {
+          "url": "https://github.com/uber/kraken",
+          "quote": "Kraken is a P2P-powered Docker registry",
+          "supports": "Распространяет образы между узлами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распространяет образы между узлами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "quay",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый реестр контейнерных образов",
+      "proposed_summary_ru": "Quay.io хранит контейнерные образы в публичных и частных репозиториях. Системы сборки публикуют образы, а среды развёртывания загружают их из реестра.",
+      "evidence": [
+        {
+          "url": "https://www.redhat.com/en/technologies/cloud-computing/quay",
+          "quote": "Red Hat Quay.io is a fully-managed hosted container image registry",
+          "supports": "Управляемый реестр между сборкой и развёртыванием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемый реестр между сборкой и развёртыванием."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spegel",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "локальное зеркало реестра OCI для кластера Kubernetes",
+      "proposed_summary_ru": "Spegel позволяет узлам Kubernetes получать образы, уже загруженные другими узлами того же кластера. Узлы используют общий кэш образов без отдельного постоянного хранилища реестра.",
+      "evidence": [
+        {
+          "url": "https://github.com/spegel-org/spegel",
+          "quote": "Spegel, mirror in Swedish, is a stateless cluster local OCI registry mirror.",
+          "supports": "Ускоряет доставку образов внутри кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Ускоряет доставку образов внутри кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "zot",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реестр образов и артефактов OCI",
+      "proposed_summary_ru": "zot хранит контейнерные образы и другие артефакты OCI. Клиенты публикуют и скачивают их через API OCI Distribution.",
+      "evidence": [
+        {
+          "url": "https://github.com/project-zot/zot",
+          "quote": "vendor-neutral OCI-native container image/artifact registry",
+          "supports": "Хранение и доставка артефактов по спецификации OCI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и доставка артефактов по спецификации OCI."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "airlock",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.airlock.com/",
+          "quote": "Kombiniert Web Application Firewall (WAF) und API Security Gateway",
+          "supports": "Защита приложений и API в серии Airlock. Цитата подтверждает функции Gateway."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита приложений и API в серии Airlock. Цитата подтверждает функции Gateway."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "alcide",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В официальной организации github.com/alcideio найдено несколько продуктов, включая Advisor и сканеры. Их описания подтверждают историческую связь с безопасностью Kubernetes, но не устанавливают состав платформы Alcide и её текущий статус."
+        }
+      ],
+      "comment": "В официальной организации github.com/alcideio найдено несколько продуктов, включая Advisor и сканеры. Их описания подтверждают историческую связь с безопасностью Kubernetes, но не устанавливают состав платформы Alcide и её текущий статус."
+    },
+    {
+      "id": "apiclarity",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент анализа трафика API",
+      "proposed_summary_ru": "APIClarity анализирует наблюдаемый трафик API, восстанавливает описание интерфейса и отмечает расхождения и риски. Он работает рядом с развёрнутыми приложениями, используя данные об их запросах.",
+      "evidence": [
+        {
+          "url": "https://github.com/openclarity/apiclarity",
+          "quote": "capture and analyze API traffic",
+          "supports": "Наблюдает за доступными API и помогает выявлять риски."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Наблюдает за доступными API и помогает выявлять риски."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apolicy",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт https://www.apolicy.io/ не дал доступного описания продукта. В официальных материалах Aqua, проверенных по адресу https://www.aquasec.com/news/, не удалось подтвердить, какие функции и статус относятся именно к Apolicy."
+        }
+      ],
+      "comment": "Сайт https://www.apolicy.io/ не дал доступного описания продукта. В официальных материалах Aqua, проверенных по адресу https://www.aquasec.com/news/, не удалось подтвердить, какие функции и статус относятся именно к Apolicy."
+    },
+    {
+      "id": "aqua",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа защиты облачных приложений",
+      "proposed_summary_ru": "Aqua проверяет образы перед развёртыванием и наблюдает за рабочими нагрузками после запуска. Платформа может применять правила защиты в средах контейнеров и Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://www.aquasec.com/",
+          "quote": "It evaluates images before deployment, observes workloads in production and enforces policy at runtime",
+          "supports": "Защита образов и работающих нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита образов и работающих нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "armo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа безопасности облачных приложений",
+      "proposed_summary_ru": "ARMO связывает сведения об уязвимостях с данными о работающих приложениях. Команда использует этот контекст для оценки рисков и защиты облачных нагрузок.",
+      "evidence": [
+        {
+          "url": "https://www.armosec.io",
+          "quote": "Detect, contextualize and remediate cloud risks across clouds",
+          "supports": "Оценка рисков с учётом поведения работающих приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оценка рисков с учётом поведения работающих приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "aserto",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис управления авторизацией приложений",
+      "proposed_summary_ru": "Aserto помогает централизованно управлять правилами доступа приложений. API и микросервисы используют эти правила для принятия решений о доступе.",
+      "evidence": [
+        {
+          "url": "https://www.aserto.com/",
+          "quote": "managing access across applications",
+          "supports": "Политики доступа на уровне приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Политики доступа на уровне приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "authelia",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/authelia/authelia",
+          "quote": "providing two-factor authentication and single sign-on (SSO) for your applications via a web portal",
+          "supports": "Поддерживает вход пользователей в веб-приложения и контроль запросов через обратный прокси."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поддерживает вход пользователей в веб-приложения и контроль запросов через обратный прокси."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "authentik",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "поставщик удостоверений и единого входа",
+      "proposed_summary_ru": "authentik организует вход пользователей в приложения через общую службу удостоверений. Приложения подключаются к ней через SAML, OpenID Connect или другие поддерживаемые протоколы.",
+      "evidence": [
+        {
+          "url": "https://github.com/goauthentik/authentik",
+          "quote": "Identity Provider (IdP) for modern SSO",
+          "supports": "Аутентификация и единый вход."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аутентификация и единый вход."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bank-vaults",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов эксплуатации Vault",
+      "proposed_summary_ru": "Bank-Vaults автоматизирует инициализацию, разблокировку и конфигурацию Vault. В Kubernetes компоненты набора помогают сопровождать Vault и передавать секреты рабочим нагрузкам.",
+      "evidence": [
+        {
+          "url": "https://github.com/bank-vaults/bank-vaults",
+          "quote": "A CLI tool to init, unseal and configure Vault",
+          "supports": "Автоматизация эксплуатации хранилища секретов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизация эксплуатации хранилища секретов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "black-duck",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "анализатор состава программного обеспечения",
+      "proposed_summary_ru": "Black Duck SCA определяет сторонние компоненты и их версии в программном обеспечении. Команды используют результаты в процессе сборки и выпуска для проверки уязвимостей и лицензий.",
+      "evidence": [
+        {
+          "url": "https://www.blackduck.com/software-composition-analysis-tools/black-duck-sca.html",
+          "quote": "component and version verification for dynamic and transitive dependencies",
+          "supports": "Анализ зависимостей при сборке и выпуске."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Анализ зависимостей при сборке и выпуске."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bloombase",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "шлюз шифрования данных в хранилищах",
+      "proposed_summary_ru": "Bloombase StoreSafe защищает данные в системах хранения с помощью шифрования. Он применяется на уровне инфраструктуры хранения для защиты данных в покое.",
+      "evidence": [
+        {
+          "url": "https://www.bloombase.com",
+          "quote": "Bloombase StoreSafe Intelligent Storage Firewall",
+          "supports": "Шифрование данных на уровне систем хранения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Шифрование данных на уровне систем хранения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bouncy-castle",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "семейство криптографических библиотек",
+      "proposed_summary_ru": "Bouncy Castle предоставляет криптографические библиотеки для Java и .NET. Разработчики используют их внутри приложений для шифрования, подписей и работы с сертификатами. Отдельные модули выпускаются в версиях FIPS.",
+      "evidence": [
+        {
+          "url": "https://www.bouncycastle.org/",
+          "quote": "Java, Java FIPS, Java LTS, C# .NET, C# .NET FIPS",
+          "supports": "Криптографические операции в приложениях."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Криптографические операции в приложениях."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

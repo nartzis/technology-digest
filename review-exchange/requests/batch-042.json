@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-042",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "wa-lang",
+    "wasmedge-quickjs",
+    "webassembly-language-runtimes-for-python-and-php-by-vmware-labs",
+    "zig",
+    "mewz",
+    "v8",
+    "wamr",
+    "wasm3",
+    "wasmer",
+    "wasmtime",
+    "wavm",
+    "wazero",
+    "ambient",
+    "dapr-sdk",
+    "eunomia-bpf",
+    "extism",
+    "homestar",
+    "metatype",
+    "scale",
+    "spiderlightning",
+    "spin",
+    "vscode-wasm",
+    "wasix",
+    "wasm-workers-server",
+    "wasmcloud-wasm",
+    "wasmex",
+    "winterjs",
+    "genode",
+    "sel4",
+    "unikraft"
+  ],
+  "cards": [
+    {
+      "id": "wa-lang",
+      "source_name": "Wa-lang",
+      "current": {
+        "display_name": "Wa-lang",
+        "homepage_url": "https://wa-lang.github.io/",
+        "type": "язык или инструментальная цепочка для WebAssembly",
+        "summary_ru": "Дизайн для WebAssembly",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wa-lang.github.io/",
+        "repository_url": "https://github.com/wa-lang/wa",
+        "cncf_status": null,
+        "original_text": "Design for WebAssembly",
+        "fact_source": "https://wa-lang.github.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Wa-lang",
+            "homepage_url": "https://wa-lang.github.io/",
+            "repository_url": "https://github.com/wa-lang/wa"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasmedge-quickjs",
+      "source_name": "WasmEdge-Quickjs",
+      "current": {
+        "display_name": "WasmEdge-Quickjs",
+        "homepage_url": "https://github.com/second-state/wasmedge-quickjs",
+        "type": "JavaScript-движок для WasmEdge",
+        "summary_ru": "WasmEdge-QuickJS добавляет интерпретацию JavaScript в среду WasmEdge на основе QuickJS. Проект позволяет запускать JS-код внутри изолированного WebAssembly runtime и использовать возможности хоста через предоставленные интерфейсы.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/second-state/wasmedge-quickjs",
+        "repository_url": "https://github.com/second-state/wasmedge-quickjs",
+        "cncf_status": null,
+        "original_text": "Scripting languages that support Wasm",
+        "fact_source": "https://github.com/second-state/wasmedge-quickjs",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WasmEdge-Quickjs",
+            "homepage_url": "https://github.com/second-state/wasmedge-quickjs",
+            "repository_url": "https://github.com/second-state/wasmedge-quickjs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "webassembly-language-runtimes-for-python-and-php-by-vmware-labs",
+      "source_name": "WebAssembly Language runtimes for Python and PHP by VMware Labs",
+      "current": {
+        "display_name": "WebAssembly Language runtimes for Python and PHP by VMware Labs",
+        "homepage_url": "https://wasmlabs.dev/projects/wasm-language-runtimes/",
+        "type": "сборки языковых интерпретаторов для WebAssembly",
+        "summary_ru": "WebAssembly Language Runtimes переносит интерпретаторы Python, PHP и других языков в Wasm-модули. Такие сборки позволяют запускать привычные сценарии в изолированных средах WebAssembly без отдельной установки языкового runtime на хост.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://wasmlabs.dev/projects/wasm-language-runtimes/",
+        "repository_url": "https://github.com/vmware-labs/webassembly-language-runtimes",
+        "cncf_status": null,
+        "original_text": "Scripting languages that support Wasm",
+        "fact_source": "https://wasmlabs.dev/projects/wasm-language-runtimes/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WebAssembly Language runtimes for Python and PHP by VMware Labs",
+            "homepage_url": "https://wasmlabs.dev/projects/wasm-language-runtimes/",
+            "repository_url": "https://github.com/vmware-labs/webassembly-language-runtimes"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "zig",
+      "source_name": "Zig",
+      "current": {
+        "display_name": "Zig",
+        "homepage_url": "https://ziglang.org/",
+        "type": "компилируемый системный язык с поддержкой WebAssembly",
+        "summary_ru": "Zig предназначен для системного программирования с явным управлением ресурсами и кросс-компиляцией. Цель WebAssembly позволяет собирать Zig-код и связывать его с существующими C-библиотеками для выполнения в Wasm-средах.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://ziglang.org/",
+        "repository_url": "https://github.com/ziglang/zig",
+        "cncf_status": null,
+        "original_text": "Compiled language to Wasm",
+        "fact_source": "https://ziglang.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Zig",
+            "homepage_url": "https://ziglang.org/",
+            "repository_url": "https://github.com/ziglang/zig"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mewz",
+      "source_name": "Mewz",
+      "current": {
+        "display_name": "Mewz",
+        "homepage_url": "https://github.com/mewz-project/",
+        "type": "среда выполнения WebAssembly",
+        "summary_ru": "mewz-project имеет 10 доступных репозиториев. Следуйте их коду на GitHub.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/mewz-project/",
+        "repository_url": "https://github.com/mewz-project/mewz",
+        "cncf_status": null,
+        "original_text": "mewz-project has 10 repositories available. Follow their code on GitHub.",
+        "fact_source": "https://github.com/mewz-project/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mewz",
+            "homepage_url": "https://github.com/mewz-project/",
+            "repository_url": "https://github.com/mewz-project/mewz"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "source_name": "V8",
+      "current": {
+        "display_name": "V8",
+        "homepage_url": "https://v8.dev/",
+        "type": "среда выполнения WebAssembly",
+        "summary_ru": "V8 — это высокопроизводительный движок JavaScript и WebAssembly от Google с открытым исходным кодом, написанный на C++.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://v8.dev/",
+        "repository_url": "https://github.com/v8/v8",
+        "cncf_status": null,
+        "original_text": "V8 is Google’s open source high-performance JavaScript and WebAssembly engine, written in C++.",
+        "fact_source": "https://v8.dev/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "V8",
+            "homepage_url": "https://v8.dev/",
+            "repository_url": "https://github.com/v8/v8"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wamr",
+      "source_name": "WAMR",
+      "current": {
+        "display_name": "WAMR",
+        "homepage_url": "https://github.com/bytecodealliance/wasm-micro-runtime",
+        "type": "среда выполнения WebAssembly",
+        "summary_ru": "Среда выполнения WebAssembly Micro (WAMR).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/bytecodealliance/wasm-micro-runtime",
+        "repository_url": "https://github.com/bytecodealliance/wasm-micro-runtime",
+        "cncf_status": null,
+        "original_text": "WebAssembly Micro Runtime (WAMR).",
+        "fact_source": "https://github.com/wasm-micro-runtime/wasm-micro-runtime",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WAMR",
+            "homepage_url": "https://github.com/bytecodealliance/wasm-micro-runtime",
+            "repository_url": "https://github.com/bytecodealliance/wasm-micro-runtime"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasm3",
+      "source_name": "wasm3",
+      "current": {
+        "display_name": "wasm3",
+        "homepage_url": "https://github.com/wasm3/wasm3",
+        "type": "среда выполнения WebAssembly",
+        "summary_ru": "🚀 Быстрый интерпретатор WebAssembly и самая универсальная среда выполнения WASM.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/wasm3/wasm3",
+        "repository_url": "https://github.com/wasm3/wasm3",
+        "cncf_status": null,
+        "original_text": "🚀 A fast WebAssembly interpreter and the most universal WASM runtime",
+        "fact_source": "https://github.com/wasm3/wasm3",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "wasm3",
+            "homepage_url": "https://github.com/wasm3/wasm3",
+            "repository_url": "https://github.com/wasm3/wasm3"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasmer",
+      "source_name": "Wasmer",
+      "current": {
+        "display_name": "Wasmer",
+        "homepage_url": "https://wasmer.io",
+        "type": "среда выполнения WebAssembly",
+        "summary_ru": "Запускайте свои приложения в облегченных песочницах WebAssembly: локально или в нашем облаке. Развертывайте и масштабируйте приложения и агенты искусственного интеллекта на Wasmer Edge. Начните бесплатно.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wasmer.io",
+        "repository_url": "https://github.com/wasmerio/wasmer",
+        "cncf_status": null,
+        "original_text": "Run your apps in lightweight WebAssembly sandboxes: locally or on our cloud. Deploy and scale apps and AI agents on Wasmer Edge. Start for free.",
+        "fact_source": "https://wasmer.io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Wasmer",
+            "homepage_url": "https://wasmer.io",
+            "repository_url": "https://github.com/wasmerio/wasmer"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasmtime",
+      "source_name": "Wasmtime",
+      "current": {
+        "display_name": "Wasmtime",
+        "homepage_url": "https://wasmtime.dev/",
+        "type": "среда выполнения WebAssembly",
+        "summary_ru": "Облегченная среда выполнения WebAssembly, быстрая, безопасная и соответствующая стандартам.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wasmtime.dev/",
+        "repository_url": "https://github.com/bytecodealliance/wasmtime",
+        "cncf_status": null,
+        "original_text": "A lightweight WebAssembly runtime that is fast, secure, and standards-compliant",
+        "fact_source": "https://github.com/bytecodealliance/wasmtime",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Wasmtime",
+            "homepage_url": "https://wasmtime.dev/",
+            "repository_url": "https://github.com/bytecodealliance/wasmtime"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wavm",
+      "source_name": "WAVM",
+      "current": {
+        "display_name": "WAVM",
+        "homepage_url": "https://wavm.github.io/",
+        "type": "среда выполнения WebAssembly",
+        "summary_ru": "WAVM — это виртуальная машина WebAssembly, предназначенная для использования в небраузерных приложениях.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wavm.github.io/",
+        "repository_url": "https://github.com/WAVM/WAVM",
+        "cncf_status": null,
+        "original_text": "WAVM is a WebAssembly virtual machine, designed for use in non-browser applications.",
+        "fact_source": "https://wavm.github.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WAVM",
+            "homepage_url": "https://wavm.github.io/",
+            "repository_url": "https://github.com/WAVM/WAVM"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wazero",
+      "source_name": "Wazero",
+      "current": {
+        "display_name": "Wazero",
+        "homepage_url": "https://wazero.io/",
+        "type": "среда выполнения WebAssembly",
+        "summary_ru": "wazero: среда выполнения WebAssembly с нулевой зависимостью для разработчиков Go",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wazero.io/",
+        "repository_url": "https://github.com/tetratelabs/wazero",
+        "cncf_status": null,
+        "original_text": "wazero: the zero dependency WebAssembly runtime for Go developers",
+        "fact_source": "https://github.com/wazero/wazero",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Wazero",
+            "homepage_url": "https://wazero.io/",
+            "repository_url": "https://github.com/tetratelabs/wazero"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ambient",
+      "source_name": "Ambient",
+      "current": {
+        "display_name": "Ambient",
+        "homepage_url": "https://www.ambient.run/",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Движок многопользовательской игры",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.ambient.run/",
+        "repository_url": "https://github.com/AmbientRun/Ambient",
+        "cncf_status": null,
+        "original_text": "The multiplayer game engine",
+        "fact_source": "https://ambient.run/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Ambient",
+            "homepage_url": "https://www.ambient.run/",
+            "repository_url": "https://github.com/AmbientRun/Ambient"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dapr-sdk",
+      "source_name": "Dapr SDK",
+      "current": {
+        "display_name": "Dapr SDK",
+        "homepage_url": "https://github.com/second-state/dapr-sdk-wasmedge",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Экспериментальный Dapr SDK на Rust. Он предназначен для работы в приложениях WasmEdge.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/second-state/dapr-sdk-wasmedge",
+        "repository_url": "https://github.com/second-state/dapr-sdk-wasmedge",
+        "cncf_status": null,
+        "original_text": "An experimental Dapr SDK in Rust. It is designed to run in WasmEdge applications.",
+        "fact_source": "https://github.com/second-state/dapr-sdk-wasmedge",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dapr SDK",
+            "homepage_url": "https://github.com/second-state/dapr-sdk-wasmedge",
+            "repository_url": "https://github.com/second-state/dapr-sdk-wasmedge"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "eunomia-bpf",
+      "source_name": "eunomia-bpf",
+      "current": {
+        "display_name": "eunomia-bpf",
+        "homepage_url": "https://eunomia.dev/",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Сообщество систем с открытым исходным кодом, создающее ориентированные на производство системы и продвигающее исследования в области eBPF, программируемых сред выполнения, агентов искусственного интеллекта, систем графических процессоров и практических системных инструментов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://eunomia.dev/",
+        "repository_url": "https://github.com/eunomia-bpf/eunomia-bpf",
+        "cncf_status": null,
+        "original_text": "An open-source systems community building production-oriented systems and advancing research on eBPF, programmable runtimes, AI agents, GPU systems, and practical systems tooling.",
+        "fact_source": "https://eunomia.dev/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "eunomia-bpf",
+            "homepage_url": "https://eunomia.dev/",
+            "repository_url": "https://github.com/eunomia-bpf/eunomia-bpf"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "extism",
+      "source_name": "Extism",
+      "current": {
+        "display_name": "Extism",
+        "homepage_url": "https://extism.org",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Extism — это универсальная система плагинов с открытым исходным кодом. Распространите все программное обеспечение повсюду! Работает на базе WebAssembly.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://extism.org",
+        "repository_url": "https://github.com/extism/extism",
+        "cncf_status": null,
+        "original_text": "Extism is the open source, universal plug-in system. Extend all the software everywhere! Powered by WebAssembly.",
+        "fact_source": "https://extism.org",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Extism",
+            "homepage_url": "https://extism.org",
+            "repository_url": "https://github.com/extism/extism"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "homestar",
+      "source_name": "homestar",
+      "current": {
+        "display_name": "homestar",
+        "homepage_url": "https://github.com/ipvm-wg/homestar",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Homestar — это отдельный узел, составляющий сеть Everywhere Computer (аналогично тому, как IPFS Kubo, Iroh, Nabu или другие узлы реализации составляют сеть IPFS). Он написан на Rust и предназначен для обеспечения производительности и возможности компоновки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/ipvm-wg/homestar",
+        "repository_url": "https://github.com/ipvm-wg/homestar",
+        "cncf_status": null,
+        "original_text": "Homestar is the individual node that makes up the Everywhere Computer network (similar to how IPFS Kubo, Iroh, Nabu, or other implementation nodes make up the IPFS network). It's written in Rust and is designed for performance and composability.",
+        "fact_source": "https://github.com/ipvm-wg/homestar",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "homestar",
+            "homepage_url": "https://github.com/ipvm-wg/homestar",
+            "repository_url": "https://github.com/ipvm-wg/homestar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "metatype",
+      "source_name": "Metatype",
+      "current": {
+        "display_name": "Metatype",
+        "homepage_url": "https://metatype.dev",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Платформа разработки декларативного API. Создавайте серверные компоненты с помощью WASM, Typescript и Python, независимо от того, где и как находятся ваши (устаревшие) системы.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://metatype.dev",
+        "repository_url": "https://github.com/metatypedev/metatype",
+        "cncf_status": null,
+        "original_text": "Declarative API development platform. Build backend components with WASM, Typescript and Python, no matter where and how your (legacy) systems are.",
+        "fact_source": "https://metatype.dev",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Metatype",
+            "homepage_url": "https://metatype.dev",
+            "repository_url": "https://github.com/metatypedev/metatype"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "source_name": "Scale",
+      "current": {
+        "display_name": "Scale",
+        "homepage_url": "https://scale.sh/",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Платформа для создания высокопроизводительных систем плагинов в любом приложении на базе WebAssembly.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://scale.sh/",
+        "repository_url": "https://github.com/loopholelabs/scale",
+        "cncf_status": null,
+        "original_text": "A framework for building high-performance plugin systems into any application, powered by WebAssembly.",
+        "fact_source": "https://github.com/loopholelabs/scale",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Scale",
+            "homepage_url": "https://scale.sh/",
+            "repository_url": "https://github.com/loopholelabs/scale"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spiderlightning",
+      "source_name": "SpiderLightning",
+      "current": {
+        "display_name": "SpiderLightning",
+        "homepage_url": "https://deislabs.github.io/spiderlightning/",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Набор определений WIT и связанных с ними реализаций, которые позволяют разработчикам приложений работать быстрее и требуют меньше знаний о среде, в которой они работают.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://deislabs.github.io/spiderlightning/",
+        "repository_url": "https://github.com/deislabs/spiderlightning",
+        "cncf_status": null,
+        "original_text": "A set of WIT definitions and associated implementations to enable app developers to work at a faster pace and require less knowledge of the environment in which they are executing.",
+        "fact_source": "https://deislabs.github.io/spiderlightning/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SpiderLightning",
+            "homepage_url": "https://deislabs.github.io/spiderlightning/",
+            "repository_url": "https://github.com/deislabs/spiderlightning"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spin",
+      "source_name": "Spin",
+      "current": {
+        "display_name": "Spin",
+        "homepage_url": "https://spinframework.dev",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Spin — это платформа для создания бессерверных приложений в WebAssembly.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://spinframework.dev",
+        "repository_url": "https://github.com/spinframework/spin",
+        "cncf_status": "sandbox",
+        "original_text": "Spin is a framework for building serverless applications in WebAssembly.",
+        "fact_source": "https://spinframework.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Spin",
+            "homepage_url": "https://spinframework.dev",
+            "repository_url": "https://github.com/spinframework/spin"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vscode-wasm",
+      "source_name": "vscode-wasm",
+      "current": {
+        "display_name": "vscode-wasm",
+        "homepage_url": "https://github.com/microsoft/vscode-wasm",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Реализация WASI, которая использует хост расширения VS Code в качестве реализующего API.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/microsoft/vscode-wasm",
+        "repository_url": "https://github.com/microsoft/vscode-wasm",
+        "cncf_status": null,
+        "original_text": "A WASI implementation that uses VS Code's extension host as the implementing API",
+        "fact_source": "https://github.com/microsoft/vscode-wasm",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "vscode-wasm",
+            "homepage_url": "https://github.com/microsoft/vscode-wasm",
+            "repository_url": "https://github.com/microsoft/vscode-wasm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasix",
+      "source_name": "WASIX",
+      "current": {
+        "display_name": "WASIX",
+        "homepage_url": "https://wasix.org/",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Системный интерфейс WebAssembly.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wasix.org/",
+        "repository_url": "https://github.com/wasix-org/wasix-witx",
+        "cncf_status": null,
+        "original_text": "WebAssembly System Interface.",
+        "fact_source": "https://github.com/wasix-org/wasix-witx",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WASIX",
+            "homepage_url": "https://wasix.org/",
+            "repository_url": "https://github.com/wasix-org/wasix-witx"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasm-workers-server",
+      "source_name": "Wasm Workers Server",
+      "current": {
+        "display_name": "Wasm Workers Server",
+        "homepage_url": "https://workers.wasmlabs.dev/",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "🚀 Разрабатывайте и запускайте бессерверные приложения на WebAssembly.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://workers.wasmlabs.dev/",
+        "repository_url": "https://github.com/vmware-labs/wasm-workers-server",
+        "cncf_status": null,
+        "original_text": "🚀 Develop and run serverless applications on WebAssembly",
+        "fact_source": "https://github.com/vmware-labs/wasm-workers-server",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Wasm Workers Server",
+            "homepage_url": "https://workers.wasmlabs.dev/",
+            "repository_url": "https://github.com/vmware-labs/wasm-workers-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasmcloud-wasm",
+      "source_name": "wasmCloud (Wasm)",
+      "current": {
+        "display_name": "wasmCloud (Wasm)",
+        "homepage_url": "https://wasmcloud.com/",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "WasmCloud — это ведущая платформа приложений WebAssembly для групп разработчиков платформ — приложения Sandbox Vibe, функции, агенты, триггеры, приложения и многое другое в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wasmcloud.com/",
+        "repository_url": "https://github.com/wasmCloud/wasmCloud",
+        "cncf_status": null,
+        "original_text": "wasmCloud is the leading WebAssembly application platform for platform engineering teams — Sandbox Vibe Coded Apps, Functions, Agents, Triggers, Apps, and more on Kubernetes.",
+        "fact_source": "https://wasmcloud.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "wasmCloud (Wasm)",
+            "homepage_url": "https://wasmcloud.com/",
+            "repository_url": "https://github.com/wasmCloud/wasmCloud"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasmex",
+      "source_name": "Wasmex",
+      "current": {
+        "display_name": "Wasmex",
+        "homepage_url": "https://github.com/tessi/wasmex",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Запустите WebAssembly из Elixir.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/tessi/wasmex",
+        "repository_url": "https://github.com/tessi/wasmex",
+        "cncf_status": null,
+        "original_text": "Execute WebAssembly from Elixir.",
+        "fact_source": "https://github.com/tessi/wasmex",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Wasmex",
+            "homepage_url": "https://github.com/tessi/wasmex",
+            "repository_url": "https://github.com/tessi/wasmex"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "winterjs",
+      "source_name": "WinterJS",
+      "current": {
+        "display_name": "WinterJS",
+        "homepage_url": "https://wasmer.io/wasmer/winterjs",
+        "type": "каркас для разработки WebAssembly-приложений",
+        "summary_ru": "Среда выполнения JavaScript, которая переносит JavaScript в Wasmer Edge. Запустите wasmer/winterjs с помощью Wasmer или разверните его в Wasmer Edge — wasmer/winterjs",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wasmer.io/wasmer/winterjs",
+        "repository_url": "https://github.com/wasmerio/winterjs",
+        "cncf_status": null,
+        "original_text": "The JavaScript runtime that brings JavaScript to Wasmer Edge. Run wasmer/winterjs with Wasmer or deploy it to Wasmer Edge - wasmer/winterjs",
+        "fact_source": "https://wasmer.io/wasmer/winterjs",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WinterJS",
+            "homepage_url": "https://wasmer.io/wasmer/winterjs",
+            "repository_url": "https://github.com/wasmerio/winterjs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "genode",
+      "source_name": "Genode",
+      "current": {
+        "display_name": "Genode",
+        "homepage_url": "https://genode.org/",
+        "type": "платформа WebAssembly для edge или аппаратных устройств",
+        "summary_ru": "Genode OS Framework (перенесено на https://codeberg.org/genodelabs/genode)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://genode.org/",
+        "repository_url": "https://github.com/genodelabs/genode",
+        "cncf_status": null,
+        "original_text": "Genode OS Framework (migrated to https://codeberg.org/genodelabs/genode)",
+        "fact_source": "https://github.com/genodelabs/genode",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Genode",
+            "homepage_url": "https://genode.org/",
+            "repository_url": "https://github.com/genodelabs/genode"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "edge-bare-metal",
+          "category": "Wasm",
+          "subcategory": "Edge/Bare metal",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sel4",
+      "source_name": "seL4",
+      "current": {
+        "display_name": "seL4",
+        "homepage_url": "https://sel4.systems/",
+        "type": "формально верифицированное микроядро",
+        "summary_ru": "seL4 предоставляет минимальные механизмы адресных пространств, потоков и защищённого взаимодействия между компонентами. В Wasm-системах оно может служить изолированной аппаратно-независимой основой для небольших runtime и критичных устройств.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://sel4.systems/",
+        "repository_url": "https://github.com/seL4/seL4",
+        "cncf_status": null,
+        "original_text": "The seL4 microkernel.",
+        "fact_source": "https://github.com/seL4/seL4",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "seL4",
+            "homepage_url": "https://sel4.systems/",
+            "repository_url": "https://github.com/seL4/seL4"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "edge-bare-metal",
+          "category": "Wasm",
+          "subcategory": "Edge/Bare metal",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "unikraft",
+      "source_name": "Unikraft",
+      "current": {
+        "display_name": "Unikraft",
+        "homepage_url": "https://unikraft.org/",
+        "type": "платформа WebAssembly для edge или аппаратных устройств",
+        "summary_ru": "Облачное ядро ​​нового поколения, предназначенное для обеспечения лучшей в своем классе производительности, примитивов безопасности и экономии эффективности.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://unikraft.org/",
+        "repository_url": "https://github.com/unikraft/unikraft",
+        "cncf_status": null,
+        "original_text": "A next-generation cloud native kernel designed to unlock best-in-class performance, security primitives and efficiency savings.",
+        "fact_source": "https://github.com/unikraft/unikraft",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Unikraft",
+            "homepage_url": "https://unikraft.org/",
+            "repository_url": "https://github.com/unikraft/unikraft"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "edge-bare-metal",
+          "category": "Wasm",
+          "subcategory": "Edge/Bare metal",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

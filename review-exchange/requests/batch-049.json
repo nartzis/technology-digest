@@ -1,0 +1,791 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-049",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "cann",
+    "nccl",
+    "agentgateway",
+    "envoy-ai-gateway",
+    "mcp-gateway-registry",
+    "kubeflow-model-registry",
+    "matrixhub",
+    "kyverno-json",
+    "opa-gatekeeper",
+    "opea",
+    "stacklok-minder",
+    "deepchecks",
+    "influxdb",
+    "langfuse",
+    "weight-and-biases-wandb",
+    "bentoml",
+    "kubeflow-pipelines",
+    "mlflow",
+    "mlrun",
+    "tensorflow-extended-tfx"
+  ],
+  "cards": [
+    {
+      "id": "cann",
+      "source_name": "CANN",
+      "current": {
+        "display_name": "CANN",
+        "homepage_url": "https://gitcode.com/cann",
+        "type": "решение для управления аппаратными ускорителями ИИ",
+        "summary_ru": "Вычислительная архитектура для нейронных сетей",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gitcode.com/cann",
+        "repository_url": "https://gitcode.com/cann",
+        "cncf_status": null,
+        "original_text": "Compute Architecture for Neural Networks",
+        "fact_source": "https://gitcode.com/cann",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CANN",
+            "homepage_url": "https://gitcode.com/cann",
+            "repository_url": "https://gitcode.com/cann"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "accelerator-and-superpod",
+          "category": "AI Native Infra",
+          "subcategory": "Accelerator and SuperPod",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nccl",
+      "source_name": "NCCL",
+      "current": {
+        "display_name": "NCCL",
+        "homepage_url": "https://github.com/NVIDIA/nccl",
+        "type": "решение для управления аппаратными ускорителями ИИ",
+        "summary_ru": "Оптимизированные примитивы для связи между графическими процессорами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/NVIDIA/nccl",
+        "repository_url": "https://github.com/NVIDIA/nccl",
+        "cncf_status": null,
+        "original_text": "Optimized primitives for inter-GPU communication.",
+        "fact_source": "https://github.com/NVIDIA/nccl",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NCCL",
+            "homepage_url": "https://github.com/NVIDIA/nccl",
+            "repository_url": "https://github.com/NVIDIA/nccl"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "accelerator-and-superpod",
+          "category": "AI Native Infra",
+          "subcategory": "Accelerator and SuperPod",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "agentgateway",
+      "source_name": "Agentgateway",
+      "current": {
+        "display_name": "Agentgateway",
+        "homepage_url": "https://agentgateway.dev/",
+        "type": "шлюз для запросов к моделям и ИИ-сервисам",
+        "summary_ru": "Агентический прокси нового поколения для агентов AI и серверов MCP",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://agentgateway.dev/",
+        "repository_url": "https://github.com/agentgateway/agentgateway",
+        "cncf_status": null,
+        "original_text": "Next Generation Agentic Proxy for AI Agents and MCP servers",
+        "fact_source": "https://agentgateway.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Agentgateway",
+            "homepage_url": "https://agentgateway.dev/",
+            "repository_url": "https://github.com/agentgateway/agentgateway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "category": "AI Native Infra",
+          "subcategory": "Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "envoy-ai-gateway",
+      "source_name": "Envoy-ai-gateway",
+      "current": {
+        "display_name": "Envoy-ai-gateway",
+        "homepage_url": "https://aigateway.envoyproxy.io/",
+        "type": "шлюз для запросов к моделям и ИИ-сервисам",
+        "summary_ru": "Управляет унифицированным доступом к генеративным службам искусственного интеллекта, созданным на базе Envoy Gateway.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aigateway.envoyproxy.io/",
+        "repository_url": "https://github.com/envoyproxy/ai-gateway",
+        "cncf_status": null,
+        "original_text": "Manages Unified Access to Generative AI Services built on Envoy Gateway",
+        "fact_source": "https://aigateway.envoyproxy.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Envoy-ai-gateway",
+            "homepage_url": "https://aigateway.envoyproxy.io/",
+            "repository_url": "https://github.com/envoyproxy/ai-gateway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "category": "AI Native Infra",
+          "subcategory": "Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mcp-gateway-registry",
+      "source_name": "MCP Gateway Registry",
+      "current": {
+        "display_name": "MCP Gateway Registry",
+        "homepage_url": "https://agentic-community.github.io/mcp-gateway-registry/",
+        "type": "шлюз для запросов к моделям и ИИ-сервисам",
+        "summary_ru": "Готовый к использованию шлюз и реестр MCP, который централизует инструменты разработки искусственного интеллекта с безопасной аутентификацией OAuth, динамическим обнаружением инструментов и унифицированным доступом как для автономных агентов искусственного интеллекта, так и для помощников по кодированию искусственного интеллекта. Превратите хаос разрозненных серверов MCP в управляемый, проверяемый доступ к инструментам с помощью интеграции Keycloak/Entra.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://agentic-community.github.io/mcp-gateway-registry/",
+        "repository_url": "https://github.com/agentic-community/mcp-gateway-registry",
+        "cncf_status": null,
+        "original_text": "Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.",
+        "fact_source": "https://agentic-community.github.io/mcp-gateway-registry/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MCP Gateway Registry",
+            "homepage_url": "https://agentic-community.github.io/mcp-gateway-registry/",
+            "repository_url": "https://github.com/agentic-community/mcp-gateway-registry"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "category": "AI Native Infra",
+          "subcategory": "Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeflow-model-registry",
+      "source_name": "Kubeflow Model Registry",
+      "current": {
+        "display_name": "Kubeflow Model Registry",
+        "homepage_url": "https://github.com/kubeflow/model-registry",
+        "type": "реестр моделей или артефактов машинного обучения",
+        "summary_ru": "Реестр моделей для хранения и управления метаданными моделей, версий и артефактов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/kubeflow/model-registry",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Model Registry to store and manage models, versions, and artifacts metadata.",
+        "fact_source": "https://github.com/kubeflow/model-registry",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeflow Model Registry",
+            "homepage_url": "https://github.com/kubeflow/model-registry",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "model-asset-and-registry",
+          "category": "AI Native Infra",
+          "subcategory": "Model Asset and Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "matrixhub",
+      "source_name": "MatrixHub",
+      "current": {
+        "display_name": "MatrixHub",
+        "homepage_url": "https://matrixhub.ai",
+        "type": "реестр моделей или артефактов машинного обучения",
+        "summary_ru": "MatrixHub — это автономный, совместимый с Hugging Face реестр моделей искусственного интеллекта с открытым исходным кодом и уровень распространения для корпоративных выводов. Он ускоряет vLLM и SGLang в Kubernetes за счет кэширования по принципу «извлекай-одна-обслуживай-все», доставки с воздушным зазором, RBAC и мультитенантности, а также межрегиональной репликации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://matrixhub.ai",
+        "repository_url": "https://github.com/matrixhub-ai/matrixhub",
+        "cncf_status": "sandbox",
+        "original_text": "MatrixHub is an open-source, self-hosted, Hugging Face-compatible AI model registry and distribution layer for enterprise inference. It accelerates vLLM and SGLang on Kubernetes with pull-once-serve-all caching, air-gapped delivery, RBAC and multi-tenancy, and cross-region replication.",
+        "fact_source": "https://matrixhub.ai",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MatrixHub",
+            "homepage_url": "https://matrixhub.ai",
+            "repository_url": "https://github.com/matrixhub-ai/matrixhub"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "model-asset-and-registry",
+          "category": "AI Native Infra",
+          "subcategory": "Model Asset and Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kyverno-json",
+      "source_name": "Kyverno-JSON",
+      "current": {
+        "display_name": "Kyverno-JSON",
+        "homepage_url": "https://kyverno.github.io/kyverno-json/latest/",
+        "type": "инструмент управления, политик или безопасности ИИ",
+        "summary_ru": "Используйте мощные, декларативные и простые политики Kyverno для проверки любых данных времени выполнения или конфигурации, которые можно преобразовать в JSON.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kyverno.github.io/kyverno-json/latest/",
+        "repository_url": "https://github.com/kyverno/kyverno-json",
+        "cncf_status": null,
+        "original_text": "Use Kyverno's powerful, declarative, low-code policies to validate any runtime or configuration data that can be converted to JSON.",
+        "fact_source": "https://kyverno.github.io/kyverno-json/latest/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kyverno-JSON",
+            "homepage_url": "https://kyverno.github.io/kyverno-json/latest/",
+            "repository_url": "https://github.com/kyverno/kyverno-json"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "category": "AI Native Infra",
+          "subcategory": "Governance, Policy and Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opa-gatekeeper",
+      "source_name": "OPA/Gatekeeper",
+      "current": {
+        "display_name": "OPA/Gatekeeper",
+        "homepage_url": "https://www.openpolicyagent.org/",
+        "type": "инструмент управления, политик или безопасности ИИ",
+        "summary_ru": "Контроллер допуска, который проверяет запросы на создание и обновление модулей Pod в кластерах Kubernetes с помощью агента открытой политики (OPA).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.openpolicyagent.org/",
+        "repository_url": "https://github.com/open-policy-agent/gatekeeper",
+        "cncf_status": null,
+        "original_text": "An admission controller that validates requests to create and update Pods on Kubernetes clusters, using the Open Policy Agent (OPA).",
+        "fact_source": "https://www.openpolicyagent.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OPA/Gatekeeper",
+            "homepage_url": "https://www.openpolicyagent.org/",
+            "repository_url": "https://github.com/open-policy-agent/gatekeeper"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "category": "AI Native Infra",
+          "subcategory": "Governance, Policy and Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opea",
+      "source_name": "OPEA",
+      "current": {
+        "display_name": "OPEA",
+        "homepage_url": "https://opea.dev/",
+        "type": "инструмент управления, политик или безопасности ИИ",
+        "summary_ru": "OPEA — это платформа оркестрации экосистемы, предназначенная для интеграции высокопроизводительных технологий и рабочих процессов GenAI, что приводит к более быстрому внедрению GenAI и повышению ценности бизнеса.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opea.dev/",
+        "repository_url": "https://github.com/opea-project",
+        "cncf_status": null,
+        "original_text": "OPEA is an ecosystem orchestration framework to integrate performant GenAI technologies & workflows leading to quicker GenAI adoption and business value.",
+        "fact_source": "https://opea.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OPEA",
+            "homepage_url": "https://opea.dev/",
+            "repository_url": "https://github.com/opea-project"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "category": "AI Native Infra",
+          "subcategory": "Governance, Policy and Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stacklok-minder",
+      "source_name": "Stacklok Minder",
+      "current": {
+        "display_name": "Stacklok Minder",
+        "homepage_url": "https://stacklok.com/minder",
+        "type": "инструмент управления, политик или безопасности ИИ",
+        "summary_ru": "Платформа безопасности цепочки поставок программного обеспечения",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://stacklok.com/minder",
+        "repository_url": "https://github.com/stacklok/minder",
+        "cncf_status": null,
+        "original_text": "Software Supply Chain Security Platform",
+        "fact_source": "https://stacklok.com/minder",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Stacklok Minder",
+            "homepage_url": "https://stacklok.com/minder",
+            "repository_url": "https://github.com/stacklok/minder"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "category": "AI Native Infra",
+          "subcategory": "Governance, Policy and Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "deepchecks",
+      "source_name": "Deepchecks",
+      "current": {
+        "display_name": "Deepchecks",
+        "homepage_url": "https://github.com/deepchecks/deepchecks",
+        "type": "инструмент наблюдаемости ИИ-систем и инфраструктуры",
+        "summary_ru": "Тесты для непрерывной проверки моделей и данных машинного обучения. Deepchecks — это комплексное решение с открытым исходным кодом для всех ваших потребностей в проверке AI и ML, позволяющее тщательно тестировать ваши данные и модели — от исследования до производства.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/deepchecks/deepchecks",
+        "repository_url": "https://github.com/deepchecks/deepchecks",
+        "cncf_status": null,
+        "original_text": "Tests for Continuous Validation of ML Models & Data. Deepchecks is a holistic open-source solution for all of your AI & ML validation needs, enabling to thoroughly test your data and models from research to production.",
+        "fact_source": "https://github.com/deepchecks/deepchecks",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Deepchecks",
+            "homepage_url": "https://github.com/deepchecks/deepchecks",
+            "repository_url": "https://github.com/deepchecks/deepchecks"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "influxdb",
+      "source_name": "Influxdb",
+      "current": {
+        "display_name": "Influxdb",
+        "homepage_url": "https://github.com/influxdata/influxdb",
+        "type": "инструмент наблюдаемости ИИ-систем и инфраструктуры",
+        "summary_ru": "InfluxDB — это база данных временных рядов с открытым исходным кодом, написанная на Rust и использующая Apache Arrow, Apache Parquet и Apache DataFusion в качестве основных строительных блоков.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/influxdata/influxdb",
+        "repository_url": "https://github.com/influxdata/influxdb",
+        "cncf_status": null,
+        "original_text": "InfluxDB is an open source time series database written in Rust, using Apache Arrow, Apache Parquet, and Apache DataFusion as its foundational building blocks.",
+        "fact_source": "https://github.com/influxdata/influxdb",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Influxdb",
+            "homepage_url": "https://github.com/influxdata/influxdb",
+            "repository_url": "https://github.com/influxdata/influxdb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "langfuse",
+      "source_name": "Langfuse",
+      "current": {
+        "display_name": "Langfuse",
+        "homepage_url": "https://github.com/langfuse/langfuse",
+        "type": "инструмент наблюдаемости ИИ-систем и инфраструктуры",
+        "summary_ru": "Инженерная платформа LLM с открытым исходным кодом — наблюдаемость, метрики, оценки, оперативное управление, игровая площадка, наборы данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/langfuse/langfuse",
+        "repository_url": "https://github.com/langfuse/langfuse",
+        "cncf_status": null,
+        "original_text": "Open source LLM engineering platform - Observability, metrics, evals, prompt management, playground, datasets.",
+        "fact_source": "https://github.com/langfuse/langfuse",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Langfuse",
+            "homepage_url": "https://github.com/langfuse/langfuse",
+            "repository_url": "https://github.com/langfuse/langfuse"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "weight-and-biases-wandb",
+      "source_name": "Weight and Biases (wandb)",
+      "current": {
+        "display_name": "Weights & Biases (W&B)",
+        "homepage_url": "https://wandb.ai/",
+        "type": "платформа отслеживания экспериментов машинного обучения",
+        "summary_ru": "Weights & Biases записывает параметры, метрики и артефакты экспериментов машинного обучения. Интерфейс помогает сравнивать запуски, визуализировать результаты и воспроизводить обучение моделей.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://wandb.ai/",
+        "repository_url": "https://github.com/wandb/wandb",
+        "cncf_status": null,
+        "original_text": "A tool for visualizing and tracking your machine learning experiments. This repo contains the CLI and Python API",
+        "fact_source": "https://wandb.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Weight and Biases (wandb)",
+            "homepage_url": "https://wandb.ai/",
+            "repository_url": "https://github.com/wandb/wandb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bentoml",
+      "source_name": "BentoML",
+      "current": {
+        "display_name": "BentoML",
+        "homepage_url": "https://bentoml.com",
+        "type": "инструмент непрерывной интеграции и доставки ИИ-систем",
+        "summary_ru": "Создание приложений искусственного интеллекта производственного уровня",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://bentoml.com",
+        "repository_url": "https://github.com/bentoml/BentoML",
+        "cncf_status": null,
+        "original_text": "Build Production-Grade AI Applications",
+        "fact_source": "https://bentoml.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "BentoML",
+            "homepage_url": "https://bentoml.com",
+            "repository_url": "https://github.com/bentoml/BentoML"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "continuous-integration-and-delivery",
+          "category": "AI Native Infra",
+          "subcategory": "Continuous Integration and Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeflow-pipelines",
+      "source_name": "Kubeflow Pipelines",
+      "current": {
+        "display_name": "Kubeflow Pipelines",
+        "homepage_url": "https://www.kubeflow.org/docs/components/pipelines/v1/introduction/",
+        "type": "инструмент непрерывной интеграции и доставки ИИ-систем",
+        "summary_ru": "Конвейеры машинного обучения для Kubeflow",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubeflow.org/docs/components/pipelines/v1/introduction/",
+        "repository_url": "https://github.com/kubeflow/pipelines",
+        "cncf_status": null,
+        "original_text": "Machine Learning Pipelines for Kubeflow",
+        "fact_source": "https://www.kubeflow.org/docs/components/pipelines/v1/introduction/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeflow Pipelines",
+            "homepage_url": "https://www.kubeflow.org/docs/components/pipelines/v1/introduction/",
+            "repository_url": "https://github.com/kubeflow/pipelines"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "continuous-integration-and-delivery",
+          "category": "AI Native Infra",
+          "subcategory": "Continuous Integration and Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mlflow",
+      "source_name": "Mlflow",
+      "current": {
+        "display_name": "Mlflow",
+        "homepage_url": "https://mlflow.org/",
+        "type": "инструмент непрерывной интеграции и доставки ИИ-систем",
+        "summary_ru": "Платформа разработки искусственного интеллекта с открытым исходным кодом для агентов, LLM и моделей машинного обучения. MLflow позволяет командам любого размера отлаживать, оценивать, отслеживать и оптимизировать приложения искусственного интеллекта производственного качества, одновременно контролируя затраты и управляя доступом к моделям и данным.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mlflow.org/",
+        "repository_url": "https://github.com/mlflow/mlflow",
+        "cncf_status": null,
+        "original_text": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "fact_source": "https://mlflow.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mlflow",
+            "homepage_url": "https://mlflow.org/",
+            "repository_url": "https://github.com/mlflow/mlflow"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "continuous-integration-and-delivery",
+          "category": "AI Native Infra",
+          "subcategory": "Continuous Integration and Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mlrun",
+      "source_name": "MLRun",
+      "current": {
+        "display_name": "MLRun",
+        "homepage_url": "https://www.mlrun.org",
+        "type": "инструмент непрерывной интеграции и доставки ИИ-систем",
+        "summary_ru": "Автоматизация и отслеживание машинного обучения",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.mlrun.org",
+        "repository_url": "https://github.com/mlrun/mlrun",
+        "cncf_status": null,
+        "original_text": "Machine Learning automation and tracking",
+        "fact_source": "https://www.mlrun.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MLRun",
+            "homepage_url": "https://www.mlrun.org",
+            "repository_url": "https://github.com/mlrun/mlrun"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "continuous-integration-and-delivery",
+          "category": "AI Native Infra",
+          "subcategory": "Continuous Integration and Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tensorflow-extended-tfx",
+      "source_name": "TensorFlow Extended (TFX)",
+      "current": {
+        "display_name": "TensorFlow Extended (TFX)",
+        "homepage_url": "https://www.tensorflow.org/tfx",
+        "type": "инструмент непрерывной интеграции и доставки ИИ-систем",
+        "summary_ru": "TFX — это комплексная платформа для развертывания производственных конвейеров машинного обучения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tensorflow.org/tfx",
+        "repository_url": "https://github.com/tensorflow/tfx",
+        "cncf_status": null,
+        "original_text": "TFX is an end-to-end platform for deploying production ML pipelines",
+        "fact_source": "https://www.tensorflow.org/tfx",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TensorFlow Extended (TFX)",
+            "homepage_url": "https://www.tensorflow.org/tfx",
+            "repository_url": "https://github.com/tensorflow/tfx"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "continuous-integration-and-delivery",
+          "category": "AI Native Infra",
+          "subcategory": "Continuous Integration and Delivery",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

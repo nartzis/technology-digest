@@ -1,0 +1,737 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-026",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T13:45:59.438874+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "openchoreo",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/openchoreo/openchoreo",
+          "quote": "a Backstage-powered developer portal, CI/CD, GitOps, and observability.",
+          "supports": "В этой рубрике предоставляет встроенные средства сборки и доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В этой рубрике предоставляет встроенные средства сборки и доставки."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "opengitops",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор принципов GitOps",
+      "proposed_summary_ru": "OpenGitOps формулирует принципы декларативного, версионируемого управления системой. Они описывают, как агенты получают желаемое состояние и непрерывно согласуют с ним окружение.",
+      "evidence": [
+        {
+          "url": "https://opengitops.dev/",
+          "quote": "GitOps Principles",
+          "supports": "Принципы организации доставки и сопровождения через GitOps."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Принципы организации доставки и сопровождения через GitOps."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openkruise",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор контроллеров управления нагрузками Kubernetes",
+      "proposed_summary_ru": "OpenKruise добавляет типы рабочих нагрузок и стратегии их обновления и масштабирования. Команда использует их при эксплуатации и выпуске новых версий приложений.",
+      "evidence": [
+        {
+          "url": "https://github.com/openkruise/kruise",
+          "quote": "in-place update, configurable scale/upgrade strategies, parallel operations.",
+          "supports": "Управляет жизненным циклом развёрнутых приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет жизненным циклом развёрнутых приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opsmx",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.opsmx.com/",
+          "quote": "Spinnaker as a Service",
+          "supports": "В рубрике непрерывной доставки представлены предложения OpsMx вокруг Spinnaker и Argo."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике непрерывной доставки представлены предложения OpsMx вокруг Spinnaker и Argo."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "ortelius",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система учёта состава программных выпусков",
+      "proposed_summary_ru": "Ortelius связывает выпуски приложений со сведениями об их компонентах и SBOM. Команды используют эти данные для анализа рисков цепочки поставки.",
+      "evidence": [
+        {
+          "url": "https://github.com/ortelius/ortelius",
+          "quote": "discovers releases from GitHub/GitLab and auto-attaches an SBOM",
+          "supports": "Учёт состава выпуска и сведений о цепочке поставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Учёт состава выпуска и сведений о цепочке поставки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ozone",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://www.ozone.one/ не удалось подтвердить функции и актуальный статус указанной платформы."
+        }
+      ],
+      "comment": "В доступных материалах https://www.ozone.one/ не удалось подтвердить функции и актуальный статус указанной платформы."
+    },
+    {
+      "id": "pipecd",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа непрерывной доставки по GitOps",
+      "proposed_summary_ru": "PipeCD выполняет развёртывания по конфигурации из Git. Команды оформляют изменения через pull request и используют общий процесс доставки для разных типов приложений.",
+      "evidence": [
+        {
+          "url": "https://github.com/pipe-cd/pipecd",
+          "quote": "enables doing deployment operations by pull request on Git.",
+          "supports": "Доставляет изменения из репозитория в целевые окружения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Доставляет изменения из репозитория в целевые окружения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "razee",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система доставки конфигураций в несколько кластеров Kubernetes",
+      "proposed_summary_ru": "Razee применяет конфигурацию Kubernetes к группам кластеров. Команда задаёт шаблоны ресурсов и правила выбора целевых кластеров.",
+      "evidence": [
+        {
+          "url": "https://github.com/razee-io/Razee",
+          "quote": "RazeeDeploy components are designed to simplify multi-cluster deployments",
+          "supports": "Распространяет конфигурации по нескольким средам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распространяет конфигурации по нескольким средам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "screwdriver",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/screwdriver-cd/screwdriver",
+          "quote": "An open source build platform designed for continuous delivery.",
+          "supports": "Запускает сборку и проверки в конвейере поставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запускает сборку и проверки в конвейере поставки."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "semaphore",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/semaphoreio/semaphore",
+          "quote": "Semaphore - Open Source CI/CD Platform",
+          "supports": "Запускает автоматические сборки, тесты и развёртывания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запускает автоматические сборки, тесты и развёртывания."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "spacelift",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа автоматизации изменений инфраструктуры как кода",
+      "proposed_summary_ru": "Spacelift запускает процессы подготовки и применения инфраструктурных изменений. Команды используют конвейеры для проверки изменений и сопровождения состояния инфраструктуры.",
+      "evidence": [
+        {
+          "url": "https://docs.spacelift.io/",
+          "quote": "Infrastructure states can be managed by your backend",
+          "supports": "Доставка изменений инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Доставка изменений инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spinnaker",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/spinnaker/spinnaker",
+          "quote": "multi-cloud continuous delivery platform for releasing software changes",
+          "supports": "Управляет развёртыванием выпусков в нескольких облаках."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет развёртыванием выпусков в нескольких облаках."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "teamcity",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер непрерывной интеграции и доставки",
+      "proposed_summary_ru": "TeamCity запускает сборки и тесты по заданной конфигурации. Команды связывают задания в цепочки и используют результаты сборок для выпуска приложений.",
+      "evidence": [
+        {
+          "url": "https://www.jetbrains.com/help/teamcity/teamcity-documentation.html",
+          "quote": "Read about the principles of continuous integration and delivery.",
+          "supports": "Выполнение и координация задач CI/CD."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выполнение и координация задач CI/CD."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tekton",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор компонентов CI/CD для Kubernetes",
+      "proposed_summary_ru": "Tekton описывает задачи и конвейеры как ресурсы Kubernetes. Контроллеры запускают шаги сборки, тестирования и доставки в кластере.",
+      "evidence": [
+        {
+          "url": "https://tekton.dev/docs/concepts/overview/",
+          "quote": "that act as building blocks from which you can assemble CI/CD pipelines.",
+          "supports": "Кластерная среда исполнения конвейеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Кластерная среда исполнения конвейеров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "terramate",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оркестратор изменений инфраструктуры как кода",
+      "proposed_summary_ru": "Terramate группирует инфраструктурные конфигурации в стеки и определяет, какие из них изменились в Git. Он может запускать команды применения в порядке зависимостей.",
+      "evidence": [
+        {
+          "url": "https://github.com/terramate-io/terramate",
+          "quote": "Only deploy stacks that contain changes using change detection built on top of Git.",
+          "supports": "Координирует применение изменений инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует применение изменений инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "testkube",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubeshop/testkube",
+          "quote": "Trigger tests manually, on schedules, from CI/CD/GitOps pipelines, on Kubernetes Events",
+          "supports": "Выполняет тесты в Kubernetes и позволяет запускать их из конвейеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выполняет тесты в Kubernetes и позволяет запускать их из конвейеров."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "travis-ci",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа непрерывной интеграции",
+      "proposed_summary_ru": "Travis CI запускает сборки и тесты при изменении кода. Команды могут добавлять к проверкам действия по развёртыванию.",
+      "evidence": [
+        {
+          "url": "https://docs.travis-ci.com/user/for-beginners/",
+          "quote": "automatically building and testing code changes",
+          "supports": "Выполняет проверки изменений и может запускать доставку."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выполняет проверки изменений и может запускать доставку."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "werf",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/werf/werf",
+          "quote": "software delivery to Kubernetes",
+          "supports": "Подготавливает и доставляет приложение в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготавливает и доставляет приложение в Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "woodpecker-ci",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок конвейеров CI/CD",
+      "proposed_summary_ru": "Woodpecker запускает сборки, тесты и другие задачи при изменениях в репозитории. Команда описывает шаги конвейера и окружение их выполнения.",
+      "evidence": [
+        {
+          "url": "https://github.com/woodpecker-ci/woodpecker",
+          "quote": "Woodpecker is a simple, yet powerful CI/CD engine",
+          "supports": "Выполняет автоматизированные проверки и задачи выпуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выполняет автоматизированные проверки и задачи выпуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "xl-deploy",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://digital.ai/deploy/deployment-automation и https://digital.ai/products/deploy/ не удалось подтвердить, какие возможности текущего продукта Deploy соответствуют исходному XL Deploy."
+        }
+      ],
+      "comment": "В доступных материалах https://digital.ai/deploy/deployment-automation и https://digital.ai/products/deploy/ не удалось подтвердить, какие возможности текущего продукта Deploy соответствуют исходному XL Deploy."
+    },
+    {
+      "id": "zuul",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система непрерывной интеграции с межрепозиторными проверками",
+      "proposed_summary_ru": "Zuul проверяет изменения с учётом зависимостей между репозиториями. Он может прогнать тесты над согласованным набором изменений до их принятия.",
+      "evidence": [
+        {
+          "url": "https://zuul-ci.org/",
+          "quote": "See how Zuul tests cross-project changes in parallel.",
+          "supports": "Координирует проверки и принятие взаимосвязанных изменений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует проверки и принятие взаимосвязанных изменений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "accordion",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://accordions.co.kr/kube_eng/ не удалось подтвердить состав дистрибутива Accordion и версию сертификации."
+        }
+      ],
+      "comment": "В доступных материалах https://accordions.co.kr/kube_eng/ не удалось подтвердить состав дистрибутива Accordion и версию сертификации."
+    },
+    {
+      "id": "alauda-container-platform-acp",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа приложений на базе Kubernetes",
+      "proposed_summary_ru": "Alauda Container Platform предоставляет среду развёртывания контейнеров, виртуальных машин и сервисов данных. Команды могут использовать общие средства доставки и управления кластерами.",
+      "evidence": [
+        {
+          "url": "https://www.alauda.io/",
+          "quote": "Containers, VMs, databases and pipelines on one enterprise Kubernetes platform",
+          "supports": "Подтверждена платформа Kubernetes. Для размещения в AI Platform нужна отдельная привязка к соответствующей поставке."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подтверждена платформа Kubernetes. Для размещения в AI Platform нужна отдельная привязка к соответствующей поставке."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подтверждена платформа Kubernetes. Для размещения в AI Platform нужна отдельная привязка к соответствующей поставке."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "amazon-elastic-kubernetes-service-distro-amazon-eks-d",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/aws/eks-distro",
+          "quote": "a Kubernetes distribution based on and used by Amazon Elastic Kubernetes Service",
+          "supports": "Дистрибутив компонентов Kubernetes, используемых в Amazon EKS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Дистрибутив компонентов Kubernetes, используемых в Amazon EKS."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "arcfra-kubernetes-engine",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "компонент управления кластерами Kubernetes",
+      "proposed_summary_ru": "Arcfra Kubernetes Engine создаёт и сопровождает кластеры Kubernetes в Arcfra Enterprise Cloud Platform. Команды выбирают версию Kubernetes при создании кластера.",
+      "evidence": [
+        {
+          "url": "https://www.arcfra.com/kubernetes-engine/",
+          "quote": "Choose from multiple Kubernetes versions to build clusters.",
+          "supports": "Предоставляет среду развёртывания Kubernetes в инфраструктуре Arcfra."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет среду развёртывания Kubernetes в инфраструктуре Arcfra."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "asus-cloud-infra",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В https://www.asuscloud.com/ не удалось идентифицировать указанный дистрибутив и проверить его возможности."
+        }
+      ],
+      "comment": "В https://www.asuscloud.com/ не удалось идентифицировать указанный дистрибутив и проверить его возможности."
+    },
+    {
+      "id": "axleon",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа развёртывания и сопровождения кластеров Kubernetes",
+      "proposed_summary_ru": "AXLEON PlatformOps автоматизирует создание и эксплуатационные операции с кластерами Kubernetes. Платформенная команда использует его для управления инфраструктурой.",
+      "evidence": [
+        {
+          "url": "https://www.clush.ai/en/axleon-platformops",
+          "quote": "Automated Cluster Deployment & Operations",
+          "supports": "Подготовка кластеров. Цитата подтверждает функции PlatformOps, а не версию сертификации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготовка кластеров. Цитата подтверждает функции PlatformOps, а не версию сертификации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bocloud-beyondcontainer",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://bocloud.com.cn/product_container.html не удалось подтвердить функции и версию BeyondContainer."
+        }
+      ],
+      "comment": "В доступных материалах https://bocloud.com.cn/product_container.html не удалось подтвердить функции и версию BeyondContainer."
+    },
+    {
+      "id": "canonical-charmed-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Kubernetes с управлением через Juju",
+      "proposed_summary_ru": "Charmed Kubernetes использует операторы Juju для развёртывания и сопровождения Kubernetes на физических или виртуальных машинах.",
+      "evidence": [
+        {
+          "url": "https://ubuntu.com/kubernetes/charmed-k8s",
+          "quote": "Juju uses",
+          "supports": "Дистрибутив Kubernetes с управлением через Juju."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Дистрибутив Kubernetes с управлением через Juju."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "canonical-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Kubernetes от Canonical",
+      "proposed_summary_ru": "Canonical Kubernetes предоставляет компоненты для развёртывания и эксплуатации кластера. В состав платформы входят средства сетевого подключения и другие базовые службы кластера.",
+      "evidence": [
+        {
+          "url": "https://ubuntu.com/kubernetes",
+          "quote": "Canonical Kubernetes consulting and cluster deployment services",
+          "supports": "Предоставляет дистрибутив Kubernetes. «Нулевой уровень операций» убрать."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет дистрибутив Kubernetes. «Нулевой уровень операций» убрать."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

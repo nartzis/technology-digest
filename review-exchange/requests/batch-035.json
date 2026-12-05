@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-035",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "cloudpilot-ai",
+    "cloudzero",
+    "controltheory",
+    "gocrane",
+    "granulate",
+    "ibm-turbonomic",
+    "infracost",
+    "karpenter",
+    "kruize",
+    "kubecost",
+    "kubex",
+    "mplat",
+    "nops",
+    "opencost",
+    "opsani",
+    "paralleliq",
+    "perfectscale-by-doit",
+    "platform9-elastic-machine-pool",
+    "scaleops",
+    "sedai",
+    "spot-io",
+    "stormforge",
+    "traas-has",
+    "vamp-io",
+    "zesty",
+    "alibaba-cloud-application-real-time-service",
+    "alibaba-cloud-log-service",
+    "amazon-cloudwatch",
+    "anteon",
+    "apica"
+  ],
+  "cards": [
+    {
+      "id": "cloudpilot-ai",
+      "source_name": "CloudPilot AI",
+      "current": {
+        "display_name": "CloudPilot AI",
+        "homepage_url": "https://www.cloudpilot.ai/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "CloudPilot AI автоматизирует оптимизацию затрат Kubernetes, сокращая затраты на облако до 80 %. Нулевое влияние на производительность, развертывание за 5 минут.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cloudpilot.ai/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "CloudPilot AI automates Kubernetes cost optimization to reduce cloud costs up to 80%. Zero performance impact, 5-minute deployment.",
+        "fact_source": "https://www.cloudpilot.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CloudPilot AI",
+            "homepage_url": "https://www.cloudpilot.ai/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudzero",
+      "source_name": "CloudZero",
+      "current": {
+        "display_name": "CloudZero",
+        "homepage_url": "https://www.cloudzero.com/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "CloudZero — компания, занимающаяся искусственным интеллектом. Сигналы ИИ и многомерное распределение связывают каждый доллар ИИ с клиентом, продуктом и результатом, который он обеспечивает.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cloudzero.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "CloudZero is the AI ROI Company. AI Signals & multi-dimensional allocation tie every AI dollar to the customer, product & outcome it drives.",
+        "fact_source": "https://www.cloudzero.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CloudZero",
+            "homepage_url": "https://www.cloudzero.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "controltheory",
+      "source_name": "ControlTheory",
+      "current": {
+        "display_name": "ControlTheory",
+        "homepage_url": "https://controltheory.com",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "ControlTheory создает практические инструменты наблюдения для современных SRE — инструменты с открытым исходным кодом и платформы на базе искусственного интеллекта, которые сводят телеметрию к важным ответам.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://controltheory.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "ControlTheory builds practical observability tools for modern SREs - open-source tools and AI-powered platforms that distill telemetry down to essential answers.",
+        "fact_source": "https://controltheory.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ControlTheory",
+            "homepage_url": "https://controltheory.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gocrane",
+      "source_name": "gocrane",
+      "current": {
+        "display_name": "gocrane",
+        "homepage_url": "https://gocrane.io/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Crane (FinOps Crane) — проект с открытым исходным кодом, который управляет облачными ресурсами в стеке Kubernetes. Он основан на концепциях FinOps.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gocrane.io/",
+        "repository_url": "https://github.com/gocrane/crane",
+        "cncf_status": null,
+        "original_text": "Crane (FinOps Crane) is an opensource project which manages cloud resource on Kubernetes stack, it is inspired by FinOps concepts.",
+        "fact_source": "https://gocrane.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "gocrane",
+            "homepage_url": "https://gocrane.io/",
+            "repository_url": "https://github.com/gocrane/crane"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "granulate",
+      "source_name": "Granulate",
+      "current": {
+        "display_name": "Granulate",
+        "homepage_url": "https://www.granulate.io/",
+        "type": "система автономной оптимизации рабочих нагрузок",
+        "summary_ru": "Granulate анализирует поведение приложений и ресурсов и применяет оптимизации выполнения и планирования. Цель решения — снизить задержки и потребление инфраструктурных ресурсов без постоянной ручной настройки каждой рабочей нагрузки.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.granulate.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.granulate.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Granulate",
+            "homepage_url": "https://www.granulate.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ibm-turbonomic",
+      "source_name": "IBM Turbonomic",
+      "current": {
+        "display_name": "IBM Turbonomic",
+        "homepage_url": "https://www.ibm.com/products/turbonomic",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "IBM Turbonomic ориентируется и оптимизирует все среды Kubernetes и OpenShift локально и в облаке как в управляемых, так и в неуправляемых кластерах. Обеспечение непрерывной оптимизации производительности, эффективности и соответствия нормативным требованиям, устойчиво и с наименьшими затратами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.ibm.com/products/turbonomic",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "IBM Turbonomic targets and optimizes all Kubernetes and OpenShift environments on-prem and in the Cloud in both managed and un-managed clusters. Providing continuous optimization for performance, efficiency and compliance, sustainably and at the lowest cost. By scaling in and out based on historical utilization,  moving containerized workloads to help prevent pod evictions and node congestion, SLO scaling to help assure application performance and scaling in clusters to save on power and cost,  scaling out clusters proactively for performance before hitting capacity thresholds.  Also providing customized planning for future growth by running simulations against your environments.",
+        "fact_source": "https://www.ibm.com/products/turbonomic",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "IBM Turbonomic",
+            "homepage_url": "https://www.ibm.com/products/turbonomic",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "infracost",
+      "source_name": "Infracost",
+      "current": {
+        "display_name": "Infracost",
+        "homepage_url": "https://www.infracost.io/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Infracost показывает инженерам, как изменения их кода повлияют на затраты на облако. Он делает это, находясь в рабочем процессе CI/CD и при изменении кода IaC оставляет комментарий типа «Это изменение увеличит ваш счет за следующий месяц на 20%» с подробным описанием измененных ресурсов и их стоимости.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.infracost.io/",
+        "repository_url": "https://github.com/infracost/infracost",
+        "cncf_status": null,
+        "original_text": "Infracost shows engineers how their code changes will impact cloud costs. It does this by sitting in the CI/CD workflow and on changing IaC code, leaves a comment like “This change will increase your next month bill by 20%” with a detailed breakdown of resources changed and their cost.",
+        "fact_source": "https://www.infracost.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Infracost",
+            "homepage_url": "https://www.infracost.io/",
+            "repository_url": "https://github.com/infracost/infracost"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "karpenter",
+      "source_name": "Karpenter",
+      "current": {
+        "display_name": "Karpenter",
+        "homepage_url": "https://karpenter.sh",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Karpenter — это автомасштабирование узлов Kubernetes, созданное для обеспечения гибкости, производительности и простоты.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://karpenter.sh",
+        "repository_url": "https://github.com/kubernetes-sigs/karpenter",
+        "cncf_status": null,
+        "original_text": "Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity.",
+        "fact_source": "https://karpenter.sh",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Karpenter",
+            "homepage_url": "https://karpenter.sh",
+            "repository_url": "https://github.com/kubernetes-sigs/karpenter"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kruize",
+      "source_name": "Kruize",
+      "current": {
+        "display_name": "Kruize",
+        "homepage_url": "https://kruize.github.io/kruize-website/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Kruize анализирует показатели рабочей нагрузки Kubernetes и автоматически генерирует рекомендации по оптимальному выбору ресурсов ЦП, памяти и графического процессора, что позволяет сократить расходы и повысить производительность без ручной настройки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kruize.github.io/kruize-website/",
+        "repository_url": "https://github.com/kruize/autotune",
+        "cncf_status": null,
+        "original_text": "Kruize analyzes your Kubernetes workload metrics and automatically generates right-sizing recommendations for CPU, memory, and GPU resources — reducing costs and improving performance without manual tuning.",
+        "fact_source": "https://kruize.github.io/kruize-website/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kruize",
+            "homepage_url": "https://kruize.github.io/kruize-website/",
+            "repository_url": "https://github.com/kruize/autotune"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubecost",
+      "source_name": "Kubecost",
+      "current": {
+        "display_name": "Kubecost",
+        "homepage_url": "https://www.kubecost.com/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "IBM Kubecost предоставляет комплексное решение для мониторинга и оптимизации затрат для команд, использующих Kubernetes, которое вы можете установить за 5 минут или меньше.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubecost.com/",
+        "repository_url": "https://github.com/kubecost/cost-model",
+        "cncf_status": null,
+        "original_text": "IBM Kubecost provides a comprehensive cost monitoring and optimization solution for teams running Kubernetes that you can install in 5 minutes or less.",
+        "fact_source": "https://www.apptio.com/products/kubecost/?src=kc-com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubecost",
+            "homepage_url": "https://www.kubecost.com/",
+            "repository_url": "https://github.com/kubecost/cost-model"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubex",
+      "source_name": "Kubex",
+      "current": {
+        "display_name": "Kubex",
+        "homepage_url": "https://kubex.ai/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Kubex использует аналитику на основе искусственного интеллекта, чтобы помочь предприятиям сократить расходы, повысить эффективность и обеспечить стабильность в сложных, динамичных средах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubex.ai/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Kubex leverages AI-driven analytics to help enterprises reduce costs, enhance efficiency & ensure stability in complex, dynamic environments.",
+        "fact_source": "https://kubex.ai/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubex",
+            "homepage_url": "https://kubex.ai/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mplat",
+      "source_name": "mPLAT",
+      "current": {
+        "display_name": "mPLAT",
+        "homepage_url": "https://senjufamily.nri.com/mplat/index.html",
+        "type": "платформа управления облачными услугами",
+        "summary_ru": "mPLAT объединяет управление облачными сервисами, эксплуатационными процессами и потреблением ресурсов. Платформа помогает стандартизировать предоставление услуг и сопровождение мультиоблачной инфраструктуры.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://senjufamily.nri.com/mplat/index.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "mPLAT offers cloud-type service management functions necessary for businesses.",
+        "fact_source": "https://senjufamily.nri.com/mplat/index.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "mPLAT",
+            "homepage_url": "https://senjufamily.nri.com/mplat/index.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nops",
+      "source_name": "nOps",
+      "current": {
+        "display_name": "nOps",
+        "homepage_url": "https://nops.io",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "nOps — это комплексная платформа оптимизации AWS и Kubernetes, предназначенная для упрощения и автоматизации отслеживания, распределения и оптимизации облака.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nops.io",
+        "repository_url": "https://github.com/nops-io/nops-k8s-agent",
+        "cncf_status": null,
+        "original_text": "nOps is an end-to-end AWS and Kubernetes optimization platform designed to simplify and automate cloud tracking, allocation, and optimization.",
+        "fact_source": "https://nops.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "nOps",
+            "homepage_url": "https://nops.io",
+            "repository_url": "https://github.com/nops-io/nops-k8s-agent"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opencost",
+      "source_name": "OpenCost",
+      "current": {
+        "display_name": "OpenCost",
+        "homepage_url": "https://www.opencost.io/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "OpenCost обеспечивает видимость текущих и исторических расходов Kubernetes и распределения ресурсов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.opencost.io/",
+        "repository_url": "https://github.com/opencost/opencost",
+        "cncf_status": "incubating",
+        "original_text": "OpenCost provides visibility into current and historical Kubernetes spend and resource allocation.",
+        "fact_source": "https://www.opencost.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenCost",
+            "homepage_url": "https://www.opencost.io/",
+            "repository_url": "https://github.com/opencost/opencost"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opsani",
+      "source_name": "Opsani",
+      "current": {
+        "display_name": "Opsani",
+        "homepage_url": "https://opsani.com/",
+        "type": "система непрерывной оптимизации приложений",
+        "summary_ru": "Opsani подбирает ресурсы и параметры рабочих нагрузок на основании измеренных показателей производительности и стоимости. Автоматизированные эксперименты помогают выбирать настройки для меняющихся условий вместо однократной ручной оптимизации.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://opsani.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://opsani.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Opsani",
+            "homepage_url": "https://opsani.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "paralleliq",
+      "source_name": "ParallelIQ",
+      "current": {
+        "display_name": "ParallelIQ",
+        "homepage_url": "https://paralleliq.ai",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Оптимизация парка графических процессоров с учетом модели — постоянно выявляет простаивающие и неправильно распределенные мощности графических процессоров, выявляет операционные риски и рекомендует исправления с одобренными людьми исправлениями в локальных, совместно размещенных и арендованных кластерах Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://paralleliq.ai",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Model-aware GPU fleet optimization — continuously identifies idle and misallocated GPU capacity, surfaces operational risk, and recommends fixes with human-approved remediation across on-prem, co-located, and rented Kubernetes clusters.",
+        "fact_source": "https://paralleliq.ai",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ParallelIQ",
+            "homepage_url": "https://paralleliq.ai",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "perfectscale-by-doit",
+      "source_name": "PerfectScale by DoiT",
+      "current": {
+        "display_name": "PerfectScale by DoiT",
+        "homepage_url": "https://perfectscale.io/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "PerfectScale от DoiT — это простое в использовании решение, которое помогает командам DevOps обеспечить максимальную производительность Kubernetes при минимальных затратах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://perfectscale.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "PerfectScale by DoiT is an easy-to-use solution that helps DevOps teams ensure peak Kubernetes performance at the lowest possible cost.",
+        "fact_source": "https://perfectscale.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "PerfectScale by DoiT",
+            "homepage_url": "https://perfectscale.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "platform9-elastic-machine-pool",
+      "source_name": "Platform9 Elastic Machine Pool",
+      "current": {
+        "display_name": "Platform9 Elastic Machine Pool",
+        "homepage_url": "https://platform9.com/elastic-machine-pool/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Elastic Machine Pool улучшает использование ресурсов без каких-либо изменений в ваших приложениях. EMP развертывает альтернативный уровень виртуализации, используя AWS Bare Metal под ним, создавая эластичные виртуальные машины (EVM), которые выглядят и работают точно так же, как обычные виртуальные машины EC2.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://platform9.com/elastic-machine-pool/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Elastic Machine Pool improves resource utilization, without any changes to your applications.  EMP deploys an alternate virtualization layer, using AWS Bare Metal underneath, creating Elastic VMs (EVMs), that look and feel exactly like regular EC2 VMs.",
+        "fact_source": "https://platform9.com/elastic-machine-pool/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Platform9 Elastic Machine Pool",
+            "homepage_url": "https://platform9.com/elastic-machine-pool/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "scaleops",
+      "source_name": "ScaleOps",
+      "current": {
+        "display_name": "ScaleOps",
+        "homepage_url": "https://www.scaleops.com/",
+        "type": "платформа автоматической оптимизации ресурсов Kubernetes",
+        "summary_ru": "ScaleOps анализирует фактическое потребление рабочих нагрузок и корректирует запросы вычислительных ресурсов. Автоматизация помогает уменьшать избыточное выделение CPU и памяти, сохраняя ресурсы, необходимые приложениям.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.scaleops.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.scaleops.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ScaleOps",
+            "homepage_url": "https://www.scaleops.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sedai",
+      "source_name": "Sedai",
+      "current": {
+        "display_name": "Sedai",
+        "homepage_url": "https://sedai.io/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Sedai — это автономная платформа управления облаком, позволяющая оптимизировать затраты и производительность, а также устранять проблемы Kubernetes и Serverless.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sedai.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Sedai is an autonomous cloud management platform to optimize cost & performance and remediate issues for Kubernetes & Serverless",
+        "fact_source": "https://sedai.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sedai",
+            "homepage_url": "https://sedai.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spot-io",
+      "source_name": "Spot.io",
+      "current": {
+        "display_name": "Spot.io",
+        "homepage_url": "https://spot.io/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Управляйте расходами на программное обеспечение, затратами на облако и рисками безопасности с помощью гибридных решений управления ИТ-инфраструктурой Flexera. Узнать больше.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://spot.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Manage software spend, cloud costs, and security risks with Flexera's hybrid IT management solutions. Learn more.",
+        "fact_source": "https://www.flexera.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Spot.io",
+            "homepage_url": "https://spot.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stormforge",
+      "source_name": "StormForge",
+      "current": {
+        "display_name": "StormForge",
+        "homepage_url": "https://stormforge.io/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "StormForge от CloudBolt автоматизирует оптимизацию Kubernetes: сокращает расходы до 80 % без ущерба для производительности.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://stormforge.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "StormForge by CloudBolt automates Kubernetes optimization: cutting costs up to 80% without sacrificing performance.",
+        "fact_source": "https://www.cloudbolt.io/stormforge-by-cloudbolt/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "StormForge",
+            "homepage_url": "https://stormforge.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "traas-has",
+      "source_name": "TRaaS HAS",
+      "current": {
+        "display_name": "TRaaS HAS",
+        "homepage_url": "https://antchain.antgroup.com/products/biosp",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Обеспечивает возможность агрегировать рассредоточенные данные о сбоях в рисковые события, а также реагирование на чрезвычайные ситуации, локализацию сбоев (анализ первопричин, деревья диагностических решений) и обработку сбоев (аварийное самовосстановление, многоактивное аварийное восстановление) для достижения полного набора возможностей предотвращения и контроля рисков аварийных технологий за 1 минуту обнаружения - 5 минут локализации - 10 минут восстановления.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://antchain.antgroup.com/products/biosp",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Provides the ability to aggregate dispersed fault data into risk events, as well as emergency response, fault localization (root cause analysis, diagnostic decision trees), and fault handling (emergency self-healing, multi-active disaster recovery), to achieve a full set of emergency technology risk prevention and control capabilities in 1 minute discovery - 5 minutes localization - 10 minutes recovery.",
+        "fact_source": "https://antchain.antgroup.com/products/biosp",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TRaaS HAS",
+            "homepage_url": "https://antchain.antgroup.com/products/biosp",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vamp-io",
+      "source_name": "vamp.io",
+      "current": {
+        "display_name": "vamp.io",
+        "homepage_url": "https://vamp.io/",
+        "type": "платформа оптимизации выпуска и конфигурации приложений",
+        "summary_ru": "Vamp помогает постепенно выпускать изменения и сопоставлять варианты конфигурации с показателями работы приложения. Контролируемые эксперименты и маршрутизация трафика позволяют выбирать параметры и версии по измеряемым результатам.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://vamp.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://vamp.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "vamp.io",
+            "homepage_url": "https://vamp.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "zesty",
+      "source_name": "Zesty",
+      "current": {
+        "display_name": "Zesty",
+        "homepage_url": "https://zesty.co/",
+        "type": "инструмент оптимизации ресурсов, производительности или стоимости",
+        "summary_ru": "Zesty помогает компаниям сократить расходы на инфраструктуру Kubernetes за счет автономной оптимизации ресурсов без ущерба для производительности приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://zesty.co/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Zesty helps companies reduce Kubernetes infrastructure costs through autonomous resource optimization, without compromising application performance.",
+        "fact_source": "https://zesty.co/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Zesty",
+            "homepage_url": "https://zesty.co/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cloud-application-real-time-service",
+      "source_name": "Alibaba Cloud Application Real-Time Service",
+      "current": {
+        "display_name": "Alibaba Cloud Application Real-Time Service",
+        "homepage_url": "https://www.alibabacloud.com/product/arms",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Служба мониторинга приложений в реальном времени (ARMS) — это комплексная служба облачного мониторинга Alibaba для управления производительностью приложений (APM). Вы можете быстро разработать возможности бизнес-мониторинга в реальном времени, используя внешний мониторинг, мониторинг приложений и настраиваемые функции мониторинга, предоставляемые ARMS.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.alibabacloud.com/product/arms",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Application Real-Time Monitoring Service (ARMS) is an end-to-end Alibaba Cloud monitoring service for Application Performance Management (APM). You can quickly develop real-time business monitoring capabilities using the frontend monitoring, application monitoring, and custom monitoring features provided by ARMS.",
+        "fact_source": "https://www.alibabacloud.com/product/arms",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Alibaba Cloud Application Real-Time Service",
+            "homepage_url": "https://www.alibabacloud.com/product/arms",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cloud-log-service",
+      "source_name": "Alibaba Cloud Log Service",
+      "current": {
+        "display_name": "Alibaba Cloud Log Service",
+        "homepage_url": "https://www.alibabacloud.com/product/log-service",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Alibaba Cloud Simple Log Service — это комплексная служба регистрации данных в реальном времени, разработанная Alibaba Group и протестированная в большом количестве сценариев работы с большими данными. Вы можете использовать Simple Log Service для сбора, использования, отправки, запроса и анализа данных журнала.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.alibabacloud.com/product/log-service",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Alibaba Cloud Simple Log Service is an end-to-end real-time data logging service developed by Alibaba Group that has been tested in a large number of big data scenarios. You can use Simple Log Service to collect, consume, ship, query, and analyze log data.",
+        "fact_source": "https://www.alibabacloud.com/en/product/log-service?_p_lc=1",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Alibaba Cloud Log Service",
+            "homepage_url": "https://www.alibabacloud.com/product/log-service",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "amazon-cloudwatch",
+      "source_name": "Amazon CloudWatch",
+      "current": {
+        "display_name": "Amazon CloudWatch",
+        "homepage_url": "https://aws.amazon.com/cloudwatch/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Amazon CloudWatch — это сервис мониторинга и управления, созданный для разработчиков, системных операторов, инженеров по надежности объектов (SRE) и ИТ-менеджеров. CloudWatch предоставляет вам данные и полезную информацию для мониторинга ваших приложений, понимания изменений производительности всей системы и реагирования на них, оптимизации использования ресурсов и получения единого представления о рабочем состоянии.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/cloudwatch/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Amazon CloudWatch is a monitoring and management service built for developers, system operators, site reliability engineers (SRE), and IT managers. CloudWatch provides you with data and actionable insights to monitor your applications, understand and respond to system-wide performance changes, optimize resource utilization, and get a unified view of operational health.",
+        "fact_source": "https://aws.amazon.com/cloudwatch/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Amazon CloudWatch",
+            "homepage_url": "https://aws.amazon.com/cloudwatch/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "anteon",
+      "source_name": "Anteon",
+      "current": {
+        "display_name": "Anteon",
+        "homepage_url": "https://getanteon.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Anteon — это платформа, которая сочетает в себе простой мониторинг Kubernetes и тестирование производительности, чтобы обеспечить беспрепятственное наблюдение за вашей инфраструктурой K8S с помощью eBPF.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://getanteon.com/",
+        "repository_url": "https://github.com/getanteon/anteon",
+        "cncf_status": null,
+        "original_text": "Anteon is a platform that combines effortless Kubernetes Monitoring and Performance Testing  to provide seamless observability of your K8S infrastructure using eBPF.",
+        "fact_source": "https://getanteon.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Anteon",
+            "homepage_url": "https://getanteon.com/",
+            "repository_url": "https://github.com/getanteon/anteon"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apica",
+      "source_name": "Apica",
+      "current": {
+        "display_name": "Apica",
+        "homepage_url": "https://www.apica.io/ai-llm-observability/",
+        "type": "платформа наблюдаемости и синтетического мониторинга",
+        "summary_ru": "Apica собирает и анализирует телеметрию приложений и инфраструктуры, включая данные для наблюдения за ИИ-сервисами. Средства синтетических проверок дополнительно позволяют оценивать доступность и поведение цифровых сервисов из контролируемых точек.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.apica.io/ai-llm-observability/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.apica.io/ai-llm-observability/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apica",
+            "homepage_url": "https://www.apica.io/ai-llm-observability/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

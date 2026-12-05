@@ -1,0 +1,1237 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-027",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "cars-taichu",
+    "cocktail-cloud",
+    "coredge-kubernetes-platform",
+    "cubex",
+    "daocloud-enterprise",
+    "desktop-kubernetes",
+    "diamanti-kubernetes-engine",
+    "easystack-kubernetes-service-eks",
+    "elastisys-welkin-based-on-cluster-api",
+    "elastisys-welkin-based-on-kubespray",
+    "ericsson-cloud-container-distribution",
+    "flatcar-container-linux",
+    "giant-swarm-managed-kubernetes",
+    "hpe-enterprise-kubernetes-platform-hks",
+    "hpe-ezmeral-runtime-enterprise",
+    "k3k",
+    "k3s",
+    "kubermatic-kubernetes-platform",
+    "kubeservice-stack",
+    "kubesphere",
+    "kublr",
+    "kurl",
+    "lenovo-xcloud-container-platform",
+    "microk8s",
+    "mirantis-kubernetes-engine",
+    "mogenius-kubernetes-platform",
+    "msap-ai",
+    "nutanix-kubernetes-platform-nkp",
+    "oracle-cloud-native-environment",
+    "orkestrix-distro"
+  ],
+  "cards": [
+    {
+      "id": "cars-taichu",
+      "source_name": "CARS TaiChu",
+      "current": {
+        "display_name": "CARS TaiChu",
+        "homepage_url": "https://www.rails.cn/xian/en-us/src/prointroduce/kmpp",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Механизм TaiChu Kubernetes предоставляет простую и мощную платформу, которая помогает предприятиям быстрее и лучше использовать Kubernetes, включая, помимо прочего, установку и обслуживание K8s, развертывание, мониторинг и управление контейнерными приложениями и т. д.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.rails.cn/xian/en-us/src/prointroduce/kmpp",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "TaiChu Kubernetes engine provides an easy, powerful platform that helps enterprises to use Kubernetes faster and better, including but not limited to installation and maintenance of K8s, deployment, monitoring and management of containerized applications, etc.",
+        "fact_source": "https://www.rails.cn/xian/en-us/src/prointroduce/kmpp",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CARS TaiChu",
+            "homepage_url": "https://www.rails.cn/xian/en-us/src/prointroduce/kmpp",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cocktail-cloud",
+      "source_name": "Cocktail Cloud",
+      "current": {
+        "display_name": "Cocktail Cloud",
+        "homepage_url": "https://www.cocktailcloud.io/login.do",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Cocktail Cloud — это платформа управления контейнерными приложениями, которая обеспечивает непрерывную среду разработки, развертывания и эксплуатации контейнерных приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cocktailcloud.io/login.do",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Cocktail Cloud is a container application management platform that provides a continuous development/deployment/operating environment for container-based applications.",
+        "fact_source": "https://www.cocktailcloud.io/login.do",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cocktail Cloud",
+            "homepage_url": "https://www.cocktailcloud.io/login.do",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "coredge-kubernetes-platform",
+      "source_name": "Coredge Kubernetes Platform",
+      "current": {
+        "display_name": "Coredge Kubernetes Platform",
+        "homepage_url": "https://coredge.io",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Собственный дистрибутив Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://coredge.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "A custom Kubernetes distro.",
+        "fact_source": "https://coredge.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Coredge Kubernetes Platform",
+            "homepage_url": "https://coredge.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cubex",
+      "source_name": "Cubex",
+      "current": {
+        "display_name": "Cubex",
+        "homepage_url": "https://seowoninfo.com",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "CubeX — это самое простое и мощное решение PaaS для облачных приложений. CubeX повышает стабильность скорости, обеспечивая полную DevOps.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://seowoninfo.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "CubeX is the easiest and most powerful PaaS solution for Cloud Native Apps. CubeX adds stability to speed, enabling full DevOps.",
+        "fact_source": "https://seowoninfo.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cubex",
+            "homepage_url": "https://seowoninfo.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "daocloud-enterprise",
+      "source_name": "DaoCloud Enterprise",
+      "current": {
+        "display_name": "DaoCloud Enterprise",
+        "homepage_url": "https://www.daocloud.io/en/",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Daocloud помогает вам обеспечить надежную и согласованную базовую среду поддержки, отвечающую высоким требованиям SLA для критически важных корпоративных приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.daocloud.io/en/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Daocloud helps you provide a reliable and consistent basic support environment to meet the high SLA requirements of enterprise critical applications.",
+        "fact_source": "https://www.daocloud.io/en/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DaoCloud Enterprise",
+            "homepage_url": "https://www.daocloud.io/en/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "desktop-kubernetes",
+      "source_name": "Desktop Kubernetes",
+      "current": {
+        "display_name": "Desktop Kubernetes",
+        "homepage_url": "https://github.com/aceeric/desktop-kubernetes",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Поддерживает кластер разработки Kubernetes с тремя виртуальными машинами на рабочем столе с помощью VirtualBox, запуская один сценарий Bash.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/aceeric/desktop-kubernetes",
+        "repository_url": "https://github.com/aceeric/desktop-kubernetes",
+        "cncf_status": null,
+        "original_text": "Stands up a three-VM Kubernetes development cluster on the desktop using VirtualBox, by running a single Bash script.",
+        "fact_source": "https://github.com/aceeric/desktop-kubernetes",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Desktop Kubernetes",
+            "homepage_url": "https://github.com/aceeric/desktop-kubernetes",
+            "repository_url": "https://github.com/aceeric/desktop-kubernetes"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "diamanti-kubernetes-engine",
+      "source_name": "Diamanti Kubernetes Engine",
+      "current": {
+        "display_name": "Diamanti Kubernetes Engine",
+        "homepage_url": "https://diamanti.com/products",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Diamanti Kubernetes Engine — это предварительно проверенный и предварительно упакованный дистрибутив Kubernetes со встроенными плагинами CSI и CNI для современных распределенных приложений в гибридном облаке.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://diamanti.com/products",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Diamanti Kubernetes Engine is a pre-validated and pre-packaged Kubernetes distribution complete with integrated CSI and CNI plugins for modern, distributed applications across the hybrid cloud",
+        "fact_source": "https://diamanti.com/products",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Diamanti Kubernetes Engine",
+            "homepage_url": "https://diamanti.com/products",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "easystack-kubernetes-service-eks",
+      "source_name": "EasyStack Kubernetes Service (EKS)",
+      "current": {
+        "display_name": "EasyStack Kubernetes Service (EKS)",
+        "homepage_url": "https://www.easystack.cn/eks",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "EasyStack Kubernetes Service (EKS) — это корпоративная контейнерная платформа, содержащая лучшие в своем роде возможности интегрированного решения Kubernetes и OpenStack.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.easystack.cn/eks",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "EasyStack Kubernetes Service (EKS) is enterprise container platform contains the best of bred capability of an integrated Kubernetes and OpenStack solution.",
+        "fact_source": "https://www.easystack.cn/eks",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "EasyStack Kubernetes Service (EKS)",
+            "homepage_url": "https://www.easystack.cn/eks",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "elastisys-welkin-based-on-cluster-api",
+      "source_name": "Elastisys Welkin® based on Cluster API",
+      "current": {
+        "display_name": "Elastisys Welkin® based on Cluster API",
+        "homepage_url": "https://elastisys.io/welkin",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Welkin — это защищенный дистрибутив Kubernetes. Он разработан с учетом жестких требований безопасности и соответствия регулируемым отраслям.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://elastisys.io/welkin",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Welkin is a security-hardened Kubernetes distribution. It is designed to meet the tough demands on security and compliance of regulated industries.",
+        "fact_source": "https://elastisys.io/welkin",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Elastisys Welkin® based on Cluster API",
+            "homepage_url": "https://elastisys.io/welkin",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "elastisys-welkin-based-on-kubespray",
+      "source_name": "Elastisys Welkin® based on Kubespray",
+      "current": {
+        "display_name": "Elastisys Welkin® based on Kubespray",
+        "homepage_url": "https://elastisys.io/welkin",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Welkin — это защищенный дистрибутив Kubernetes. Он разработан с учетом жестких требований безопасности и соответствия регулируемым отраслям. Дистрибутив включает в себя ведение журнала, мониторинг, интеграцию единого входа с распространенными поставщиками удостоверений, сканирование уязвимостей, обнаружение вторжений, строгое усиление безопасности всей платформы и дополнительные меры безопасности.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://elastisys.io/welkin",
+        "repository_url": "https://github.com/elastisys/welkin",
+        "cncf_status": null,
+        "original_text": "Welkin is a security-hardened Kubernetes distribution. It is designed to meet the tough demands on security and compliance of regulated industries. The distribution includes logging, monitoring, single-sign-on integration with common identity providers, vulnerability scanning, intrusion detection, strict security hardening of the entire platform, and additional safeguards.",
+        "fact_source": "https://elastisys.io/welkin",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Elastisys Welkin® based on Kubespray",
+            "homepage_url": "https://elastisys.io/welkin",
+            "repository_url": "https://github.com/elastisys/welkin"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ericsson-cloud-container-distribution",
+      "source_name": "Ericsson Cloud Container Distribution",
+      "current": {
+        "display_name": "Ericsson Cloud Container Distribution",
+        "homepage_url": "https://www.ericsson.com/en/portfolio/cloud-software--services/cloud-core/cloud-infrastructure/nfvi/cloud-container-distribution",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Ericsson Cloud Container Distribution обеспечивает управление контейнерами и оркестрацию для приложений Ericsson Telco, которые были адаптированы к архитектуре на основе Cloud Native и работают в контейнерной среде.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.ericsson.com/en/portfolio/cloud-software--services/cloud-core/cloud-infrastructure/nfvi/cloud-container-distribution",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Ericsson Cloud Container Distribution provides container management and orchestration for the Ericsson Telco applications that have been adopted to the Cloud Native based Architecture and run in a container environment.",
+        "fact_source": "https://www.ericsson.com/en/portfolio/cloud-software--services/cloud-core/cloud-infrastructure/nfvi/cloud-container-distribution",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Ericsson Cloud Container Distribution",
+            "homepage_url": "https://www.ericsson.com/en/portfolio/cloud-software--services/cloud-core/cloud-infrastructure/nfvi/cloud-container-distribution",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flatcar-container-linux",
+      "source_name": "Flatcar Container Linux",
+      "current": {
+        "display_name": "Flatcar Container Linux",
+        "homepage_url": "https://www.flatcar.org/",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Дистрибутив Linux сообщества, предназначенный для контейнерных рабочих нагрузок, с высоким уровнем безопасности и минимальными затратами на обслуживание.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.flatcar.org/",
+        "repository_url": "https://github.com/flatcar/Flatcar",
+        "cncf_status": "incubating",
+        "original_text": "A community Linux distribution designed for container workloads, with high security and low maintenance",
+        "fact_source": "https://www.flatcar.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Flatcar Container Linux",
+            "homepage_url": "https://www.flatcar.org/",
+            "repository_url": "https://github.com/flatcar/Flatcar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "edge-bare-metal",
+          "category": "Wasm",
+          "subcategory": "Edge/Bare metal",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "giant-swarm-managed-kubernetes",
+      "source_name": "Giant Swarm Managed Kubernetes",
+      "current": {
+        "display_name": "Giant Swarm Managed Kubernetes",
+        "homepage_url": "https://giantswarm.io",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Платформа Giant Swarm позволяет пользователям просто и быстро создавать и использовать управляемые круглосуточно и без выходных кластеры Kubernetes по требованию.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://giantswarm.io",
+        "repository_url": "https://github.com/giantswarm/cluster-aws",
+        "cncf_status": null,
+        "original_text": "The Giant Swarm platform enables users to simply and rapidly create and use 24/7 managed Kubernetes clusters on-demand.",
+        "fact_source": "https://giantswarm.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Giant Swarm Managed Kubernetes",
+            "homepage_url": "https://giantswarm.io",
+            "repository_url": "https://github.com/giantswarm/cluster-aws"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hpe-enterprise-kubernetes-platform-hks",
+      "source_name": "HPE Enterprise Kubernetes Platform (HKS)",
+      "current": {
+        "display_name": "HPE Enterprise Kubernetes Platform (HKS)",
+        "homepage_url": "https://www.hpe.com/us/en/morpheus-enterprise-software.html",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "HKS предоставляет платформу Kubernetes корпоративного уровня для предоставления и управления рабочей нагрузкой контейнеров в гибридных облачных средах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.hpe.com/us/en/morpheus-enterprise-software.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "HKS delivers an enterprise-grade Kubernetes platform to provision and manage container workload across your hybrid cloud environments.",
+        "fact_source": "https://www.hpe.com/us/en/morpheus-enterprise-software.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "HPE Enterprise Kubernetes Platform (HKS)",
+            "homepage_url": "https://www.hpe.com/us/en/morpheus-enterprise-software.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hpe-ezmeral-runtime-enterprise",
+      "source_name": "HPE Ezmeral Runtime Enterprise",
+      "current": {
+        "display_name": "HPE Ezmeral Runtime Enterprise",
+        "homepage_url": "https://www.hpe.com/us/en/home.html",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "HPE Ezmeral Runtime Enterprise — это безопасная платформа корпоративного уровня для масштабного развертывания облачных и необлачных приложений в центрах обработки данных, нескольких облаках и на периферии.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.hpe.com/us/en/home.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The HPE Ezmeral Runtime Enterprise is a secure, enterprise-grade platform to deploy cloud-native and non-cloud-native applications at scale across your data centers, multiple clouds, and at the edge.",
+        "fact_source": "https://www.hpe.com/us/en/home.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "HPE Ezmeral Runtime Enterprise",
+            "homepage_url": "https://www.hpe.com/us/en/home.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "k3k",
+      "source_name": "K3k",
+      "current": {
+        "display_name": "K3k",
+        "homepage_url": "https://github.com/rancher/k3k",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Виртуальный кластер Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/rancher/k3k",
+        "repository_url": "https://github.com/rancher/k3k",
+        "cncf_status": null,
+        "original_text": "Virtual Kubernetes cluster",
+        "fact_source": "https://github.com/rancher/k3k",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "K3k",
+            "homepage_url": "https://github.com/rancher/k3k",
+            "repository_url": "https://github.com/rancher/k3k"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "k3s",
+      "source_name": "k3s",
+      "current": {
+        "display_name": "k3s",
+        "homepage_url": "https://k3s.io",
+        "type": "облегчённый дистрибутив Kubernetes",
+        "summary_ru": "k3s упаковывает Kubernetes в компактный дистрибутив с уменьшенным набором зависимостей и встроенными компонентами. Он предназначен для edge, небольших кластеров и сред, где важны простая установка и экономия ресурсов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://k3s.io",
+        "repository_url": "https://github.com/k3s-io/k3s",
+        "cncf_status": "sandbox",
+        "original_text": "Lightweight Kubernetes",
+        "fact_source": "https://k3s.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "k3s",
+            "homepage_url": "https://k3s.io",
+            "repository_url": "https://github.com/k3s-io/k3s"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubermatic-kubernetes-platform",
+      "source_name": "Kubermatic Kubernetes Platform",
+      "current": {
+        "display_name": "Kubermatic Kubernetes Platform",
+        "homepage_url": "https://www.kubermatic.com",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Платформа Kubermatic Kubernetes автоматизирует развертывание Kubernetes и операции второго дня для тысяч кластеров Kubernetes в любом облаке, локально и на периферии.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubermatic.com",
+        "repository_url": "https://github.com/kubermatic/kubermatic",
+        "cncf_status": null,
+        "original_text": "Kubermatic Kubernetes Platform automates Kubernetes deployments and Day 2 operations for thousands of Kubernetes clusters on any cloud, on-premises and edge.",
+        "fact_source": "https://www.kubermatic.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubermatic Kubernetes Platform",
+            "homepage_url": "https://www.kubermatic.com",
+            "repository_url": "https://github.com/kubermatic/kubermatic"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeservice-stack",
+      "source_name": "KubeService Stack",
+      "current": {
+        "display_name": "KubeService Stack",
+        "homepage_url": "https://stack.kubeservice.cn/",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "KubeService Stack = Kubernetes + Custom Service Создайте периферийную экосистему корпоративного уровня Kubernetes/KubeEdge.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://stack.kubeservice.cn/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "KubeService Stack = Kubernetes + Custom Service Build a Kubernetes/KubeEdge enterprise-level peripheral ecosystem",
+        "fact_source": "https://stack.kubeservice.cn/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeService Stack",
+            "homepage_url": "https://stack.kubeservice.cn/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubesphere",
+      "source_name": "Kubesphere",
+      "current": {
+        "display_name": "Kubesphere",
+        "homepage_url": "https://kubesphere.io",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Kubesphere.io — это проект платформы управления контейнерами KubeSphere.io. Наше видение состоит в том, чтобы предоставить более простую, более дружелюбную и более мощную платформу распределенного управления для частных лиц и предприятий на основе Kubernetes, а также удовлетворить больше потребностей бизнеса и помочь большему количеству пользователей использовать Kubernetes быстрее и лучше.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubesphere.io",
+        "repository_url": "https://github.com/kubesphere/kubesphere",
+        "cncf_status": null,
+        "original_text": "Kubesphere.io is an upstream project of the KubeSphere container management platform. Our vision is to provide an easier, more friendly and more powerful distributed management platform for individuals and enterprises based on Kubernetes, as well as meet more business demands and help more users to use Kubernetes faster and better.",
+        "fact_source": "https://kubesphere.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubesphere",
+            "homepage_url": "https://kubesphere.io",
+            "repository_url": "https://github.com/kubesphere/kubesphere"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kublr",
+      "source_name": "Kublr",
+      "current": {
+        "display_name": "Kublr",
+        "homepage_url": "https://kublr.com/",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Ускорьте и контролируйте развертывание, масштабирование, мониторинг и управление контейнерными приложениями.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kublr.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Accelerate and control the deployment, scaling, monitoring and management of your containerized applications.",
+        "fact_source": "https://kublr.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kublr",
+            "homepage_url": "https://kublr.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kurl",
+      "source_name": "kURL",
+      "current": {
+        "display_name": "kURL",
+        "homepage_url": "https://kurl.sh",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "URL-адрес Kubernetes (kURL) — это платформа для создания пользовательских дистрибутивов Kubernetes. Этими дистрибутивами можно затем поделиться в виде URL-адресов (для установки через Curl и Bash) или в виде загружаемых пакетов (для установки в изолированных средах).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kurl.sh",
+        "repository_url": "https://github.com/replicatedhq/kurl",
+        "cncf_status": null,
+        "original_text": "Kubernetes URL (kURL) is a framework for creating custom Kubernetes distributions. These distros can then be shared as URLs (to install via curl and bash) or as downloadable packages (to install in airgapped environments).",
+        "fact_source": "https://kurl.sh",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kURL",
+            "homepage_url": "https://kurl.sh",
+            "repository_url": "https://github.com/replicatedhq/kurl"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lenovo-xcloud-container-platform",
+      "source_name": "Lenovo xCloud Container Platform",
+      "current": {
+        "display_name": "Lenovo xCloud Container Platform",
+        "homepage_url": "https://xcloud.lenovo.com.cn/product/detail/product_detail_1",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Lenovo Container Cloud — это платформа, созданная на основе контейнеров и Kubernetes, которая полностью совместима с массивными типами инфраструктуры и полным набором инструментов DevOps.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://xcloud.lenovo.com.cn/product/detail/product_detail_1",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Lenovo Container Cloud is a platform born out of container and kubernetes, which fully compatible with massive types of infrastructure and full sets of devops tool chain. It enables enterprises to deploy and manage applications in a low-cost, flexible, automated, safe and controllable manner with unified service template, and ensure business stability and iterate efficiency as well, to help enterprises reduce the overall cost of infrastructure operation and DevOps.",
+        "fact_source": "https://xcloud.lenovo.com.cn/product/detail/product_detail_1",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Lenovo xCloud Container Platform",
+            "homepage_url": "https://xcloud.lenovo.com.cn/product/detail/product_detail_1",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "microk8s",
+      "source_name": "MicroK8s",
+      "current": {
+        "display_name": "MicroK8s",
+        "homepage_url": "https://microk8s.io",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Простой в установке локальный Kubernetes с одним узлом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://microk8s.io",
+        "repository_url": "https://github.com/canonical/microk8s",
+        "cncf_status": null,
+        "original_text": "An easy to install, single node local Kubernetes.",
+        "fact_source": "https://microk8s.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MicroK8s",
+            "homepage_url": "https://microk8s.io",
+            "repository_url": "https://github.com/canonical/microk8s"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mirantis-kubernetes-engine",
+      "source_name": "Mirantis Kubernetes Engine",
+      "current": {
+        "display_name": "Mirantis Kubernetes Engine",
+        "homepage_url": "https://www.mirantis.com/software/mirantis-kubernetes-engine/",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Распространение Kubernetes Mirantis Kubernetes Engine.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.mirantis.com/software/mirantis-kubernetes-engine/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Mirantis Kubernetes Engine Kubernetes distribution.",
+        "fact_source": "https://www.mirantis.com/software/mirantis-kubernetes-engine/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mirantis Kubernetes Engine",
+            "homepage_url": "https://www.mirantis.com/software/mirantis-kubernetes-engine/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mogenius-kubernetes-platform",
+      "source_name": "mogenius Kubernetes Platform",
+      "current": {
+        "display_name": "mogenius Kubernetes Platform",
+        "homepage_url": "https://mogenius.com/platform",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "mogenius сочетает в себе комплексное управление Kubernetes с платформенными сервисами, ориентированными на разработчиков.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://mogenius.com/platform",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "mogenius combines comprehensive Kubernetes management with developer‑focused platform services.",
+        "fact_source": "https://mogenius.com/platform",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "mogenius Kubernetes Platform",
+            "homepage_url": "https://mogenius.com/platform",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "msap-ai",
+      "source_name": "MSAP.ai",
+      "current": {
+        "display_name": "MSAP.ai",
+        "homepage_url": "https://www.openmaru.io",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "MSAP.ai (платформа оркестрации контейнеров) — это платформа операций с приложениями нового поколения, которая упрощает работу и поддерживает бизнес-инновации в облачной среде, созданной на базе Kubernetes. Это максимизирует ценность внедрения Kubernetes для предприятий, одновременно сводя к минимуму эксплуатационные расходы.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.openmaru.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "MSAP.ai(Container Orchestration Platform) is a next-generation application operations platform that simplify complexity and support business innovation in  cloud-native environment built on Kubernetes. It maximizes the value of Kubernetes adoption for enterprises while minimizing operational costs.",
+        "fact_source": "https://www.openmaru.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MSAP.ai",
+            "homepage_url": "https://www.openmaru.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nutanix-kubernetes-platform-nkp",
+      "source_name": "Nutanix Kubernetes Platform (NKP)",
+      "current": {
+        "display_name": "Nutanix Kubernetes Platform (NKP)",
+        "homepage_url": "https://www.nutanix.com/products/kubernetes-management-platform",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Решение Nutanix Kubernetes Platform (NKP) — это комплексная, открытая платформа Kubernetes корпоративного уровня, сочетающая в себе все лучшие в своем классе дополнительные услуги, необходимые для предоставления масштабируемого производственного стека в любом месте.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.nutanix.com/products/kubernetes-management-platform",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The Nutanix Kubernetes Platform (NKP) solution is a complete, open, and enterprise-grade Kubernetes platform that combines all the best-in-class add-on services required to deliver a scalable production stack anywhere",
+        "fact_source": "https://www.nutanix.com/products/kubernetes-management-platform",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nutanix Kubernetes Platform (NKP)",
+            "homepage_url": "https://www.nutanix.com/products/kubernetes-management-platform",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oracle-cloud-native-environment",
+      "source_name": "Oracle Cloud Native Environment",
+      "current": {
+        "display_name": "Oracle Cloud Native Environment",
+        "homepage_url": "https://www.oracle.com/linux/cloud-native-environment/",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "Oracle Cloud Native Environment — это полностью интегрированный пакет для разработки и управления облачными приложениями, который использует Kubernetes для оркестрации и планирования контейнеров.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.oracle.com/linux/cloud-native-environment/",
+        "repository_url": "https://github.com/oracle-cne/ocne",
+        "cncf_status": null,
+        "original_text": "Oracle Cloud Native Environment is a fully integrated suite for the development and management of cloud-native applications that uses Kubernetes to orchestrate and schedule containers.",
+        "fact_source": "https://www.oracle.com/linux/cloud-native-environment/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Oracle Cloud Native Environment",
+            "homepage_url": "https://www.oracle.com/linux/cloud-native-environment/",
+            "repository_url": "https://github.com/oracle-cne/ocne"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "orkestrix-distro",
+      "source_name": "ORKESTRIX Distro",
+      "current": {
+        "display_name": "ORKESTRIX Distro",
+        "homepage_url": "https://quantumcns.ai",
+        "type": "дистрибутив или платформа Kubernetes",
+        "summary_ru": "ORKESTRIX Distro автоматизирует установку и настройку кластера Kubernetes в частной инфраструктуре с помощью Ansible.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://quantumcns.ai",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "ORKESTRIX Distro automates Kubernetes cluster installation and configuration on private infrastructure using Ansible.",
+        "fact_source": "https://quantumcns.ai",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ORKESTRIX Distro",
+            "homepage_url": "https://quantumcns.ai",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

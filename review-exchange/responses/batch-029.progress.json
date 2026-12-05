@@ -1,0 +1,771 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-029",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T13:54:03.635836+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "breqwatr-bks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.breqwatr.com/public-cloud/",
+      "proposed_type": "облачный сервис Kubernetes",
+      "proposed_summary_ru": "Breqwatr BKS предоставляет кластеры Kubernetes по запросу в облаке Breqwatr на базе OpenStack.",
+      "evidence": [
+        {
+          "url": "https://www.breqwatr.com/public-cloud/",
+          "quote": "CNCF-certified clusters, provisioned on demand.",
+          "supports": "Сайт подтверждает облачное размещение Kubernetes и основу OpenStack. Применение Cluster API и AI-размещение требуют отдельной сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает облачное размещение Kubernetes и основу OpenStack. Применение Cluster API и AI-размещение требуют отдельной сверки."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает облачное размещение Kubernetes и основу OpenStack. Применение Cluster API и AI-размещение требуют отдельной сверки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "catalyst-kubernetes-service",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://catalystcloud.nz/services/paas/kubernetes/",
+          "quote": "deploy, manage, and scale Kubernetes clusters to run containerised applications",
+          "supports": "Официальная страница подтверждает развёртывание, масштабирование и сопровождение кластеров и указывает сертификацию Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает развёртывание, масштабирование и сопровождение кластеров и указывает сертификацию Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "centron-managed-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "centron Managed Kubernetes — облачный сервис для создания и масштабирования кластеров Kubernetes. centron обслуживает контур управления в собственном дата-центре.",
+      "evidence": [
+        {
+          "url": "https://www.centron.de/produkte/managed-kubernetes",
+          "quote": "centron betreibt Managed Kubernetes im eigenen Rechenzentrum in Hallstadt bei Bamberg",
+          "supports": "Провайдер описывает облачную эксплуатацию и варианты контура управления."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Провайдер описывает облачную эксплуатацию и варианты контура управления."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "china-mobile-kcs",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Указанная страница China Mobile не дала извлекаемого описания KCS. Тип облачного сервиса и основание размещения требуют первичного подтверждения."
+        }
+      ],
+      "comment": "Указанная страница China Mobile не дала извлекаемого описания KCS. Тип облачного сервиса и основание размещения требуют первичного подтверждения."
+    },
+    {
+      "id": "civo-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.civo.com/kubernetes",
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Civo Kubernetes — управляемый сервис для создания кластеров Kubernetes в облаке Civo и запуска контейнерных приложений.",
+      "evidence": [
+        {
+          "url": "https://www.civo.com/kubernetes",
+          "quote": "Civo is CNCF‑certified",
+          "supports": "Страница продукта подтверждает Kubernetes Conformance и предоставление облачных кластеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница продукта подтверждает Kubernetes Conformance и предоставление облачных кластеров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cloudlink-cmp",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Страница Bessystem не дала доступного текста о CloudLink CMP. Нужен первоисточник, который отличает управляемое предоставление Kubernetes от корпоративного PaaS."
+        }
+      ],
+      "comment": "Страница Bessystem не дала доступного текста о CloudLink CMP. Нужен первоисточник, который отличает управляемое предоставление Kubernetes от корпоративного PaaS."
+    },
+    {
+      "id": "conoa-proact-managed-container-platform",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.proact.eu/kubernetes-container-platform/",
+      "proposed_type": "управляемая платформа Kubernetes",
+      "proposed_summary_ru": "Proact Managed Container Platform — управляемая платформа Kubernetes, разработанная специалистами Conoa. Proact сопровождает инфраструктуру и контейнерную платформу. Кластеры можно размещать у Proact, на площадке клиента или в публичном облаке.",
+      "evidence": [
+        {
+          "url": "https://www.proact.eu/kubernetes-container-platform/",
+          "quote": "manage the entire infrastructure — both the hardware and the container platform",
+          "supports": "Провайдер описывает варианты размещения и подтверждает прохождение Kubernetes Conformance."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Провайдер описывает варианты размещения и подтверждает прохождение Kubernetes Conformance."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "control-plane-managed-kubernetes",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.controlplane.com/",
+          "quote": "Control Plane provisions and operates the clusters, on your cloud accounts or your own servers.",
+          "supports": "Документация подтверждает создание и эксплуатацию кластеров на облачных аккаунтах или серверах заказчика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает создание и эксплуатацию кластеров на облачных аккаунтах или серверах заказчика."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "coreweave-kubernetes-service-cks",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.coreweave.com/products/coreweave-kubernetes-service",
+          "quote": "Our managed Kubernetes environment is purpose-built for building, training, and deploying AI applications.",
+          "supports": "Официальная страница подтверждает управляемый Kubernetes и специализацию на разработке, обучении и развёртывании ИИ-приложений. Статус AI Conformance требует отдельной сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает управляемый Kubernetes и специализацию на разработке, обучении и развёртывании ИИ-приложений. Статус AI Conformance требует отдельной сверки."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает управляемый Kubernetes и специализацию на разработке, обучении и развёртывании ИИ-приложений. Статус AI Conformance требует отдельной сверки."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "cyso-managed-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://cyso.cloud/services/managed-kubernetes",
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Cyso Cloud Enterprise Managed Kubernetes — сервис Kubernetes на базе Gardener в европейских дата-центрах Cyso. Провайдер обслуживает контур управления, а команды развёртывают и масштабируют контейнерные приложения.",
+      "evidence": [
+        {
+          "url": "https://cyso.cloud/docs/enterprise-managed-kubernetes/",
+          "quote": "Powered by Gardener, EMK takes care of the control plane",
+          "supports": "Документация подтверждает модель размещения, Gardener и Kubernetes Conformance. Общее обещание соблюдения GDPR исключено из краткого описания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает модель размещения, Gardener и Kubernetes Conformance. Общее обещание соблюдения GDPR исключено из краткого описания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dg-i-kubernetes-platform",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "DG-i Kubernetes Platform — управляемый сервис для развёртывания и сопровождения кластеров Kubernetes в регулируемых отраслях. DG-i поддерживает размещение в своих дата-центрах и в гибридных средах на базе частных и публичных облаков.",
+      "evidence": [
+        {
+          "url": "https://www.dg-i.net/hosting/kubernetes/",
+          "quote": "in unseren Rechenzentren oder in hybriden Umgebungen über private und öffentliche Clouds hinweg",
+          "supports": "Официальная страница подтверждает специализацию и модель управляемого размещения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает специализацию и модель управляемого размещения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "digitalocean-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "DigitalOcean Kubernetes (DOKS) — сервис для развёртывания контейнерных нагрузок в Kubernetes на DigitalOcean. Провайдер обслуживает контур управления, а кластеры интегрируются с балансировщиками и хранилищем облака.",
+      "evidence": [
+        {
+          "url": "https://docs.digitalocean.com/products/kubernetes/",
+          "quote": "a Kubernetes service with a fully managed control plane, high availability, and autoscaling",
+          "supports": "Документация прямо подтверждает управляемый контур и интеграцию с облаком."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация прямо подтверждает управляемый контур и интеграцию с облаком."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "elastx-private-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Elastx Private Kubernetes — управляемый сервис Kubernetes в Швеции. В полностью управляемом варианте провайдер следит за состоянием кластера и выполняет обновления. Узлы распределяются по трём зонам доступности.",
+      "evidence": [
+        {
+          "url": "https://elastx.se/en/kubernetes/",
+          "quote": "We offer a fully managed service where we monitor the cluster 24x7",
+          "supports": "Страница различает два уровня обслуживания и подтверждает шведские площадки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница различает два уровня обслуживания и подтверждает шведские площадки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "exoscale-scalable-kubernetes-service",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Exoscale Scalable Kubernetes Service (SKS) предоставляет кластеры Kubernetes по запросу в европейском облаке Exoscale. Провайдер обслуживает контур управления, а команды развёртывают контейнерные приложения.",
+      "evidence": [
+        {
+          "url": "https://www.exoscale.com/sks/",
+          "quote": "Exoscale offers a fully managed Kubernetes service (SKS: Scalable Kubernetes Service)",
+          "supports": "Официальная страница подтверждает размещение и сертификацию Kubernetes. Время запуска зависит от условий и исключено из краткого описания."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает размещение и сертификацию Kubernetes. Время запуска зависит от условий и исключено из краткого описания."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gcore-managed-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Gcore Managed Kubernetes — облачный сервис для развёртывания кластеров Kubernetes. Gcore обслуживает контур управления, а пользователь управляет рабочими узлами и приложениями.",
+      "evidence": [
+        {
+          "url": "https://gcore.com/cloud/managed-kubernetes",
+          "quote": "Gcore takes care of the control plane management.",
+          "supports": "Провайдер явно разграничивает обслуживание контура управления и работу с узлами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Провайдер явно разграничивает обслуживание контура управления и работу с узлами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hikube",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://hikube.cloud/products/managed-kubernetes",
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Hikube Managed Kubernetes — сервис Kubernetes на Talos Linux в трёх швейцарских дата-центрах. Hidora обслуживает отдельный контур управления каждого кластера, а рабочие узлы остаются в среде клиента.",
+      "evidence": [
+        {
+          "url": "https://hikube.cloud/products/managed-kubernetes",
+          "quote": "clusters Certified Kubernetes Hosted (CNCF) sur Talos Linux",
+          "supports": "Страница продукта различает роли оператора и клиента и прямо указывает размещение Certified Kubernetes Hosted."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница продукта различает роли оператора и клиента и прямо указывает размещение Certified Kubernetes Hosted."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "huawei-cloud-container-engine-cce",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.huaweicloud.com/intl/en-us/product/cce.html",
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Huawei Cloud Container Engine (CCE) — облачный сервис для создания кластеров Kubernetes и эксплуатации контейнерных приложений. Он совместим с типовыми инструментами Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://www.huaweicloud.com/intl/en-us/product/cce.html",
+          "quote": "create container clusters in just a few clicks and deploy and maintain your containerized applications all on CCE",
+          "supports": "Официальная страница подтверждает облачный Kubernetes и поддержку совместимых приложений. AI-размещение требует отдельной сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает облачный Kubernetes и поддержку совместимых приложений. AI-размещение требует отдельной сверки."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает облачный Kubernetes и поддержку совместимых приложений. AI-размещение требует отдельной сверки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ibm-cloud-kubernetes-service",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.ibm.com/products/kubernetes-service",
+          "quote": "a certified, managed Kubernetes solution, built for creating a cluster of compute hosts to deploy and manage containerized apps on IBM Cloud",
+          "supports": "IBM подтверждает управляемый Kubernetes, создание кластеров в IBM Cloud и обслуживание управляющего узла."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "IBM подтверждает управляемый Kubernetes, создание кластеров в IBM Cloud и обслуживание управляющего узла."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "ionos-cloud-managed-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "IONOS Cloud Managed Kubernetes — управляемый сервис для создания кластеров и запуска контейнерных приложений в IONOS Cloud. Провайдер предоставляет контур управления, а команды подбирают ресурсы рабочих узлов.",
+      "evidence": [
+        {
+          "url": "https://cloud.ionos.com/managed/kubernetes",
+          "quote": "Kubernetes Control Plane / Cluster",
+          "supports": "Провайдер описывает облачный сервис с отдельными ресурсами контура управления и рабочих узлов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Провайдер описывает облачный сервис с отдельными ресурсами контура управления и рабочих узлов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "leaseweb-managed-kubernetes",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.leaseweb.com/en/products-services/cloud/kubernetes",
+          "quote": "Leaseweb takes care of the installation, monitoring, and maintenance of the Kubernetes masters and control plane, plus the underlying equipment and network infrastructure",
+          "supports": "Провайдер подтверждает, что обслуживает контур управления, оборудование и сетевую инфраструктуру."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Провайдер подтверждает, что обслуживает контур управления, оборудование и сетевую инфраструктуру."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "linode-kubernetes-engine",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Linode Kubernetes Engine (LKE) — управляемый сервис Kubernetes в Akamai Cloud. Он предоставляет кластеры по запросу и обслуживает их контур управления.",
+      "evidence": [
+        {
+          "url": "https://www.linode.com/products/kubernetes/",
+          "quote": "Fully managed control plane",
+          "supports": "Официальная страница подтверждает управляемый контур и сценарии эксплуатации ИИ. Статус AI Conformance требует отдельной сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает управляемый контур и сценарии эксплуатации ИИ. Статус AI Conformance требует отдельной сверки."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает управляемый контур и сценарии эксплуатации ИИ. Статус AI Conformance требует отдельной сверки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "metal-stack-cloud-kubernetes",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://metalstack.cloud",
+          "quote": "Managed Kubernetes as a service",
+          "supports": "Официальный сайт описывает управляемое предоставление Kubernetes и размещает его в слое облачной платформы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт описывает управляемое предоставление Kubernetes и размещает его в слое облачной платформы."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "nebius-managed-service-for-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Nebius Managed Service for Kubernetes — управляемый сервис для создания кластеров Kubernetes в Nebius. В одном кластере можно запускать приложения на обычных и GPU-узлах, в том числе для задач ИИ.",
+      "evidence": [
+        {
+          "url": "https://nebius.com/compute/kubernetes",
+          "quote": "you can create and manage clusters on the cloud platform",
+          "supports": "Nebius прямо описывает облачное размещение Kubernetes и GPU-узлы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Nebius прямо описывает облачное размещение Kubernetes и GPU-узлы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "netways-managed-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "NETWAYS Managed Kubernetes — сервис Kubernetes в NETWAYS Cloud с управляемым контуром управления. Для новых кластеров сервис версии 2 использует Gardener. Ранее созданные кластеры OpenStack Magnum продолжают получать поддержку.",
+      "evidence": [
+        {
+          "url": "https://nws.netways.de/en/blog/2026/01/26/netways-managed-kubernetes-v2-gardener-explained/",
+          "quote": "The Managed Kubernetes® clusters managed by OpenStack Magnum will continue to be provided with upgrades",
+          "supports": "Провайдер описывает переход с OpenStack Magnum на Gardener для нового поколения сервиса."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Провайдер описывает переход с OpenStack Magnum на Gardener для нового поколения сервиса."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nhn-kubernetes-service-nks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://docs.nhncloud.com/en/Container/NKS/en/overview/",
+      "proposed_type": null,
+      "proposed_summary_ru": "NHN Kubernetes Service (NKS) — управляемый сервис для создания кластеров Kubernetes в NHN Cloud. Провайдер обслуживает контур управления, а пользователь управляет узлами и приложениями.",
+      "evidence": [
+        {
+          "url": "https://docs.nhncloud.com/en/Container/NKS/en/overview/",
+          "quote": "control planes are managed by NHN Cloud, while nodes, services, and pods are managed by users.",
+          "supports": "Документация подтверждает размещение и разделение ответственности. Ссылка обновлена на страницу сервиса."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает размещение и разделение ответственности. Ссылка обновлена на страницу сервиса."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nirmata-managed-kubernetes",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Текущая документация Nirmata (https://docs.nirmata.io/) описывает Control Hub как уровень управления политиками для подключённых кластеров. Связь с отдельным прежним сервисом Managed Kubernetes и его текущая доступность не установлены."
+        }
+      ],
+      "comment": "Текущая документация Nirmata (https://docs.nirmata.io/) описывает Control Hub как уровень управления политиками для подключённых кластеров. Связь с отдельным прежним сервисом Managed Kubernetes и его текущая доступность не установлены."
+    },
+    {
+      "id": "nscale-managed-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Nscale Kubernetes Service (NKS) — управляемый Kubernetes для запуска контейнерных нагрузок в облаке Nscale. Он входит в платформу для команд, которые обучают и запускают модели ИИ.",
+      "evidence": [
+        {
+          "url": "https://www.nscale.com",
+          "quote": "Kubernetes service Run containerised workloads",
+          "supports": "Текущий сайт Nscale выделяет Kubernetes как облачный сервис для контейнерных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Текущий сайт Nscale выделяет Kubernetes как облачный сервис для контейнерных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "okestro-viola",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Указанная страница Okestro не дала проверяемого текста. Нужна документация VIOLA, подтверждающая отличие управляемого сервиса от платформы самостоятельной эксплуатации."
+        }
+      ],
+      "comment": "Указанная страница Okestro не дала проверяемого текста. Нужна документация VIOLA, подтверждающая отличие управляемого сервиса от платформы самостоятельной эксплуатации."
+    },
+    {
+      "id": "opennebula-elastic-kubernetes-service-oneks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://docs.opennebula.io/7.2/platform_services/oneks/",
+      "proposed_type": "сервис Kubernetes для OpenNebula",
+      "proposed_summary_ru": "OpenNebula OneKS предоставляет Kubernetes как сервис в инфраструктуре OpenNebula. Через него создают кластеры, управляют доступом, обновляют, восстанавливают и удаляют их.",
+      "evidence": [
+        {
+          "url": "https://docs.opennebula.io/7.2/platform_services/oneks/",
+          "quote": "OneKS provides Elastic Kubernetes as a Service on OpenNebula.",
+          "supports": "Документация описывает сервис всего жизненного цикла кластеров, а не только образ виртуального устройства."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает сервис всего жизненного цикла кластеров, а не только образ виртуального устройства."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "oracle-kubernetes-engine-oke",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Oracle Cloud Infrastructure Kubernetes Engine (OKE) — управляемый сервис Kubernetes для запуска контейнерных приложений в OCI. Oracle обслуживает контур управления, а команды выбирают тип рабочих узлов, в том числе конфигурации для нагрузок ИИ.",
+      "evidence": [
+        {
+          "url": "https://docs.oracle.com/en-us/iaas/Content/ContEng/Concepts/contengclustersnodes.htm",
+          "quote": "The cluster control plane is fully managed by Oracle.",
+          "supports": "Oracle подтверждает управление контуром и Kubernetes Conformance. Статус AI Conformance требует отдельной сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Oracle подтверждает управление контуром и Kubernetes Conformance. Статус AI Conformance требует отдельной сверки."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Oracle подтверждает управление контуром и Kubernetes Conformance. Статус AI Conformance требует отдельной сверки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

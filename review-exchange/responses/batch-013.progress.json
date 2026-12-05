@@ -1,0 +1,777 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-013",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T07:14:01.957909+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "kube-vip",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kube-vip/kube-vip",
+          "quote": "Kubernetes Virtual IP and Load-Balancer for both control plane and Kubernetes services",
+          "supports": "Виртуальные адреса и распределение трафика к компонентам Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Виртуальные адреса и распределение трафика к компонентам Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "ligato",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "агент управления сетевым трактом VPP",
+      "proposed_summary_ru": "Ligato VPP Agent управляет конфигурацией VPP, который обрабатывает сетевые пакеты. Агент служит программным слоем между плоскостью управления и обработчиком трафика.",
+      "evidence": [
+        {
+          "url": "https://github.com/ligato/vpp-agent",
+          "quote": "Control plane management agent for FD.io's VPP",
+          "supports": "Управляет конфигурацией программного сетевого тракта."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет конфигурацией программного сетевого тракта."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "multus",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://github.com/k8snetworkplumbingwg/multus-cni",
+      "proposed_type": "метаплагин CNI для подключения нескольких сетей",
+      "proposed_summary_ru": "Multus подключает к одному поду Kubernetes несколько сетевых интерфейсов. Для настройки каждого интерфейса он вызывает соответствующий плагин CNI.",
+      "evidence": [
+        {
+          "url": "https://github.com/k8snetworkplumbingwg/multus-cni",
+          "quote": "a CNI plugin that can call multiple other CNI plugins.",
+          "supports": "Подключение подов Kubernetes к нескольким сетям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подключение подов Kubernetes к нескольким сетям."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "network-service-mesh",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система подключения нагрузок к сетевым сервисам уровня IP",
+      "proposed_summary_ru": "Network Service Mesh позволяет нагрузкам запрашивать подключение к IP-сервисам в разных кластерах и облаках. Система настраивает сетевой путь между нагрузкой и выбранным сервисом.",
+      "evidence": [
+        {
+          "url": "https://networkservicemesh.io/",
+          "quote": "Per Network Service Connectivity/Security/Observability",
+          "supports": "Устанавливает соединения на сетевом уровне."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Устанавливает соединения на сетевом уровне."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nuage-networks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа программно-определяемых сетей",
+      "proposed_summary_ru": "Nuage Networks VSP виртуализирует сети центра обработки данных и автоматически подключает к ним вычислительные ресурсы. Сетевые политики задают правила взаимодействия нагрузок.",
+      "evidence": [
+        {
+          "url": "https://onestore.nokia.com/asset/i/165442/",
+          "quote": "virtualizes any DC network infrastructure and automatically establishes connectivity",
+          "supports": "Виртуализация сети и управление связностью в центре обработки данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Виртуализация сети и управление связностью в центре обработки данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "open-vswitch",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.openvswitch.org/",
+          "quote": "multilayer virtual switch",
+          "supports": "Программируемая коммутация на уровне виртуальных сетей и узлов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Программируемая коммутация на уровне виртуальных сетей и узлов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "opensdn",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт https://opensdn.io/ и организация https://github.com/OpenSDN-io не дали доступного описания, которое позволило бы надёжно установить границы продукта. Число репозиториев для карточки несущественно."
+        }
+      ],
+      "comment": "Сайт https://opensdn.io/ и организация https://github.com/OpenSDN-io не дали доступного описания, которое позволило бы надёжно установить границы продукта. Число репозиториев для карточки несущественно."
+    },
+    {
+      "id": "ovn-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сетевой плагин Kubernetes на основе OVN",
+      "proposed_summary_ru": "OVN-Kubernetes подключает поды к виртуальной сети и программирует передачу трафика через OVN. Он работает как сетевой слой Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/ovn-kubernetes/ovn-kubernetes",
+          "quote": "A robust Kubernetes networking platform",
+          "supports": "Виртуальная сеть для подов Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Виртуальная сеть для подов Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "project-calico",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сетевой плагин и движок сетевых политик",
+      "proposed_summary_ru": "Calico подключает рабочие нагрузки Kubernetes к сети и управляет разрешённым трафиком между ними. Сетевой режим выбирают в зависимости от конфигурации кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/projectcalico/calico",
+          "quote": "Kubernetes Networking Policy Support",
+          "supports": "Связность подов и контроль сетевого обмена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связность подов и контроль сетевого обмена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spiderpool",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сетевой плагин Kubernetes для подключения к физическим сетям и RDMA",
+      "proposed_summary_ru": "Spiderpool даёт подам доступ к базовой сети и позволяет подключать устройства RDMA. Это полезно для нагрузок, которым нужен быстрый обмен данными между узлами.",
+      "evidence": [
+        {
+          "url": "https://github.com/spidernet-io/spiderpool",
+          "quote": "Spiderpool offers RDMA solutions based on RoCE and InfiniBand technologies.",
+          "supports": "Подключение контейнеров к физической инфраструктуре и сетям RDMA."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подключение контейнеров к физической инфраструктуре и сетям RDMA."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "submariner",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система межкластерной сети Kubernetes",
+      "proposed_summary_ru": "Submariner соединяет сети Kubernetes-кластеров. Поды и сервисы могут обмениваться данными между кластерами в локальной инфраструктуре и в облаке.",
+      "evidence": [
+        {
+          "url": "https://submariner.io/",
+          "quote": "Submariner enables direct networking between Pods and Services in different Kubernetes clusters",
+          "supports": "Связность подов и сервисов между кластерами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связность подов и сервисов между кластерами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vmware-nsx",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.vmware.com/products/cloud-infrastructure/nsx",
+      "proposed_type": "платформа виртуализации сетей и сетевой безопасности",
+      "proposed_summary_ru": "VMware NSX создаёт логические сети поверх физической инфраструктуры. Команды настраивают связность и правила обмена трафиком между приложениями и сегментами.",
+      "evidence": [
+        {
+          "url": "https://www.vmware.com/products/cloud-infrastructure/nsx",
+          "quote": "NSX network virtualization for VMware Cloud Foundation",
+          "supports": "Виртуализация и сегментация сети центра обработки данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Виртуализация и сегментация сети центра обработки данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "agent-substrate",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда запуска и планирования изолированных нагрузок для ИИ-агентов",
+      "proposed_summary_ru": "Agent Substrate запускает агентные нагрузки в изолированных средах на Kubernetes. Слой планирования и сохранения состояния позволяет возобновлять выполнение после простоя.",
+      "evidence": [
+        {
+          "url": "https://github.com/agent-substrate/substrate",
+          "quote": "It adds agent-specific scheduling, snapshotting, identity, and network mediation.",
+          "supports": "Планирует и изолирует выполнение агентных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Планирует и изолирует выполнение агентных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "agones",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллеры управления игровыми серверами Kubernetes",
+      "proposed_summary_ru": "Agones создаёт и масштабирует выделенные серверы многопользовательских игр в Kubernetes. Система подбора игроков может запросить игровой сервер через API кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/agones-dev/agones",
+          "quote": "create, run, manage and scale dedicated game server processes within Kubernetes clusters",
+          "supports": "Оркестрация игровых серверов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оркестрация игровых серверов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "amazon-elastic-container-service-ecs",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html",
+          "quote": "a fully managed container orchestration service",
+          "supports": "Управляемая оркестрация контейнеров в AWS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемая оркестрация контейнеров в AWS."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apache-mesos",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "исторический менеджер ресурсов вычислительного кластера",
+      "proposed_summary_ru": "Apache Mesos распределял ресурсы серверов между распределёнными приложениями и изолировал их задачи. Проект выведен из активного сопровождения Apache и перенесён в Apache Attic.",
+      "evidence": [
+        {
+          "url": "https://attic.apache.org/projects/mesos.html",
+          "quote": "Mesos was a cluster manager that provides efficient resource isolation and sharing across distributed applications.",
+          "supports": "Историческая технология распределения ресурсов кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Историческая технология распределения ресурсов кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "armada",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "многокластерный планировщик пакетных заданий Kubernetes",
+      "proposed_summary_ru": "Armada ставит пакетные задания в очереди и распределяет их между несколькими кластерами Kubernetes. Команды могут задавать правила доступа к общим вычислительным ресурсам.",
+      "evidence": [
+        {
+          "url": "https://armadaproject.io/",
+          "quote": "batch job meta-scheduler",
+          "supports": "В общем размещении распределяет пакетные задания между кластерами. В ИИ-инфраструктуре подходит для постановки вычислительных заданий в общие очереди."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общем размещении распределяет пакетные задания между кластерами. В ИИ-инфраструктуре подходит для постановки вычислительных заданий в общие очереди."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общем размещении распределяет пакетные задания между кластерами. В ИИ-инфраструктуре подходит для постановки вычислительных заданий в общие очереди."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "azure-service-fabric",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-overview",
+          "quote": "package, deploy, and manage scalable and reliable microservices and containers.",
+          "supports": "Управляет развёртыванием и эксплуатацией микросервисов и контейнеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет развёртыванием и эксплуатацией микросервисов и контейнеров."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "backend-ai",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления вычислительными нагрузками ИИ",
+      "proposed_summary_ru": "Backend.AI запускает вычислительные и ML-задачи в контейнерах и предоставляет им доступ к ускорителям через подключаемые модули. В кластере платформа управляет средой выполнения и вычислительными ресурсами.",
+      "evidence": [
+        {
+          "url": "https://github.com/lablup/backend.ai",
+          "quote": "a streamlined, container-based computing cluster platform",
+          "supports": "В общей рубрике координирует контейнерные вычисления. В ИИ-рубрике предоставляет среду запуска задач с ускорителями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общей рубрике координирует контейнерные вычисления. В ИИ-рубрике предоставляет среду запуска задач с ускорителями."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общей рубрике координирует контейнерные вычисления. В ИИ-рубрике предоставляет среду запуска задач с ускорителями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "capsule",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор многопользовательской эксплуатации Kubernetes",
+      "proposed_summary_ru": "Capsule выделяет командам пространства имён в общем кластере Kubernetes. Платформенная команда задаёт для арендаторов правила доступа, квоты и политики.",
+      "evidence": [
+        {
+          "url": "https://github.com/projectcapsule/capsule",
+          "quote": "It runs as a Kubernetes operator and relies only on upstream Kubernetes",
+          "supports": "Разделяет административные ресурсы общего кластера между командами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Разделяет административные ресурсы общего кластера между командами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "china-mobile-cloud-cnp",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступном тексте официального сайта https://ecloud.10086.cn/home/product-introduction/CNP не удалось подтвердить, что CNP управляет приложениями сразу в нескольких кластерах и облаках."
+        }
+      ],
+      "comment": "В доступном тексте официального сайта https://ecloud.10086.cn/home/product-introduction/CNP не удалось подтвердить, что CNP управляет приложениями сразу в нескольких кластерах и облаках."
+    },
+    {
+      "id": "china-mobile-panji-paas-platform",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "На указанной официальной странице https://it.10086.cn/services/paas/ не удалось получить проверяемое описание Panji PaaS и подтвердить перечень функций."
+        }
+      ],
+      "comment": "На указанной официальной странице https://it.10086.cn/services/paas/ не удалось получить проверяемое описание Panji PaaS и подтвердить перечень функций."
+    },
+    {
+      "id": "clusternet",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления несколькими кластерами Kubernetes",
+      "proposed_summary_ru": "Clusternet объединяет кластеры Kubernetes под общим интерфейсом. Платформенная команда развёртывает приложения в нескольких кластерах и координирует их работу через API управляющего кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/clusternet/clusternet",
+          "quote": "deploy and coordinate applications to multiple clusters from a single set of APIs",
+          "supports": "Управление развёртываниями в нескольких кластерах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управление развёртываниями в нескольких кластерах."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "clusterpedia",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система поиска ресурсов в нескольких кластерах Kubernetes",
+      "proposed_summary_ru": "Clusterpedia позволяет выполнять запросы к ресурсам нескольких кластеров Kubernetes из одной точки. Команда может искать по типам и параметрам ресурсов без отдельных запросов в каждый кластер.",
+      "evidence": [
+        {
+          "url": "https://github.com/clusterpedia-io/clusterpedia",
+          "quote": "Search for",
+          "supports": "Поиск и инвентаризация ресурсов в контуре управления кластерами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поиск и инвентаризация ресурсов в контуре управления кластерами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cohdi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "слой управления составными аппаратными ресурсами",
+      "proposed_summary_ru": "CoHDI подключает устройства из общего аппаратного пула к серверам по программной конфигурации. Управляющий компонент может, например, назначить ускоритель вычислительному узлу через управляемую аппаратную фабрику.",
+      "evidence": [
+        {
+          "url": "https://github.com/CoHDI",
+          "quote": "dynamically compose bare-metal hardware servers through software-defined configurations.",
+          "supports": "Распределение аппаратных ресурсов между узлами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределение аппаратных ресурсов между узлами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cozystack",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа частного облака на Kubernetes",
+      "proposed_summary_ru": "Cozystack использует Kubernetes как основу частного облака. Платформа предоставляет пользователям инфраструктурные сервисы, например кластеры Kubernetes и виртуальные машины.",
+      "evidence": [
+        {
+          "url": "https://github.com/cozystack/cozystack",
+          "quote": "a free and open-source platform and framework for building clouds.",
+          "supports": "Общая оркестрация относится к управлению облачными ресурсами. ИИ-размещения относятся к вычислительным средам с ускорителями. Для двух сертификационных рубрик отдельно фиксировать версию и запись реестра, а не утверждать бессрочную сертификацию."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Общая оркестрация относится к управлению облачными ресурсами. ИИ-размещения относятся к вычислительным средам с ускорителями. Для двух сертификационных рубрик отдельно фиксировать версию и запись реестра, а не утверждать бессрочную сертификацию."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Общая оркестрация относится к управлению облачными ресурсами. ИИ-размещения относятся к вычислительным средам с ускорителями. Для двух сертификационных рубрик отдельно фиксировать версию и запись реестра, а не утверждать бессрочную сертификацию."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Общая оркестрация относится к управлению облачными ресурсами. ИИ-размещения относятся к вычислительным средам с ускорителями. Для двух сертификационных рубрик отдельно фиксировать версию и запись реестра, а не утверждать бессрочную сертификацию."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Общая оркестрация относится к управлению облачными ресурсами. ИИ-размещения относятся к вычислительным средам с ускорителями. Для двух сертификационных рубрик отдельно фиксировать версию и запись реестра, а не утверждать бессрочную сертификацию."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "crossplane",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас создания управляющих API на Kubernetes",
+      "proposed_summary_ru": "Crossplane позволяет описать собственный декларативный API платформы и связать его с внешними инфраструктурными ресурсами. Контроллеры согласуют эти ресурсы с состоянием, заданным пользователем.",
+      "evidence": [
+        {
+          "url": "https://github.com/crossplane/crossplane",
+          "quote": "orchestrate applications and infrastructure no matter where they run",
+          "supports": "Оркестрация внешней инфраструктуры через декларативный API."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оркестрация внешней инфраструктуры через декларативный API."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "docker-swarm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "встроенный режим оркестрации Docker Engine",
+      "proposed_summary_ru": "Docker Swarm объединяет узлы Docker Engine в кластер и размещает на них задачи сервисов. Управляющие узлы поддерживают заданное число экземпляров и заменяют остановившиеся задачи.",
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/engine/swarm/",
+          "quote": "Swarm mode for natively managing a cluster of Docker Engines called a swarm.",
+          "supports": "Оркестрация контейнерных сервисов на нескольких узлах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оркестрация контейнерных сервисов на нескольких узлах."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dolphinscheduler",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оркестратор рабочих процессов обработки данных",
+      "proposed_summary_ru": "Apache DolphinScheduler описывает обработку данных как граф задач. Система запускает задачи с учётом зависимостей между ними и позволяет следить за выполнением в визуальном интерфейсе.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/dolphinscheduler",
+          "quote": "Create and manage workflows by drag and drop",
+          "supports": "Планирование этапов конвейера данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Планирование этапов конвейера данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "eraser",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор очистки кэша образов Kubernetes",
+      "proposed_summary_ru": "Eraser удаляет с узлов Kubernetes выбранные образы, которые не используются работающими контейнерами. Администратор может применять инструмент для очистки образов с уязвимостями.",
+      "evidence": [
+        {
+          "url": "https://github.com/eraser-dev/eraser",
+          "quote": "remove a list of non-running images from all Kubernetes nodes in a cluster.",
+          "supports": "Операционное сопровождение узлов и управление кэшем образов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Операционное сопровождение узлов и управление кэшем образов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

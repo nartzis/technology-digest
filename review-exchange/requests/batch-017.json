@@ -1,0 +1,1195 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-017",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "gloo",
+    "gravitee-io",
+    "hango",
+    "higress",
+    "kgateway",
+    "kong",
+    "krakend",
+    "kuadrant",
+    "kubegateway",
+    "kusk-gateway",
+    "lunar-dev",
+    "membrane",
+    "mulesoft",
+    "ngrok",
+    "reactive-interaction-gateway",
+    "traefik",
+    "tyk",
+    "wso2-api-microgateway",
+    "aws-app-mesh",
+    "consul",
+    "easemesh",
+    "flomesh-service-mesh-fsm",
+    "glasnostic",
+    "gloo-mesh",
+    "greymatter-io",
+    "istio",
+    "kmesh",
+    "kuma",
+    "linkerd",
+    "opensergo"
+  ],
+  "cards": [
+    {
+      "id": "gloo",
+      "source_name": "Gloo",
+      "current": {
+        "display_name": "Gloo",
+        "homepage_url": "https://www.solo.io",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Solo.io создает агентский шлюз, шлюз для трафика API и агентов ИИ, а также сервисную сетку Istio Ambient, kagent и реестр агентов для производственного ИИ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.solo.io",
+        "repository_url": "https://github.com/solo-io/gloo",
+        "cncf_status": null,
+        "original_text": "Solo.io builds agentgateway, the gateway for API and AI agent traffic, plus Istio Ambient service mesh, kagent, and agentregistry for production AI.",
+        "fact_source": "https://www.solo.io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Gloo",
+            "homepage_url": "https://www.solo.io",
+            "repository_url": "https://github.com/solo-io/gloo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gravitee-io",
+      "source_name": "Gravitee.io",
+      "current": {
+        "display_name": "Gravitee.io",
+        "homepage_url": "https://gravitee.io",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Gravitee — это платформа управления агентами ИИ, обеспечивающая безопасность, наблюдение и управление каждым агентом ИИ, API и взаимодействием событий в масштабе предприятия.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gravitee.io",
+        "repository_url": "https://github.com/gravitee-io/gravitee-api-management",
+        "cncf_status": null,
+        "original_text": "Gravitee is the AI Agent Management platform, securing, observing, and governing every AI agent, API, and event interaction at enterprise scale.",
+        "fact_source": "https://www.gravitee.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Gravitee.io",
+            "homepage_url": "https://gravitee.io",
+            "repository_url": "https://github.com/gravitee-io/gravitee-api-management"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hango",
+      "source_name": "Hango",
+      "current": {
+        "display_name": "Hango",
+        "homepage_url": "https://github.com/hango-io",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Hango.io имеет 12 доступных репозиториев. Следуйте их коду на GitHub.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/hango-io",
+        "repository_url": "https://github.com/hango-io/hango-gateway",
+        "cncf_status": null,
+        "original_text": "Hango.io has 12 repositories available. Follow their code on GitHub.",
+        "fact_source": "https://github.com/hango-io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hango",
+            "homepage_url": "https://github.com/hango-io",
+            "repository_url": "https://github.com/hango-io/hango-gateway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "higress",
+      "source_name": "Higress",
+      "current": {
+        "display_name": "Higress",
+        "homepage_url": "https://higress.io",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Шлюз API с поддержкой искусственного интеллекта, созданный на основе Envoy для входящего, микросервисного и LLM-трафика.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://higress.io",
+        "repository_url": "https://github.com/higress-group/higress",
+        "cncf_status": "sandbox",
+        "original_text": "An AI-native API gateway built on Envoy for ingress, microservice, and LLM traffic",
+        "fact_source": "https://higress.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Higress",
+            "homepage_url": "https://higress.io",
+            "repository_url": "https://github.com/higress-group/higress"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "category": "AI Native Infra",
+          "subcategory": "Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kgateway",
+      "source_name": "Kgateway",
+      "current": {
+        "display_name": "Kgateway",
+        "homepage_url": "https://kgateway.dev/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "API-шлюз на базе Envoy и Kubernetes, который интегрирует API Kubernetes Gateway с плоскостью управления для подключения API в любой облачной среде.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kgateway.dev/",
+        "repository_url": "https://github.com/kgateway-dev/kgateway",
+        "cncf_status": "sandbox",
+        "original_text": "An Envoy-powered, Kubernetes-native API Gateway that integrates Kubernetes Gateway API with a control plane for API connectivity in any cloud environment.",
+        "fact_source": "https://kgateway.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kgateway",
+            "homepage_url": "https://kgateway.dev/",
+            "repository_url": "https://github.com/kgateway-dev/kgateway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "category": "AI Native Infra",
+          "subcategory": "Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kong",
+      "source_name": "Kong",
+      "current": {
+        "display_name": "Kong",
+        "homepage_url": "https://konghq.com/",
+        "type": "API- и AI-шлюз",
+        "summary_ru": "Kong маршрутизирует запросы к API и моделям, применяет аутентификацию, квоты и политики через подключаемые модули. Шлюз образует управляемую точку входа между клиентами и backend-сервисами.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://konghq.com/",
+        "repository_url": "https://github.com/Kong/kong",
+        "cncf_status": null,
+        "original_text": "🦍 The API and AI Gateway.",
+        "fact_source": "https://github.com/Kong/kong",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kong",
+            "homepage_url": "https://konghq.com/",
+            "repository_url": "https://github.com/Kong/kong"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "krakend",
+      "source_name": "KrakenD",
+      "current": {
+        "display_name": "KrakenD",
+        "homepage_url": "https://www.krakend.io/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Сверхпроизводительный шлюз API с промежуточным программным обеспечением. Проект, размещенный в The Linux Foundation",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.krakend.io/",
+        "repository_url": "https://github.com/luraproject/lura",
+        "cncf_status": null,
+        "original_text": "Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation",
+        "fact_source": "https://github.com/luraproject/lura",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KrakenD",
+            "homepage_url": "https://www.krakend.io/",
+            "repository_url": "https://github.com/luraproject/lura"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kuadrant",
+      "source_name": "Kuadrant",
+      "current": {
+        "display_name": "Kuadrant",
+        "homepage_url": "https://kuadrant.io",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Kuadrant объединяет Gateway API и контроллеры шлюзов на базе Istio для улучшения возможности подключения приложений. Оно позволяет инженерам платформ и разработчикам приложений легко подключать, защищать и защищать свои сервисы и инфраструктуру в нескольких кластерах с помощью политик для TLS, DNS, аутентификации и авторизации приложений, а также ограничения скорости.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kuadrant.io",
+        "repository_url": "https://github.com/kuadrant/kuadrant-operator",
+        "cncf_status": "sandbox",
+        "original_text": "Kuadrant combines Gateway API and Istio-based gateway controllers to enhance application connectivity. It enables platform engineers  and application developers to easily connect, secure, and protect their services and infrastructure across multiple clusters  with policies for TLS, DNS, application authentication & authorization, and rate limiting.",
+        "fact_source": "https://kuadrant.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kuadrant",
+            "homepage_url": "https://kuadrant.io",
+            "repository_url": "https://github.com/kuadrant/kuadrant-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubegateway",
+      "source_name": "KubeGateway",
+      "current": {
+        "display_name": "KubeGateway",
+        "homepage_url": "https://github.com/kubewharf/kubegateway",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Специальный шлюз Layer7 для kube-apiserver.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/kubewharf/kubegateway",
+        "repository_url": "https://github.com/kubewharf/kubegateway",
+        "cncf_status": null,
+        "original_text": "Specific Layer7 Gateway for kube-apiserver.",
+        "fact_source": "https://github.com/kubewharf/kubegateway",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeGateway",
+            "homepage_url": "https://github.com/kubewharf/kubegateway",
+            "repository_url": "https://github.com/kubewharf/kubegateway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kusk-gateway",
+      "source_name": "Kusk Gateway",
+      "current": {
+        "display_name": "Kusk Gateway",
+        "homepage_url": "https://kusk.io/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Kusk Gateway — это шлюз API самообслуживания, работающий на базе OpenAPI и Envoy. Kusk Gateway создается и поддерживается Kubeshop.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kusk.io/",
+        "repository_url": "https://github.com/kubeshop/kusk-gateway",
+        "cncf_status": null,
+        "original_text": "Kusk Gateway is a self-service API gateway powered by OpenAPI and Envoy. Kusk Gateway is built and maintained by Kubeshop.",
+        "fact_source": "https://kusk.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kusk Gateway",
+            "homepage_url": "https://kusk.io/",
+            "repository_url": "https://github.com/kubeshop/kusk-gateway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lunar-dev",
+      "source_name": "Lunar.dev",
+      "current": {
+        "display_name": "Lunar.dev",
+        "homepage_url": "https://www.lunar.dev/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Миссия Lunar.dev — обеспечить оптимизацию и контроль использования сторонних API в производственных средах. Lunar — это легкий инструмент, который позволяет командам DevOps и инженерам централизовать потребление, получать представление и прозрачность моделей использования и затрат, а также использовать готовые политики.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.lunar.dev/",
+        "repository_url": "https://github.com/TheLunarCompany/lunar",
+        "cncf_status": null,
+        "original_text": "Lunar.dev’s mission is to enable optimization and control of  third-party API consumption in production environments. Lunar is a lightweight tool that empowers DevOps and engineering teams  to centralize consumption, gain insight and visibility into usage patterns and costs, and utilize out-of-the-box policies.",
+        "fact_source": "https://www.lunar.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Lunar.dev",
+            "homepage_url": "https://www.lunar.dev/",
+            "repository_url": "https://github.com/TheLunarCompany/lunar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "membrane",
+      "source_name": "Membrane",
+      "current": {
+        "display_name": "Membrane",
+        "homepage_url": "https://www.membrane-api.io/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Современный и легкий шлюз API со встроенной поддержкой OpenAPI, преобразованием SOAP в REST, генерацией WSDL в OpenAPI и глубокой интеграцией XML.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.membrane-api.io/",
+        "repository_url": "https://github.com/membrane/api-gateway",
+        "cncf_status": null,
+        "original_text": "Modern and lightweight API gateway with native OpenAPI support, SOAP-to-REST conversion, WSDL-to-OpenAPI generation, and deep XML integration.",
+        "fact_source": "https://www.membrane-api.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Membrane",
+            "homepage_url": "https://www.membrane-api.io/",
+            "repository_url": "https://github.com/membrane/api-gateway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mulesoft",
+      "source_name": "MuleSoft",
+      "current": {
+        "display_name": "MuleSoft",
+        "homepage_url": "https://www.mulesoft.com/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Издание Mule Community.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.mulesoft.com/",
+        "repository_url": "https://github.com/mulesoft/mule",
+        "cncf_status": null,
+        "original_text": "Mule Community Edition.",
+        "fact_source": "https://github.com/mulesoft/mule",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MuleSoft",
+            "homepage_url": "https://www.mulesoft.com/",
+            "repository_url": "https://github.com/mulesoft/mule"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ngrok",
+      "source_name": "ngrok",
+      "current": {
+        "display_name": "ngrok",
+        "homepage_url": "https://ngrok.com",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "ngrok — это унифицированная платформа для входящего трафика, которая объединяет межсетевой экран, шлюз API и глобальную балансировку нагрузки в универсальный производственный сервис. Полюбившийся более чем 6 миллионам разработчиков, вы можете доставлять и отслеживать приложения из любого облака, центра обработки данных или домашней сети.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ngrok.com",
+        "repository_url": "https://github.com/ngrok/ngrok-go",
+        "cncf_status": null,
+        "original_text": "ngrok is a unified ingress platform that combines your firewall, API gateway and global load balancing into a versatile production service. Loved by over 6 million developers, you can deliver and monitor apps from any cloud, datacenter or your home network.",
+        "fact_source": "https://ngrok.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ngrok",
+            "homepage_url": "https://ngrok.com",
+            "repository_url": "https://github.com/ngrok/ngrok-go"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "reactive-interaction-gateway",
+      "source_name": "Reactive Interaction Gateway",
+      "current": {
+        "display_name": "Reactive Interaction Gateway",
+        "homepage_url": "https://accenture.github.io/reactive-interaction-gateway/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Создавайте интерактивные пользовательские интерфейсы с низкой задержкой для микросервисов без сохранения состояния.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://accenture.github.io/reactive-interaction-gateway/",
+        "repository_url": "https://github.com/accenture/reactive-interaction-gateway",
+        "cncf_status": null,
+        "original_text": "Create low-latency, interactive user experiences for stateless microservices.",
+        "fact_source": "https://accenture.github.io/reactive-interaction-gateway/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Reactive Interaction Gateway",
+            "homepage_url": "https://accenture.github.io/reactive-interaction-gateway/",
+            "repository_url": "https://github.com/accenture/reactive-interaction-gateway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "traefik",
+      "source_name": "Traefik",
+      "current": {
+        "display_name": "Traefik",
+        "homepage_url": "https://traefik.io/traefik",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Traefik — это ведущий обратный прокси-сервер с открытым исходным кодом и балансировщик нагрузки для приложений на основе HTTP и TCP, который является простым, динамичным и полнофункциональным.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://traefik.io/traefik",
+        "repository_url": "https://github.com/traefik/traefik",
+        "cncf_status": null,
+        "original_text": "Traefik is the leading open-source reverse proxy and load balancer for HTTP and TCP-based applications that is easy, dynamic and full-featured.",
+        "fact_source": "https://traefik.io/traefik",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Traefik",
+            "homepage_url": "https://traefik.io/traefik",
+            "repository_url": "https://github.com/traefik/traefik"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tyk",
+      "source_name": "Tyk",
+      "current": {
+        "display_name": "Tyk",
+        "homepage_url": "https://tyk.io/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Наша платформа управления API быстрая, масштабируемая и современная. Включает API-шлюз с открытым исходным кодом, аналитику, портал разработки и панель мониторинга.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tyk.io/",
+        "repository_url": "https://github.com/TykTechnologies/tyk",
+        "cncf_status": null,
+        "original_text": "Our API Management platform is fast, scalable, modern. Including an open source API Gateway, Analytics, Dev Portal and Dashboard",
+        "fact_source": "https://tyk.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tyk",
+            "homepage_url": "https://tyk.io/",
+            "repository_url": "https://github.com/TykTechnologies/tyk"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wso2-api-microgateway",
+      "source_name": "WSO2 API Microgateway",
+      "current": {
+        "display_name": "WSO2 API Microgateway",
+        "homepage_url": "https://wso2.com/api-manager/api-microgateway",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "тело {фоновое изображение: нет; отступ-верх: 0; цвет фона: #fff; } .mar-top2{margin-top: 2rem !important; } .pad-left{ дополнение-left: 0 !important; } .cHeader { дополнение-дно: 12rem; цвет фона:",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wso2.com/api-manager/api-microgateway",
+        "repository_url": "https://github.com/wso2/product-microgateway",
+        "cncf_status": null,
+        "original_text": "body { background-image: none; padding-top: 0; background-color: #fff; } .mar-top2{ margin-top: 2rem !important; } .pad-left{ padding-left: 0 !important; } .cHeader { padding-bottom: 12rem; background-color:",
+        "fact_source": "https://choreolabs.com/api-manager/api-microgateway/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WSO2 API Microgateway",
+            "homepage_url": "https://wso2.com/api-manager/api-microgateway",
+            "repository_url": "https://github.com/wso2/product-microgateway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aws-app-mesh",
+      "source_name": "AWS App Mesh",
+      "current": {
+        "display_name": "AWS App Mesh",
+        "homepage_url": "https://aws.amazon.com/app-mesh/",
+        "type": "сервисная сеть для управления связью между сервисами",
+        "summary_ru": "AWS App Mesh — это сервисная сетка, которая обеспечивает сетевое взаимодействие на уровне приложений, упрощая взаимодействие ваших сервисов друг с другом в различных типах вычислительной инфраструктуры. App Mesh стандартизирует взаимодействие ваших сервисов, обеспечивая сквозную видимость и высокую доступность ваших приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/app-mesh/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "AWS App Mesh is a service mesh that provides application-level networking to make it easy for your services to communicate with each other across multiple types of compute infrastructure. App Mesh standardizes how your services communicate, giving you end-to-end visibility and ensuring high-availability for your applications.",
+        "fact_source": "https://aws.amazon.com/app-mesh/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AWS App Mesh",
+            "homepage_url": "https://aws.amazon.com/app-mesh/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "consul",
+      "source_name": "Consul",
+      "current": {
+        "display_name": "Consul",
+        "homepage_url": "https://www.consul.io/",
+        "type": "сервисная сеть для управления связью между сервисами",
+        "summary_ru": "Consul — это распределенное, высокодоступное и ориентированное на центры обработки данных решение для подключения и настройки приложений в динамической распределенной инфраструктуре.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.consul.io/",
+        "repository_url": "https://github.com/hashicorp/consul",
+        "cncf_status": null,
+        "original_text": "Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure.",
+        "fact_source": "https://github.com/hashicorp/consul",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Consul",
+            "homepage_url": "https://www.consul.io/",
+            "repository_url": "https://github.com/hashicorp/consul"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "easemesh",
+      "source_name": "EaseMesh",
+      "current": {
+        "display_name": "EaseMesh",
+        "homepage_url": "https://megaease.com/easemesh",
+        "type": "сервисная сеть для Spring Cloud",
+        "summary_ru": "EaseMesh подключает сервисы Spring Cloud к сервисной сети. Она управляет связью между ними и собирает данные для наблюдения за взаимодействием.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://megaease.com/easemesh",
+        "repository_url": "https://github.com/megaease/easemesh",
+        "cncf_status": null,
+        "original_text": "A service mesh implementation for connecting, control, and observe services in spring-cloud.",
+        "fact_source": "https://github.com/megaease/easemesh",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "EaseMesh",
+            "homepage_url": "https://megaease.com/easemesh",
+            "repository_url": "https://github.com/megaease/easemesh"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flomesh-service-mesh-fsm",
+      "source_name": "Flomesh Service Mesh (FSM)",
+      "current": {
+        "display_name": "Flomesh Service Mesh (FSM)",
+        "homepage_url": "https://flomesh.io/",
+        "type": "сервисная сеть для управления связью между сервисами",
+        "summary_ru": "Облегченная SMI-совместимая сервисная сетка для управления трафиком Kubernetes с востока на запад и с севера на юг, использует ebpf для уровня 4 и прокси-сервер pipy для управления трафиком уровня 7, поддерживает многокластерную сеть.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://flomesh.io/",
+        "repository_url": "https://github.com/flomesh-io/fsm",
+        "cncf_status": null,
+        "original_text": "Lightweight SMI compatible service mesh for Kubernetes east-west and north-south traffic management, uses ebpf for layer4 and pipy proxy for layer7 traffic management, support multi cluster network.",
+        "fact_source": "https://flomesh.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Flomesh Service Mesh (FSM)",
+            "homepage_url": "https://flomesh.io/",
+            "repository_url": "https://github.com/flomesh-io/fsm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "glasnostic",
+      "source_name": "Glasnostic",
+      "current": {
+        "display_name": "Glasnostic",
+        "homepage_url": "https://www.linkedin.com/company/glasnostic/",
+        "type": "сервисная сеть для управления связью между сервисами",
+        "summary_ru": "Glasnostic делает современные облачные приложения устойчивыми, определяя взаимодействие систем автоматически и в режиме реального времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.linkedin.com/company/glasnostic/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Glasnostic makes modern cloud applications resilient by shaping how systems interact, automatically and in real-time.",
+        "fact_source": "https://www.linkedin.com/company/glasnostic/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Glasnostic",
+            "homepage_url": "https://www.linkedin.com/company/glasnostic/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gloo-mesh",
+      "source_name": "Gloo Mesh",
+      "current": {
+        "display_name": "Gloo Mesh",
+        "homepage_url": "https://docs.solo.io/gloo-mesh-enterprise/latest",
+        "type": "сервисная сеть для управления связью между сервисами",
+        "summary_ru": "Версия: 2.15.x (последняя)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.solo.io/gloo-mesh-enterprise/latest",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Version: 2.15.x (latest)",
+        "fact_source": "https://docs.solo.io/gloo-mesh-enterprise/latest/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Gloo Mesh",
+            "homepage_url": "https://docs.solo.io/gloo-mesh-enterprise/latest",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "greymatter-io",
+      "source_name": "greymatter.io",
+      "current": {
+        "display_name": "greymatter.io",
+        "homepage_url": "https://greymatter.io",
+        "type": "корпоративная сервисная сеть",
+        "summary_ru": "greymatter.io управляет связью, маршрутизацией и политиками безопасности между распределёнными сервисами. Платформа добавляет наблюдаемость и контроль трафика на уровне инфраструктуры, используя прокси рядом с прикладными компонентами.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://greymatter.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://greymatter.io",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "greymatter.io",
+            "homepage_url": "https://greymatter.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "istio",
+      "source_name": "Istio",
+      "current": {
+        "display_name": "Istio",
+        "homepage_url": "https://istio.io/",
+        "type": "сервисная сеть для Kubernetes и распределённых приложений",
+        "summary_ru": "Istio управляет трафиком между сервисами, защищает соединения и собирает телеметрию на инфраструктурном уровне. Политики маршрутизации, взаимная аутентификация и наблюдаемость применяются без переноса всей этой логики в код каждого приложения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://istio.io/",
+        "repository_url": "https://github.com/istio/istio",
+        "cncf_status": "graduated",
+        "original_text": "Simplify observability, traffic management, security, and policy with the Istio service mesh.",
+        "fact_source": "https://istio.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Istio",
+            "homepage_url": "https://istio.io/",
+            "repository_url": "https://github.com/istio/istio"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kmesh",
+      "source_name": "Kmesh",
+      "current": {
+        "display_name": "Kmesh",
+        "homepage_url": "https://kmesh.net",
+        "type": "сервисная сеть на основе eBPF",
+        "summary_ru": "Kmesh переносит часть функций управления сервисным трафиком в ядро Linux с помощью eBPF. Архитектура без отдельного sidecar-прокси на каждый под снижает число сетевых перенаправлений и сохраняет маршрутизацию, безопасность и наблюдаемость.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://kmesh.net",
+        "repository_url": "https://github.com/kmesh-net/kmesh",
+        "cncf_status": "sandbox",
+        "original_text": "Kmesh is a high-performance and low overhead service mesh data plane based on eBPF and programmable kernel. Kmesh brings traffic management, security and monitoring to service communication without needing application code changes. It is natively sidecarless, zero intrusion and without adding any resource cost to application container.",
+        "fact_source": "https://kmesh.net",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kmesh",
+            "homepage_url": "https://kmesh.net",
+            "repository_url": "https://github.com/kmesh-net/kmesh"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kuma",
+      "source_name": "Kuma",
+      "current": {
+        "display_name": "Kuma",
+        "homepage_url": "https://kuma.io",
+        "type": "сервисная сеть для управления связью между сервисами",
+        "summary_ru": "Универсальная сервисная сетка Envoy для подключения распределенных сервисов",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kuma.io",
+        "repository_url": "https://github.com/kumahq/kuma",
+        "cncf_status": "sandbox",
+        "original_text": "The universal Envoy service mesh for distributed service connectivity",
+        "fact_source": "https://kuma.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kuma",
+            "homepage_url": "https://kuma.io",
+            "repository_url": "https://github.com/kumahq/kuma"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "linkerd",
+      "source_name": "Linkerd",
+      "current": {
+        "display_name": "Linkerd",
+        "homepage_url": "https://linkerd.io/",
+        "type": "сервисная сеть для управления связью между сервисами",
+        "summary_ru": "Сверхлегкий, сверхпростой, сверхмощный. Linkerd добавляет Kubernetes безопасность, наблюдаемость и надежность без каких-либо сложностей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://linkerd.io/",
+        "repository_url": "https://github.com/linkerd/linkerd2",
+        "cncf_status": "graduated",
+        "original_text": "Ultra light, ultra simple, ultra powerful. Linkerd adds security, observability, and reliability to Kubernetes, without the complexity.",
+        "fact_source": "https://linkerd.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Linkerd",
+            "homepage_url": "https://linkerd.io/",
+            "repository_url": "https://github.com/linkerd/linkerd2"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opensergo",
+      "source_name": "OpenSergo",
+      "current": {
+        "display_name": "OpenSergo",
+        "homepage_url": "https://opensergo.io/",
+        "type": "открытая спецификация управления микросервисами",
+        "summary_ru": "OpenSergo определяет общие правила описания управления трафиком, отказоустойчивостью и наблюдаемостью микросервисов. Проект помогает связывать разные реализации service mesh и фреймворков через согласованные конфигурации и контракты.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://opensergo.io/",
+        "repository_url": "https://github.com/opensergo/opensergo-specification",
+        "cncf_status": null,
+        "original_text": "Description will go into a meta tag in <head />",
+        "fact_source": "https://opensergo.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenSergo",
+            "homepage_url": "https://opensergo.io/",
+            "repository_url": "https://github.com/opensergo/opensergo-specification"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

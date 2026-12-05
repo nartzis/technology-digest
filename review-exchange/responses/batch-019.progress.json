@@ -1,0 +1,768 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-019",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T08:15:53.776796+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "kubeblocks-by-apecloud",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/apecloud/kubeblocks",
+          "quote": "a Kubernetes Operator designed to manage a variety of databases and streaming systems",
+          "supports": "Управляет жизненным циклом баз и брокеров в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет жизненным циклом баз и брокеров в Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubedb-by-appscode",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления базами данных Kubernetes",
+      "proposed_summary_ru": "KubeDB развёртывает и сопровождает базы данных в Kubernetes. Операторы автоматизируют создание экземпляров, изменение конфигурации и резервное копирование.",
+      "evidence": [
+        {
+          "url": "https://kubedb.com/",
+          "quote": "automating full database lifecycle on Kubernetes",
+          "supports": "Автоматизирует эксплуатацию баз данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует эксплуатацию баз данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "libredb-studio",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/libredb/libredb-studio",
+          "quote": "An open-source SQL IDE with SSO, audit trail and AI-assisted queries",
+          "supports": "Браузерный клиент для запросов к существующим базам данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Браузерный клиент для запросов к существующим базам данных."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "mariadb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реляционная SQL-база данных",
+      "proposed_summary_ru": "MariaDB Server хранит прикладные данные в таблицах и обрабатывает запросы SQL. Приложения используют её для чтения и транзакционного обновления структурированных записей.",
+      "evidence": [
+        {
+          "url": "https://github.com/MariaDB/server",
+          "quote": "open source relational databases",
+          "supports": "Прикладная реляционная база данных. Репозиторий обозначает MariaDB Server."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладная реляционная база данных. Репозиторий обозначает MariaDB Server."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "microsoft-sql-server",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реляционная система управления базами данных",
+      "proposed_summary_ru": "Microsoft SQL Server хранит данные в таблицах и обрабатывает запросы и транзакции. Приложения обращаются к нему через Transact-SQL и клиентские драйверы.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/sql/sql-server/what-is-sql-server",
+          "quote": "Microsoft SQL Server is a relational database management system",
+          "supports": "Реляционное хранение прикладных данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Реляционное хранение прикладных данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mogdb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.mogdb.io/en",
+          "quote": "enhanced enterprise-ready database developed by Yunhe Enmo based on the openGauss open source database.",
+          "supports": "Поддерживает реляционное хранение. Продукт MogDB основан на openGauss."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поддерживает реляционное хранение. Продукт MogDB основан на openGauss."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "mongodb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "документная база данных",
+      "proposed_summary_ru": "MongoDB хранит записи как документы BSON, сгруппированные в коллекции. Приложения запрашивают документы по полям и индексам.",
+      "evidence": [
+        {
+          "url": "https://www.mongodb.com/docs/manual/core/document/",
+          "quote": "the `_id` field may contain values of any",
+          "supports": "Прикладное документное хранение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладное документное хранение."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "multigres",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "слой распределения нагрузки PostgreSQL на основе Vitess",
+      "proposed_summary_ru": "Multigres адаптирует подход Vitess для масштабирования PostgreSQL. Проект находится на ранней стадии разработки и работает как дополнительный слой вокруг экземпляров PostgreSQL.",
+      "evidence": [
+        {
+          "url": "https://github.com/multigres/multigres",
+          "quote": "Multigres is a Vitess adaptation for Postgres. The project is currently in the early stages of development.",
+          "supports": "Инфраструктура масштабирования базы PostgreSQL."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Инфраструктура масштабирования базы PostgreSQL."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mysql",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реляционная система управления базами данных",
+      "proposed_summary_ru": "MySQL хранит данные в связанных таблицах и обрабатывает запросы SQL. Приложения используют сервер для чтения и транзакционного обновления структурированных записей.",
+      "evidence": [
+        {
+          "url": "https://dev.mysql.com/doc/refman/8.4/en/what-is-mysql.html",
+          "quote": "MySQL databases are relational.",
+          "supports": "Прикладное SQL-хранилище. Репозиторий обозначает сервер MySQL."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладное SQL-хранилище. Репозиторий обозначает сервер MySQL."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nebulagraph",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая графовая база данных",
+      "proposed_summary_ru": "NebulaGraph хранит вершины и связи и выполняет запросы по графу. Приложения используют её для поиска отношений между объектами, например в рекомендациях и графах знаний.",
+      "evidence": [
+        {
+          "url": "https://github.com/vesoft-inc/nebula",
+          "quote": "NebulaGraph is a distributed graph database with multiple components.",
+          "supports": "Хранение и запросы к графовым данным."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и запросы к графовым данным."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "neo4j",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "графовая база данных",
+      "proposed_summary_ru": "Neo4j хранит данные в виде узлов и связей. Приложения запрашивают цепочки отношений между объектами, например в рекомендациях и графах знаний.",
+      "evidence": [
+        {
+          "url": "https://github.com/neo4j/neo4j",
+          "quote": "a flexible network structure of nodes and relationships",
+          "supports": "В Database хранит графовые данные. В Knowledge Graph позволяет представлять сущности и семантические связи."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Database хранит графовые данные. В Knowledge Graph позволяет представлять сущности и семантические связи."
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "knowledge-graph",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Database хранит графовые данные. В Knowledge Graph позволяет представлять сущности и семантические связи."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nuodb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.nuodb.com/",
+          "quote": "with a distributed SQL database.",
+          "supports": "Распределённая обработка прикладных SQL-запросов и транзакций."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределённая обработка прикладных SQL-запросов и транзакций."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "oceanbase",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая SQL-база данных для транзакций и аналитики",
+      "proposed_summary_ru": "OceanBase хранит данные на нескольких узлах и предоставляет доступ к ним через SQL. Приложения могут выполнять транзакционные операции и аналитические запросы.",
+      "evidence": [
+        {
+          "url": "https://github.com/oceanbase/oceanbase",
+          "quote": "OceanBase Database is a distributed relational database.",
+          "supports": "Распределённое хранение прикладных данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределённое хранение прикладных данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openeverest",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/openeverest/openeverest",
+          "quote": "automated database, storage and LLMs provisioning and management.",
+          "supports": "В рубрике Database автоматизирует предоставление и сопровождение экземпляров баз."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике Database автоматизирует предоставление и сопровождение экземпляров баз."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "opengauss",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реляционная SQL-база данных",
+      "proposed_summary_ru": "openGauss хранит структурированные данные и выполняет SQL-запросы и транзакции. Команды используют её как хранилище для прикладных систем.",
+      "evidence": [
+        {
+          "url": "https://docs.opengauss.org/en/docs/latest-lite/about_opengauss/basic_features.html",
+          "quote": "It has the basic features of relational databases as well as enhanced features.",
+          "supports": "Реляционное хранение и SQL-запросы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Реляционное хранение и SQL-запросы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opengemini",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая база данных временных рядов",
+      "proposed_summary_ru": "openGemini хранит измерения с отметками времени и выполняет запросы и агрегации по интервалам. Системы наблюдаемости используют её как хранилище телеметрии.",
+      "evidence": [
+        {
+          "url": "https://github.com/openGemini/openGemini",
+          "quote": "distributed time series database, focusing on the storage and analysis of massive telemetry data.",
+          "supports": "Хранение и анализ временных рядов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и анализ временных рядов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "oracle-ai-database",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реляционная СУБД с несколькими моделями данных",
+      "proposed_summary_ru": "Oracle AI Database хранит прикладные данные и выполняет SQL-запросы и транзакции. Она также предоставляет работу с другими моделями данных, например документами JSON поверх реляционного хранения.",
+      "evidence": [
+        {
+          "url": "https://www.oracle.com/database/",
+          "quote": "JSON-Relational Duality Documentation",
+          "supports": "Транзакционное и многомодельное хранение прикладных данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Транзакционное и многомодельное хранение прикладных данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "orientdb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "многомодельная документно-графовая база данных",
+      "proposed_summary_ru": "OrientDB хранит документы и связи между ними в одной базе. Приложения используют её для запросов к записям и обхода графовых отношений.",
+      "evidence": [
+        {
+          "url": "https://github.com/orientechnologies/orientdb",
+          "quote": "Multi-Model",
+          "supports": "Совмещает документную и графовую модели."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Совмещает документную и графовую модели."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "panweidb",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах официального портала https://open.10086.cn/panweidb/home не удалось подтвердить связь PanWeiDB с openGauss и характеристики конкретного продукта."
+        }
+      ],
+      "comment": "В доступных материалах официального портала https://open.10086.cn/panweidb/home не удалось подтвердить связь PanWeiDB с openGauss и характеристики конкретного продукта."
+    },
+    {
+      "id": "percona-server-for-mysql",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "совместимый с MySQL сервер реляционных баз данных",
+      "proposed_summary_ru": "Percona Server for MySQL выполняет SQL-запросы приложений, написанных для MySQL. Он добавляет возможности наблюдения за работой сервера и управления производительностью.",
+      "evidence": [
+        {
+          "url": "https://github.com/percona/percona-server",
+          "quote": "open source drop-in replacement for any MySQL database.",
+          "supports": "Прикладная реляционная база с интерфейсом MySQL."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладная реляционная база с интерфейсом MySQL."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "polardb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая SQL-база данных",
+      "proposed_summary_ru": "PolarDB-X распределяет хранение данных и выполнение SQL-запросов между узлами. Для приложений она предоставляет SQL-интерфейс с поддержкой распределённых транзакций.",
+      "evidence": [
+        {
+          "url": "https://github.com/polardb/polardbx-sql",
+          "quote": "PolarDB-X is a cloud native distributed SQL Database",
+          "supports": "Распределённая база данных. Репозиторий указывает на PolarDB-X."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределённая база данных. Репозиторий указывает на PolarDB-X."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "postgresql",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.postgresql.org/about/",
+          "quote": "object-relational database system that uses and extends the SQL language",
+          "supports": "Хранение прикладных данных и транзакционные SQL-запросы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение прикладных данных и транзакционные SQL-запросы."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "presto",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/prestodb/presto",
+          "quote": "Presto is a distributed SQL query engine for big data.",
+          "supports": "В Database относится к выполнению запросов, а в Data Architecture связывает вычисления с источниками данных через коннекторы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Database относится к выполнению запросов, а в Data Architecture связывает вычисления с источниками данных через коннекторы."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Database относится к выполнению запросов, а в Data Architecture связывает вычисления с источниками данных через коннекторы."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "qubole",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемая платформа обработки данных в озере данных",
+      "proposed_summary_ru": "Qubole запускает конвейеры обработки, потоковой аналитики и запросы поверх озера данных. Команды используют платформу как вычислительный слой над хранилищем.",
+      "evidence": [
+        {
+          "url": "https://www.qubole.com/",
+          "quote": "Data Lake Platform for machine learning, streaming, and ad-hoc analytics.",
+          "supports": "Работа с данными озера и аналитическими вычислениями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Работа с данными озера и аналитическими вычислениями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "rethinkdb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "документная база данных с подпиской на изменения",
+      "proposed_summary_ru": "RethinkDB хранит документы и позволяет клиентам подписываться на изменения результатов запроса. Приложение получает новые данные без периодического опроса базы.",
+      "evidence": [
+        {
+          "url": "https://github.com/rethinkdb/rethinkdb",
+          "quote": "continuously push updated query results to applications without polling for changes.",
+          "supports": "Оперативное хранение и доставка обновлений приложениям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оперативное хранение и доставка обновлений приложениям."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sap-hana",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "колоночная реляционная база данных с обработкой в памяти",
+      "proposed_summary_ru": "SAP HANA хранит и обрабатывает данные в памяти и поддерживает транзакционные и аналитические запросы. Приложения используют её как реляционную базу данных.",
+      "evidence": [
+        {
+          "url": "https://www.sap.com/products/data-cloud/hana/what-is-sap-hana.html",
+          "quote": "a column-oriented, in-memory relational database that combines OLAP and OLTP operations into a single system.",
+          "supports": "Транзакционные и аналитические запросы к прикладным данным."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Транзакционные и аналитические запросы к прикладным данным."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "scalardb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "слой транзакций и аналитических запросов поверх баз данных",
+      "proposed_summary_ru": "ScalarDB предоставляет транзакции и аналитические запросы поверх подключённых хранилищ. Приложения обращаются к единому слою вместо реализации отдельных механизмов согласования для каждой базы.",
+      "evidence": [
+        {
+          "url": "https://github.com/scalar-labs/scalardb",
+          "quote": "ACID transactions and real-time analytics across diverse databases",
+          "supports": "Координирует операции над несколькими системами хранения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует операции над несколькими системами хранения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "schemahero",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/schemahero/schemahero",
+          "quote": "A Kubernetes operator for declarative database schema management",
+          "supports": "Управляет схемами существующих баз данных через декларативные ресурсы Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет схемами существующих баз данных через декларативные ресурсы Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "scylla",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая NoSQL-база данных",
+      "proposed_summary_ru": "ScyllaDB распределяет данные по узлам и предоставляет интерфейс CQL, совместимый с Apache Cassandra. Приложения используют её для масштабируемого чтения и записи данных по ключам.",
+      "evidence": [
+        {
+          "url": "https://github.com/scylladb/scylladb",
+          "quote": "compatible with Apache Cassandra and its API - CQL.",
+          "supports": "Распределённое прикладное хранение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределённое прикладное хранение."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "seata",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "координатор распределённых транзакций",
+      "proposed_summary_ru": "Apache Seata координирует части одной операции в нескольких сервисах. Он помогает согласованно завершать транзакцию или выполнять отмену, если один из её этапов завершился ошибкой.",
+      "evidence": [
+        {
+          "url": "https://seata.apache.org/",
+          "quote": "It helps applications maintain data consistency across services.",
+          "supports": "Транзакционная координация сервисов, работающих со своими хранилищами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Транзакционная координация сервисов, работающих со своими хранилищами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

@@ -1,0 +1,761 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-036",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T14:34:23.372135+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "appdynamics",
+      "verdict": "revise",
+      "proposed_display_name": "Splunk AppDynamics",
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа мониторинга приложений",
+      "proposed_summary_ru": "Splunk AppDynamics отслеживает производительность приложений и связывает медленные вызовы и ошибки с компонентами инфраструктуры и бизнес-операциями. Платформа применяется в локальных и гибридных средах.",
+      "evidence": [
+        {
+          "url": "https://www.appdynamics.com/",
+          "quote": "application performance monitoring linked to business metrics",
+          "supports": "Текущая официальная страница использует название Splunk AppDynamics и отличает продукт от Splunk Observability Cloud."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Текущая официальная страница использует название Splunk AppDynamics и отличает продукт от Splunk Observability Cloud."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "application-high-availability-service",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный сервис проверки устойчивости",
+      "proposed_summary_ru": "Alibaba Cloud Application High Availability Service (AHAS) помогает оценивать устойчивость приложений. Он показывает архитектуру и зависимости, поддерживает эксперименты с отказами и управление трафиком.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/product/ahas",
+          "quote": "Offers high availability assessment based on fault injection",
+          "supports": "Страница подтверждает оценку доступности через контролируемые отказы. Наблюдаемость используется для анализа зависимостей и результатов проверок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница подтверждает оценку доступности через контролируемые отказы. Наблюдаемость используется для анализа зависимостей и результатов проверок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "applications-manager",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа мониторинга приложений и инфраструктуры",
+      "proposed_summary_ru": "ManageEngine Applications Manager собирает показатели приложений, баз данных и инфраструктуры. Трассировки и карты сервисов помогают находить причины сбоев и замедлений в локальных и облачных средах.",
+      "evidence": [
+        {
+          "url": "https://www.manageengine.com/products/applications_manager/",
+          "quote": "Monitor and troubleshoot application performance issues in Dev, QA, and production environments",
+          "supports": "Официальная страница подтверждает APM, инфраструктурный мониторинг и карты сервисов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает APM, инфраструктурный мониторинг и карты сервисов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "appneta",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный сервис сетевой наблюдаемости",
+      "proposed_summary_ru": "AppNeta отслеживает доступность и производительность приложений с позиции пользователя. Сервис сочетает синтетические проверки и анализ сетевых путей, чтобы находить узкие места между пользователями и сервисами.",
+      "evidence": [
+        {
+          "url": "https://www.appneta.com/",
+          "quote": "AppNeta offers SaaS-based application and network performance monitoring",
+          "supports": "Официальный сайт подтверждает сетевую наблюдаемость и управляемую модель. Абсолютная гарантия исключена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает сетевую наблюдаемость и управляемую модель. Абсолютная гарантия исключена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "appoptics",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "бывший сервис мониторинга приложений",
+      "proposed_summary_ru": "SolarWinds AppOptics был сервисом мониторинга производительности приложений и сбора метрик. Сервис прекратил работу 31 января 2026 года. SolarWinds предложила пользователям перейти на SolarWinds Observability SaaS.",
+      "evidence": [
+        {
+          "url": "https://documentation.solarwinds.com/en/success_center/observability/content/migrate-ao/migrate-ao.htm",
+          "quote": "reached its End of Service Life on January 31, 2026.",
+          "supports": "SolarWinds приводит дату завершения работы и объясняет переход на другой сервис."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "revise",
+          "proposed_role_ru": "Исторический сервис APM и метрик. Работа сервиса завершена 31 января 2026 года.",
+          "comment": "SolarWinds приводит дату завершения работы и объясняет переход на другой сервис."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "appsignal",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис мониторинга приложений",
+      "proposed_summary_ru": "AppSignal отслеживает производительность и ошибки приложений. Он поддерживает Ruby, Elixir, Node.js, Python и другие языки и среды выполнения.",
+      "evidence": [
+        {
+          "url": "https://www.appsignal.com/",
+          "quote": "Ruby Ruby Monitoring Python Python Monitoring Elixir Elixir Monitoring Node.js Node.js Monitoring PHP PHP Monitoring",
+          "supports": "Сайт подтверждает APM и поддержку более широкого набора языков."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает APM и поддержку более широкого набора языков."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "argonaut",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "терминальный интерфейс Argo CD",
+      "proposed_summary_ru": "Argonaut — терминальный интерфейс Argo CD. Он показывает состояние приложений и ресурсов, сравнивает конфигурации и запускает синхронизацию или откат.",
+      "evidence": [
+        {
+          "url": "https://github.com/darksworm/argonaut",
+          "quote": "Keyboard-first terminal UI for Argo CD.",
+          "supports": "README подтверждает функции. Наблюдаемость относится к состоянию доставки и ресурсов Argo CD."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "revise",
+          "proposed_role_ru": "Показывает состояние приложений и ресурсов в Argo CD, дополняя управление GitOps-развёртываниями.",
+          "comment": "README подтверждает функции. Наблюдаемость относится к состоянию доставки и ресурсов Argo CD."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "argonix",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа автоматизации эксплуатации",
+      "proposed_summary_ru": "Argonix объединяет мониторинг приложений и инфраструктуры, анализ инцидентов, облачную безопасность и управление затратами. Платформа связывает сигналы с сервисами и помогает запускать эксплуатационные сценарии.",
+      "evidence": [
+        {
+          "url": "https://argonix.io/en",
+          "quote": "one continuous operating loop across reliability, security and cost",
+          "supports": "Официальный сайт явно выделяет наблюдаемость в отдельное предложение и описывает автоматизацию эксплуатации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт явно выделяет наблюдаемость в отдельное предложение и описывает автоматизацию эксплуатации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "aspecto",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент анализа распределённых трассировок",
+      "proposed_summary_ru": "Aspecto анализировал распределённые трассировки OpenTelemetry и помогал находить ошибки в цепочках вызовов. SmartBear приобрела Aspecto в 2023 году. Сайт Aspecto теперь ведёт на BugSnag.",
+      "evidence": [
+        {
+          "url": "https://smartbear.com/news/news-releases/smartbear-acquires-opentelemetry-pioneer-aspecto/",
+          "quote": "today announced the acquisition of Aspecto, an OpenTelemetry (OTel) pioneer.",
+          "supports": "SmartBear подтверждает приобретение. Перенаправление проверено отдельно и не отождествляет продукты."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "SmartBear подтверждает приобретение. Перенаправление проверено отдельно и не отождествляет продукты."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "aternity",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа мониторинга приложений",
+      "proposed_summary_ru": "Riverbed Aternity APM отслеживает производительность приложений и помогает диагностировать проблемы. Это компонент предложения Riverbed по мониторингу цифрового опыта и приложений.",
+      "evidence": [
+        {
+          "url": "https://support.riverbed.com/content/support/software/steelcentral-ap/appinternals.html",
+          "quote": "Aternity APM provides application performance monitoring",
+          "supports": "Портал поддержки Riverbed связывает прежнее название AppInternals с Aternity APM и отдельно упоминает SaaS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Портал поддержки Riverbed связывает прежнее название AppInternals с Aternity APM и отдельно упоминает SaaS."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "azure-monitor",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа мониторинга",
+      "proposed_summary_ru": "Azure Monitor собирает и анализирует телеметрию приложений и ресурсов Azure, других облаков и локальных сред. Метрики и журналы используются для диагностики и оповещений.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview",
+          "quote": "a centralized monitoring solution for your hybrid environments",
+          "supports": "Microsoft подтверждает роль централизованного мониторинга в гибридной архитектуре."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Microsoft подтверждает роль централизованного мониторинга в гибридной архитектуре."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "beats",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "агенты сбора и доставки телеметрии",
+      "proposed_summary_ru": "Elastic Beats — агенты для сбора журналов, метрик и сетевых данных на узлах. Они отправляют данные в Elasticsearch напрямую или через Logstash, после чего их можно анализировать в Kibana.",
+      "evidence": [
+        {
+          "url": "https://github.com/elastic/beats",
+          "quote": "lightweight data shippers, written in Go",
+          "supports": "README подтверждает архитектурную цепочку, тип агента и поддерживаемые данные."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает архитектурную цепочку, тип агента и поддерживаемые данные."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "betterdb-monitor",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/BetterDB-inc/monitor",
+          "quote": "Real-time monitoring, slowlog analysis, and audit trails for Valkey and Redis",
+          "supports": "README подтверждает мониторинг, анализ медленных операций и аудит. В документации репозитория также описаны Dragonfly и интеграции с телеметрией."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает мониторинг, анализ медленных операций и аудит. В документации репозитория также описаны Dragonfly и интеграции с телеметрией."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "blue-matador",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис мониторинга инфраструктуры",
+      "proposed_summary_ru": "Blue Matador отслеживает состояние облачной инфраструктуры и формирует оповещения о проблемах. Сервис включает мониторинг ресурсов AWS.",
+      "evidence": [
+        {
+          "url": "https://www.bluematador.com",
+          "quote": "AWS monitoring",
+          "supports": "Официальный сайт подтверждает мониторинг AWS. Сравнительные заявления и обещание полного контроля исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает мониторинг AWS. Сравнительные заявления и обещание полного контроля исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "botkube",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент мониторинга Kubernetes через чаты",
+      "proposed_summary_ru": "Botkube отправляет уведомления о событиях Kubernetes в командные чаты, включая Slack и Discord. Он помогает исследовать состояние приложений из рабочего канала команды.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeshop/botkube",
+          "quote": "delivering timely, context-enhanced notifications about events in your Kubernetes environments",
+          "supports": "README подтверждает событийные уведомления и интеграции с чатами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает событийные уведомления и интеграции с чатами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bronto",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа хранения и анализа телеметрии",
+      "proposed_summary_ru": "Bronto собирает и хранит журналы, метрики и трассировки в единой платформе. Команды могут искать и сопоставлять данные во время расследования инцидентов и анализа ИИ-нагрузок.",
+      "evidence": [
+        {
+          "url": "https://bronto.io/",
+          "quote": "Unified logs, metrics, and traces in one platform.",
+          "supports": "Сайт подтверждает три вида телеметрии и обработку данных OpenTelemetry. Утверждения о задержке, сроках хранения и экономии исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает три вида телеметрии и обработку данных OpenTelemetry. Утверждения о задержке, сроках хранения и экономии исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "catchpoint",
+      "verdict": "revise",
+      "proposed_display_name": "LogicMonitor Digital Experience (ранее Catchpoint)",
+      "proposed_homepage_url": "https://www.logicmonitor.com/blog/catchpoint-logicmonitor-digital-experience",
+      "proposed_type": "платформа мониторинга цифрового опыта",
+      "proposed_summary_ru": "LogicMonitor Digital Experience, ранее Catchpoint, отслеживает доступность и производительность интернет-сервисов с позиции пользователя. Платформа объединяет синтетические проверки, мониторинг реальных пользователей и измерения сети.",
+      "evidence": [
+        {
+          "url": "https://www.logicmonitor.com/blog/catchpoint-logicmonitor-digital-experience",
+          "quote": "Catchpoint is now LogicMonitor Digital Experience",
+          "supports": "LogicMonitor подтверждает переименование и состав предложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "LogicMonitor подтверждает переименование и состав предложения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "causely",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа анализа причин сбоев",
+      "proposed_summary_ru": "Causely строит причинную модель зависимостей между сервисами и интерпретирует наблюдаемые симптомы. Результаты помогают командам выявлять вероятную причину сбоя и оценивать затронутые компоненты.",
+      "evidence": [
+        {
+          "url": "https://www.causely.ai/",
+          "quote": "maintains a live causal model of your environment and infers the root cause from it",
+          "supports": "Сайт подтверждает вывод причин на основе модели, а автоматические действия зависят от подключённых процессов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает вывод причин на основе модели, а автоматические действия зависят от подключённых процессов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "centreon",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа мониторинга инфраструктуры",
+      "proposed_summary_ru": "Centreon отслеживает состояние сетей, систем и приложений. Платформа собирает показатели доступности и производительности и оповещает об отклонениях.",
+      "evidence": [
+        {
+          "url": "https://github.com/centreon/centreon",
+          "quote": "a network, system and application monitoring tool.",
+          "supports": "Репозиторий прямо описывает три области мониторинга."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий прямо описывает три области мониторинга."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "checkmk",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа мониторинга инфраструктуры и приложений",
+      "proposed_summary_ru": "Checkmk собирает данные о состоянии хостов, сервисов и приложений. В зависимости от редакции он поддерживает мониторинг облачных ресурсов и Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/Checkmk/checkmk",
+          "quote": "monitoring dynamic, ephemeral environments such as Kubernetes, AWS, Azure, and GCP",
+          "supports": "README описывает редакции и выделяет поддержку динамических сред. Превосходная степень удалена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README описывает редакции и выделяет поддержку динамических сред. Превосходная степень удалена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "chronosphere",
+      "verdict": "revise",
+      "proposed_display_name": "Cortex XCOR (ранее Chronosphere)",
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа облачной наблюдаемости",
+      "proposed_summary_ru": "Cortex XCOR от Palo Alto Networks, ранее Chronosphere, анализирует телеметрию облачных приложений и инфраструктуры. Платформа помогает обнаруживать и диагностировать сбои в микросервисах и контейнерах.",
+      "evidence": [
+        {
+          "url": "https://chronosphere.io/",
+          "quote": "Chronosphere is now Cortex® XCOR™ by Palo Alto Networks.",
+          "supports": "Официальная страница подтверждает новое название. Оно не относится к открытому хранилищу метрик Cortex."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает новое название. Оно не относится к открытому хранилищу метрик Cortex."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cloudwise-synthetic-monitoring",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис синтетического мониторинга",
+      "proposed_summary_ru": "Cloudwise Synthetic Monitoring (监控宝) проверяет доступность сайтов и API и измеряет время ответа из разных точек. При проблемах он отправляет оповещения.",
+      "evidence": [
+        {
+          "url": "https://qiye.jiankongbao.com/features",
+          "quote": "而响应时间则来自于多个分布式监测点",
+          "supports": "Официальная страница подтверждает распределённые проверки и оповещения. Количество точек и десятикратное улучшение исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает распределённые проверки и оповещения. Количество точек и десятикратное улучшение исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "coroot",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/coroot/coroot",
+          "quote": "It combines metrics, logs, traces, continuous profiling, and SLO-based alerting",
+          "supports": "README подтверждает тип платформы, данные наблюдаемости, профилирование и оповещения на основе SLO."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает тип платформы, данные наблюдаемости, профилирование и оповещения на основе SLO."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "cortex",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённое хранилище метрик",
+      "proposed_summary_ru": "Cortex принимает метрики от Prometheus и OpenTelemetry и хранит их длительное время. Он поддерживает запросы PromQL, горизонтальное масштабирование и изоляцию данных разных пользователей.",
+      "evidence": [
+        {
+          "url": "https://cortexmetrics.io/",
+          "quote": "multi-tenant, long term storage solution for Prometheus and OpenTelemetry Metrics.",
+          "supports": "Сайт подтверждает долговременное хранилище для метрик, а не размещаемый сервис Prometheus."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает долговременное хранилище для метрик, а не размещаемый сервис Prometheus."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dash0",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа наблюдаемости",
+      "proposed_summary_ru": "Dash0 собирает и сопоставляет метрики, журналы и трассировки OpenTelemetry. Платформа предоставляет совместимый с Prometheus API и поддерживает панели в формате Perses.",
+      "evidence": [
+        {
+          "url": "https://www.dash0.com/",
+          "quote": "SignalStore unifies logs, metrics, and traces in one OpenTelemetry store",
+          "supports": "Сайт подтверждает единое хранилище OpenTelemetry. Документация Dash0 отдельно описывает совместимость Prometheus и Perses."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает единое хранилище OpenTelemetry. Документация Dash0 отдельно описывает совместимость Prometheus и Perses."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "databuff",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа мониторинга приложений",
+      "proposed_summary_ru": "DataBuff принимает трассировки и метрики OpenTelemetry, показывает связи между сервисами и помогает расследовать сбои. Платформу можно развернуть самостоятельно, а ИИ-агенты помогают анализировать телеметрию.",
+      "evidence": [
+        {
+          "url": "https://github.com/databufflabs/databuff",
+          "quote": "an AI-native APM built on Opentelemetry，with multi-agent troubleshooting out of the box.",
+          "supports": "README подтверждает APM и агентную диагностику. «Промежутки времени» заменены на трассировки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Платформа наблюдаемости принимает OTLP и визуализирует зависимости сервисов."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Размещение подтверждается встроенной агентной диагностикой и отдельной поддержкой наблюдаемости LLM в репозитории."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "datadog",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа наблюдаемости",
+      "proposed_summary_ru": "Datadog собирает метрики, журналы и трассировки приложений и инфраструктуры. Платформа связывает сигналы для мониторинга, оповещений и диагностики проблем.",
+      "evidence": [
+        {
+          "url": "https://docs.datadoghq.com/opentelemetry/?lang_pref=en",
+          "quote": "Bring traces, metrics, logs, and infrastructure data together",
+          "supports": "Документация подтверждает объединение нескольких видов телеметрии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает объединение нескольких видов телеметрии."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dataset",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт DataSet перенаправляет на предложение SentinelOne. SentinelOne отдельно описывает развитие Singularity Data Lake for Log Analytics в Singularity AI SIEM. Роль карточки для прежнего DataSet и доступность отдельного продукта требуют подтверждения."
+        }
+      ],
+      "comment": "Сайт DataSet перенаправляет на предложение SentinelOne. SentinelOne отдельно описывает развитие Singularity Data Lake for Log Analytics в Singularity AI SIEM. Роль карточки для прежнего DataSet и доступность отдельного продукта требуют подтверждения."
+    },
+    {
+      "id": "develocity",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа аналитики и ускорения сборок",
+      "proposed_summary_ru": "Develocity собирает отчёты о сборках и тестах и помогает диагностировать сбои и замедления. В поддерживаемых системах кэш сборки и выборочный запуск тестов уменьшают объём повторной работы.",
+      "evidence": [
+        {
+          "url": "https://docs.gradle.com/develocity/get-started/",
+          "quote": "incrementally introducing Build Scan® and Build Cache usage",
+          "supports": "Документация подтверждает Build Scan и Build Cache. Обещание фиксированной экономии времени удалено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает Build Scan и Build Cache. Обещание фиксированной экономии времени удалено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dx-o2-by-broadcom",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости и AIOps",
+      "proposed_summary_ru": "Broadcom DX Operational Observability (DX O2) объединяет мониторинг приложений, инфраструктуры и пользовательского опыта. Она сопоставляет телеметрию и события, чтобы выявлять сбои и помогать искать их причины.",
+      "evidence": [
+        {
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/ReleaseAnnouncements/0/36764",
+          "quote": "for monitoring applications and transactions, digital experience, and infrastructure.",
+          "supports": "Broadcom подтверждает назначение и области мониторинга."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Broadcom подтверждает назначение и области мониторинга."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

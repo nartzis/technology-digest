@@ -1,0 +1,760 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-043",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T23:18:16.202656+00:00",
+  "completed_at": "2026-12-04T23:20:46.910800+00:00",
+  "results": [
+    {
+      "id": "apache-tvm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инфраструктура компиляции машинного обучения",
+      "proposed_summary_ru": "Apache TVM предоставляет компоненты для построения компиляторов моделей и вычислительных ядер машинного обучения. Они связывают представление программы, генерацию кода и среду выполнения.",
+      "evidence": [
+        {
+          "url": "https://tvm.apache.org/",
+          "quote": "Apache TVM provides modular, minimal, and stable components for building machine learning compilers",
+          "supports": "Сайт подтверждает компиляторную инфраструктуру. В открытом обзоре основание для конкретной Wasm-рубрики не уточнено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает компиляторную инфраструктуру. В открытом обзоре основание для конкретной Wasm-рубрики не уточнено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ffmpeg",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотеки и инструменты обработки мультимедиа",
+      "proposed_summary_ru": "FFmpeg кодирует, декодирует, преобразует и передаёт аудио и видео. Приложения используют его библиотеки и утилиты как слой обработки мультимедиа.",
+      "evidence": [
+        {
+          "url": "https://ffmpeg.org/about.html",
+          "quote": "able to decode, encode, transcode, mux, demux, stream, filter and play",
+          "supports": "Официальный сайт подтверждает тип мультимедийного инструментария. Самостоятельная роль FFmpeg в рубрике Wasm AI/ML не установлена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает тип мультимедийного инструментария. Самостоятельная роль FFmpeg в рубрике Wasm AI/ML не установлена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "llama-2",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://github.com/meta-llama/llama",
+      "proposed_type": "семейство языковых моделей",
+      "proposed_summary_ru": "Llama 2 — семейство языковых моделей Meta, включающее базовые и диалоговые варианты. Приложения могут выполнять инференс с опубликованными весами по условиям лицензии Llama 2.",
+      "evidence": [
+        {
+          "url": "https://github.com/meta-llama/llama",
+          "quote": "These steps will let you run quick inference locally.",
+          "supports": "Официальный репозиторий относится именно к Llama 2. Ссылка карточки ведёт на общий портал семейства, а отдельной поддержки Wasm репозиторий не подтверждает."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий относится именно к Llama 2. Ссылка карточки ведёт на общий портал семейства, а отдельной поддержки Wasm репозиторий не подтверждает."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opencv",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека компьютерного зрения",
+      "proposed_summary_ru": "OpenCV предоставляет алгоритмы обработки изображений и видео и средства выполнения нейросетевых моделей. Библиотека используется внутри приложений компьютерного зрения.",
+      "evidence": [
+        {
+          "url": "https://github.com/opencv/opencv",
+          "quote": "Open Source Computer Vision Library",
+          "supports": "Репозиторий подтверждает назначение библиотеки. Для Wasm AI/ML нужно подтвердить охват DNN в конкретной сборке."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает назначение библиотеки. Для Wasm AI/ML нужно подтвердить охват DNN в конкретной сборке."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasi-nn-for-openvino",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://wasmedge.org/docs/develop/rust/wasinn/openvino",
+          "quote": "means using the OpenVINO backend",
+          "supports": "Руководство WasmEdge показывает, что Wasm-приложение вызывает нейросетевой бэкенд OpenVINO через WASI-NN."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Руководство WasmEdge показывает, что Wasm-приложение вызывает нейросетевой бэкенд OpenVINO через WASI-NN."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "wasi-nn-for-pytorch",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://wasmedge.org/docs/develop/rust/wasinn/pytorch",
+          "quote": "means using the PyTorch backend",
+          "supports": "Руководство подтверждает вызов PyTorch через WASI-NN и исполнение вычислений на стороне хоста."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Руководство подтверждает вызов PyTorch через WASI-NN и исполнение вычислений на стороне хоста."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "wasi-nn-for-tensorflow-lite",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://wasmedge.org/docs/develop/rust/wasinn/tensorflow_lite",
+          "quote": "use WasmEdge to load the Tensorflow Lite model and then use it to classify objects in your image.",
+          "supports": "Руководство и GraphEncoding::TensorflowLite подтверждают бэкенд. Упоминание PyTorch в пояснении этой строки документации является несогласованным с примером."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "ai-machine-learning",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Руководство и GraphEncoding::TensorflowLite подтверждают бэкенд. Упоминание PyTorch в пояснении этой строки документации является несогласованным с примером."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "ekuiper",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок потоковой обработки данных",
+      "proposed_summary_ru": "eKuiper обрабатывает потоки данных на периферийных устройствах. Экспериментальные плагины WebAssembly позволяют добавлять пользовательские функции к правилам обработки.",
+      "evidence": [
+        {
+          "url": "https://ekuiper.org/docs/en/v1.14/extension/wasm/overview.html",
+          "quote": "implement the function in the language of your choice and compile it into a Wasm file.",
+          "supports": "Документация подтверждает использование скомпилированных Wasm-функций."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает использование скомпилированных Wasm-функций."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "envoy-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "механизм расширения прокси через WebAssembly",
+      "proposed_summary_ru": "Envoy поддерживает загрузку пользовательских Wasm-фильтров. Фильтр выполняет дополнительную обработку трафика внутри сетевого прокси.",
+      "evidence": [
+        {
+          "url": "https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/wasm_filter",
+          "quote": "a filter from a Wasm binary on local disk.",
+          "supports": "Документация Envoy прямо показывает Wasm-фильтр в цепочке обработки HTTP."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Envoy прямо показывает Wasm-фильтр в цепочке обработки HTTP."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "infinyon",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://nightly.fluvio.io/docs/0.15.1/fluvio/concepts/transformations/",
+          "quote": "SmartModules - user-defined functions compiled to WebAssembly (WASM).",
+          "supports": "Документация Fluvio прямо связывает Wasm с пользовательскими преобразованиями потока."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Fluvio прямо связывает Wasm с пользовательскими преобразованиями потока."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "istio-wasm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://istio.io/latest/docs/reference/config/proxy_extensions/wasm-plugin/",
+          "quote": "extend the functionality provided by the Istio proxy through WebAssembly filters.",
+          "supports": "Документация WasmPlugin подтверждает встраиваемые Wasm-фильтры трафика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация WasmPlugin подтверждает встраиваемые Wasm-фильтры трафика."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kube-scheduler",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "расширение планировщика Kubernetes",
+      "proposed_summary_ru": "kube-scheduler назначает поды узлам Kubernetes. Проект kube-scheduler-wasm-extension добавляет возможность выполнять в планировщике пользовательские плагины, скомпилированные в WebAssembly.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubernetes-sigs/kube-scheduler-wasm-extension",
+          "quote": "extend the kube-scheduler with custom scheduler plugin compiled to a Wasm binary.",
+          "supports": "Репозиторий Kubernetes SIG Scheduling прямо подтверждает отдельное расширение Wasm."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий Kubernetes SIG Scheduling прямо подтверждает отдельное расширение Wasm."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "libsql",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "встраиваемая база данных",
+      "proposed_summary_ru": "libSQL — форк SQLite. Его экспериментальные расширения позволяют регистрировать пользовательские функции WebAssembly и вызывать их из SQL.",
+      "evidence": [
+        {
+          "url": "https://github.com/tursodatabase/libsql/blob/main/libsql-sqlite3/doc/libsql_extensions.md",
+          "quote": "dynamically register functions coded in WebAssembly.",
+          "supports": "Документация libSQL подтверждает именно экспериментальную регистрацию Wasm-функций."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация libSQL подтверждает именно экспериментальную регистрацию Wasm-функций."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nginx-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "расширение NGINX для WebAssembly",
+      "proposed_summary_ru": "NGINX можно собрать со сторонним модулем, который позволяет выполнять Wasm-фильтры при обработке HTTP-трафика. Среду выполнения предоставляет подключённый движок, например WasmEdge.",
+      "evidence": [
+        {
+          "url": "https://wasmedge.org/docs/embed/use-case/wasm-nginx/",
+          "quote": "build your Nginx with wasm-nginx-module included",
+          "supports": "Документация подтверждает Wasm как дополнительный модуль сборки NGINX."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает Wasm как дополнительный модуль сборки NGINX."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opengauss-960243b2",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реляционная СУБД",
+      "proposed_summary_ru": "openGauss — реляционная система управления базами данных. Она поддерживает отдельный сервер и отказоустойчивую конфигурацию с основным и резервными узлами.",
+      "evidence": [
+        {
+          "url": "https://github.com/opengauss-mirror/openGauss-server",
+          "quote": "multiple database instances can be deployed on a single host.",
+          "supports": "Сайт подтверждает серверную базу данных. Официальное подтверждение связи записи с встраиваемыми Wasm-функциями не найдено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает серверную базу данных. Официальное подтверждение связи записи с встраиваемыми Wasm-функциями не найдено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "redpanda-wasm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "встраиваемое преобразование потоковых данных",
+      "proposed_summary_ru": "Redpanda Data Transforms запускает пользовательские Wasm-функции в брокере. Функции обрабатывают записи потока и передают результат в другой топик.",
+      "evidence": [
+        {
+          "url": "https://docs.redpanda.com/streaming/24.1/develop/data-transforms/k-run-transforms/",
+          "quote": "Data transforms use a WebAssembly (Wasm) engine inside a Redpanda broker.",
+          "supports": "Документация подтверждает встроенный Wasm-движок брокера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает встроенный Wasm-движок брокера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "shopify",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "расширения платформы электронной торговли",
+      "proposed_summary_ru": "Shopify Functions запускает пользовательскую логику WebAssembly в определённых этапах работы магазина. Расширения могут реализовывать правила скидок, доставки или проверки корзины.",
+      "evidence": [
+        {
+          "url": "https://shopify.dev/docs/apps/build/functions/programming-languages",
+          "quote": "Shopify Functions support any language that compiles to WebAssembly",
+          "supports": "Документация подтверждает Wasm как формат выполнения функций Shopify."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает Wasm как формат выполнения функций Shopify."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "singlestore-wasm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.singlestore.com/db/v8.9/reference/code-engine-powered-by-wasm/",
+          "quote": "supports creating functions (UDFs, UDAFs, and TVFs) using code compiled to WebAssembly",
+          "supports": "Документация Code Engine подтверждает вызов Wasm-функций из СУБД."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Code Engine подтверждает вызов Wasm-функций из СУБД."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "yomo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк потоковых функций",
+      "proposed_summary_ru": "YoMo обрабатывает потоки данных с помощью бессерверных функций. Логику обработчиков можно скомпилировать в WebAssembly и запускать в поддерживаемой среде.",
+      "evidence": [
+        {
+          "url": "https://www.yomo.run/docs/glossary",
+          "quote": "Currently, YoMo support build StreamFunction as WebAssembly",
+          "supports": "Документация подтверждает Wasm в роли обработчика потока."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает Wasm в роли обработчика потока."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "asyncify",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "JavaScript-обёртка для преобразования Asyncify",
+      "proposed_summary_ru": "Asyncify из GoogleChromeLabs связывает Wasm-код, обработанный преобразованием Binaryen Asyncify, с асинхронными операциями JavaScript.",
+      "evidence": [
+        {
+          "url": "https://github.com/GoogleChromeLabs/asyncify",
+          "quote": "a JavaScript wrapper intended to be used with Asyncify feature of Binaryen.",
+          "supports": "README различает JavaScript-обёртку и само преобразование байткода."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README различает JavaScript-обёртку и само преобразование байткода."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "binaryen",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов обработки WebAssembly",
+      "proposed_summary_ru": "Binaryen оптимизирует и преобразует модули WebAssembly. Он предоставляет библиотеку компиляторных проходов и утилиты, которые используют в цепочке сборки Wasm.",
+      "evidence": [
+        {
+          "url": "https://github.com/WebAssembly/binaryen",
+          "quote": "The wasm optimizer receives WebAssembly as input, and can run transformation passes on it",
+          "supports": "Репозиторий подтверждает входной формат, проходы преобразования и роль оптимизатора."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает входной формат, проходы преобразования и роль оптимизатора."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cargo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система сборки и менеджер пакетов Rust",
+      "proposed_summary_ru": "Cargo управляет зависимостями и сборкой проектов Rust. Для WebAssembly он запускает компилятор Rust с выбранной целевой платформой.",
+      "evidence": [
+        {
+          "url": "https://doc.rust-lang.org/cargo/commands/cargo-build.html",
+          "quote": "`--target` tuple",
+          "supports": "Руководство Cargo описывает выбор цели сборки. Wasm-цели предоставляет rustc."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Руководство Cargo описывает выбор цели сборки. Wasm-цели предоставляет rustc."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "elfconv",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/yomaytk/elfconv",
+          "quote": "converts Linux applications to WebAssembly for both browser and WASI runtimes.",
+          "supports": "Репозиторий подтверждает предварительную трансляцию ELF в WebAssembly и целевые среды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает предварительную трансляцию ELF в WebAssembly и целевые среды."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "emscripten",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий компиляции в WebAssembly",
+      "proposed_summary_ru": "Emscripten собирает программы на C и C++ в WebAssembly на базе LLVM. Результат можно запускать в браузере, Node.js и других совместимых средах.",
+      "evidence": [
+        {
+          "url": "https://emscripten.org/docs/introducing_emscripten/about_emscripten.html",
+          "quote": "Compile C and C++ code, or any other language that uses LLVM, into WebAssembly",
+          "supports": "Документация подтверждает цепочку LLVM, Wasm и поддерживаемые среды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает цепочку LLVM, Wasm и поддерживаемые среды."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "llvm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инфраструктура компиляторов",
+      "proposed_summary_ru": "LLVM предоставляет общие компоненты компиляторов, оптимизации и генерации кода. Его бэкенд WebAssembly используется инструментальными цепочками для выпуска Wasm-модулей.",
+      "evidence": [
+        {
+          "url": "https://llvm.org/doxygen/files.html",
+          "quote": "This file registers the WebAssembly target",
+          "supports": "Документация LLVM подтверждает собственную цель WebAssembly."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация LLVM подтверждает собственную цель WebAssembly."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vscode-wasm-extension",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "расширение Visual Studio Code",
+      "proposed_summary_ru": "Расширение WebAssembly от Wasmer добавляет подсветку WAT, просмотр двоичных Wasm-модулей и преобразование между текстовым и двоичным форматами.",
+      "evidence": [
+        {
+          "url": "https://github.com/wasmerio/vscode-wasm",
+          "quote": "syntax highlighting, wasm binary view and conversion between wasm and wat files.",
+          "supports": "README подтверждает функции редактора и отличает расширение от реализации WASI для VS Code."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает функции редактора и отличает расширение от реализации WASI для VS Code."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wabt",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/WebAssembly/wabt",
+          "quote": "$ bin/wat2wasm test.wat -o test.wasm",
+          "supports": "README показывает преобразование WAT в Wasm и перечисляет инструменты проверки и анализа."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README показывает преобразование WAT в Wasm и перечисляет инструменты проверки и анализа."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "wai",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "генератор языковых привязок",
+      "proposed_summary_ru": "WAI генерирует программные привязки по описаниям интерфейсов в формате wai. Это более ранний формат описания интерфейсов WebAssembly.",
+      "evidence": [
+        {
+          "url": "https://github.com/wasmerio/wai",
+          "quote": "A language binding generator for `wai` (a precursor to WebAssembly interface types)",
+          "supports": "README подтверждает генерацию привязок и историческую роль формата."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает генерацию привязок и историческую роль формата."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasm-bindgen",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "генератор привязок между Rust и JavaScript",
+      "proposed_summary_ru": "wasm-bindgen создаёт привязки между Rust-кодом, скомпилированным в WebAssembly, и JavaScript. Они позволяют передавать значения и вызывать функции между двумя средами.",
+      "evidence": [
+        {
+          "url": "https://github.com/wasm-bindgen/wasm-bindgen",
+          "quote": "Facilitating high-level interactions between Wasm modules and JavaScript.",
+          "supports": "Официальный репозиторий подтверждает взаимодействие Wasm и JavaScript."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает взаимодействие Wasm и JavaScript."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasm-pack",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент сборки и упаковки WebAssembly",
+      "proposed_summary_ru": "wasm-pack собирает Rust-код в WebAssembly и готовит пакеты для использования из JavaScript. Полученный пакет можно использовать в браузере или Node.js и публиковать через npm.",
+      "evidence": [
+        {
+          "url": "https://github.com/wasm-bindgen/wasm-pack",
+          "quote": "helps you build rust-generated WebAssembly packages",
+          "supports": "Репозиторий подтверждает сборку, упаковку и среды JavaScript."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает сборку, упаковку и среды JavaScript."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

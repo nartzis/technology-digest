@@ -1,0 +1,767 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-047",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T23:29:54.485402+00:00",
+  "completed_at": "2026-12-04T23:32:03.727078+00:00",
+  "results": [
+    {
+      "id": "temporal",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.temporal.io/durable-execution",
+          "quote": "the steps it takes are Activities, Timers, and messages.",
+          "supports": "Документация подтверждает устойчивое выполнение и шаги, а руководство Durable AI описывает запуск ИИ-агентов через Temporal Workflows."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает устойчивое выполнение и шаги, а руководство Durable AI описывает запуск ИИ-агентов через Temporal Workflows."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "ai-runway",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/ai-runway/airunway",
+          "quote": "creates provider-specific resources, and reports unified status.",
+          "supports": "README подтверждает общий CRD, контроллер развёртывания моделей и поддержку нескольких движков."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает общий CRD, контроллер развёртывания моделей и поддержку нескольких движков."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "aibrix",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инфраструктурный фреймворк инференса",
+      "proposed_summary_ru": "AIBrix предоставляет компоненты Kubernetes для развёртывания и сопровождения серверов инференса. Они управляют маршрутизацией, масштабированием и использованием вычислительных ресурсов.",
+      "evidence": [
+        {
+          "url": "https://github.com/vllm-project/aibrix",
+          "quote": "Cost-efficient and pluggable Infrastructure components for GenAI inference",
+          "supports": "README связывает компоненты с инференсом и перечисляет поддерживаемые сценарии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README связывает компоненты с инференсом и перечисляет поддерживаемые сценарии."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "arks",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/scitix/arks",
+          "quote": "Arks is a cloud-native inference framework running on Kubernetes",
+          "supports": "Официальный репозиторий подтверждает фреймворк сервинга моделей и Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает фреймворк сервинга моделей и Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "infernex",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инфраструктура ускорения инференса",
+      "proposed_summary_ru": "InferNex ускоряет обслуживание запросов к языковым моделям. Он распределяет стадии обработки запросов, маршрутизирует их и управляет ресурсами и кэшем KV.",
+      "evidence": [
+        {
+          "url": "https://gitcode.com/openFuyao/InferNex",
+          "quote": "InferNex is an end-to-end, atomically decoupled LLM inference acceleration solution.",
+          "supports": "Официальная страница перечисляет раздельное планирование, маршрутизацию и распределённый кэш."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница перечисляет раздельное планирование, маршрутизацию и распределённый кэш."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kaito",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор Kubernetes для работы с моделями",
+      "proposed_summary_ru": "KAITO развёртывает и сопровождает нагрузки инференса, дообучения и RAG в Kubernetes. Оператор создаёт ресурсы для запуска моделей и подключает их к инфраструктуре кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/kaito-project/kaito",
+          "quote": "KAITO integrates",
+          "supports": "README описывает InferenceSet и инфраструктуру развёртывания моделей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README описывает InferenceSet и инфраструктуру развёртывания моделей."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kserve",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kserve/kserve",
+          "quote": "Single platform that unifies Generative and Predictive AI inference on Kubernetes.",
+          "supports": "Репозиторий подтверждает сервинг генеративных и предиктивных моделей на Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает сервинг генеративных и предиктивных моделей на Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "llm-d",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк распределённого инференса",
+      "proposed_summary_ru": "llm-d распределяет инференс языковых моделей по нескольким исполнителям в Kubernetes. Он подключает движки вроде vLLM и управляет маршрутизацией с учётом кэша и раздельным выполнением стадий запроса.",
+      "evidence": [
+        {
+          "url": "https://github.com/llm-d/llm-d",
+          "quote": "llm-d accelerates distributed inference by integrating industry-standard open technologies like vLLM and Kubernetes.",
+          "supports": "Официальный репозиторий подтверждает распределённую архитектуру и интеграцию vLLM."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает распределённую архитектуру и интеграцию vLLM."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "llmaz",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа сервинга языковых моделей",
+      "proposed_summary_ru": "llmaz развёртывает языковые модели в Kubernetes и управляет их конечными точками. Он подключает поддерживаемые движки инференса, включая vLLM.",
+      "evidence": [
+        {
+          "url": "https://github.com/InftyAI/llmaz",
+          "quote": "inference platform for large language models on Kubernetes.",
+          "supports": "README прямо подтверждает платформу Kubernetes и описывает ресурсы инференса."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README прямо подтверждает платформу Kubernetes и описывает ресурсы инференса."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "volcano-kthena",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа развёртывания моделей Kubernetes",
+      "proposed_summary_ru": "Kthena развёртывает модели и управляет масштабированием серверов инференса в Kubernetes. Платформа также предоставляет маршрутизатор и интеграцию с Kubernetes Gateway API.",
+      "evidence": [
+        {
+          "url": "https://github.com/volcano-sh/kthena",
+          "quote": "JWT authentication, plus optional Gateway API and Gateway API Inference Extension integration.",
+          "supports": "README различает управление нагрузками и дополнительный маршрутизатор."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README различает управление нагрузками и дополнительный маршрутизатор."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "verdict": "revise",
+          "proposed_role_ru": "Маршрутизатор Kthena направляет запросы к серверам моделей и может работать за внешним API-шлюзом.",
+          "comment": "README различает управление нагрузками и дополнительный маршрутизатор."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "llama-cpp",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "quote": "enable LLM (and MLLM) inference",
+          "supports": "README подтверждает движок C/C++ для разных устройств и описывает сервер и квантованные модели."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает движок C/C++ для разных устройств и описывает сервер и квантованные модели."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "openvino",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий оптимизации и исполнения моделей",
+      "proposed_summary_ru": "OpenVINO преобразует и оптимизирует обученные модели и запускает инференс на поддерживаемых процессорах и ускорителях. Его среда выполнения подключается к приложениям или серверам моделей.",
+      "evidence": [
+        {
+          "url": "https://github.com/openvinotoolkit/openvino/",
+          "quote": "an open source toolkit for optimizing and deploying AI inference",
+          "supports": "Репозиторий подтверждает оптимизацию и исполнение инференса."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает оптимизацию и исполнение инференса."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "seldon",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа сервинга моделей",
+      "proposed_summary_ru": "Seldon Core развёртывает модели машинного обучения в Kubernetes и управляет их обслуживанием. Платформа может размещать несколько моделей на общих серверах инференса.",
+      "evidence": [
+        {
+          "url": "https://github.com/SeldonIO/seldon-core",
+          "quote": "consolidating multiple models on shared inference servers",
+          "supports": "README подтверждает управление сервингом. Исполнение модели выполняют подключённые серверы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "verdict": "revise",
+          "proposed_role_ru": "Платформа размещения моделей и управления серверами инференса.",
+          "comment": "README подтверждает управление сервингом. Исполнение модели выполняют подключённые серверы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sglang",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/sgl-project/sglang",
+          "quote": "a high-performance serving framework for large language models and multimodal models.",
+          "supports": "Репозиторий подтверждает серверную среду для языковых и мультимодальных моделей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает серверную среду для языковых и мультимодальных моделей."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "text-generation-inference-tgi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "архивированный сервер языковых моделей",
+      "proposed_summary_ru": "Hugging Face Text Generation Inference (TGI) обслуживал запросы генерации текста к языковым моделям. Официальный репозиторий архивирован 21 марта 2026 года.",
+      "evidence": [
+        {
+          "url": "https://github.com/huggingface/text-generation-inference",
+          "quote": "This repository was archived by the owner on Mar 21, 2026.",
+          "supports": "GitHub указывает дату архивации. Документация описывает сервер генерации текста."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "verdict": "revise",
+          "proposed_role_ru": "Исторический сервер инференса языковых моделей с архивированным репозиторием.",
+          "comment": "GitHub указывает дату архивации. Документация описывает сервер генерации текста."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vllm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок инференса языковых моделей",
+      "proposed_summary_ru": "vLLM исполняет языковые модели и обслуживает запросы к ним. Движок объединяет запросы в пакеты и управляет памятью для кэша, а сервер предоставляет API для приложений.",
+      "evidence": [
+        {
+          "url": "https://github.com/vllm-project/vllm",
+          "quote": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "supports": "Репозиторий подтверждает библиотеку и сервер инференса."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает библиотеку и сервер инференса."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apache-druid",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://druid.apache.org/",
+          "quote": "real-time analytics database that delivers sub-second queries on streaming and batch data",
+          "supports": "Сайт подтверждает аналитическую базу и приём потоковых и пакетных данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает аналитическую базу и приём потоковых и пакетных данных."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apache-flink",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://flink.apache.org/",
+          "quote": "distributed processing engine for stateful computations over unbounded and bounded data streams.",
+          "supports": "Сайт подтверждает распределённую пакетную и потоковую обработку с состоянием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает распределённую пакетную и потоковую обработку с состоянием."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apache-pinot",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://pinot.apache.org/",
+          "quote": "an open-source distributed OLAP database for user-facing and agent-facing real-time analytics.",
+          "supports": "Сайт подтверждает OLAP по свежим данным и роль аналитического хранилища."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает OLAP по свежим данным и роль аналитического хранилища."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "feast",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "хранилище признаков машинного обучения",
+      "proposed_summary_ru": "Feast управляет признаками машинного обучения и предоставляет их моделям. Исторические значения используются для обучения, а оперативные доступны сервисам инференса.",
+      "evidence": [
+        {
+          "url": "https://docs.feast.dev/",
+          "quote": "define, manage, validate, and serve machine learning features",
+          "supports": "Документация подтверждает хранение и выдачу признаков для обучения и исполнения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает хранение и выдачу признаков для обучения и исполнения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hadoop-hdfs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая файловая система",
+      "proposed_summary_ru": "Hadoop HDFS хранит файлы блоками на нескольких узлах и предоставляет приложениям доступ к большим объёмам данных. Это слой хранения экосистемы Hadoop.",
+      "evidence": [
+        {
+          "url": "https://hadoop.apache.org/",
+          "quote": "A distributed file system that provides high-throughput access to application data.",
+          "supports": "Apache прямо отличает файловую систему HDFS от других модулей Hadoop."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Apache прямо отличает файловую систему HDFS от других модулей Hadoop."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubeflow-spark-operator",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubeflow/spark-operator",
+          "quote": "Kubernetes operator for managing the lifecycle of Apache Spark applications on Kubernetes.",
+          "supports": "README подтверждает запуск и сопровождение заданий обработки данных Spark в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает запуск и сопровождение заданий обработки данных Spark в Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "memcached",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/memcached/memcached",
+          "quote": "multithreaded event-based key/value cache store intended to be used in a distributed system.",
+          "supports": "README подтверждает распределённый прикладной кэш ключей и значений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает распределённый прикладной кэш ключей и значений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "scylladb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая NoSQL-база данных",
+      "proposed_summary_ru": "ScyllaDB хранит и обслуживает данные с моделью широких столбцов и интерфейсом CQL, совместимым с Apache Cassandra. Движок использует Seastar для обработки запросов.",
+      "evidence": [
+        {
+          "url": "https://github.com/scylladb/scylladb",
+          "quote": "Scylla is compatible with Apache Cassandra and its API - CQL.",
+          "supports": "Репозиторий подтверждает совместимость ScyllaDB, а не самого фреймворка Seastar, с API Cassandra."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает совместимость ScyllaDB, а не самого фреймворка Seastar, с API Cassandra."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "trino",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/trinodb/trino",
+          "quote": "a distributed SQL query engine",
+          "supports": "Официальный репозиторий подтверждает обработку распределённых запросов. История проекта документирует переименование PrestoSQL в Trino."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает обработку распределённых запросов. История проекта документирует переименование PrestoSQL в Trino."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apache-zeppelin",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://zeppelin.apache.org/",
+          "quote": "Web-based notebook that enables data-driven",
+          "supports": "Сайт подтверждает интерактивные веб-блокноты и поддержку интерпретаторов SQL и Scala."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает интерактивные веб-блокноты и поддержку интерпретаторов SQL и Scala."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeflow-notebooks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "компонент интерактивных сред разработки",
+      "proposed_summary_ru": "Kubeflow Notebooks запускает среды разработки и анализа данных в Kubernetes. Пользователь открывает в браузере JupyterLab, RStudio или VS Code, а вычисления выполняются в выделенном поде.",
+      "evidence": [
+        {
+          "url": "https://www.kubeflow.org/docs/components/notebooks/overview/",
+          "quote": "runs interactive development environments for AI, ML, and Data workloads on Kubernetes.",
+          "supports": "Документация подтверждает компонент Notebooks, интерактивные среды и Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает компонент Notebooks, интерактивные среды и Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "marimo",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/marimo-team/marimo",
+          "quote": "A reactive notebook for Python",
+          "supports": "README подтверждает реактивный блокнот, хранение в Python и запуск как сценария или приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает реактивный блокнот, хранение в Python и запуск как сценария или приложения."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "project-jupyter",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://jupyter.org",
+          "quote": "The Notebook communicates with computational Kernels using the Interactive Computing Protocol",
+          "supports": "Проект прямо описывает раздельные интерфейс блокнота и вычислительные ядра."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проект прямо описывает раздельные интерфейс блокнота и вычислительные ядра."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "pytorch",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк машинного обучения",
+      "proposed_summary_ru": "PyTorch предоставляет тензорные вычисления, автоматическое дифференцирование и средства построения нейронных сетей. Их используют для экспериментов, обучения и инференса на процессорах и ускорителях.",
+      "evidence": [
+        {
+          "url": "https://github.com/pytorch/pytorch",
+          "quote": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+          "supports": "README подтверждает тензоры, нейронные сети и GPU."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает тензоры, нейронные сети и GPU."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

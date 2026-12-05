@@ -1,0 +1,1223 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-039",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "m3",
+    "mackerel",
+    "mermin",
+    "mezmo",
+    "micrometer",
+    "middleware",
+    "monocle",
+    "nagios",
+    "netdata",
+    "netis",
+    "netobserv",
+    "new-relic",
+    "nexclipper",
+    "nightingale",
+    "nodesource",
+    "odigos",
+    "okahu",
+    "oodle-ai",
+    "openlit",
+    "openllmetry",
+    "openobserve",
+    "opensearch",
+    "opentelemetry",
+    "opentsdb",
+    "overops",
+    "pandora2-0",
+    "parseable",
+    "perses",
+    "pinpoint",
+    "pixie"
+  ],
+  "cards": [
+    {
+      "id": "m3",
+      "source_name": "M3",
+      "current": {
+        "display_name": "M3",
+        "homepage_url": "https://www.m3db.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Монорепозиторий M3 — распределенная TSDB, агрегатор и механизм запросов, Prometheus Sidecar, совместимость с графитом, платформа метрик",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.m3db.io/",
+        "repository_url": "https://github.com/m3db/m3",
+        "cncf_status": null,
+        "original_text": "M3 monorepo - Distributed TSDB, Aggregator and Query Engine, Prometheus Sidecar, Graphite Compatible, Metrics Platform",
+        "fact_source": "https://github.com/m3db/m3",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "M3",
+            "homepage_url": "https://www.m3db.io/",
+            "repository_url": "https://github.com/m3db/m3"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mackerel",
+      "source_name": "Mackerel",
+      "current": {
+        "display_name": "Mackerel",
+        "homepage_url": "https://en.mackerel.io",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Платформа для мониторинга серверов, которую мы всегда хотели.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://en.mackerel.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The server monitoring platform we always wanted.",
+        "fact_source": "https://en.mackerel.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mackerel",
+            "homepage_url": "https://en.mackerel.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mermin",
+      "source_name": "Mermin",
+      "current": {
+        "display_name": "Mermin",
+        "homepage_url": "https://github.com/elastiflow/mermin",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Mermin — это собственный инструмент наблюдения за сетью Kubernetes, который использует eBPF для экспорта трассировок потока OpenTelemetry Flow Traces, чтобы обеспечить глубокую видимость сетевых коммуникаций вашего кластера без необходимости внесения изменений в приложения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/elastiflow/mermin",
+        "repository_url": "https://github.com/elastiflow/mermin",
+        "cncf_status": null,
+        "original_text": "Mermin is a Kubernetes-native network observability tool that uses eBPF exports OpenTelemetry Flow Traces, to provide deep visibility into your cluster’s network communications with zero application changes required.",
+        "fact_source": "https://github.com/elastiflow/mermin",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mermin",
+            "homepage_url": "https://github.com/elastiflow/mermin",
+            "repository_url": "https://github.com/elastiflow/mermin"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mezmo",
+      "source_name": "Mezmo",
+      "current": {
+        "display_name": "Mezmo",
+        "homepage_url": "https://www.mezmo.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Mezmo — это уровень доверия для агентов SRE в рабочей среде: контекст, память, управление и контрольный журнал для каждого действия. Возьмите с собой AURA или своего агента.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.mezmo.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Mezmo is the trust layer for SRE agents in production: context, memory, governance, and an audit trail for every action. Bring AURA or your own agent.",
+        "fact_source": "https://www.mezmo.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mezmo",
+            "homepage_url": "https://www.mezmo.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "micrometer",
+      "source_name": "Micrometer",
+      "current": {
+        "display_name": "Micrometer",
+        "homepage_url": "https://micrometer.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "В качестве инструментального фасада Micrometer позволяет вам оснастить ваш код размерными метриками с помощью интерфейса, не зависящего от поставщика, и на последнем этапе принять решение о системе наблюдения. Инструментирование кода вашей основной библиотеки с помощью Micrometer позволяет включать библиотеки в приложения, которые передают данные на различные серверные части.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://micrometer.io/",
+        "repository_url": "https://github.com/micrometer-metrics/micrometer",
+        "cncf_status": null,
+        "original_text": "As an instrumentation facade, Micrometer allows you to instrument your code with dimensional metrics with a vendor-neutral interface and decide on the observability system as a last step. Instrumenting your core library code with Micrometer allows the libraries to be included in applications that ship data to different backends.",
+        "fact_source": "https://micrometer.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Micrometer",
+            "homepage_url": "https://micrometer.io/",
+            "repository_url": "https://github.com/micrometer-metrics/micrometer"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "middleware",
+      "source_name": "Middleware",
+      "current": {
+        "display_name": "Middleware",
+        "homepage_url": "https://middleware.io",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Промежуточное программное обеспечение — это полнофункциональная платформа наблюдения за облаком, которая консолидирует данные телеметрии на единой временной шкале, помогая разработчикам оптимизировать решение проблем и повысить операционную эффективность и удобство работы пользователей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://middleware.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Middleware is a full-stack cloud observability platform that consolidates telemetry data on a unified timeline, helping developers streamline issue resolution and enhance operational efficiency & user experience.",
+        "fact_source": "https://middleware.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Middleware",
+            "homepage_url": "https://middleware.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "monocle",
+      "source_name": "Monocle",
+      "current": {
+        "display_name": "Monocle",
+        "homepage_url": "https://monocle2ai.org/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Цель проекта Monocle с открытым исходным кодом — помочь разработчикам GenAI отслеживать свои приложения. Размещен в стадии инкубации как проект «Песочница» в LF AI & Data.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://monocle2ai.org/",
+        "repository_url": "https://github.com/monocle2ai/monocle",
+        "cncf_status": null,
+        "original_text": "The goal of the open source Monocle project is to help GenAI developers trace their applications. Hosted in incubation as a Sandbox project in LF AI & Data.",
+        "fact_source": "https://monocle2ai.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Monocle",
+            "homepage_url": "https://monocle2ai.org/",
+            "repository_url": "https://github.com/monocle2ai/monocle"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nagios",
+      "source_name": "Nagios",
+      "current": {
+        "display_name": "Nagios",
+        "homepage_url": "https://www.nagios.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Мониторинг серверов, сетей, приложений и журналов с помощью лицензированных, полностью поддерживаемых решений Nagios. Более 25 лет ИТ-мониторинга. Начните бесплатную 30-дневную пробную версию сегодня!",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.nagios.com/",
+        "repository_url": "https://github.com/NagiosEnterprises/nagioscore",
+        "cncf_status": null,
+        "original_text": "Monitor servers, networks, applications, and logs with licensed, fully supported Nagios solutions. 25+ years of IT monitoring. Start a free 30-day trial today!",
+        "fact_source": "https://www.nagios.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nagios",
+            "homepage_url": "https://www.nagios.com/",
+            "repository_url": "https://github.com/NagiosEnterprises/nagioscore"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "netdata",
+      "source_name": "Netdata",
+      "current": {
+        "display_name": "Netdata",
+        "homepage_url": "https://www.netdata.cloud",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Netdata: посекундная возможность наблюдения для вашей команды и ваших ИИ-агентов. Метрики, журналы и трассировки, обнаружение аномалий по каждой метрике и AI SRE, который показывает основную причину. Ваши данные никогда не покидают вашу инфраструктуру.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.netdata.cloud",
+        "repository_url": "https://github.com/netdata/netdata",
+        "cncf_status": null,
+        "original_text": "Netdata: per-second observability for your team and your AI agents. Metrics, logs and traces, anomaly detection on every metric, and an AI SRE that shows you the root cause. Your data never leaves your infrastructure.",
+        "fact_source": "https://www.netdata.cloud",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Netdata",
+            "homepage_url": "https://www.netdata.cloud",
+            "repository_url": "https://github.com/netdata/netdata"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "netis",
+      "source_name": "Netis",
+      "current": {
+        "display_name": "Netis",
+        "homepage_url": "https://wordpress.com/browsehappy",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Программный зонд для захвата и пересылки сетевых пакетов в облаке/Kubernetes и виртуализированной среде.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wordpress.com/browsehappy",
+        "repository_url": "https://github.com/Netis/packet-agent",
+        "cncf_status": null,
+        "original_text": "A Software Probe for network packet capturing and forwarding in Cloud/Kubernetes and Virtualized environment.",
+        "fact_source": "https://github.com/Netis/cloud-probe",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Netis",
+            "homepage_url": "https://wordpress.com/browsehappy",
+            "repository_url": "https://github.com/Netis/packet-agent"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "netobserv",
+      "source_name": "NetObserv",
+      "current": {
+        "display_name": "NetObserv",
+        "homepage_url": "https://netobserv.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "NetObserv обеспечивает сетевую наблюдаемость кластеров Kubernetes, независимую от CNI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://netobserv.io/",
+        "repository_url": "https://github.com/netobserv/network-observability-operator",
+        "cncf_status": null,
+        "original_text": "NetObserv provides CNI-agnostic network observability of Kubernetes clusters.",
+        "fact_source": "https://netobserv.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NetObserv",
+            "homepage_url": "https://netobserv.io/",
+            "repository_url": "https://github.com/netobserv/network-observability-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "new-relic",
+      "source_name": "New Relic",
+      "current": {
+        "display_name": "New Relic",
+        "homepage_url": "https://newrelic.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "New Relic — это платформа наблюдения на базе искусственного интеллекта, которая сопоставляет ваши телеметрические данные со всем стеком, что позволяет изолировать основную причину и сократить MTTR.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://newrelic.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "New Relic is an AI-powered observability platform that correlates your telemetry across your entire stack, so you can isolate the root cause and reduce MTTR.",
+        "fact_source": "https://newrelic.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "New Relic",
+            "homepage_url": "https://newrelic.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nexclipper",
+      "source_name": "NexClipper",
+      "current": {
+        "display_name": "NexClipper",
+        "homepage_url": "https://github.com/NexClipper/NexClipper?tab=readme-ov-file",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Конвейер метрик для совместимости и Enterprise Prometheus",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/NexClipper/NexClipper?tab=readme-ov-file",
+        "repository_url": "https://github.com/NexClipper/NexClipper",
+        "cncf_status": null,
+        "original_text": "Metrics Pipeline for interoperability and Enterprise Prometheus",
+        "fact_source": "https://github.com/NexClipper/NexClipper?tab=readme-ov-file",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NexClipper",
+            "homepage_url": "https://github.com/NexClipper/NexClipper?tab=readme-ov-file",
+            "repository_url": "https://github.com/NexClipper/NexClipper"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nightingale",
+      "source_name": "Nightingale",
+      "current": {
+        "display_name": "Nightingale",
+        "homepage_url": "https://n9e.github.io/",
+        "type": "система оповещений и наблюдаемости",
+        "summary_ru": "Nightingale объединяет правила оповещений для Prometheus, VictoriaMetrics, Elasticsearch и ClickHouse. Встроенный агент ИИ, MCP-сервер и интерфейс A2A дополняют анализ и обработку событий наблюдаемости.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://n9e.github.io/",
+        "repository_url": "https://github.com/didi/nightingale",
+        "cncf_status": null,
+        "original_text": "Nightingale (n9e) is an open-source alerting engine for Prometheus, VictoriaMetrics, Elasticsearch and ClickHouse, with a built-in AI agent, MCP server and A2A endpoint. Apache-2.0.",
+        "fact_source": "https://n9e.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nightingale",
+            "homepage_url": "https://n9e.github.io/",
+            "repository_url": "https://github.com/didi/nightingale"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nodesource",
+      "source_name": "NodeSource",
+      "current": {
+        "display_name": "NodeSource",
+        "homepage_url": "https://nodesource.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "N|Solid DevTools переносит производственную телеметрию Node.js в ваш редактор и агенты искусственного кодирования. Установите расширение для VS Code, Cursor и Windsurf, а также плагин для Claude Code и других агентов MCP.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nodesource.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "N|Solid DevTools brings Node.js production telemetry into your editor and AI coding agents. Install the Extension for VS Code, Cursor, and Windsurf, plus the Plugin for Claude Code and other MCP agents.",
+        "fact_source": "https://nodesource.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NodeSource",
+            "homepage_url": "https://nodesource.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "odigos",
+      "source_name": "Odigos",
+      "current": {
+        "display_name": "Odigos",
+        "homepage_url": "https://odigos.io",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "OpenTelemetry корпоративного уровня для превосходного мониторинга производительности приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://odigos.io",
+        "repository_url": "https://github.com/odigos-io/odigos",
+        "cncf_status": null,
+        "original_text": "Enterprise-Grade OpenTelemetry for superior application performance monitoring.",
+        "fact_source": "https://odigos.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Odigos",
+            "homepage_url": "https://odigos.io",
+            "repository_url": "https://github.com/odigos-io/odigos"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "okahu",
+      "source_name": "Okahu",
+      "current": {
+        "display_name": "Okahu",
+        "homepage_url": "https://www.okahu.ai",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "AI Observability как услуга, которая поможет предприятиям, создающим приложения на основе LLM в облаке, перейти к производству.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.okahu.ai",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "AI Observability as a Service to help enterprises building LLM-based apps in the cloud move to production.",
+        "fact_source": "https://www.okahu.ai",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Okahu",
+            "homepage_url": "https://www.okahu.ai",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oodle-ai",
+      "source_name": "Oodle AI",
+      "current": {
+        "display_name": "Oodle AI",
+        "homepage_url": "https://oodle.ai",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Платформа наблюдения на базе искусственного интеллекта для инфраструктуры, приложений и агентов искусственного интеллекта. Совместим с OpenTelemetry, полной заменой Prometheus, Grafana, Elasticsearch.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://oodle.ai",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "AI-native observability platform for infrastructure, applications and AI agents. Compatible with OpenTelemetry, drop-in replacement for Prometheus, Grafana, Elasticsearch.",
+        "fact_source": "https://oodle.ai",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Oodle AI",
+            "homepage_url": "https://oodle.ai",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openlit",
+      "source_name": "OpenLIT",
+      "current": {
+        "display_name": "OpenLIT",
+        "homepage_url": "https://openlit.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Уровень аналитики с открытым исходным кодом для окупаемости инвестиций в ИИ: собственный ИИ-агент OpenTelemetry и возможность наблюдения за LLM с оценками, ограждениями, быстрым управлением, мониторингом затрат и графического процессора. Самостоятельный хостинг бесплатно.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openlit.io/",
+        "repository_url": "https://github.com/openlit/openlit",
+        "cncf_status": null,
+        "original_text": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
+        "fact_source": "https://github.com/openlit/openlit",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenLIT",
+            "homepage_url": "https://openlit.io/",
+            "repository_url": "https://github.com/openlit/openlit"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openllmetry",
+      "source_name": "OpenLLMetry",
+      "current": {
+        "display_name": "OpenLLMetry",
+        "homepage_url": "https://openllmetry.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Наблюдение с открытым исходным кодом для вашего приложения GenAI или LLM на основе OpenTelemetry.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openllmetry.com/",
+        "repository_url": "https://github.com/traceloop/openllmetry",
+        "cncf_status": null,
+        "original_text": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
+        "fact_source": "https://github.com/traceloop/openllmetry",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenLLMetry",
+            "homepage_url": "https://openllmetry.com/",
+            "repository_url": "https://github.com/traceloop/openllmetry"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openobserve",
+      "source_name": "OpenObserve",
+      "current": {
+        "display_name": "OpenObserve",
+        "homepage_url": "http://openobserve.ai/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Платформа наблюдения с открытым исходным кодом для журналов, метрик, трассировок, RUM (веб, Android, ios), воспроизведения сеансов, конвейеров, наблюдения SLO и LLM. Сложная, простая и высокопроизводительная альтернатива Datadog, Splunk и Elasticsearch с в 140 раз меньшими затратами на хранение и развертыванием одного двоичного файла.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "http://openobserve.ai/",
+        "repository_url": "https://github.com/openobserve/openobserve",
+        "cncf_status": null,
+        "original_text": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
+        "fact_source": "https://github.com/openobserve/openobserve",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenObserve",
+            "homepage_url": "http://openobserve.ai/",
+            "repository_url": "https://github.com/openobserve/openobserve"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opensearch",
+      "source_name": "OpenSearch",
+      "current": {
+        "display_name": "OpenSearch",
+        "homepage_url": "https://opensearch.org",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "OpenSearch — это управляемый сообществом пакет поиска и аналитики с открытым исходным кодом, имеющий лицензию Apache 2.0, который упрощает прием, поиск, визуализацию и анализ данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opensearch.org",
+        "repository_url": "https://github.com/opensearch-project/opensearch",
+        "cncf_status": null,
+        "original_text": "OpenSearch is a community-driven, Apache 2.0-licensed open source search and analytics suite that makes it easy to ingest, search, visualize, and analyze data.",
+        "fact_source": "https://opensearch.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenSearch",
+            "homepage_url": "https://opensearch.org",
+            "repository_url": "https://github.com/opensearch-project/opensearch"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "category": "AI Agent",
+          "subcategory": "Vector Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opentelemetry",
+      "source_name": "OpenTelemetry",
+      "current": {
+        "display_name": "OpenTelemetry",
+        "homepage_url": "https://opentelemetry.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Высококачественная, повсеместная и портативная телеметрия для обеспечения эффективного наблюдения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opentelemetry.io/",
+        "repository_url": "https://github.com/open-telemetry/community",
+        "cncf_status": "graduated",
+        "original_text": "High-quality, ubiquitous, and portable telemetry to enable effective observability",
+        "fact_source": "https://opentelemetry.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenTelemetry",
+            "homepage_url": "https://opentelemetry.io/",
+            "repository_url": "https://github.com/open-telemetry/community"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opentsdb",
+      "source_name": "OpenTSDB",
+      "current": {
+        "display_name": "OpenTSDB",
+        "homepage_url": "http://opentsdb.net/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Масштабируемая распределенная база данных временных рядов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "http://opentsdb.net/",
+        "repository_url": "https://github.com/OpenTSDB/opentsdb",
+        "cncf_status": null,
+        "original_text": "A scalable, distributed Time Series Database.",
+        "fact_source": "https://github.com/OpenTSDB/opentsdb",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenTSDB",
+            "homepage_url": "http://opentsdb.net/",
+            "repository_url": "https://github.com/OpenTSDB/opentsdb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "overops",
+      "source_name": "OverOps",
+      "current": {
+        "display_name": "OverOps",
+        "homepage_url": "https://www.overops.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Не позволяйте быстрым изменениям кода влиять на клиентов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.overops.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Prevent rapid code changes from impacting customers.",
+        "fact_source": "https://www.overops.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OverOps",
+            "homepage_url": "https://www.overops.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pandora2-0",
+      "source_name": "Pandora2.0",
+      "current": {
+        "display_name": "Pandora2.0",
+        "homepage_url": "https://www.qiniu.com/products/pdr",
+        "type": "платформа управления и анализа журналов",
+        "summary_ru": "Pandora2.0 — платформа Qiniu для сбора, поиска и визуализации машинных данных и журналов. Она помогает агрегировать события распределённых систем, строить запросы и анализировать состояние сервисов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.qiniu.com/products/pdr",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.qiniu.com/products/pdr",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pandora2.0",
+            "homepage_url": "https://www.qiniu.com/products/pdr",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "parseable",
+      "source_name": "Parseable",
+      "current": {
+        "display_name": "Parseable",
+        "homepage_url": "https://www.parseable.io",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Parseable — это платформа озера данных с открытым исходным кодом, ориентированная на столбцы, специально созданная для обеспечения наблюдаемости. Он хранит телеметрию в Apache Parquet в хранилище объектов и предоставляет запросы SQL и PromQL, а также основные функции наблюдения, такие как наблюдение за агентами, оповещения, информационные панели, обнаружение аномалий и APM, и все это в одном двоичном файле.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.parseable.io",
+        "repository_url": "https://github.com/parseablehq/parseable",
+        "cncf_status": null,
+        "original_text": "Parseable is an open source, column-oriented data lake platform purpose-built for observability. It stores telemetry in Apache Parquet on object storage and provides SQL and PromQL queries, along with major observability features like agent observability, alerting, dashboards, anomaly detection, and APM, all within a single binary.",
+        "fact_source": "https://www.parseable.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Parseable",
+            "homepage_url": "https://www.parseable.io",
+            "repository_url": "https://github.com/parseablehq/parseable"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "perses",
+      "source_name": "Perses",
+      "current": {
+        "display_name": "Perses",
+        "homepage_url": "https://perses.dev",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Perses — это инструмент информационной панели для визуализации данных наблюдения от Prometheus/Thanos/Jaeger.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://perses.dev",
+        "repository_url": "https://github.com/perses/perses",
+        "cncf_status": "sandbox",
+        "original_text": "Perses is a dashboard tool to visualize observability data from Prometheus/Thanos/Jaeger.",
+        "fact_source": "https://perses.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Perses",
+            "homepage_url": "https://perses.dev",
+            "repository_url": "https://github.com/perses/perses"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pinpoint",
+      "source_name": "Pinpoint",
+      "current": {
+        "display_name": "Pinpoint",
+        "homepage_url": "https://pinpoint-apm.github.io/pinpoint/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "APM, инструмент управления производительностью приложений для крупномасштабных распределенных систем.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://pinpoint-apm.github.io/pinpoint/",
+        "repository_url": "https://github.com/pinpoint-apm/pinpoint",
+        "cncf_status": null,
+        "original_text": "APM, (Application Performance Management) tool for large-scale distributed systems.",
+        "fact_source": "https://github.com/pinpoint-apm/pinpoint",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pinpoint",
+            "homepage_url": "https://pinpoint-apm.github.io/pinpoint/",
+            "repository_url": "https://github.com/pinpoint-apm/pinpoint"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pixie",
+      "source_name": "Pixie",
+      "current": {
+        "display_name": "Pixie",
+        "homepage_url": "https://px.dev/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Возможность наблюдения за Kubernetes с открытым исходным кодом для разработчиков",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://px.dev/",
+        "repository_url": "https://github.com/pixie-io/pixie",
+        "cncf_status": "sandbox",
+        "original_text": "Open source Kubernetes observability for developers",
+        "fact_source": "https://px.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pixie",
+            "homepage_url": "https://px.dev/",
+            "repository_url": "https://github.com/pixie-io/pixie"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

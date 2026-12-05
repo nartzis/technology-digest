@@ -1,0 +1,789 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-015",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T07:41:26.068482+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "serverless-devs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов разработки бессерверных приложений",
+      "proposed_summary_ru": "Serverless Devs помогает описывать и развёртывать бессерверные приложения у поддерживаемых поставщиков. Разработчик использует утилиту из командной строки для работы с проектом и его ресурсами.",
+      "evidence": [
+        {
+          "url": "https://github.com/serverless-devs/serverless-devs",
+          "quote": "Serverless developer tool",
+          "supports": "В оркестрации автоматизирует доставку, в Tools служит утилитой разработки и эксплуатации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации автоматизирует доставку, в Tools служит утилитой разработки и эксплуатации."
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "tools",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации автоматизирует доставку, в Tools служит утилитой разработки и эксплуатации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "slurm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://slurm.schedmd.com/overview.html",
+          "quote": "cluster management and job scheduling system for large and small Linux clusters.",
+          "supports": "В обеих рубриках планирует задания и выделяет вычислительные узлы, в том числе для ИИ-вычислений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках планирует задания и выделяет вычислительные узлы, в том числе для ИИ-вычислений."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках планирует задания и выделяет вычислительные узлы, в том числе для ИИ-вычислений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "stackstorm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/stackstorm/st2",
+          "quote": "event-driven automation for auto-remediation, incident responses, troubleshooting, deployments",
+          "supports": "Связывает события и процедуры эксплуатации через правила и интеграции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает события и процедуры эксплуатации через правила и интеграции."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "superplane",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система оркестрации инженерных процессов",
+      "proposed_summary_ru": "SuperPlane связывает этапы инженерного процесса, например проверку и выпуск изменений. Команда описывает рабочий процесс, а система координирует его выполнение.",
+      "evidence": [
+        {
+          "url": "https://superplane.com/",
+          "quote": "Start with one workflow. Your factory runs it alongside the work your team already does.",
+          "supports": "Организует выполнение инженерных рабочих процессов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Организует выполнение инженерных рабочих процессов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "upbound-member",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления инфраструктурой на основе Crossplane",
+      "proposed_summary_ru": "Upbound предоставляет средства создания и эксплуатации управляющих API на базе Crossplane. Платформенная команда использует их, чтобы выдавать приложениям инфраструктурные ресурсы по декларативному описанию.",
+      "evidence": [
+        {
+          "url": "https://www.upbound.io/",
+          "quote": "Upbound control planes handle",
+          "supports": "Оркестрация жизненного цикла инфраструктурных ресурсов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оркестрация жизненного цикла инфраструктурных ресурсов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "volcano",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система планирования пакетных заданий Kubernetes",
+      "proposed_summary_ru": "Volcano планирует пакетные и вычислительные задания на узлах Kubernetes. Он позволяет распределять ресурсы между очередями и запускать связанные задачи как группу.",
+      "evidence": [
+        {
+          "url": "https://github.com/volcano-sh/volcano",
+          "quote": "A Cloud Native Batch System",
+          "supports": "В обеих рубриках планирует пакетные задания. В ИИ-инфраструктуре подходит для распределённых вычислительных работ."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках планирует пакетные задания. В ИИ-инфраструктуре подходит для распределённых вычислительных работ."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках планирует пакетные задания. В ИИ-инфраструктуре подходит для распределённых вычислительных работ."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasmcloud",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа распределённого выполнения компонентов WebAssembly",
+      "proposed_summary_ru": "wasmCloud запускает компоненты WebAssembly и управляет интерфейсами, через которые они обращаются к внешним ресурсам. Компоненты можно развёртывать в облаке, Kubernetes или на периферии.",
+      "evidence": [
+        {
+          "url": "https://github.com/wasmCloud/wasmCloud",
+          "quote": "wasmCloud runs WebAssembly components and manages their capabilities.",
+          "supports": "В оркестрации управляет размещением компонентов; в Runtimes исполняет компоненты Wasm; в Installable Platform разворачивается как платформа запуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет размещением компонентов; в Runtimes исполняет компоненты Wasm; в Installable Platform разворачивается как платформа запуска."
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет размещением компонентов; в Runtimes исполняет компоненты Wasm; в Installable Platform разворачивается как платформа запуска."
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В оркестрации управляет размещением компонентов; в Runtimes исполняет компоненты Wasm; в Installable Platform разворачивается как платформа запуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apache-zookeeper",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://zookeeper.apache.org/",
+          "quote": "Open-source coordination service for distributed applications",
+          "supports": "Хранит состояние и предоставляет примитивы координации участников распределённой системы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранит состояние и предоставляет примитивы координации участников распределённой системы."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "aws-cloud-map",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/cloud-map/latest/dg/what-is-cloud-map.html",
+          "quote": "AWS Cloud Map returns information about how to locate one or more resources.",
+          "supports": "Поиск адресов экземпляров приложения по зарегистрированным именам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поиск адресов экземпляров приложения по зарегистрированным именам."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "coredns",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "расширяемый DNS-сервер",
+      "proposed_summary_ru": "CoreDNS отвечает на DNS-запросы и передаёт их другим серверам по настроенным правилам. В Kubernetes его используют для разрешения имён внутренних сервисов.",
+      "evidence": [
+        {
+          "url": "https://github.com/coredns/coredns",
+          "quote": "a DNS server/forwarder, written in Go",
+          "supports": "Обнаружение сервисов через DNS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обнаружение сервисов через DNS."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "k8gb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/k8gb-io/k8gb",
+          "quote": "deploy two local",
+          "supports": "Координирует выбор кластера для DNS-имени сервиса. В репозитории пример развёртывания показывает работу между кластерами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует выбор кластера для DNS-имени сервиса. В репозитории пример развёртывания показывает работу между кластерами."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubebrain",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "хранилище состояния Kubernetes",
+      "proposed_summary_ru": "KubeBrain хранит служебное состояние и метаданные Kubernetes. Он работает в плоскости управления, где API использует хранилище для чтения и записи состояния кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/kubebrain",
+          "quote": "the core service for Kubernetes state information storage.",
+          "supports": "Предоставляет общий уровень хранения состояния кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет общий уровень хранения состояния кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nacos",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реестр сервисов и сервер конфигурации",
+      "proposed_summary_ru": "Nacos регистрирует экземпляры сервисов и помогает приложениям находить их. Он также распространяет настройки между работающими экземплярами.",
+      "evidence": [
+        {
+          "url": "https://github.com/alibaba/nacos",
+          "quote": "dynamic service discovery and configuration and service management.",
+          "supports": "Динамическое обнаружение сервисов и управление конфигурацией."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Динамическое обнаружение сервисов и управление конфигурацией."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "netflix-eureka",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реестр экземпляров сервисов",
+      "proposed_summary_ru": "Netflix Eureka позволяет экземплярам регистрировать свои адреса и находить адреса других сервисов. Клиент использует список доступных экземпляров при выборе адресата запроса.",
+      "evidence": [
+        {
+          "url": "https://github.com/Netflix/eureka",
+          "quote": "Eureka is a RESTful (Representational State Transfer) service",
+          "supports": "Обнаружение экземпляров для клиентской балансировки. Eureka разработана Netflix и используется в AWS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обнаружение экземпляров для клиентской балансировки. Eureka разработана Netflix и используется в AWS."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "oxia",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/oxia-db/oxia",
+          "quote": "scalable metadata store and coordination system designed for large-scale distributed systems",
+          "supports": "Хранит метаданные и поддерживает координацию распределённых систем."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранит метаданные и поддерживает координацию распределённых систем."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apache-brpc",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас удалённых вызовов для C++",
+      "proposed_summary_ru": "Apache bRPC предоставляет клиентские и серверные компоненты для удалённых вызовов. Разработчики используют его для обмена запросами между сервисами C++.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/brpc",
+          "quote": "RPC framework using C++ Language",
+          "supports": "Сетевой слой межсервисных вызовов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сетевой слой межсервисных вызовов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apache-thrift",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://thrift.apache.org/",
+          "quote": "for scalable cross-language services development",
+          "supports": "Генерация клиента и сервера по описанию интерфейса для межъязыковых вызовов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Генерация клиента и сервера по описанию интерфейса для межъязыковых вызовов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "cloudwego",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор компонентов для микросервисов на Go",
+      "proposed_summary_ru": "CloudWeGo объединяет компоненты для создания микросервисов. Его проект Kitex реализует удалённые вызовы между сервисами на Go.",
+      "evidence": [
+        {
+          "url": "https://github.com/cloudwego/kitex",
+          "quote": "Go RPC framework with high-performance and strong-extensibility for building micro-services.",
+          "supports": "В RPC-размещении конкретный компонент — Kitex."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В RPC-размещении конкретный компонент — Kitex."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "connect-rpc",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/connectrpc/connect-go",
+          "quote": "Connect, gRPC, and gRPC-Web interoperability tests",
+          "supports": "Создание совместимых RPC API для браузерных и серверных клиентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Создание совместимых RPC API для браузерных и серверных клиентов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "dubbo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас удалённых вызовов и микросервисов",
+      "proposed_summary_ru": "Apache Dubbo связывает микросервисы удалёнными вызовами и предоставляет средства настройки маршрутизации запросов. Приложения используют его как коммуникационный слой.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/dubbo",
+          "quote": "An RPC and microservice framework.",
+          "supports": "Межсервисные вызовы и управление трафиком RPC."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Межсервисные вызовы и управление трафиком RPC."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "easy-ngo",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных текстах https://github.com/NetEase-Media/easy-ngo и https://netease-media.github.io/easy-ngo-website/ не удалось подтвердить назначение и поддерживаемые протоколы RPC."
+        }
+      ],
+      "comment": "В доступных текстах https://github.com/NetEase-Media/easy-ngo и https://netease-media.github.io/easy-ngo-website/ не удалось подтвердить назначение и поддерживаемые протоколы RPC."
+    },
+    {
+      "id": "go-zero",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас веб-сервисов и RPC на Go",
+      "proposed_summary_ru": "go-zero предоставляет компоненты для веб-интерфейсов и удалённых вызовов на Go. Команды используют его для разработки HTTP API и межсервисного взаимодействия.",
+      "evidence": [
+        {
+          "url": "https://github.com/zeromicro/go-zero",
+          "quote": "a web and rpc framework",
+          "supports": "Помогает реализовать сетевой слой приложений на Go."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Помогает реализовать сетевой слой приложений на Go."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gofr",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас разработки микросервисов на Go",
+      "proposed_summary_ru": "GoFr предоставляет средства для создания сервисных API, подключения источников данных и сбора телеметрии. Он поддерживает gRPC для удалённых вызовов между сервисами.",
+      "evidence": [
+        {
+          "url": "https://github.com/gofr-dev/gofr",
+          "quote": "Built in support for databases and observability.",
+          "supports": "В рубрике RPC относится к построению gRPC-сервисов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике RPC относится к построению gRPC-сервисов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "grpc",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас удалённых вызовов",
+      "proposed_summary_ru": "gRPC позволяет описать методы сервиса и сгенерировать клиентский и серверный код. Клиент вызывает метод приложения на другом узле через этот интерфейс.",
+      "evidence": [
+        {
+          "url": "https://grpc.io/docs/what-is-grpc/introduction/",
+          "quote": "specifying the methods that can be called remotely with their parameters and return types.",
+          "supports": "Удалённые вызовы по явно определённому контракту."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Удалённые вызовы по явно определённому контракту."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kratos",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас разработки микросервисов на Go",
+      "proposed_summary_ru": "Kratos предоставляет транспорт, промежуточные обработчики и средства регистрации сервисов. Разработчик использует их для реализации HTTP- и gRPC-интерфейсов приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/go-kratos/kratos",
+          "quote": "a lightweight Go framework for building cloud-native microservices.",
+          "supports": "Поддерживает реализацию межсервисных вызовов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поддерживает реализацию межсервисных вызовов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sofarpc",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/sofastack/sofa-rpc",
+          "quote": "production-level Java RPC framework.",
+          "supports": "Поддерживает удалённые вызовы между Java-сервисами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поддерживает удалённые вызовы между Java-сервисами."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "srpc",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас удалённых вызовов для C++",
+      "proposed_summary_ru": "SRPC предоставляет клиентские и серверные компоненты для межсервисных вызовов. Он поддерживает несколько протоколов, в том числе Baidu bRPC, Tencent tRPC и Apache Thrift.",
+      "evidence": [
+        {
+          "url": "https://github.com/sogou/srpc",
+          "quote": "RPC framework based on C++ Workflow. Supports SRPC, Baidu bRPC, Tencent tRPC, thrift protocols.",
+          "supports": "Сетевой слой межсервисного обмена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сетевой слой межсервисного обмена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tars",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "каркас RPC и управления микросервисами",
+      "proposed_summary_ru": "TARS предоставляет удалённые вызовы между сервисами и средства регистрации и сопровождения этих сервисов. Команды используют его как основу распределённых приложений.",
+      "evidence": [
+        {
+          "url": "https://github.com/TarsCloud/Tars",
+          "quote": "distributed application based on microservice",
+          "supports": "Обмен запросами между сервисами и их регистрация."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обмен запросами между сервисами и их регистрация."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "avi-networks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.vmware.com/products/cloud-infrastructure/avi-load-balancer",
+      "proposed_type": "программная платформа балансировки трафика приложений",
+      "proposed_summary_ru": "VMware Avi Load Balancer распределяет клиентский трафик между экземплярами приложений. Платформа также поддерживает фильтрацию веб-запросов и управление балансировкой между площадками.",
+      "evidence": [
+        {
+          "url": "https://www.vmware.com/products/cloud-infrastructure/avi-load-balancer",
+          "quote": "Avi fortifies web applications with built-in Web Application Firewall",
+          "supports": "Стоит на пути входящего трафика к приложениям. Карточка использует историческое имя поставщика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Стоит на пути входящего трафика к приложениям. Карточка использует историческое имя поставщика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bfe",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/bfenetworks/bfe",
+          "quote": "an integrated layer 7 load balancer and traffic management solution.",
+          "supports": "Проксирует и распределяет прикладные запросы между сервисами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проксирует и распределяет прикладные запросы между сервисами."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

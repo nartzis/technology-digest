@@ -1,0 +1,1195 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-010",
+  "status": "assigned",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "expontech",
+    "gluster",
+    "google-persistent-disk",
+    "hitachi",
+    "hpe-storage",
+    "huawei",
+    "hwameistor",
+    "ibm-storage",
+    "infinidat",
+    "infoscale-for-kubernetes",
+    "inspur-storage",
+    "iomesh",
+    "ionir",
+    "juicefs",
+    "k8up",
+    "kanister",
+    "kasten",
+    "linstor",
+    "longhorn",
+    "minio",
+    "mooncake",
+    "moosefs",
+    "netapp",
+    "nokv",
+    "nutanix-data-services-for-kubernetes-ndk",
+    "ondat",
+    "openebs",
+    "openio",
+    "pengyun-network",
+    "piraeus-datastore"
+  ],
+  "cards": [
+    {
+      "id": "expontech",
+      "source_name": "ExponTech",
+      "current": {
+        "display_name": "ExponTech",
+        "homepage_url": "https://www.expontech.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "ExponTech — поставщик комплексных решений для инфраструктуры данных, основанных на распределенной архитектуре нового поколения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.expontech.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "ExponTech is a provider of overall data infrastructure solutions based on a new generation of distributed architecture.",
+        "fact_source": "https://www.expontech.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ExponTech",
+            "homepage_url": "https://www.expontech.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gluster",
+      "source_name": "Gluster",
+      "current": {
+        "display_name": "Gluster",
+        "homepage_url": "https://www.gluster.org/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Файловая система Gluster: создайте распределенное хранилище за считанные минуты.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.gluster.org/",
+        "repository_url": "https://github.com/gluster/glusterfs",
+        "cncf_status": null,
+        "original_text": "Gluster Filesystem : Build your distributed storage in minutes",
+        "fact_source": "https://github.com/gluster/glusterfs",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Gluster",
+            "homepage_url": "https://www.gluster.org/",
+            "repository_url": "https://github.com/gluster/glusterfs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "google-persistent-disk",
+      "source_name": "Google Persistent Disk",
+      "current": {
+        "display_name": "Google Persistent Disk",
+        "homepage_url": "https://cloud.google.com/persistent-disk",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Google Persistent Disk — это надежное и высокопроизводительное блочное хранилище для Google Cloud Platform. Постоянный диск предоставляет хранилище SSD и HDD, которое можно подключить к экземплярам, ​​работающим в Google Compute Engine или Google Kubernetes Engine. Тома хранения можно прозрачно изменять, быстро создавать резервные копии и обеспечивать возможность одновременного чтения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloud.google.com/persistent-disk",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Google Persistent Disk is durable and high performance block storage for the Google Cloud Platform. Persistent Disk provides SSD and HDD storage which can be attached to instances running in either Google Compute Engine or Google Kubernetes Engine. Storage volumes can be transparently resized, quickly backed up, and offer the ability to support simultaneous readers.",
+        "fact_source": "https://cloud.google.com/persistent-disk",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Google Persistent Disk",
+            "homepage_url": "https://cloud.google.com/persistent-disk",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hitachi",
+      "source_name": "Hitachi",
+      "current": {
+        "display_name": "Hitachi",
+        "homepage_url": "https://www.hitachi.com",
+        "type": "семейство корпоративных систем хранения данных",
+        "summary_ru": "Hitachi предоставляет аппаратные и программные системы блочного и файлового хранения для корпоративных сред. В облачной архитектуре такие платформы обслуживают постоянные данные виртуальных машин, кластеров и контейнерных приложений.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.hitachi.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.hitachi.com",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hitachi",
+            "homepage_url": "https://www.hitachi.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hpe-storage",
+      "source_name": "HPE Storage",
+      "current": {
+        "display_name": "HPE Storage",
+        "homepage_url": "https://www.hpe.com/us/en/storage.html",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Самое интеллектуальное хранилище в мире, созданное для нашего гибридного облачного мира, чтобы помочь вам раскрыть весь потенциал ваших данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.hpe.com/us/en/storage.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The world’s most intelligent storage, built for our hybrid cloud world to help you unlock the full potential of your data.",
+        "fact_source": "https://www.hpe.com/us/en/storage.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "HPE Storage",
+            "homepage_url": "https://www.hpe.com/us/en/storage.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "huawei",
+      "source_name": "Huawei",
+      "current": {
+        "display_name": "Huawei",
+        "homepage_url": "https://e.huawei.com/en/products/storage",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Повсеместное хранилище раскрывает возможности данных",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://e.huawei.com/en/products/storage",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Ubiquitous Storage Unleashes Data Power",
+        "fact_source": "https://e.huawei.com/en/products/storage",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Huawei",
+            "homepage_url": "https://e.huawei.com/en/products/storage",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hwameistor",
+      "source_name": "HwameiStor",
+      "current": {
+        "display_name": "HwameiStor",
+        "homepage_url": "https://hwameistor.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Hwameistor — это локальная система хранения высокой доступности для облачных рабочих нагрузок с отслеживанием состояния.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://hwameistor.io/",
+        "repository_url": "https://github.com/hwameistor/hwameistor",
+        "cncf_status": "sandbox",
+        "original_text": "Hwameistor is an HA local storage system for cloud-native stateful workloads",
+        "fact_source": "https://hwameistor.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "HwameiStor",
+            "homepage_url": "https://hwameistor.io/",
+            "repository_url": "https://github.com/hwameistor/hwameistor"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ibm-storage",
+      "source_name": "IBM Storage",
+      "current": {
+        "display_name": "IBM Storage",
+        "homepage_url": "https://www.ibm.com/storage/containers",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "IBM Storage для контейнеров, Kubernetes и Red Hat OpenShift обеспечивает встроенное облачное ускорение, которое поможет вам создать мощное, гибкое и постоянное хранилище для сред частного облака.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.ibm.com/storage/containers",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "IBM Storage for containers, Kubernetes, and Red Hat OpenShift delivers native cloud acceleration to help you build powerful, agile, and persistent storage for private cloud environments.",
+        "fact_source": "https://www.ibm.com/storage/containers",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "IBM Storage",
+            "homepage_url": "https://www.ibm.com/storage/containers",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "infinidat",
+      "source_name": "INFINIDAT",
+      "current": {
+        "display_name": "INFINIDAT",
+        "homepage_url": "https://www.infinidat.com/en",
+        "type": "корпоративная платформа хранения данных",
+        "summary_ru": "INFINIDAT предоставляет масштабируемые системы блочного и файлового хранения для крупных наборов данных и критичных приложений. В контейнерной среде такая инфраструктура используется как постоянный уровень данных через соответствующие интерфейсы и драйверы.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.infinidat.com/en",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.infinidat.com/en",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "INFINIDAT",
+            "homepage_url": "https://www.infinidat.com/en",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "infoscale-for-kubernetes",
+      "source_name": "InfoScale for Kubernetes",
+      "current": {
+        "display_name": "InfoScale for Kubernetes",
+        "homepage_url": "https://www.infoscale.com",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "InfoScale для Kubernetes — это собственная платформа Kubernetes для выполнения рабочих нагрузок с отслеживанием состояния с высокой доступностью, аварийным восстановлением и оптимизацией производительности в основных, периферийных и удаленных офисных средах. Он обеспечивает автоматическую репликацию и восстановление на уровне блоков с минимальным RPO, обеспечивая непрерывность бизнеса и быстрое переключение при сбое инфраструктуры или приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.infoscale.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "InfoScale for Kubernetes is a Kubernetes-native platform for running stateful workloads with high availability, disaster recovery, and performance optimization across core, edge, and remote office environments. It provides automated, block-level replication and recovery with minimal RPO, enabling business continuity and fast failover during infrastructure or application failures. InfoScale delivers Kubernetes-based virtualization support, including OpenShift Virtualization, enabling unified protection and recovery for both virtual machines and containerized workloads. Through a unified, CSI-compliant architecture that is agnostic to underlying storage vendors, InfoScale integrates seamlessly with heterogeneous storage environments. Designed for hybrid and distributed Kubernetes deployments, InfoScale helps organizations operate resilient, consistent, and scalable platforms.",
+        "fact_source": "https://www.infoscale.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "InfoScale for Kubernetes",
+            "homepage_url": "https://www.infoscale.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "inspur-storage",
+      "source_name": "Inspur Storage",
+      "current": {
+        "display_name": "Inspur Storage",
+        "homepage_url": "https://www.inspur.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Облако + ИИ: управляйте новыми массивными операциями с данными.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.inspur.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Cloud + AI, operate new massive data operations.",
+        "fact_source": "https://www.inspur.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Inspur Storage",
+            "homepage_url": "https://www.inspur.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "iomesh",
+      "source_name": "IOMesh",
+      "current": {
+        "display_name": "IOMesh",
+        "homepage_url": "https://iomesh.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "IOMesh — это корпоративный продукт распределенного хранения данных на основе Kubernetes, обладающий высочайшей производительностью и высокой надежностью. Он использует собственную систему DevOps Kubernetes для управления ресурсами хранения в кластере Kubernetes и обеспечивает постоянное хранилище для наиболее требовательных приложений с отслеживанием состояния. IOMesh поможет снизить стоимость и сложность внедрения Kubernetes и ускорить процесс контейнеризации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://iomesh.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "IOMesh is an enterprise Kubernetes-native distributed storage product with extreme performance and strong reliability. It leverages Kubernetes-native DevOps system to manage storage resources in the Kubernetes cluster, and provide persistent storage for the most demanding stateful applications. IOMesh will help reduce the cost and complexity of adopting Kubernetes and accelerate your containerization journey.",
+        "fact_source": "https://iomesh.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "IOMesh",
+            "homepage_url": "https://iomesh.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ionir",
+      "source_name": "Ionir",
+      "current": {
+        "display_name": "Ionir",
+        "homepage_url": "https://ionir.com",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Ionir освобождает ваши приложения от облаков",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ionir.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Ionir Liberates Your Applications from Clouds",
+        "fact_source": "https://ionir.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Ionir",
+            "homepage_url": "https://ionir.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "juicefs",
+      "source_name": "JuiceFS",
+      "current": {
+        "display_name": "JuiceFS",
+        "homepage_url": "https://juicefs.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "JuiceFS — это распределенная файловая система POSIX, построенная на основе Redis и S3.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://juicefs.com/",
+        "repository_url": "https://github.com/juicedata/juicefs",
+        "cncf_status": null,
+        "original_text": "JuiceFS is a distributed POSIX file system built on top of Redis and S3.",
+        "fact_source": "https://github.com/juicedata/juicefs",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "JuiceFS",
+            "homepage_url": "https://juicefs.com/",
+            "repository_url": "https://github.com/juicedata/juicefs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "storage",
+          "category": "AI Native Infra",
+          "subcategory": "Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "k8up",
+      "source_name": "K8up",
+      "current": {
+        "display_name": "K8up",
+        "homepage_url": "https://k8up.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Kubernetes и оператор резервного копирования OpenShift",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://k8up.io/",
+        "repository_url": "https://github.com/k8up-io/k8up",
+        "cncf_status": "sandbox",
+        "original_text": "Kubernetes and OpenShift Backup Operator",
+        "fact_source": "https://k8up.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "K8up",
+            "homepage_url": "https://k8up.io/",
+            "repository_url": "https://github.com/k8up-io/k8up"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kanister",
+      "source_name": "Kanister",
+      "current": {
+        "display_name": "Kanister",
+        "homepage_url": "https://kanister.io",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Расширяемая платформа для управления данными на уровне приложений в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kanister.io",
+        "repository_url": "https://github.com/kanisterio/kanister",
+        "cncf_status": "sandbox",
+        "original_text": "An extensible framework for application-level data management on Kubernetes",
+        "fact_source": "https://kanister.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kanister",
+            "homepage_url": "https://kanister.io",
+            "repository_url": "https://github.com/kanisterio/kanister"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kasten",
+      "source_name": "Kasten",
+      "current": {
+        "display_name": "Kasten",
+        "homepage_url": "https://kasten.io/",
+        "type": "платформа резервного копирования и восстановления Kubernetes",
+        "summary_ru": "Kasten K10 защищает приложения Kubernetes вместе с их конфигурацией и постоянными данными. Он автоматизирует политики резервного копирования, восстановление после сбоев и перенос копий между средами хранения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://kasten.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://kasten.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kasten",
+            "homepage_url": "https://kasten.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "linstor",
+      "source_name": "LINSTOR",
+      "current": {
+        "display_name": "LINSTOR",
+        "homepage_url": "https://www.linbit.com/linstor/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Высокопроизводительное программно-определяемое блочное хранилище для контейнеров, облаков и виртуализации. Полностью интегрирован с Docker, Kubernetes, Openstack, Proxmox и т. д.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.linbit.com/linstor/",
+        "repository_url": "https://github.com/LINBIT/linstor-server",
+        "cncf_status": null,
+        "original_text": "High Performance Software-Defined Block Storage for container, cloud and virtualisation. Fully integrated with Docker, Kubernetes, Openstack, Proxmox etc.",
+        "fact_source": "https://www.linbit.com/linstor/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LINSTOR",
+            "homepage_url": "https://www.linbit.com/linstor/",
+            "repository_url": "https://github.com/LINBIT/linstor-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "longhorn",
+      "source_name": "Longhorn",
+      "current": {
+        "display_name": "Longhorn",
+        "homepage_url": "https://longhorn.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Облачное распределенное хранилище для Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://longhorn.io/",
+        "repository_url": "https://github.com/longhorn/longhorn",
+        "cncf_status": "incubating",
+        "original_text": "Cloud-native distributed storage for Kubernetes",
+        "fact_source": "https://longhorn.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Longhorn",
+            "homepage_url": "https://longhorn.io/",
+            "repository_url": "https://github.com/longhorn/longhorn"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "minio",
+      "source_name": "MinIO",
+      "current": {
+        "display_name": "MinIO",
+        "homepage_url": "https://min.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "MinIO объединяет постоянную память ИИ, открытые таблицы и S3-совместимое объектное хранилище на безопасной управляемой основе для обучения ИИ, вывода и работы агентов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://min.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "MinIO unifies persistent AI memory, open tables, and S3-compatible object storage on a secure, governed foundation for AI training, inference, and agents.",
+        "fact_source": "https://www.min.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MinIO",
+            "homepage_url": "https://min.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mooncake",
+      "source_name": "Mooncake",
+      "current": {
+        "display_name": "Mooncake",
+        "homepage_url": "https://kvcache-ai.github.io/Mooncake/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Распределенное хранилище KV-кэша и высокопроизводительная передача данных для облачных вычислений LLM и обучения с подкреплением. Mooncake интегрируется с vLLM и SGLang для поддержки дезагрегированного обслуживания и повторного использования кэша между экземплярами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kvcache-ai.github.io/Mooncake/",
+        "repository_url": "https://github.com/kvcache-ai/Mooncake",
+        "cncf_status": null,
+        "original_text": "Distributed KV cache storage and high-performance data transfer for cloud-native LLM inference and reinforcement learning. Mooncake integrates with vLLM and SGLang to support disaggregated serving and cross-instance cache reuse.",
+        "fact_source": "https://kvcache-ai.github.io/Mooncake/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Mooncake",
+            "homepage_url": "https://kvcache-ai.github.io/Mooncake/",
+            "repository_url": "https://github.com/kvcache-ai/Mooncake"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "moosefs",
+      "source_name": "MooseFS",
+      "current": {
+        "display_name": "MooseFS",
+        "homepage_url": "https://moosefs.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Распределенное хранилище MooseFS — петабайтная, отказоустойчивая, высокопроизводительная, масштабируемая сетевая файловая система с открытым исходным кодом/программно-определяемое хранилище.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://moosefs.com/",
+        "repository_url": "https://github.com/moosefs/moosefs",
+        "cncf_status": null,
+        "original_text": "MooseFS Distributed Storage – Open Source, Petabyte, Fault-Tolerant, Highly Performing, Scalable Network Distributed File System / Software-Defined Storage",
+        "fact_source": "https://github.com/moosefs/moosefs",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MooseFS",
+            "homepage_url": "https://moosefs.com/",
+            "repository_url": "https://github.com/moosefs/moosefs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "netapp",
+      "source_name": "NetApp",
+      "current": {
+        "display_name": "NetApp",
+        "homepage_url": "https://www.netapp.com/data-storage",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Создайте свою Data Fabric на основе самого широкого в отрасли портфолио систем хранения данных all-flash, гибридных флэш-накопителей и объектных систем хранения данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.netapp.com/data-storage",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Build your Data Fabric on the industry’s broadest portfolio of all-flash, hybrid-flash, and object storage systems.",
+        "fact_source": "https://www.netapp.com/data-storage",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NetApp",
+            "homepage_url": "https://www.netapp.com/data-storage",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nokv",
+      "source_name": "NoKV",
+      "current": {
+        "display_name": "NoKV",
+        "homepage_url": "https://nokv.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Распределенная файловая система, основанная на искусственном интеллекте.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nokv.io/",
+        "repository_url": "https://github.com/NoKV-Lab/NoKV",
+        "cncf_status": null,
+        "original_text": "AI-native distributed filesystem.",
+        "fact_source": "https://nokv.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NoKV",
+            "homepage_url": "https://nokv.io/",
+            "repository_url": "https://github.com/NoKV-Lab/NoKV"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "storage",
+          "category": "AI Native Infra",
+          "subcategory": "Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nutanix-data-services-for-kubernetes-ndk",
+      "source_name": "Nutanix Data Services for Kubernetes (NDK)",
+      "current": {
+        "display_name": "Nutanix Data Services for Kubernetes (NDK)",
+        "homepage_url": "https://www.nutanix.com/products/data-services-for-kubernetes",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Защитите контейнерные приложения с помощью служб данных корпоративного уровня, чтобы обеспечить соответствие нормативным и нормативным требованиям.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.nutanix.com/products/data-services-for-kubernetes",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Protect containerized applications with enterprise grade data services to meet compliance and regulatory requirements.",
+        "fact_source": "https://www.nutanix.com/products/data-services-for-kubernetes",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nutanix Data Services for Kubernetes (NDK)",
+            "homepage_url": "https://www.nutanix.com/products/data-services-for-kubernetes",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ondat",
+      "source_name": "Ondat",
+      "current": {
+        "display_name": "Ondat",
+        "homepage_url": "https://docs.ondat.io/",
+        "type": "контейнерно-ориентированная система хранения",
+        "summary_ru": "Ondat предоставляет постоянные тома и возможности репликации данных для приложений Kubernetes. Система управляет размещением и доступностью данных в кластере, позволяя stateful-нагрузкам сохранять состояние независимо от жизненного цикла контейнера.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://docs.ondat.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://docs.ondat.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Ondat",
+            "homepage_url": "https://docs.ondat.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openebs",
+      "source_name": "OpenEBS",
+      "current": {
+        "display_name": "OpenEBS",
+        "homepage_url": "https://www.openebs.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Популярная и широко используемая платформа контейнерного хранилища с открытым исходным кодом для постоянных приложений с отслеживанием состояния в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.openebs.io/",
+        "repository_url": "https://github.com/openebs/openebs",
+        "cncf_status": "sandbox",
+        "original_text": "A popular & widely deployed Open Source Container Native Storage platform for Stateful Persistent Applications on Kubernetes.",
+        "fact_source": "https://github.com/openebs/openebs",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenEBS",
+            "homepage_url": "https://www.openebs.io/",
+            "repository_url": "https://github.com/openebs/openebs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openio",
+      "source_name": "OpenIO",
+      "current": {
+        "display_name": "OpenIO",
+        "homepage_url": "https://docs.openio.io/",
+        "type": "распределённое объектное хранилище",
+        "summary_ru": "OpenIO хранит объекты на распределённом наборе узлов и предоставляет программный доступ к данным. Система рассчитана на масштабирование ёмкости и обслуживание больших неструктурированных наборов данных.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://docs.openio.io/",
+        "repository_url": "https://github.com/open-io/oio-sds",
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://github.com/open-io/oio-sds",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenIO",
+            "homepage_url": "https://docs.openio.io/",
+            "repository_url": "https://github.com/open-io/oio-sds"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pengyun-network",
+      "source_name": "Pengyun Network",
+      "current": {
+        "display_name": "Pengyun Network",
+        "homepage_url": "https://www.pengyunnetwork.cn/",
+        "type": "платформа программно определяемого хранения",
+        "summary_ru": "Pengyun Network развивает распределённые системы хранения для облачных и контейнерных сред. Программный уровень объединяет дисковые ресурсы серверов и предоставляет рабочим нагрузкам постоянные данные и механизмы доступности.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.pengyunnetwork.cn/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.pengyunnetwork.cn/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pengyun Network",
+            "homepage_url": "https://www.pengyunnetwork.cn/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "piraeus-datastore",
+      "source_name": "Piraeus Datastore",
+      "current": {
+        "display_name": "Piraeus Datastore",
+        "homepage_url": "https://piraeus.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Оператор Piraeus управляет кластерами LINSTOR в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://piraeus.io/",
+        "repository_url": "https://github.com/piraeusdatastore/piraeus-operator",
+        "cncf_status": "sandbox",
+        "original_text": "The Piraeus Operator manages LINSTOR clusters in Kubernetes.",
+        "fact_source": "https://piraeus.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Piraeus Datastore",
+            "homepage_url": "https://piraeus.io/",
+            "repository_url": "https://github.com/piraeusdatastore/piraeus-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,776 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-009",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T05:56:50.894569+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "zitadel",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления удостоверениями для приложений",
+      "proposed_summary_ru": "ZITADEL предоставляет вход пользователей и управление удостоверениями приложений. Организации могут настраивать политики отдельно для своих проектов.",
+      "evidence": [
+        {
+          "url": "https://github.com/zitadel/zitadel",
+          "quote": "Strict multi-tenant hierarchy — Identity System → Organizations → Projects",
+          "supports": "Централизованный вход и управление учётными записями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Централизованный вход и управление учётными записями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "athenz",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/AthenZ/athenz",
+          "quote": "Open source platform for X.509 certificate based service authentication and fine grained access control in dynamic infrastructures.",
+          "supports": "Управляет удостоверениями сервисов и разрешениями на их вызовы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет удостоверениями сервисов и разрешениями на их вызовы."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "authing",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная служба управления удостоверениями",
+      "proposed_summary_ru": "Authing предоставляет приложениям централизованную аутентификацию и управление пользователями. Служба позволяет настроить дополнительные факторы входа и использовать общие учётные записи в нескольких приложениях.",
+      "evidence": [
+        {
+          "url": "https://github.com/Authing/Authing",
+          "quote": "provides a developer API to support other applications to use IDaaS's identity authentication capabilities.",
+          "supports": "Размещение относится к удостоверениям и контролю доступа."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Размещение относится к удостоверениям и контролю доступа."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cyberark-conjur",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис управления секретами приложений",
+      "proposed_summary_ru": "Conjur хранит секреты приложений и выдаёт их по правилам доступа. Сервисы и конвейеры доставки получают учётные данные через Conjur вместо хранения их в коде.",
+      "evidence": [
+        {
+          "url": "https://github.com/cyberark/conjur",
+          "quote": "Conjur provides secrets management and application identity for modern infrastructure:",
+          "supports": "Контролирует получение секретов рабочими нагрузками."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контролирует получение секретов рабочими нагрузками."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openbao",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер управления секретами и ключами",
+      "proposed_summary_ru": "OpenBao хранит секреты, сертификаты и ключи и выдаёт их клиентам по правилам доступа. Для некоторых систем он может создавать временные учётные данные по запросу.",
+      "evidence": [
+        {
+          "url": "https://github.com/openbao/openbao",
+          "quote": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
+          "supports": "Хранение и выдача секретов приложениям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и выдача секретов приложениям."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ory-hydra",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер авторизации OAuth 2.0 и поставщик OpenID Connect",
+      "proposed_summary_ru": "Ory Hydra выдаёт токены OAuth 2.0 и OpenID Connect. Для входа пользователя и получения согласия он подключается к внешней системе удостоверений или отдельному приложению.",
+      "evidence": [
+        {
+          "url": "https://github.com/ory/hydra",
+          "quote": "It connects to your existing identity provider through a login and consent app",
+          "supports": "Выдаёт токены приложений и связывает их с внешней системой входа."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выдаёт токены приложений и связывает их с внешней системой входа."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pinniped",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система аутентификации пользователей Kubernetes",
+      "proposed_summary_ru": "Pinniped подключает внешних поставщиков удостоверений к кластерам Kubernetes. Пользователь проходит вход у своего поставщика и получает учётные данные для Kubernetes API.",
+      "evidence": [
+        {
+          "url": "https://github.com/vmware-tanzu/pinniped",
+          "quote": "Easily plug in external identity providers into Kubernetes clusters",
+          "supports": "Аутентификация пользователей при доступе к кластеру."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аутентификация пользователей при доступе к кластеру."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spiffe",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "стандарты удостоверений рабочих нагрузок",
+      "proposed_summary_ru": "SPIFFE определяет, как сервисы получают проверяемые удостоверения и используют их при связи друг с другом. Эти стандарты применяются между рабочими нагрузками распределённой системы.",
+      "evidence": [
+        {
+          "url": "https://github.com/spiffe/spiffe",
+          "quote": "a framework and set of standards for identifying and securing communications between application services.",
+          "supports": "Стандартизирует удостоверения сервисов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Стандартизирует удостоверения сервисов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spire",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реализация SPIFFE для аттестации и выдачи удостоверений",
+      "proposed_summary_ru": "SPIRE проверяет, где и как запущена рабочая нагрузка, и выдаёт ей удостоверение SPIFFE. Нагрузки используют выданные удостоверения для взаимной аутентификации.",
+      "evidence": [
+        {
+          "url": "https://github.com/spiffe/spire",
+          "quote": "which can attest running software systems",
+          "supports": "Управляет жизненным циклом удостоверений нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет жизненным циклом удостоверений нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vault",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/vault",
+          "quote": "A tool for secrets management, encryption as a service, and privileged access management",
+          "supports": "Хранение и контролируемая выдача секретов, управление ключами и криптографическими операциями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и контролируемая выдача секретов, управление ключами и криптографическими операциями."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "afi-ai",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис резервного копирования Kubernetes",
+      "proposed_summary_ru": "Afi делает резервные копии ресурсов Kubernetes и данных приложений. Агент получает доступ к кластеру, а команда управляет копированием и восстановлением через облачный сервис.",
+      "evidence": [
+        {
+          "url": "https://afi.ai/kubernetes-backup",
+          "quote": "install an Afi backup agent and grant it access to the K8s infrastructure",
+          "supports": "Резервное копирование и восстановление данных приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Резервное копирование и восстановление данных приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "alibaba-cloud-file-storage",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемое сетевое файловое хранилище",
+      "proposed_summary_ru": "Alibaba Cloud File Storage NAS предоставляет общую файловую систему для облачных приложений. Клиенты подключаются к ней по сетевым файловым протоколам.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/nas/product-overview/what-is-nas",
+          "quote": "After you store data in File Storage NAS",
+          "supports": "Общий доступ к файлам из нескольких экземпляров приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Общий доступ к файлам из нескольких экземпляров приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "alibaba-cloud-file-storage-cpfs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемая параллельная файловая система",
+      "proposed_summary_ru": "Alibaba Cloud CPFS предоставляет общее файловое хранилище параллельно работающим узлам. Его используют для интенсивного ввода-вывода вычислительных задач.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/cpfs/product-overview/what-is-cpfs",
+          "quote": "a fully managed, scalable parallel file system",
+          "supports": "Файловое хранилище для распределённых вычислений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Файловое хранилище для распределённых вычислений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "alluxio",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённый слой кэширования данных",
+      "proposed_summary_ru": "Alluxio размещается между вычислительными системами и хранилищами. Он даёт приложениям общий интерфейс доступа и кэширует данные ближе к вычислениям.",
+      "evidence": [
+        {
+          "url": "https://github.com/alluxio/alluxio",
+          "quote": "It bridges the gap between computation frameworks and storage systems",
+          "supports": "Ускоряет доступ к данным существующих хранилищ. В архитектуре данных может обслуживать аналитические движки, например Spark и Trino."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Ускоряет доступ к данным существующих хранилищ. В архитектуре данных может обслуживать аналитические движки, например Spark и Trino."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Ускоряет доступ к данным существующих хранилищ. В архитектуре данных может обслуживать аналитические движки, например Spark и Trino."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "amazon-elastic-block-store-ebs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис блочного хранения для Amazon EC2",
+      "proposed_summary_ru": "Amazon EBS предоставляет блочные тома для виртуальных машин EC2. Операционная система использует подключённый том как диск для приложений и их данных.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html",
+          "quote": "block storage resources that can be used with Amazon Elastic Compute Cloud (Amazon EC2) instances",
+          "supports": "Постоянные блочные тома для вычислительных экземпляров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Постоянные блочные тома для вычислительных экземпляров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "arrikto",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "слой управления данными Kubernetes",
+      "proposed_summary_ru": "Arrikto Rok связывает локальные диски узлов Kubernetes с объектным хранилищем. Приложение работает с локальным диском, а Rok позволяет сохранять снимки в объектное хранилище и восстанавливать данные.",
+      "evidence": [
+        {
+          "url": "https://www.arrikto.com/rok-data-management-platform/",
+          "quote": "Rok is the missing storage layer between Kubernetes, directly-attached local disks (NVMe), and Object Storage.",
+          "supports": "Rok соответствует размещению в хранении. Текст про Enterprise Kubeflow описывает другой продукт поставщика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Rok соответствует размещению в хранении. Текст про Enterprise Kubeflow описывает другой продукт поставщика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "azure-disk-storage",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемое блочное хранилище Azure",
+      "proposed_summary_ru": "Azure Disk Storage предоставляет виртуальным машинам Azure диски для операционной системы и данных. Azure управляет инфраструктурой хранения, а команда выбирает тип и объём диска.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview",
+          "quote": "block-level storage volumes managed by Azure and used with Azure Virtual Machines.",
+          "supports": "Постоянные блочные тома для виртуальных машин."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Постоянные блочные тома для виртуальных машин."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "carina",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "драйвер локального хранения для Kubernetes",
+      "proposed_summary_ru": "Carina предоставляет приложениям Kubernetes тома на локальных дисках узлов. Кластер запрашивает том через интерфейс CSI.",
+      "evidence": [
+        {
+          "url": "https://github.com/carina-io/carina",
+          "quote": "local storage for kubernetes",
+          "supports": "Выделение локальных томов рабочим нагрузкам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выделение локальных томов рабочим нагрузкам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ceph",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая платформа объектного, блочного и файлового хранения",
+      "proposed_summary_ru": "Ceph объединяет диски нескольких узлов в распределённое хранилище и предоставляет объектный, блочный и файловый доступ. Приложения используют нужный интерфейс для хранения данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/ceph/ceph",
+          "quote": "Ceph is a distributed object, block, and file storage platform",
+          "supports": "Основное размещение описывает общую платформу. В ИИ-инфраструктуре предоставляет хранилище наборов данных, моделей и контрольных точек."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Основное размещение описывает общую платформу. В ИИ-инфраструктуре предоставляет хранилище наборов данных, моделей и контрольных точек."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Основное размещение описывает общую платформу. В ИИ-инфраструктуре предоставляет хранилище наборов данных, моделей и контрольных точек."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cloudcasa-by-catalogic-software",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система резервного копирования и восстановления Kubernetes",
+      "proposed_summary_ru": "CloudCasa создаёт резервные копии приложений Kubernetes и восстанавливает их в исходном или другом кластере. Доступны управляемый сервис и вариант для собственной инфраструктуры.",
+      "evidence": [
+        {
+          "url": "https://cloudcasa.io/",
+          "quote": "automating application-aware, consistent backups and restores across clusters, clouds, and hybrid environments.",
+          "supports": "Резервное копирование и восстановление приложений Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Резервное копирование и восстановление приложений Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "commvault",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.commvault.com/platform",
+          "quote": "Backup success rate processing one million jobs monthly across hybrid cloud and edge environments",
+          "supports": "Защита данных приложений резервным копированием и восстановлением. Количественные заявления поставщика не переносить в карточку."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Защита данных приложений резервным копированием и восстановлением. Количественные заявления поставщика не переносить в карточку."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "container-storage-interface-csi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "стандартный интерфейс подключения хранилищ к оркестраторам",
+      "proposed_summary_ru": "CSI определяет, как оркестратор взаимодействует с драйвером системы хранения. В Kubernetes драйвер предоставляет тома, которые можно подключать к рабочим нагрузкам, включая задачи ИИ.",
+      "evidence": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/storage/volumes/",
+          "quote": "attach or mount the volumes exposed by the CSI driver.",
+          "supports": "В обеих рубриках CSI описывает интерфейс драйвера; в ИИ-инфраструктуре через него подключают тома к заданиям и сервисам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках CSI описывает интерфейс драйвера; в ИИ-инфраструктуре через него подключают тома к заданиям и сервисам."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках CSI описывает интерфейс драйвера; в ИИ-инфраструктуре через него подключают тома к заданиям и сервисам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cubefs",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/cubeFS/cubefs",
+          "quote": "providing cache acceleration and file system semantics on top of public cloud storage such as S3.",
+          "supports": "Предоставляет распределённый доступ к данным. В ИИ-инфраструктуре файловый интерфейс может обслуживать вычислительные узлы, работающие с одним набором данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет распределённый доступ к данным. В ИИ-инфраструктуре файловый интерфейс может обслуживать вычислительные узлы, работающие с одним набором данных."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет распределённый доступ к данным. В ИИ-инфраструктуре файловый интерфейс может обслуживать вычислительные узлы, работающие с одним набором данных."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "curvine",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая файловая система с многоуровневым кэшем",
+      "proposed_summary_ru": "Curvine предоставляет файловый доступ к данным объектного хранилища и кэширует их на нескольких уровнях. Через драйвер CSI данные можно подключать к приложениям Kubernetes как тома.",
+      "evidence": [
+        {
+          "url": "https://github.com/CurvineIO/curvine",
+          "quote": "The data plane is a set of workers that serve data from a memory → SSD → HDD cache",
+          "supports": "Файловый доступ поверх объектного хранилища и распределённый кэш."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Файловый доступ поверх объектного хранилища и распределённый кэш."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "datacore-puls8",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система постоянного хранения для Kubernetes",
+      "proposed_summary_ru": "DataCore Puls8 предоставляет постоянные тома приложениям Kubernetes. Данные в таких томах сохраняются при перезапуске или пересоздании пода.",
+      "evidence": [
+        {
+          "url": "https://www.datacore.com/products/puls8/",
+          "quote": "Persistent Storage for Stateful Kubernetes Applications.",
+          "supports": "Хранение данных приложений с состоянием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение данных приложений с состоянием."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "datenlord",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая система хранения данных",
+      "proposed_summary_ru": "DatenLord распределяет хранение данных между узлами и предоставляет его облачным приложениям. Проект предназначен для нагрузок, чувствительных к производительности доступа к данным.",
+      "evidence": [
+        {
+          "url": "https://github.com/datenlord/datenlord",
+          "quote": "an application-orientated, cloud-native distributed storage system",
+          "supports": "Хранение данных приложений в распределённой среде."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение данных приложений в распределённой среде."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "datera",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт https://datera.io/ не дал доступного описания платформы. Репозиторий https://github.com/Datera/datera-csi подтверждает существование драйвера Kubernetes, но текущий статус платформы и заявленные политики размещения из него не установлены."
+        }
+      ],
+      "comment": "Сайт https://datera.io/ не дал доступного описания платформы. Репозиторий https://github.com/Datera/datera-csi подтверждает существование драйвера Kubernetes, но текущий статус платформы и заявленные политики размещения из него не установлены."
+    },
+    {
+      "id": "dell-emc",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "линейка систем хранения и защиты данных Dell",
+      "proposed_summary_ru": "Запись Dell EMC обозначает портфель продуктов Dell для хранения и защиты данных. В него входят системы хранения PowerStore и PowerScale и средства защиты данных PowerProtect.",
+      "evidence": [
+        {
+          "url": "https://www.dell.com/en-us/dt/storage/data-storage.htm",
+          "quote": "Dell PowerStore, Dell PowerScale & Dell PowerProtect",
+          "supports": "Рубрика охватывает несколько семейств поставщика. Карточку лучше описывать как портфель."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Рубрика охватывает несколько семейств поставщика. Карточку лучше описывать как портфель."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "diamanti",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://diamanti.com/products/ultima-enterprise/",
+          "quote": "Intelligent, Persistent Storage for Kubernetes",
+          "supports": "Постоянные тома в платформе Kubernetes. Официальное описание связывает возможности с продуктом Ultima Enterprise."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Постоянные тома в платформе Kubernetes. Официальное описание связывает возможности с продуктом Ultima Enterprise."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "drivescale",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Профиль https://www.linkedin.com/company/drivescale-inc-/ не дал доступного описания архитектуры продукта. Поиск официального сайта и материалов о текущем статусе не подтвердил указанную модель управления ресурсами."
+        }
+      ],
+      "comment": "Профиль https://www.linkedin.com/company/drivescale-inc-/ не дал доступного описания архитектуры продукта. Поиск официального сайта и материалов о текущем статусе не подтвердил указанную модель управления ресурсами."
+    }
+  ]
+}

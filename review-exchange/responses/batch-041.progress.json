@@ -1,0 +1,760 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-041",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T23:12:58.982092+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "vector",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "конвейер телеметрии",
+      "proposed_summary_ru": "Vector собирает, преобразует и передаёт журналы и метрики из приложений и инфраструктуры в системы наблюдаемости.",
+      "evidence": [
+        {
+          "url": "https://vector.dev/docs/introduction/",
+          "quote": "Collect, transform, and route all your logs, metrics, and traces",
+          "supports": "Документация подтверждает роль промежуточного конвейера телеметрии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает роль промежуточного конвейера телеметрии."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "victoriametrics",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "база данных временных рядов",
+      "proposed_summary_ru": "VictoriaMetrics принимает и хранит метрики как временные ряды для мониторинга. Для журналов и трассировок команда выпускает отдельные продукты VictoriaLogs и VictoriaTraces.",
+      "evidence": [
+        {
+          "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
+          "quote": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
+          "supports": "Репозиторий описывает базу временных рядов и отдельно указывает продукты для остальных сигналов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает базу временных рядов и отдельно указывает продукты для остальных сигналов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "virtasant",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "консалтинговый сервис FinOps",
+      "proposed_summary_ru": "Virtasant Cloud Cost Optimization помогает организациям анализировать облачные расходы и оптимизировать использование ресурсов. Услуга объединяет работу консультантов и программные инструменты.",
+      "evidence": [
+        {
+          "url": "https://www.virtasant.com/services/cloud-cost-optimization",
+          "quote": "our cloud experts have been developing innovative strategies to control cloud spend",
+          "supports": "Официальная страница подтверждает специализацию на облачных расходах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Подтверждена оптимизация расходов. Отдельная функция наблюдаемости приложений или инфраструктуры не установлена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vmware-aria-operations-for-applications",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://docs.wavefront.com/",
+      "proposed_type": "сервис потокового анализа телеметрии",
+      "proposed_summary_ru": "VMware Aria Operations for Applications, также известный как Tanzu Observability by Wavefront, анализировал метрики, гистограммы и трассировки приложений. Broadcom объявила о завершении жизненного цикла сервиса.",
+      "evidence": [
+        {
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/release-announcements/0/25153",
+          "quote": "announcing the End-Of-Life (EOL) of the Tanzu Observability (Wavefront) service.",
+          "supports": "Документация Wavefront описывает потоковую аналитику, а Broadcom официально объявила о прекращении сервиса."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Wavefront описывает потоковую аналитику, а Broadcom официально объявила о прекращении сервиса."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vmware-tanzu-cloudhealth",
+      "verdict": "revise",
+      "proposed_display_name": "CloudHealth by Broadcom",
+      "proposed_homepage_url": "https://www.broadcom.com/products/software/finops/cloudhealth",
+      "proposed_type": "платформа FinOps",
+      "proposed_summary_ru": "CloudHealth by Broadcom собирает данные о расходах и использовании ресурсов нескольких облаков. Платформа помогает распределять расходы, выявлять возможности экономии и устанавливать правила управления облачными ресурсами.",
+      "evidence": [
+        {
+          "url": "https://help.cloudhealthtech.com/prod-updates/06-12-2025/",
+          "quote": "a multi-cloud management and FinOps platform",
+          "supports": "Документация подтверждает мультиоблачное управление и FinOps. Broadcom использует название CloudHealth by Broadcom."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает финансовую аналитику и управление затратами. Независимое основание для размещения в наблюдаемости не установлено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "volcano-engine-apmplus",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис мониторинга производительности приложений",
+      "proposed_summary_ru": "Volcengine APMPlus отслеживает производительность приложений и собирает данные инструментирования. Они помогают исследовать замедления и ошибки.",
+      "evidence": [
+        {
+          "url": "https://docs.volcengine.com/docs/apmplus/WhatistheApplicationPerformanceManagementPlus?lang=zh",
+          "quote": "是针对应用服务品质、性能、自定义埋点的 APM 服务。",
+          "supports": "Официальная документация подтверждает назначение APM и сбор данных приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная документация подтверждает назначение APM и сбор данных приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "volcano-engine-vmp",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Prometheus",
+      "proposed_summary_ru": "Volcengine Managed Service for Prometheus (VMP) собирает и хранит метрики приложений и инфраструктуры. Сервис предоставляет совместимые с Prometheus запросы и оповещения.",
+      "evidence": [
+        {
+          "url": "https://docs.volcengine.com/docs/vmp/readme?lang=zh",
+          "quote": "为用户提供免运维、高可用的新一代云原生监控引擎系统",
+          "supports": "Документация подтверждает управляемый мониторинг на базе экосистемы Prometheus."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает управляемый мониторинг на базе экосистемы Prometheus."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "whatap",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.whatap.io/en/kubernetes/introduction",
+          "quote": "analyzes containers, pods, nodes, entire clusters, and the applications running inside containers",
+          "supports": "Документация подтверждает мониторинг Kubernetes и приложений в контейнерах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает мониторинг Kubernetes и приложений в контейнерах."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "zabbix",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система мониторинга",
+      "proposed_summary_ru": "Zabbix собирает показатели доступности и производительности серверов, сетевых устройств и приложений. Система отображает данные и отправляет оповещения при отклонениях.",
+      "evidence": [
+        {
+          "url": "https://github.com/zabbix/zabbix",
+          "quote": "Real-time monitoring of IT components and services, such as networks, servers, VMs, applications and the cloud.",
+          "supports": "Репозиторий подтверждает охват инфраструктуры и приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает охват инфраструктуры и приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "zipkin",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система распределённой трассировки",
+      "proposed_summary_ru": "Zipkin собирает и показывает трассировки запросов между сервисами. Данные о времени выполнения помогают находить участки, в которых возникают задержки.",
+      "evidence": [
+        {
+          "url": "https://zipkin.io/",
+          "quote": "Zipkin is a distributed tracing system.",
+          "supports": "Сайт подтверждает сбор и поиск данных распределённой трассировки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает сбор и поиск данных распределённой трассировки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "6wind-virtual-service-router-vsr",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "программный маршрутизатор",
+      "proposed_summary_ru": "6WIND Virtual Service Router — программный маршрутизатор для виртуальных и облачных сетей. Он передаёт трафик между сегментами сети.",
+      "evidence": [
+        {
+          "url": "https://www.6wind.com/",
+          "quote": "6WIND Virtual Service Router Product Suite",
+          "supports": "Сайт подтверждает продукт VSR. Подтверждение сертификации конкретной редакции не найдено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает продукт VSR. Подтверждение сертификации конкретной редакции не найдено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "big-ip-next-edge-firewall-cnf",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контейнерный межсетевой экран",
+      "proposed_summary_ru": "F5 BIG-IP Next Edge Firewall — контейнерная сетевая функция для фильтрации и защиты трафика на границе сети. Она объединяет межсетевой экран, предотвращение вторжений и защиту от DDoS-атак.",
+      "evidence": [
+        {
+          "url": "https://www.cncf.io/training/certification/cnf/",
+          "quote": "F5 BIG-IP Next Edge Firewall is F5’s first certified CNF",
+          "supports": "CNCF прямо подтверждает сертификацию этой сетевой функции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "CNCF прямо подтверждает сертификацию этой сетевой функции."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "containerized-routing-protocol-daemon",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.juniper.net/us/en/products/network-operating-system/junos-os/junos-containerized-routing-protocol-daemon-datasheet.html",
+          "quote": "Junos cRPD delivers Juniper routing applications in a container",
+          "supports": "Документация подтверждает маршрутизацию в контейнере. Сертификация конкретного cRPD по программе CNF требует внешнего подтверждения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает маршрутизацию в контейнере. Сертификация конкретного cRPD по программе CNF требует внешнего подтверждения."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "containerized-security-router-and-switch-csrx",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контейнерный межсетевой экран",
+      "proposed_summary_ru": "Juniper cSRX — контейнерная версия межсетевого экрана SRX. Она проверяет сетевой трафик контейнерных сред и поддерживает функции предотвращения вторжений.",
+      "evidence": [
+        {
+          "url": "https://www.juniper.net/gb/en/products/security/srx-series/csrx-container-firewall-datasheet.html",
+          "quote": "Installs as a standalone container network function (CNF)",
+          "supports": "Juniper подтверждает тип CNF. Это само по себе не подтверждает сертификацию."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Juniper подтверждает тип CNF. Это само по себе не подтверждает сертификацию."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "huawei-convergent-billing-system-cbs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "биллинговая система оператора связи",
+      "proposed_summary_ru": "Huawei Convergent Billing System рассчитывает стоимость услуг оператора связи и формирует данные для выставления счетов. Система поддерживает тарификацию услуг 5G.",
+      "evidence": [
+        {
+          "url": "https://carrier.huawei.com/en/products/service-and-software/5G-Services",
+          "quote": "activates multi-dimensional and open charging solution",
+          "supports": "Huawei подтверждает биллинг и тарификацию 5G. Подтверждение сертификации этой редакции как CNF не найдено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Huawei подтверждает биллинг и тарификацию 5G. Подтверждение сертификации этой редакции как CNF не найдено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "matrixx-digital-commerce",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа тарификации для операторов связи",
+      "proposed_summary_ru": "MATRIXX Digital Commerce Platform рассчитывает стоимость услуг и обрабатывает начисления в реальном времени. Она работает в составе систем управления выручкой операторов связи.",
+      "evidence": [
+        {
+          "url": "https://go.matrixx.com/rs/097-BCI-617/images/MATRIXX_NewDynamicB2BCommerce_F.pdf#page=2",
+          "quote": "the MATRIXX Digital Commerce Platform (DCP) can be added to the stack",
+          "supports": "Материал MATRIXX подтверждает роль платформы. Сообщение CNCF называет компанию среди получивших сертификацию, но не указывает версию DCP."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Материал MATRIXX подтверждает роль платформы. Сообщение CNCF называет компанию среди получивших сертификацию, но не указывает версию DCP."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "net",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/blazor/",
+          "quote": "relies on a .NET runtime built with",
+          "supports": "Документация Microsoft подтверждает выполнение кода .NET в браузере с WebAssembly. В рубрике языков запись представляет платформу и инструментарий .NET."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Microsoft подтверждает выполнение кода .NET в браузере с WebAssembly. В рубрике языков запись представляет платформу и инструментарий .NET."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "c",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://emscripten.org/docs/introducing_emscripten/about_emscripten.html",
+          "quote": "Compile C and C++ code, or any other language that uses LLVM, into WebAssembly",
+          "supports": "Документация Emscripten прямо подтверждает компиляцию исходного кода C в Wasm и выполнение в Wasm-средах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Emscripten прямо подтверждает компиляцию исходного кода C в Wasm и выполнение в Wasm-средах."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "c-398a3a7c",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://emscripten.org/docs/introducing_emscripten/about_emscripten.html",
+          "quote": "and run it on the Web, Node.js, or other Wasm runtimes.",
+          "supports": "На той же строке документация Emscripten прямо называет C++ входным языком для компиляции в Wasm."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "На той же строке документация Emscripten прямо называет C++ входным языком для компиляции в Wasm."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "componentize-js",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/bytecodealliance/ComponentizeJS",
+          "quote": "Converts a JS source into a component binary.",
+          "supports": "Официальный репозиторий подтверждает преобразование JavaScript в компонент WebAssembly и использование движка StarlingMonkey. Роль в рубрике состоит в подключении JavaScript к Component Model."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает преобразование JavaScript в компонент WebAssembly и использование движка StarlingMonkey. Роль в рубрике состоит в подключении JavaScript к Component Model."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "dart",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "язык программирования",
+      "proposed_summary_ru": "Dart используется для разработки приложений, в том числе на Flutter. Компилятор dart2wasm собирает поддерживаемый веб-код в WebAssembly для браузеров с WasmGC.",
+      "evidence": [
+        {
+          "url": "https://dart.dev/web/wasm",
+          "quote": "WebAssembly Garbage Collection (WasmGC)",
+          "supports": "Документация подтверждает браузерную цель и зависимость от WasmGC. Поддержка произвольных Wasm-сред не заявлена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает браузерную цель и зависимость от WasmGC. Поддержка произвольных Wasm-сред не заявлена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "golang",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://go.dev/wiki/WebAssembly",
+          "quote": "Go 1.21 introduced WASI as a supported platform.",
+          "supports": "Официальная документация Go подтверждает компиляцию Wasm для WASI и отдельно описывает браузерную цель."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная документация Go подтверждает компиляцию Wasm для WASI и отдельно описывает браузерную цель."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "grain",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://grain-lang.org/",
+          "quote": "Grain compiles directly to WebAssembly",
+          "supports": "Официальный сайт подтверждает Wasm как непосредственную цель компиляции Grain."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает Wasm как непосредственную цель компиляции Grain."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "haskell",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "функциональный язык программирования",
+      "proposed_summary_ru": "Haskell — чистый функциональный язык. Компилятор GHC поддерживает генерацию модулей WebAssembly для целевой платформы wasm32-wasi.",
+      "evidence": [
+        {
+          "url": "https://ghc.gitlab.haskell.org/ghc/doc/users_guide/wasm.html",
+          "quote": "The `wasm32-wasi` reactor module ABI",
+          "supports": "Руководство GHC описывает цель компиляции и форматы модулей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Руководство GHC описывает цель компиляции и форматы модулей."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "javy",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/bytecodealliance/javy",
+          "quote": "executes it in a WebAssembly embedded JavaScript runtime",
+          "supports": "Репозиторий подтверждает встроенный JavaScript-движок и выпуск Wasm-модулей. Инструмент связывает JavaScript с Wasm-средами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает встроенный JavaScript-движок и выпуск Wasm-модулей. Инструмент связывает JavaScript с Wasm-средами."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kotlin",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://kotlinlang.org/docs/wasm-overview.html",
+          "quote": "To explore what's possible with the WebAssembly Component Model and Kotlin/Wasm",
+          "supports": "Документация Kotlin/Wasm подтверждает браузерные и WASI-цели и поддержку компонентной модели."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Kotlin/Wasm подтверждает браузерные и WASI-цели и поддержку компонентной модели."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "moonbit",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "язык программирования и инструментарий",
+      "proposed_summary_ru": "MoonBit — язык программирования с компилятором для WebAssembly, JavaScript и машинного кода. Инструментарий позволяет создавать Wasm-компоненты с интерфейсами Component Model.",
+      "evidence": [
+        {
+          "url": "https://docs.moonbitlang.com/en/stable/toolchain/wasm/index.html",
+          "quote": "a programming language that provides first-class support for WebAssembly.",
+          "supports": "Документация подтверждает Wasm как цель компиляции и работу с компонентами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает Wasm как цель компиляции и работу с компонентами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pyodide",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Python на WebAssembly",
+      "proposed_summary_ru": "Pyodide переносит Python в WebAssembly, чтобы выполнять Python-код в браузере или в Node.js. Это один из способов использовать Python-библиотеки в веб-приложениях.",
+      "evidence": [
+        {
+          "url": "https://pyodide.org/en/stable/",
+          "quote": "Pyodide is a Python distribution for the browser and Node.js based on WebAssembly.",
+          "supports": "Официальная документация подтверждает архитектуру и обе среды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная документация подтверждает архитектуру и обе среды."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "rust",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://doc.rust-lang.org/rustc/platform-support/wasm32-unknown-unknown.html",
+          "quote": "the final binary still has SIMD instructions",
+          "supports": "Справочник rustc подтверждает цель wasm32-unknown-unknown и ограничения среды исполнения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Справочник rustc подтверждает цель wasm32-unknown-unknown и ограничения среды исполнения."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "tinygo",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://tinygo.org/",
+          "quote": "TinyGo can also produce",
+          "supports": "Сайт подтверждает выпуск компактных Wasm-модулей и поддержку браузеров и WASI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает выпуск компактных Wasm-модулей и поддержку браузеров и WASI."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

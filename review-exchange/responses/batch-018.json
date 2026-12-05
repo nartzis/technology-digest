@@ -1,0 +1,774 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-018",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T07:56:33.373384+00:00",
+  "completed_at": "2026-12-04T08:00:00.951288+00:00",
+  "results": [
+    {
+      "id": "sermant",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/sermant-io/Sermant",
+          "quote": "a proxyless service mesh based on Java bytecode enhancement technology.",
+          "supports": "Управление межсервисными вызовами внутри Java-процессов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управление межсервисными вызовами внутри Java-процессов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "slime",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://github.com/slime-io/slime",
+      "proposed_type": "набор контроллеров управления сервисной сетью Istio",
+      "proposed_summary_ru": "Slime преобразует декларативные настройки в ресурсы Istio. Его контроллеры расширяют управление сетью, например подключают внешние реестры сервисов.",
+      "evidence": [
+        {
+          "url": "https://github.com/slime-io/slime",
+          "quote": "An intelligent ServiceMesh manager based on Istio",
+          "supports": "Дополняет плоскость управления Istio."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Дополняет плоскость управления Istio."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tetrate-service-bridge-tsb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа централизованного управления сервисными сетями",
+      "proposed_summary_ru": "Tetrate Service Bridge управляет конфигурацией связи приложений через Istio. Команды задают правила маршрутизации и доступа в общей плоскости управления.",
+      "evidence": [
+        {
+          "url": "https://docs.tetrate.io/service-bridge/",
+          "quote": "management plane, control plane, and data plane",
+          "supports": "Управляет политиками и маршрутизацией сервисной сети."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет политиками и маршрутизацией сервисной сети."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "traefik-mesh",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервисная сеть для Kubernetes",
+      "proposed_summary_ru": "Traefik Mesh управляет трафиком между подключёнными сервисами Kubernetes. Команды могут подключать приложения к сети выборочно.",
+      "evidence": [
+        {
+          "url": "https://github.com/traefik/mesh",
+          "quote": "your existing services are unaffected until you decide to add them to the mesh.",
+          "supports": "Проксирование трафика подключённых сервисов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проксирование трафика подключённых сервисов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apache-hadoop",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://hadoop.apache.org/",
+          "quote": "distributed processing of large data sets across clusters of computers",
+          "supports": "В рубрике Database отвечает за распределённое файловое хранение и обработку данных. Карточка правильно описывает набор компонентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике Database отвечает за распределённое файловое хранение и обработку данных. Карточка правильно описывает набор компонентов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "arangodb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "многомодельная база данных",
+      "proposed_summary_ru": "ArangoDB позволяет хранить документы и связи между ними и запрашивать их как граф. Приложения используют одну систему для работы с разными моделями данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/arangodb/arangodb",
+          "quote": "flexible data models for documents, graphs, and key-values.",
+          "supports": "Прикладная база для документов, графов и данных по ключу."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладная база для документов, графов и данных по ключу."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bigchaindb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая база данных с блокчейн-моделью записи",
+      "proposed_summary_ru": "BigchainDB записывает операции с цифровыми активами в распределённый журнал. Приложения используют эту запись, чтобы просматривать историю владения и передачи активов.",
+      "evidence": [
+        {
+          "url": "https://github.com/bigchaindb/bigchaindb",
+          "quote": "BigchainDB is the blockchain database.",
+          "supports": "Хранилище записей об активах и транзакциях."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранилище записей об активах и транзакциях."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cassandra",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая база данных с широкими столбцами",
+      "proposed_summary_ru": "Apache Cassandra распределяет данные по узлам и хранит реплики, чтобы приложение могло продолжать работу при отказе части кластера. Модель данных строится вокруг ключей разделов.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/cassandra",
+          "quote": "Open source transactional distributed database.",
+          "supports": "Прикладное распределённое хранение. В архитектуре данных может обслуживать большие наборы записей с доступом по ключам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладное распределённое хранение. В архитектуре данных может обслуживать большие наборы записей с доступом по ключам."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладное распределённое хранение. В архитектуре данных может обслуживать большие наборы записей с доступом по ключам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "clickhouse",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "колоночная аналитическая база данных",
+      "proposed_summary_ru": "ClickHouse хранит данные по столбцам и выполняет аналитические SQL-запросы. Его используют для агрегирования событий, журналов и других больших наборов данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/ClickHouse/ClickHouse",
+          "quote": "column-oriented database management system",
+          "supports": "Прикладная аналитическая база. В архитектуре данных выполняет аналитические запросы по накопленным событиям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладная аналитическая база. В архитектуре данных выполняет аналитические запросы по накопленным событиям."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладная аналитическая база. В архитектуре данных выполняет аналитические запросы по накопленным событиям."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cloudnativepg",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор PostgreSQL для Kubernetes",
+      "proposed_summary_ru": "CloudNativePG создаёт и сопровождает кластеры PostgreSQL в Kubernetes. Оператор управляет экземплярами, репликацией и переключением при отказе.",
+      "evidence": [
+        {
+          "url": "https://github.com/cloudnative-pg/cloudnative-pg",
+          "quote": "Kubernetes Operator for PostgreSQL.",
+          "supports": "Сопровождает развёртывание СУБД PostgreSQL."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сопровождает развёртывание СУБД PostgreSQL."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cockroachdb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая транзакционная SQL-база данных",
+      "proposed_summary_ru": "CockroachDB распределяет и реплицирует данные между узлами и предоставляет приложениям SQL и транзакции. Её используют как основное хранилище приложений, которым нужна работа на нескольких узлах.",
+      "evidence": [
+        {
+          "url": "https://github.com/cockroachdb/cockroach",
+          "quote": "distributed SQL database built on a transactional and strongly-consistent key-value store.",
+          "supports": "Транзакционное хранение прикладных данных. Репозиторий описывает CockroachDB."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Транзакционное хранение прикладных данных. Репозиторий описывает CockroachDB."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "couchbase",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая документная база данных",
+      "proposed_summary_ru": "Couchbase Server хранит документы JSON. Приложения читают данные по ключу или используют декларативные запросы и индексы для поиска документов.",
+      "evidence": [
+        {
+          "url": "https://docs.couchbase.com/server/current/introduction/intro.html",
+          "quote": "Couchbase Server is an open source, distributed, JSON document database.",
+          "supports": "Хранилище документов JSON и данных по ключу."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранилище документов JSON и данных по ключу."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "crate-io",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая аналитическая SQL-база данных",
+      "proposed_summary_ru": "CrateDB хранит и анализирует данные на нескольких узлах. Приложения запрашивают их по SQL, например для анализа событий и телеметрии по мере поступления.",
+      "evidence": [
+        {
+          "url": "https://github.com/crate/crate",
+          "quote": "a distributed SQL database that makes it simple to store and analyze massive amounts of data in real-time.",
+          "supports": "Прикладная аналитика по поступающим данным."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладная аналитика по поступающим данным."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "crunchy-postgres-operator",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор PostgreSQL для Kubernetes",
+      "proposed_summary_ru": "Crunchy Postgres Operator развёртывает и сопровождает кластеры PostgreSQL в Kubernetes. Он применяет декларативную конфигурацию экземпляров и их размещения.",
+      "evidence": [
+        {
+          "url": "https://github.com/CrunchyData/postgres-operator",
+          "quote": "manage Postgres clusters",
+          "supports": "Управляет жизненным циклом кластеров PostgreSQL."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет жизненным циклом кластеров PostgreSQL."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "databend",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "аналитическое хранилище данных",
+      "proposed_summary_ru": "Databend выполняет аналитические запросы к таблицам, данные которых можно размещать в объектном хранилище. Команды используют его как отдельный вычислительный слой для аналитики.",
+      "evidence": [
+        {
+          "url": "https://github.com/datafuselabs/databend",
+          "quote": "Databend is an open-source data warehouse built in Rust.",
+          "supports": "Аналитическое хранилище и выполнение запросов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аналитическое хранилище и выполнение запросов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dgraph",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "графовая база данных",
+      "proposed_summary_ru": "Dgraph хранит сущности и связи между ними и выполняет запросы по графу. Приложения используют его, когда связи между объектами важны для поиска и обработки данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/dgraph-io/dgraph",
+          "quote": "high-performance graph database for real-time use cases",
+          "supports": "Хранилище прикладных графовых данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранилище прикладных графовых данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "doris",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "аналитическая база данных с параллельным выполнением запросов",
+      "proposed_summary_ru": "Apache Doris распределяет вычисление SQL-запросов между узлами. Его используют для аналитики по таблицам и поиска по структурированным, текстовым и векторным данным.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/doris",
+          "quote": "real-time analytics and search database built on MPP architecture.",
+          "supports": "Аналитическая база данных и поиск по разным типам данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аналитическая база данных и поиск по разным типам данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "dragonflydb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "хранилище данных в памяти",
+      "proposed_summary_ru": "Dragonfly хранит данные в памяти и предоставляет интерфейсы, совместимые с Redis и Memcached. Приложения используют его для кэширования и быстрого доступа по ключу.",
+      "evidence": [
+        {
+          "url": "https://github.com/dragonflydb/dragonfly",
+          "quote": "Memcached-compatible API",
+          "supports": "Прикладной слой хранения и кэширования в памяти."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладной слой хранения и кэширования в памяти."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "druid",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "аналитическая база для потоков событий",
+      "proposed_summary_ru": "Apache Druid загружает события и выполняет по ним аналитические запросы и агрегации. Его используют для оперативных отчётов и анализа поступающих данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/druid",
+          "quote": "a high performance real-time analytics database.",
+          "supports": "В прикладном контуре выполняет аналитические запросы по событиям."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В прикладном контуре выполняет аналитические запросы по событиям."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "edb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/EnterpriseDB/cloudnative-pg",
+          "quote": "CloudNativePG was originally built and sponsored by",
+          "supports": "Управляет жизненным циклом PostgreSQL. Репозиторий подтверждает связь CloudNativePG с EDB. Карточка описывает оператор, а не СУБД."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет жизненным циклом PostgreSQL. Репозиторий подтверждает связь CloudNativePG с EDB. Карточка описывает оператор, а не СУБД."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "endee",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "векторная база данных",
+      "proposed_summary_ru": "Endee хранит векторные представления и индексирует их для поиска похожих объектов. Приложения используют найденные записи для семантического поиска и дополнения контекста модели.",
+      "evidence": [
+        {
+          "url": "https://github.com/endee-io/endee",
+          "quote": "A high-performance vector database",
+          "supports": "Хранение векторов и поиск по близости."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение векторов и поиск по близости."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "epsilla",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "векторная база данных",
+      "proposed_summary_ru": "Epsilla хранит и индексирует векторные представления. При запросе приложение получает близкие векторы и соответствующие данные, например для поиска контекста языковой модели.",
+      "evidence": [
+        {
+          "url": "https://github.com/epsilla-cloud/vectordb",
+          "quote": "A high performance Vector Database leveraging parallel graph computing",
+          "supports": "Векторное хранение и поиск. Репозиторий описывает базу, без сравнительной оценки скорости."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Векторное хранение и поиск. Репозиторий описывает базу, без сравнительной оценки скорости."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "foundationdb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/apple/foundationdb",
+          "quote": "the open source, distributed, transactional key-value store",
+          "supports": "Транзакционное распределённое хранение по ключу."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Транзакционное распределённое хранение по ключу."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "graphscope",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа распределённых вычислений над графами",
+      "proposed_summary_ru": "GraphScope выполняет запросы и аналитические вычисления над крупными графами. Его используют как вычислительный слой для анализа связей в данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/alibaba/graphscope",
+          "quote": "A One-Stop Large-Scale Graph Computing System from Alibaba",
+          "supports": "В рубрике Database отвечает за обработку графовых данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике Database отвечает за обработку графовых данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "greptimedb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "аналитическая база данных для телеметрии",
+      "proposed_summary_ru": "GreptimeDB хранит метрики, журналы и трассировки в одном движке. Системы наблюдаемости отправляют в него телеметрию, а операторы запрашивают данные через SQL или PromQL.",
+      "evidence": [
+        {
+          "url": "https://docs.greptime.com/",
+          "quote": "that stores metrics, logs, and traces in one engine.",
+          "supports": "Хранение и анализ телеметрии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и анализ телеметрии."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hazelcast-imdg",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа распределённого хранения и обработки данных в памяти",
+      "proposed_summary_ru": "Hazelcast распределяет данные по памяти нескольких узлов и предоставляет общий доступ приложениям. Платформа также обрабатывает потоки событий.",
+      "evidence": [
+        {
+          "url": "https://docs.hazelcast.com/hazelcast/latest/",
+          "quote": "combines a fast data store and powerful stream processing into a single platform",
+          "supports": "Распределённое хранение в памяти для прикладных данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределённое хранение в памяти для прикладных данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ibm-db2",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "семейство реляционных систем управления данными",
+      "proposed_summary_ru": "IBM Db2 Database хранит структурированные данные и обрабатывает SQL-запросы приложений. В семейство Db2 входят и отдельные продукты для аналитических нагрузок.",
+      "evidence": [
+        {
+          "url": "https://www.ibm.com/products/db2",
+          "quote": "A relational database that provides high-performance, scalability and reliability for storing and managing structured data.",
+          "supports": "Реляционное хранение прикладных данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Реляционное хранение прикладных данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "iguazio",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа эксплуатации моделей машинного обучения",
+      "proposed_summary_ru": "Iguazio объединяет подготовку данных и эксплуатацию моделей. Встроенное хранилище признаков предоставляет моделям подготовленные данные для обучения или выполнения.",
+      "evidence": [
+        {
+          "url": "https://www.iguazio.com/",
+          "quote": "Iguazio’s integrated feature store",
+          "supports": "С рубрикой Database связан компонент хранения признаков, а платформа шире этой функции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "С рубрикой Database связан компонент хранения признаков, а платформа шире этой функции."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "infinispan",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/infinispan/infinispan",
+          "quote": "In-Memory Distributed Database",
+          "supports": "Распределённое хранение прикладных данных в памяти."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределённое хранение прикладных данных в памяти."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "intersystems-iris-data-platform",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.intersystems.com/products/intersystems-iris/",
+          "quote": "InterSystems IRIS Data Platform",
+          "supports": "Прикладное хранение и интеграция данных. Платформа совмещает доступ к данным с интеграционными функциями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладное хранение и интеграция данных. Платформа совмещает доступ к данным с интеграционными функциями."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

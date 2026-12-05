@@ -1,0 +1,1209 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-009",
+  "status": "assigned",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "zitadel",
+    "athenz",
+    "authing",
+    "cyberark-conjur",
+    "openbao",
+    "ory-hydra",
+    "pinniped",
+    "spiffe",
+    "spire",
+    "vault",
+    "afi-ai",
+    "alibaba-cloud-file-storage",
+    "alibaba-cloud-file-storage-cpfs",
+    "alluxio",
+    "amazon-elastic-block-store-ebs",
+    "arrikto",
+    "azure-disk-storage",
+    "carina",
+    "ceph",
+    "cloudcasa-by-catalogic-software",
+    "commvault",
+    "container-storage-interface-csi",
+    "cubefs",
+    "curvine",
+    "datacore-puls8",
+    "datenlord",
+    "datera",
+    "dell-emc",
+    "diamanti",
+    "drivescale"
+  ],
+  "cards": [
+    {
+      "id": "zitadel",
+      "source_name": "Zitadel",
+      "current": {
+        "display_name": "Zitadel",
+        "homepage_url": "https://zitadel.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "ZITADEL — это упрощенная для вас инфраструктура идентификации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://zitadel.com/",
+        "repository_url": "https://github.com/zitadel/zitadel",
+        "cncf_status": null,
+        "original_text": "ZITADEL is the identity infrastructure, simplified for you.",
+        "fact_source": "https://zitadel.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Zitadel",
+            "homepage_url": "https://zitadel.com/",
+            "repository_url": "https://github.com/zitadel/zitadel"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "athenz",
+      "source_name": "Athenz",
+      "current": {
+        "display_name": "Athenz",
+        "homepage_url": "https://www.athenz.io",
+        "type": "система управления ключами, секретами или идентификаторами",
+        "summary_ru": "Платформа с открытым исходным кодом для аутентификации служб на основе сертификатов X.509 и детального контроля доступа в динамических инфраструктурах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.athenz.io",
+        "repository_url": "https://github.com/AthenZ/athenz",
+        "cncf_status": "sandbox",
+        "original_text": "Open source platform for X.509 certificate based service authentication and fine grained access control in dynamic infrastructures",
+        "fact_source": "https://www.athenz.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Athenz",
+            "homepage_url": "https://www.athenz.io",
+            "repository_url": "https://github.com/AthenZ/athenz"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "category": "Provisioning",
+          "subcategory": "Key Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "authing",
+      "source_name": "Authing",
+      "current": {
+        "display_name": "Authing",
+        "homepage_url": "https://www.authing.cn",
+        "type": "система управления ключами, секретами или идентификаторами",
+        "summary_ru": "Authing — это поставщик облачных услуг идентификации IDaaS, который реализует управление аутентификацией личности на основе системы безопасности с нулевым доверием, а также IAM, унифицированное управление идентификацией, унифицированную аутентификацию личности, управление разрешениями, двухфакторную аутентификацию, систему управления разрешениями, управление идентификацией, контроль доступа, программное обеспечение для единого входа и безопасность идентификации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.authing.cn",
+        "repository_url": "https://github.com/Authing/Authing",
+        "cncf_status": null,
+        "original_text": "Authing是统一身份认证IDaaS身份云服务提供商,基于零信任安全体系实现身份认证管理,以及IAM,统一身份管理,统一身份认证,权限管理,双因素认证,权限管理系统,身份管理,访问控制,单点登录软件,身份安全。为企业和开发者提供一站式身份安全解决方案,Authing是OKTA,Auth0中国版",
+        "fact_source": "https://www.authing.cn",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Authing",
+            "homepage_url": "https://www.authing.cn",
+            "repository_url": "https://github.com/Authing/Authing"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "category": "Provisioning",
+          "subcategory": "Key Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cyberark-conjur",
+      "source_name": "CyberArk Conjur",
+      "current": {
+        "display_name": "CyberArk Conjur",
+        "homepage_url": "https://www.conjur.org",
+        "type": "система управления ключами, секретами или идентификаторами",
+        "summary_ru": "Устраните разрастание секретов и автоматизируйте ротацию учетных данных в гибридных и мультиоблачных средах с помощью централизованного управления секретами корпоративного уровня.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.conjur.org",
+        "repository_url": "https://github.com/cyberark/conjur",
+        "cncf_status": null,
+        "original_text": "Eliminate secrets sprawl and automate credential rotation across hybrid and multicloud environments with centralized, enterprise-grade secrets management.",
+        "fact_source": "https://www.paloaltonetworks.com/idira/machine/secrets-management",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CyberArk Conjur",
+            "homepage_url": "https://www.conjur.org",
+            "repository_url": "https://github.com/cyberark/conjur"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "category": "Provisioning",
+          "subcategory": "Key Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openbao",
+      "source_name": "OpenBao",
+      "current": {
+        "display_name": "OpenBao",
+        "homepage_url": "https://openbao.org/",
+        "type": "система управления ключами, секретами или идентификаторами",
+        "summary_ru": "Управляйте, храните и распространяйте конфиденциальные данные с помощью OpenBao. OpenBao — это управляемый сообществом менеджер секретов с открытым исходным кодом и форк Vault, управляемый OpenSSF Linux Foundation.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openbao.org/",
+        "repository_url": "https://github.com/openbao/openbao",
+        "cncf_status": null,
+        "original_text": "Manage, store, and distribute sensitive data with OpenBao. OpenBao is an open source, community-driven secrets manager and fork of Vault managed by the Linux Foundation's OpenSSF.",
+        "fact_source": "https://openbao.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenBao",
+            "homepage_url": "https://openbao.org/",
+            "repository_url": "https://github.com/openbao/openbao"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "category": "Provisioning",
+          "subcategory": "Key Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ory-hydra",
+      "source_name": "ORY Hydra",
+      "current": {
+        "display_name": "ORY Hydra",
+        "homepage_url": "https://www.ory.sh/",
+        "type": "система управления ключами, секретами или идентификаторами",
+        "summary_ru": "Ори обеспечивает управление идентификацией и доступом (IAM) для приложений, предприятий и агентов искусственного интеллекта. Облачный, ориентированный на API и самостоятельно размещаемый.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.ory.sh/",
+        "repository_url": "https://github.com/ory/hydra",
+        "cncf_status": null,
+        "original_text": "Ory delivers identity and access management (IAM) for applications, enterprises, and AI agents. Cloud-native, API-first, and self-hostable.",
+        "fact_source": "https://www.ory.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ORY Hydra",
+            "homepage_url": "https://www.ory.sh/",
+            "repository_url": "https://github.com/ory/hydra"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "category": "Provisioning",
+          "subcategory": "Key Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pinniped",
+      "source_name": "Pinniped",
+      "current": {
+        "display_name": "Pinniped",
+        "homepage_url": "https://pinniped.dev",
+        "type": "система управления ключами, секретами или идентификаторами",
+        "summary_ru": "Pinniped — это простой и безопасный способ входа в ваши кластеры Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://pinniped.dev",
+        "repository_url": "https://github.com/vmware-tanzu/pinniped",
+        "cncf_status": null,
+        "original_text": "Pinniped is the easy, secure way to log in to your Kubernetes clusters.",
+        "fact_source": "https://github.com/vmware/pinniped",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pinniped",
+            "homepage_url": "https://pinniped.dev",
+            "repository_url": "https://github.com/vmware-tanzu/pinniped"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "category": "Provisioning",
+          "subcategory": "Key Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spiffe",
+      "source_name": "SPIFFE",
+      "current": {
+        "display_name": "SPIFFE",
+        "homepage_url": "https://spiffe.io/",
+        "type": "система управления ключами, секретами или идентификаторами",
+        "summary_ru": "Универсальная плоскость управления идентификацией для распределенных систем.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://spiffe.io/",
+        "repository_url": "https://github.com/spiffe/spiffe",
+        "cncf_status": "graduated",
+        "original_text": "A universal identity control plane for distributed systems",
+        "fact_source": "https://spiffe.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SPIFFE",
+            "homepage_url": "https://spiffe.io/",
+            "repository_url": "https://github.com/spiffe/spiffe"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "category": "Provisioning",
+          "subcategory": "Key Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spire",
+      "source_name": "SPIRE",
+      "current": {
+        "display_name": "SPIRE",
+        "homepage_url": "https://spiffe.io/spire/",
+        "type": "система управления ключами, секретами или идентификаторами",
+        "summary_ru": "Среда выполнения SPIFFE",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://spiffe.io/spire/",
+        "repository_url": "https://github.com/spiffe/spire",
+        "cncf_status": "graduated",
+        "original_text": "The SPIFFE Runtime Environment",
+        "fact_source": "https://spiffe.io/spire/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SPIRE",
+            "homepage_url": "https://spiffe.io/spire/",
+            "repository_url": "https://github.com/spiffe/spire"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "category": "Provisioning",
+          "subcategory": "Key Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vault",
+      "source_name": "Vault",
+      "current": {
+        "display_name": "Vault",
+        "homepage_url": "https://www.vaultproject.io/",
+        "type": "система управления ключами, секретами или идентификаторами",
+        "summary_ru": "Инструмент для управления секретами, шифрования как услуги и управления привилегированным доступом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.vaultproject.io/",
+        "repository_url": "https://github.com/hashicorp/vault",
+        "cncf_status": null,
+        "original_text": "A tool for secrets management, encryption as a service, and privileged access management",
+        "fact_source": "https://github.com/hashicorp/vault",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Vault",
+            "homepage_url": "https://www.vaultproject.io/",
+            "repository_url": "https://github.com/hashicorp/vault"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "key-management",
+          "category": "Provisioning",
+          "subcategory": "Key Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "afi-ai",
+      "source_name": "Afi.ai",
+      "current": {
+        "display_name": "Afi.ai",
+        "homepage_url": "https://afi.ai/kubernetes-backup",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Резервное копирование Afi SaaS для Kubernetes предоставляет полностью управляемый облачный сервис с безопасным внешним хранилищем и простым в использовании веб-интерфейсом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://afi.ai/kubernetes-backup",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Afi SaaS backup for Kubernetes provides a fully managed cloud service with secure offsite storage and an easy-to-use web UI",
+        "fact_source": "https://afi.ai/kubernetes-backup",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Afi.ai",
+            "homepage_url": "https://afi.ai/kubernetes-backup",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cloud-file-storage",
+      "source_name": "Alibaba Cloud File Storage",
+      "current": {
+        "display_name": "Alibaba Cloud File Storage",
+        "homepage_url": "https://www.alibabacloud.com/product/nas",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Облачное хранилище файлов Alibaba позволяет вам иметь распределенную файловую систему с неограниченной емкостью и масштабированием производительности с единым пространством имен, высокопроизводительными, надежными, доступными и масштабируемыми службами хранения файлов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.alibabacloud.com/product/nas",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Alibaba Cloud File Storage enables you to have a distributed file system with unlimited capacity and performance scaling with a single namespace,high-performance, high reliability, high availability and scalable file storage services.",
+        "fact_source": "https://www.alibabacloud.com/product/nas",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Alibaba Cloud File Storage",
+            "homepage_url": "https://www.alibabacloud.com/product/nas",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cloud-file-storage-cpfs",
+      "source_name": "Alibaba Cloud File Storage CPFS",
+      "current": {
+        "display_name": "Alibaba Cloud File Storage CPFS",
+        "homepage_url": "https://www.alibabacloud.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Облачное хранилище файлов Alibaba CPFS — это масштабируемая параллельная файловая система для рабочих нагрузок искусственного интеллекта (ИИ) и высокопроизводительных вычислений (HPC), обеспечивающая при этом безопасность, надежность, эффективность данных и высокую производительность.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.alibabacloud.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Alibaba Cloud File Storage CPFS is a scale-out parallel file system for Artificial intelligence(AI), High performance computing(HPC) workload while ensuring security, reliability, data efficiency and high performance.",
+        "fact_source": "https://www.alibabacloud.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Alibaba Cloud File Storage CPFS",
+            "homepage_url": "https://www.alibabacloud.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "alluxio",
+      "source_name": "Alluxio",
+      "current": {
+        "display_name": "Alluxio",
+        "homepage_url": "https://www.alluxio.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Alluxio — это высокопроизводительный уровень распределенного кэширования, созданный для крупномасштабных рабочих нагрузок искусственного интеллекта. Alluxio максимизирует пропускную способность ввода-вывода и минимизирует задержку ввода-вывода для обучения модели, ее развертывания, холодного запуска, запросов к хранилищу функций и многого другого — и все это без замены существующего хранилища.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.alluxio.io/",
+        "repository_url": "https://github.com/alluxio/alluxio",
+        "cncf_status": null,
+        "original_text": "Alluxio is a high-performance distributed caching layer built for large-scale AI workloads. Alluxio maximizes I/O throughput and minimizes I/O latency for model training, model deployment, inference cold starts, feature store queries and more — all without replacing your existing storage.",
+        "fact_source": "https://www.alluxio.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Alluxio",
+            "homepage_url": "https://www.alluxio.io/",
+            "repository_url": "https://github.com/alluxio/alluxio"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "amazon-elastic-block-store-ebs",
+      "source_name": "Amazon Elastic Block Store (EBS)",
+      "current": {
+        "display_name": "Amazon Elastic Block Store (EBS)",
+        "homepage_url": "https://aws.amazon.com/ebs/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Amazon Elastic Block Store (EBS) — это простой в использовании высокопроизводительный сервис блочного хранилища, предназначенный для использования с Amazon Elastic Compute Cloud (EC2) для рабочих нагрузок с высокой пропускной способностью и транзакциями в любом масштабе.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aws.amazon.com/ebs/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Amazon Elastic Block Store (EBS) is an easy to use, high performance block storage service designed for use with Amazon Elastic Compute Cloud (EC2) for both throughput and transaction intensive workloads at any scale.",
+        "fact_source": "https://aws.amazon.com/ebs/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Amazon Elastic Block Store (EBS)",
+            "homepage_url": "https://aws.amazon.com/ebs/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "arrikto",
+      "source_name": "Arrikto",
+      "current": {
+        "display_name": "Arrikto",
+        "homepage_url": "https://www.arrikto.com/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Дистрибутив Enterprise Kubeflow от Arrikto — это полноценная платформа MLOps, которая снижает затраты и одновременно ускоряет доставку масштабируемых моделей от ноутбука к производству.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.arrikto.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Arrikto’s Enterprise Kubeflow distribution is a complete MLOps platform that reduces costs, while accelerating the delivery of scalable models from laptop to production.",
+        "fact_source": "https://www.arrikto.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Arrikto",
+            "homepage_url": "https://www.arrikto.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "azure-disk-storage",
+      "source_name": "Azure Disk Storage",
+      "current": {
+        "display_name": "Azure Disk Storage",
+        "homepage_url": "https://azure.microsoft.com/en-us/services/storage/disks/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Получите надежность, масштабируемость, доступность и безопасность жестких дисков и твердотельных накопителей, необходимые для всех ваших рабочих нагрузок — от критически важных рабочих нагрузок до сценариев тестирования.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://azure.microsoft.com/en-us/services/storage/disks/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Get HDD/SSD durability, scalability, availability, and security you need for all your workloads—from mission-critical workloads to test scenarios.",
+        "fact_source": "https://azure.microsoft.com/en-us/services/storage/disks/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Azure Disk Storage",
+            "homepage_url": "https://azure.microsoft.com/en-us/services/storage/disks/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "carina",
+      "source_name": "Carina",
+      "current": {
+        "display_name": "Carina",
+        "homepage_url": "https://carina-io.github.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Carina: высокопроизводительное и простое локальное хранилище для Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://carina-io.github.io/",
+        "repository_url": "https://github.com/carina-io/carina",
+        "cncf_status": "sandbox",
+        "original_text": "Carina: an high performance and ops-free local storage for kubernetes",
+        "fact_source": "https://carina-io.github.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Carina",
+            "homepage_url": "https://carina-io.github.io/",
+            "repository_url": "https://github.com/carina-io/carina"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ceph",
+      "source_name": "Ceph",
+      "current": {
+        "display_name": "Ceph",
+        "homepage_url": "https://ceph.io/en",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Ceph — это распределенная платформа хранения объектов, блоков и файлов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ceph.io/en",
+        "repository_url": "https://github.com/ceph/ceph",
+        "cncf_status": null,
+        "original_text": "Ceph is a distributed object, block, and file storage platform",
+        "fact_source": "https://github.com/ceph/ceph",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Ceph",
+            "homepage_url": "https://ceph.io/en",
+            "repository_url": "https://github.com/ceph/ceph"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "storage",
+          "category": "AI Native Infra",
+          "subcategory": "Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudcasa-by-catalogic-software",
+      "source_name": "CloudCasa by Catalogic Software",
+      "current": {
+        "display_name": "CloudCasa by Catalogic Software",
+        "homepage_url": "https://cloudcasa.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Резервное копирование как услуга для Kubernetes и облачных приложений",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloudcasa.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Backup-as-a-service for Kubernetes and cloud native applications",
+        "fact_source": "https://cloudcasa.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CloudCasa by Catalogic Software",
+            "homepage_url": "https://cloudcasa.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "commvault",
+      "source_name": "Commvault",
+      "current": {
+        "display_name": "Commvault",
+        "homepage_url": "https://www.commvault.com/software-defined-storage",
+        "type": "платформа защиты и восстановления данных",
+        "summary_ru": "Commvault управляет резервным копированием, восстановлением и сохранностью данных в локальных и облачных средах. Для облачных рабочих нагрузок платформа помогает защищать тома и данные приложений от потери, ошибок и аварий.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.commvault.com/software-defined-storage",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.commvault.com/software-defined-storage",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Commvault",
+            "homepage_url": "https://www.commvault.com/software-defined-storage",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "container-storage-interface-csi",
+      "source_name": "Container Storage Interface (CSI)",
+      "current": {
+        "display_name": "Container Storage Interface (CSI)",
+        "homepage_url": "https://github.com/container-storage-interface",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Интерфейс Container Storage Interface имеет 5 доступных репозиториев. Следуйте их коду на GitHub.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/container-storage-interface",
+        "repository_url": "https://github.com/container-storage-interface/spec",
+        "cncf_status": null,
+        "original_text": "Container Storage Interface has 5 repositories available. Follow their code on GitHub.",
+        "fact_source": "https://github.com/container-storage-interface",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Container Storage Interface (CSI)",
+            "homepage_url": "https://github.com/container-storage-interface",
+            "repository_url": "https://github.com/container-storage-interface/spec"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "storage",
+          "category": "AI Native Infra",
+          "subcategory": "Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cubefs",
+      "source_name": "CubeFS",
+      "current": {
+        "display_name": "CubeFS",
+        "homepage_url": "https://cubefs.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "CubeFS (ранее ChubaoFS) — это облачная распределенная файловая система и хранилище объектов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cubefs.io/",
+        "repository_url": "https://github.com/cubeFS/cubefs",
+        "cncf_status": "graduated",
+        "original_text": "CubeFS (formerly ChubaoFS) is a cloud native distributed file system and object store",
+        "fact_source": "https://cubefs.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CubeFS",
+            "homepage_url": "https://cubefs.io/",
+            "repository_url": "https://github.com/cubeFS/cubefs"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "storage",
+          "category": "AI Native Infra",
+          "subcategory": "Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "curvine",
+      "source_name": "Curvine",
+      "current": {
+        "display_name": "Curvine",
+        "homepage_url": "https://curvineio.github.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Curvine — это высокопроизводительная распределенная многоуровневая система кэширования, написанная на Rust (память/SSD/HDD), обеспечивающая доступ POSIX (FUSE), S3 и HDFS к облачному объектному хранилищу с интеграцией Kubernetes CSI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://curvineio.github.io/",
+        "repository_url": "https://github.com/CurvineIO/curvine",
+        "cncf_status": "sandbox",
+        "original_text": "Curvine is a high-performance distributed multi-tier caching system written in Rust (memory/SSD/HDD), providing POSIX (FUSE), S3, and HDFS access to cloud object storage, with Kubernetes CSI integration.",
+        "fact_source": "https://curvineio.github.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Curvine",
+            "homepage_url": "https://curvineio.github.io/",
+            "repository_url": "https://github.com/CurvineIO/curvine"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "datacore-puls8",
+      "source_name": "DataCore Puls8",
+      "current": {
+        "display_name": "DataCore Puls8",
+        "homepage_url": "https://www.datacore.com/products/puls8/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "DataCore Puls8 предоставляет Kubernetes необходимое хранилище корпоративного уровня — быстрое, отказоустойчивое и полностью контейнерное. Это гарантирует, что рабочие нагрузки с отслеживанием состояния остаются постоянными, защищенными и готовыми к работе в любой среде.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.datacore.com/products/puls8/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "DataCore Puls8 gives Kubernetes the enterprise-grade storage it needs – fast, resilient, and fully container-native. It ensures stateful workloads stay persistent, protected, and production-ready across any environment.",
+        "fact_source": "https://www.datacore.com/products/puls8/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DataCore Puls8",
+            "homepage_url": "https://www.datacore.com/products/puls8/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "datenlord",
+      "source_name": "DatenLord",
+      "current": {
+        "display_name": "DatenLord",
+        "homepage_url": "https://datenlord.github.io/",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "DatenLord — это облачная распределенная платформа хранения данных, призванная удовлетворить критически важные потребности в хранении данных для облачных приложений нового поколения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://datenlord.github.io/",
+        "repository_url": "https://github.com/datenlord/datenlord",
+        "cncf_status": null,
+        "original_text": "DatenLord is a cloud-native distributed storage platform, aiming to meet the performance-critical storage needs from next-generation cloud-native applications.",
+        "fact_source": "https://datenlord.github.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DatenLord",
+            "homepage_url": "https://datenlord.github.io/",
+            "repository_url": "https://github.com/datenlord/datenlord"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "datera",
+      "source_name": "Datera",
+      "current": {
+        "display_name": "Datera",
+        "homepage_url": "https://datera.io/",
+        "type": "программно определяемая система блочного хранения",
+        "summary_ru": "Datera предоставляет масштабируемые блочные тома для виртуализированных и контейнерных сред. Политики размещения и производительности помогают распределять данные по ресурсам хранения и обслуживать динамические рабочие нагрузки.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://datera.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://datera.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Datera",
+            "homepage_url": "https://datera.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dell-emc",
+      "source_name": "Dell EMC",
+      "current": {
+        "display_name": "Dell EMC",
+        "homepage_url": "https://www.dell.com/en-us/dt/storage/data-storage.htm",
+        "type": "система хранения данных для облачных и контейнерных сред",
+        "summary_ru": "Хранилище данных, которое поможет вам перейти от идей к инновациям.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.dell.com/en-us/dt/storage/data-storage.htm",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Data storage that takes you from insights to innovation.",
+        "fact_source": "https://www.dell.com/en-us/dt/storage/data-storage.htm",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dell EMC",
+            "homepage_url": "https://www.dell.com/en-us/dt/storage/data-storage.htm",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "diamanti",
+      "source_name": "Diamanti",
+      "current": {
+        "display_name": "Diamanti",
+        "homepage_url": "https://diamanti.com/",
+        "type": "платформа хранения и данных для Kubernetes",
+        "summary_ru": "Diamanti связывает контейнерные рабочие нагрузки с ресурсами хранения и сетевой инфраструктурой. Решение предназначено для предоставления постоянных томов и предсказуемого доступа к данным в кластерах Kubernetes.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://diamanti.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://diamanti.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Diamanti",
+            "homepage_url": "https://diamanti.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "drivescale",
+      "source_name": "DriveScale",
+      "current": {
+        "display_name": "DriveScale",
+        "homepage_url": "https://www.linkedin.com/company/drivescale-inc-/",
+        "type": "платформа компонуемой инфраструктуры и хранения",
+        "summary_ru": "DriveScale программно связывает вычислительные узлы с дисковыми ресурсами и позволяет перераспределять их между рабочими нагрузками. Такой подход помогает формировать аппаратные конфигурации под требования кластеров данных и контейнеров.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.linkedin.com/company/drivescale-inc-/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.linkedin.com/company/drivescale-inc-/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DriveScale",
+            "homepage_url": "https://www.linkedin.com/company/drivescale-inc-/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Storage",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

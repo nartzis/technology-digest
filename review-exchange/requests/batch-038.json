@@ -1,0 +1,1188 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-038",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "honeycomb",
+    "huatuo",
+    "hubble",
+    "humio",
+    "icinga",
+    "influxdata",
+    "inspektor-gadget",
+    "instana",
+    "irondb",
+    "jaeger",
+    "k8sgpt",
+    "keep",
+    "kepler",
+    "kiali",
+    "kloudfuse-member",
+    "kubereport",
+    "kuberhealthy",
+    "kubeskoop",
+    "kubetail",
+    "kunobi",
+    "last9",
+    "lightrun",
+    "lightstep",
+    "lindb",
+    "loggie",
+    "logging-operator-kube-logging",
+    "loggly",
+    "logicmonitor",
+    "logiq",
+    "logz-io"
+  ],
+  "cards": [
+    {
+      "id": "honeycomb",
+      "source_name": "Honeycomb",
+      "current": {
+        "display_name": "Honeycomb",
+        "homepage_url": "https://www.honeycomb.io/",
+        "type": "платформа наблюдаемости на основе событий и трассировок",
+        "summary_ru": "Honeycomb принимает структурированные события и распределённые трассировки для интерактивного анализа работы системы. Он позволяет разрезать телеметрию по множеству атрибутов и находить редкие сочетания условий, при которых возникают ошибки или задержки.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.honeycomb.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.honeycomb.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Honeycomb",
+            "homepage_url": "https://www.honeycomb.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "huatuo",
+      "source_name": "HUATUO",
+      "current": {
+        "display_name": "HUATUO",
+        "homepage_url": "https://huatuo.tech",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Анализ на уровне ядра, мгновенная наблюдаемость, автоматическая трассировка, непрерывное профилирование для облачной инфраструктуры и инфраструктуры искусственного интеллекта с использованием eBPF.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://huatuo.tech",
+        "repository_url": "https://github.com/ccfos/huatuo",
+        "cncf_status": null,
+        "original_text": "Kernel-wide Insight, Instant Observability, AutoTracing, Continuous Profiling for cloud-native and AI infrastructure using eBPF.",
+        "fact_source": "https://huatuo.tech",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "HUATUO",
+            "homepage_url": "https://huatuo.tech",
+            "repository_url": "https://github.com/ccfos/huatuo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hubble",
+      "source_name": "Hubble",
+      "current": {
+        "display_name": "Hubble",
+        "homepage_url": "https://github.com/cilium/hubble",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Hubble — наблюдение за сетью, сервисами и безопасностью для Kubernetes с использованием eBPF",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/cilium/hubble",
+        "repository_url": "https://github.com/cilium/hubble",
+        "cncf_status": null,
+        "original_text": "Hubble - Network, Service & Security Observability for Kubernetes using eBPF",
+        "fact_source": "https://github.com/cilium/hubble",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hubble",
+            "homepage_url": "https://github.com/cilium/hubble",
+            "repository_url": "https://github.com/cilium/hubble"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "humio",
+      "source_name": "Humio",
+      "current": {
+        "display_name": "Humio",
+        "homepage_url": "https://www.humio.com/",
+        "type": "платформа сбора и анализа журналов",
+        "summary_ru": "Humio предназначен для потокового приёма, поиска и визуализации больших объёмов журналов. Система помогает исследовать события приложений и инфраструктуры почти в реальном времени и строить оповещения по результатам запросов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.humio.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.humio.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Humio",
+            "homepage_url": "https://www.humio.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "icinga",
+      "source_name": "Icinga",
+      "current": {
+        "display_name": "Icinga",
+        "homepage_url": "https://icinga.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Ядро нашей платформы мониторинга с мощным языком конфигурации и REST API.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://icinga.com/",
+        "repository_url": "https://github.com/Icinga/icinga2",
+        "cncf_status": null,
+        "original_text": "The core of our monitoring platform with a powerful configuration language and REST API.",
+        "fact_source": "https://github.com/Icinga/icinga2",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Icinga",
+            "homepage_url": "https://icinga.com/",
+            "repository_url": "https://github.com/Icinga/icinga2"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "influxdata",
+      "source_name": "InfluxData",
+      "current": {
+        "display_name": "InfluxData",
+        "homepage_url": "https://www.influxdata.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Масштабируемое хранилище данных для метрик, событий и аналитики в реальном времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.influxdata.com/",
+        "repository_url": "https://github.com/influxdata/influxdb",
+        "cncf_status": null,
+        "original_text": "Scalable datastore for metrics, events, and real-time analytics",
+        "fact_source": "https://github.com/influxdata/influxdb",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "InfluxData",
+            "homepage_url": "https://www.influxdata.com/",
+            "repository_url": "https://github.com/influxdata/influxdb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "inspektor-gadget",
+      "source_name": "Inspektor Gadget",
+      "current": {
+        "display_name": "Inspektor Gadget",
+        "homepage_url": "https://inspektor-gadget.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Инструмент отладки и сбора данных eBPF с открытым исходным кодом для Kubernetes и Linux.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://inspektor-gadget.io/",
+        "repository_url": "https://github.com/inspektor-gadget/inspektor-gadget",
+        "cncf_status": "sandbox",
+        "original_text": "Open source eBPF debugging and data collection tool for Kubernetes and Linux",
+        "fact_source": "https://inspektor-gadget.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Inspektor Gadget",
+            "homepage_url": "https://inspektor-gadget.io/",
+            "repository_url": "https://github.com/inspektor-gadget/inspektor-gadget"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "instana",
+      "source_name": "Instana",
+      "current": {
+        "display_name": "Instana",
+        "homepage_url": "https://www.instana.com/",
+        "type": "платформа автоматического мониторинга приложений",
+        "summary_ru": "Instana обнаруживает компоненты приложений и инфраструктуры, собирает метрики и распределённые трассировки. Платформа строит карту зависимостей и помогает связывать изменения производительности с конкретными сервисами, запросами и ресурсами.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.instana.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.instana.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Instana",
+            "homepage_url": "https://www.instana.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "irondb",
+      "source_name": "IronDB",
+      "current": {
+        "display_name": "IronDB",
+        "homepage_url": "https://www.circonus.com",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Apica — это готовый к использованию агентский конвейер телеметрии, который сокращает затраты на наблюдение до 40%. Контролируйте свои данные, устраните разрастание инструментов и масштабируйтесь для искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.circonus.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Apica is the agentic-ready telemetry pipeline that cuts observability costs up to 40%. Control your data, eliminate tool sprawl, and scale for AI.",
+        "fact_source": "https://www.apica.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "IronDB",
+            "homepage_url": "https://www.circonus.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "jaeger",
+      "source_name": "Jaeger",
+      "current": {
+        "display_name": "Jaeger",
+        "homepage_url": "https://www.jaegertracing.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Jaeger: открытый исходный код, сквозная распределенная трассировка. Мониторинг и устранение неполадок транзакций в сложных распределенных системах",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.jaegertracing.io/",
+        "repository_url": "https://github.com/jaegertracing/jaeger",
+        "cncf_status": "graduated",
+        "original_text": "Jaeger: open source, end-to-end distributed tracing. Monitor and troubleshoot transactions in complex distributed systems",
+        "fact_source": "https://www.jaegertracing.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Jaeger",
+            "homepage_url": "https://www.jaegertracing.io/",
+            "repository_url": "https://github.com/jaegertracing/jaeger"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "k8sgpt",
+      "source_name": "K8sGPT",
+      "current": {
+        "display_name": "K8sGPT",
+        "homepage_url": "https://www.k8sgpt.ai",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Предоставление суперспособностей Kubernetes каждому",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.k8sgpt.ai",
+        "repository_url": "https://github.com/k8sgpt-ai/k8sgpt",
+        "cncf_status": "sandbox",
+        "original_text": "Giving Kubernetes Superpowers to everyone",
+        "fact_source": "https://www.k8sgpt.ai",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "K8sGPT",
+            "homepage_url": "https://www.k8sgpt.ai",
+            "repository_url": "https://github.com/k8sgpt-ai/k8sgpt"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "source_name": "Keep",
+      "current": {
+        "display_name": "Keep",
+        "homepage_url": "https://www.keephq.dev/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "AIOps (ИИ для ИТ-операций) с открытым исходным кодом и платформа управления оповещениями.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.keephq.dev/",
+        "repository_url": "https://github.com/keephq/keep",
+        "cncf_status": null,
+        "original_text": "The open-source AIOps (AI for IT operations) and alert management platform.",
+        "fact_source": "https://www.keephq.dev/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Keep",
+            "homepage_url": "https://www.keephq.dev/",
+            "repository_url": "https://github.com/keephq/keep"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kepler",
+      "source_name": "Kepler",
+      "current": {
+        "display_name": "Kepler",
+        "homepage_url": "https://sustainable-computing.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Kepler (экспортер эффективного уровня мощности на базе Kubernetes) — это экспортер Prometheus, который измеряет потребление энергии на уровне модулей и узлов, считывая аппаратные датчики, приписывая его контейнерам и предоставляя видимость того, куда уходит энергия для каждой рабочей нагрузки. Давайте сделаем так, чтобы каждый ватт имел значение.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sustainable-computing.io/",
+        "repository_url": "https://github.com/sustainable-computing-io/kepler",
+        "cncf_status": "sandbox",
+        "original_text": "Kepler (Kubernetes-based Efficient Power Level Exporter) is a Prometheus exporter that measures energy consumption at the Pod and Node level by reading hardware sensors, attributing it to containers, and giving per-workload visibility into where energy goes. Let's make every watt matter.",
+        "fact_source": "https://sustainable-computing.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kepler",
+            "homepage_url": "https://sustainable-computing.io/",
+            "repository_url": "https://github.com/sustainable-computing-io/kepler"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kiali",
+      "source_name": "Kiali",
+      "current": {
+        "display_name": "Kiali",
+        "homepage_url": "https://www.kiali.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Kiali — консоль для Istio Service Mesh. Начните работу с Kiali. Просматривайте последние публикации в блогах и видеоролики.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kiali.io/",
+        "repository_url": "https://github.com/kiali/kiali",
+        "cncf_status": null,
+        "original_text": "Kiali - The Console for Istio Service Mesh Get started with Kiali See latest blog posts and videos Configure, visualize, validate and troubleshoot your mesh! Kiali is a console for Istio service mesh. Kiali can be quickly installed as an Istio add-on, or trusted as a part of your production environment. See below for more about what Kiali offers, or just Get Started! Topology See your services communicate Read more Health Quickly identify issues Read more Details Examine details, logs and metrics Read more Tracing Follow requests with Jaeger Distributed Tracing Read more Validations Detect advanced misconfigurations Read more Wizards Easily configure Istio routing Read more Configuration See and edit Istio custom resource YAML Read more",
+        "fact_source": "https://kiali.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kiali",
+            "homepage_url": "https://www.kiali.io/",
+            "repository_url": "https://github.com/kiali/kiali"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kloudfuse-member",
+      "source_name": "Kloudfuse (member)",
+      "current": {
+        "display_name": "Kloudfuse (member)",
+        "homepage_url": "https://www.kloudfuse.com/",
+        "type": "платформа наблюдаемости и анализа телеметрии",
+        "summary_ru": "Kloudfuse объединяет метрики, журналы, трассировки и события в среде наблюдения за распределёнными системами. Платформа помогает выполнять поиск и аналитику по телеметрии, строить панели и расследовать инциденты.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.kloudfuse.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.kloudfuse.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kloudfuse (member)",
+            "homepage_url": "https://www.kloudfuse.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubereport",
+      "source_name": "KubeReport",
+      "current": {
+        "display_name": "KubeReport",
+        "homepage_url": "https://kubesuite.org/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "KubeReport — это инструмент с открытым исходным кодом, который генерирует подробные отчеты о кластере Kubernetes в форматах PDF и CSV, предоставляя информацию об использовании ресурсов, состоянии рабочей нагрузки и работоспособности кластера для упрощения аудита и устранения неполадок.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubesuite.org/",
+        "repository_url": "https://github.com/kubesuiteorg/kubereport",
+        "cncf_status": null,
+        "original_text": "KubeReport is an open-source tool that generates detailed Kubernetes cluster reports in PDF and CSV formats, providing insights into  resource utilization, workload status, and cluster health for easier auditing and troubleshooting.",
+        "fact_source": "https://kubesuite.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeReport",
+            "homepage_url": "https://kubesuite.org/",
+            "repository_url": "https://github.com/kubesuiteorg/kubereport"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kuberhealthy",
+      "source_name": "Kuberhealthy",
+      "current": {
+        "display_name": "Kuberhealthy",
+        "homepage_url": "https://github.com/kuberhealthy/kuberhealthy",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Оператор Kubernetes для запуска синтетических проверок в виде модулей. Прекрасно работает с Прометеем!",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/kuberhealthy/kuberhealthy",
+        "repository_url": "https://github.com/kuberhealthy/kuberhealthy",
+        "cncf_status": "sandbox",
+        "original_text": "A Kubernetes operator for running synthetic checks as pods. Works great with Prometheus!",
+        "fact_source": "https://github.com/kuberhealthy/kuberhealthy",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kuberhealthy",
+            "homepage_url": "https://github.com/kuberhealthy/kuberhealthy",
+            "repository_url": "https://github.com/kuberhealthy/kuberhealthy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeskoop",
+      "source_name": "KubeSkoop",
+      "current": {
+        "display_name": "KubeSkoop",
+        "homepage_url": "https://kubeskoop.io",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "KubeSkoop — это пакет мониторинга и диагностики сети для Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubeskoop.io",
+        "repository_url": "https://github.com/alibaba/kubeskoop",
+        "cncf_status": null,
+        "original_text": "KubeSkoop is a network monitoring & diagnosis suite for Kubernetes.",
+        "fact_source": "https://kubeskoop.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeSkoop",
+            "homepage_url": "https://kubeskoop.io",
+            "repository_url": "https://github.com/alibaba/kubeskoop"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubetail",
+      "source_name": "Kubetail",
+      "current": {
+        "display_name": "Kubetail",
+        "homepage_url": "https://www.kubetail.com",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Панель ведения журналов в реальном времени для Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubetail.com",
+        "repository_url": "https://github.com/kubetail-org/kubetail",
+        "cncf_status": null,
+        "original_text": "Real-time logging dashboard for Kubernetes",
+        "fact_source": "https://www.kubetail.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubetail",
+            "homepage_url": "https://www.kubetail.com",
+            "repository_url": "https://github.com/kubetail-org/kubetail"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kunobi",
+      "source_name": "Kunobi",
+      "current": {
+        "display_name": "Kunobi",
+        "homepage_url": "https://kunobi.ninja",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Kunobi — это настольное приложение для управления Kubernetes, созданное на основе Tauri/Rust, которое обеспечивает управление несколькими кластерами, мониторинг ресурсов в реальном времени и встроенный сервер MCP для операций с помощью искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kunobi.ninja",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Kunobi is a desktop Kubernetes management app built with Tauri/Rust, featuring multi-cluster management, real-time resource monitoring, and a built-in MCP server for AI-assisted operations.",
+        "fact_source": "https://kunobi.ninja",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kunobi",
+            "homepage_url": "https://kunobi.ninja",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "last9",
+      "source_name": "Last9",
+      "current": {
+        "display_name": "Last9",
+        "homepage_url": "https://last9.io",
+        "type": "платформа управления телеметрией и наблюдаемостью",
+        "summary_ru": "Last9 помогает собирать и анализировать метрики, журналы и трассировки распределённых приложений. Особое внимание уделяется работе с данными высокой кардинальности и контролю объёма телеметрии при сохранении полезного контекста.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://last9.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://last9.io",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Last9",
+            "homepage_url": "https://last9.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lightrun",
+      "source_name": "Lightrun",
+      "current": {
+        "display_name": "Lightrun",
+        "homepage_url": "https://www.lightrun.com/",
+        "type": "инструмент динамической диагностики работающих приложений",
+        "summary_ru": "Lightrun позволяет добавлять журнальные записи, снимки состояния и метрики в работающее приложение без нового развёртывания. Это помогает исследовать трудновоспроизводимые проблемы в реальной среде с контролем условий и объёма диагностических данных.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.lightrun.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.lightrun.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Lightrun",
+            "homepage_url": "https://www.lightrun.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lightstep",
+      "source_name": "LightStep",
+      "current": {
+        "display_name": "LightStep",
+        "homepage_url": "https://lightstep.com/",
+        "type": "платформа распределённой трассировки и наблюдаемости",
+        "summary_ru": "LightStep анализирует путь запросов через распределённые сервисы и связывает задержки с конкретными операциями и зависимостями. Метрики и трассировки помогают обнаруживать регрессии и исследовать причины изменения поведения системы.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://lightstep.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://lightstep.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LightStep",
+            "homepage_url": "https://lightstep.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lindb",
+      "source_name": "LinDB",
+      "current": {
+        "display_name": "LinDB",
+        "homepage_url": "https://www.lindb.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "LinDB — это масштабируемая, высокопроизводительная и доступная распределенная база данных временных рядов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.lindb.io/",
+        "repository_url": "https://github.com/lindb/lindb",
+        "cncf_status": null,
+        "original_text": "LinDB is a scalable, high performance, high availability distributed time series database.",
+        "fact_source": "https://www.lindb.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LinDB",
+            "homepage_url": "https://www.lindb.io/",
+            "repository_url": "https://github.com/lindb/lindb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "loggie",
+      "source_name": "Loggie",
+      "current": {
+        "display_name": "Loggie",
+        "homepage_url": "https://github.com/loggie-io/loggie",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Loggie — это легкий, высокопроизводительный облачный агент и агрегатор сбора журналов на основе Golang.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/loggie-io/loggie",
+        "repository_url": "https://github.com/loggie-io/loggie",
+        "cncf_status": null,
+        "original_text": "Loggie is a lightweight, high-performance, cloud-native log collection agent and aggregator based on Golang.",
+        "fact_source": "https://github.com/loggie-io/loggie",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Loggie",
+            "homepage_url": "https://github.com/loggie-io/loggie",
+            "repository_url": "https://github.com/loggie-io/loggie"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "logging-operator-kube-logging",
+      "source_name": "Logging Operator (Kube Logging)",
+      "current": {
+        "display_name": "Logging Operator (Kube Logging)",
+        "homepage_url": "https://kube-logging.dev/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Оператор журналирования для Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kube-logging.dev/",
+        "repository_url": "https://github.com/kube-logging/logging-operator",
+        "cncf_status": "sandbox",
+        "original_text": "Logging operator for Kubernetes",
+        "fact_source": "https://kube-logging.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Logging Operator (Kube Logging)",
+            "homepage_url": "https://kube-logging.dev/",
+            "repository_url": "https://github.com/kube-logging/logging-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "loggly",
+      "source_name": "Loggly",
+      "current": {
+        "display_name": "Loggly",
+        "homepage_url": "https://www.loggly.com/",
+        "type": "облачный сервис управления журналами",
+        "summary_ru": "Loggly собирает журналы приложений и инфраструктуры и предоставляет централизованный поиск, анализ и визуализацию. Сервис используется для расследования ошибок и наблюдения за событиями без развёртывания собственного кластера хранения журналов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.loggly.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.loggly.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Loggly",
+            "homepage_url": "https://www.loggly.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "logicmonitor",
+      "source_name": "LogicMonitor",
+      "current": {
+        "display_name": "LogicMonitor",
+        "homepage_url": "https://www.logicmonitor.com/",
+        "type": "платформа мониторинга инфраструктуры и облачных ресурсов",
+        "summary_ru": "LogicMonitor автоматически обнаруживает устройства, сервисы и облачные ресурсы и собирает показатели их состояния. Панели и оповещения помогают отслеживать доступность, производительность и зависимости гибридной инфраструктуры.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.logicmonitor.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.logicmonitor.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LogicMonitor",
+            "homepage_url": "https://www.logicmonitor.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "logiq",
+      "source_name": "Logiq",
+      "current": {
+        "display_name": "Logiq",
+        "homepage_url": "https://logiq.ai/",
+        "type": "платформа анализа журналов и наблюдаемости",
+        "summary_ru": "LOGIQ объединяет приём, хранение и поиск машинных данных для наблюдения за приложениями и инфраструктурой. Платформа предоставляет запросы, панели и оповещения по журналам и событиям.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://logiq.ai/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://logiq.ai/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Logiq",
+            "homepage_url": "https://logiq.ai/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "logz-io",
+      "source_name": "Logz.io",
+      "current": {
+        "display_name": "Logz.io",
+        "homepage_url": "https://logz.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Перестаньте гоняться за оповещениями. Платформа наблюдения Logz.io на базе искусственного интеллекта объединяет журналы, метрики и трассировки для сокращения времени восстановления, автоматизации анализа первопричин и предупреждения проблем до того, как они повлияют на пользователей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://logz.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Stop chasing alerts. Logz.io's AI-powered observability platform unifies logs, metrics, and traces to cut MTTR, automate root cause analysis, and get ahead of issues before they impact users.",
+        "fact_source": "https://logz.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Logz.io",
+            "homepage_url": "https://logz.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

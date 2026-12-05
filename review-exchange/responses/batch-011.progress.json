@@ -1,0 +1,770 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-011",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T06:32:09.494279+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "portabase",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система резервного копирования баз данных и томов",
+      "proposed_summary_ru": "Portabase автоматизирует резервное копирование и восстановление баз данных, файлов и томов Docker. Команда управляет этими операциями через общую панель.",
+      "evidence": [
+        {
+          "url": "https://github.com/Portabase/portabase",
+          "quote": "Database backup & restore tool for PostgreSQL, MySQL",
+          "supports": "Резервное копирование прикладных данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Резервное копирование прикладных данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "portworx",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа хранения и защиты данных Kubernetes",
+      "proposed_summary_ru": "Portworx предоставляет приложениям Kubernetes постоянное хранилище. Средства резервного копирования и аварийного восстановления позволяют защитить данные и восстановить их после сбоя.",
+      "evidence": [
+        {
+          "url": "https://portworx.com/",
+          "quote": "Kubernetes Disaster Recovery",
+          "supports": "Постоянные тома и операции защиты данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Постоянные тома и операции защиты данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pure-storage",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "портфель систем хранения данных",
+      "proposed_summary_ru": "Pure Storage предлагает системы хранения FlashArray и FlashBlade, а также решения для контейнерных сред. В архитектуре эти продукты обеспечивают размещение и доступ к постоянным данным.",
+      "evidence": [
+        {
+          "url": "https://www.purestorage.com/products.html",
+          "quote": "Enterprise File Storage Services",
+          "supports": "Запись обозначает портфель поставщика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запись обозначает портфель поставщика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "qingstor",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "линейка систем хранения данных QingCloud",
+      "proposed_summary_ru": "QingStor — семейство систем хранения QingCloud, в которое входит объектное хранилище. Приложения используют его как отдельный уровень для размещения данных.",
+      "evidence": [
+        {
+          "url": "https://www.qingcloud.com/products/qingstor/",
+          "quote": "对象存储",
+          "supports": "Портфель систем хранения, включая объектный сервис."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Портфель систем хранения, включая объектный сервис."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "qumulo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа распределённого файлового хранения",
+      "proposed_summary_ru": "Qumulo предоставляет общее файловое хранилище в облачной или локальной инфраструктуре. Приложения используют его для доступа к большим наборам файлов.",
+      "evidence": [
+        {
+          "url": "https://www.qumulo.com/",
+          "quote": "A unified foundation for managing file data at scale",
+          "supports": "Общий файловый доступ к данным приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Общий файловый доступ к данным приложений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "quobyte",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая параллельная файловая система",
+      "proposed_summary_ru": "Quobyte размещает файлы на нескольких узлах и предоставляет общий доступ к данным. Один набор данных доступен через файловый интерфейс и через S3.",
+      "evidence": [
+        {
+          "url": "https://www.quobyte.com/product/native-s3/",
+          "quote": "a distributed parallel file system with unified storage access",
+          "supports": "Совместный файловый и объектный доступ."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Совместный файловый и объектный доступ."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "robin-systems",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система постоянного хранения для Kubernetes",
+      "proposed_summary_ru": "Robin Cloud Native Storage предоставляет хранилище для приложений Kubernetes с учётом их состава. Rakuten Symphony объявила о соглашении о приобретении Robin.io в 2022 году.",
+      "evidence": [
+        {
+          "url": "https://symphony.rakuten.com/newsroom/rakuten-symphony-agrees-to-acquire-leading-us-based-cloud-technology-company-robin-io-to-deliver-highly-integrated-telco-cloud-for-mobile",
+          "quote": "application-aware storage solution that has been built from the ground-up for Kubernetes.",
+          "supports": "Продукт Robin CNS обеспечивает хранение данных приложений. Источник идентифицирует его отдельно от других продуктов Robin.io."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Продукт Robin CNS обеспечивает хранение данных приложений. Источник идентифицирует его отдельно от других продуктов Robin.io."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "rook",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор управления хранилищем Ceph в Kubernetes",
+      "proposed_summary_ru": "Rook развёртывает и сопровождает кластер Ceph с помощью ресурсов Kubernetes. Ceph обслуживает данные, а оператор управляет конфигурацией и жизненным циклом хранилища.",
+      "evidence": [
+        {
+          "url": "https://github.com/rook/rook",
+          "quote": "Rook automates deployment and management of Ceph",
+          "supports": "Оркестрация распределённого хранилища в кластере."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оркестрация распределённого хранилища в кластере."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sandstone",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт https://www.szsandstone.com и вариант адреса с завершающей косой чертой не дали доступного описания продукта. Карточка обозначает компанию и не позволяет установить конкретный инструмент."
+        }
+      ],
+      "comment": "Сайт https://www.szsandstone.com и вариант адреса с завершающей косой чертой не дали доступного описания продукта. Карточка обозначает компанию и не позволяет установить конкретный инструмент."
+    },
+    {
+      "id": "sangfor-eds",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая система хранения данных",
+      "proposed_summary_ru": "Sangfor EDS объединяет ресурсы хранения в распределённую систему. Она служит инфраструктурным уровнем для размещения постоянных данных приложений.",
+      "evidence": [
+        {
+          "url": "https://www.sangfor.com/sites/default/files/2026-01/sangfor-astor-hybrid-flash-brochure.pdf",
+          "quote": "Sangfor Enterprise Distributed Storage is a storage solution",
+          "supports": "Рубрика относится к продукту Enterprise Distributed Storage."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Рубрика относится к продукту Enterprise Distributed Storage."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "scaleflash",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт https://www.scaleflash.com не дал проверяемого описания конкретной системы хранения. Утверждение о поставщике не подтверждает собственный тип и функции продукта."
+        }
+      ],
+      "comment": "Сайт https://www.scaleflash.com не дал проверяемого описания конкретной системы хранения. Утверждение о поставщике не подтверждает собственный тип и функции продукта."
+    },
+    {
+      "id": "scality-ring",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённое объектное хранилище",
+      "proposed_summary_ru": "Scality RING хранит объекты на нескольких узлах. Сервисы используют его как отдельный слой хранения для облачных и корпоративных данных.",
+      "evidence": [
+        {
+          "url": "https://www.scality.com/products/ring/",
+          "quote": "Scality RING is distributed object storage",
+          "supports": "Объектное хранение прикладных данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Объектное хранение прикладных данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "simplyblock",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "программно-определяемое блочное хранилище",
+      "proposed_summary_ru": "simplyblock предоставляет блочные тома из распределённого хранилища. В Kubernetes приложение запрашивает том через драйвер CSI и настроенный класс хранения.",
+      "evidence": [
+        {
+          "url": "https://simplyblock.io/",
+          "quote": "software-defined block storage",
+          "supports": "Постоянные блочные тома для контейнерных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Постоянные блочные тома для контейнерных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "soda-foundation",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API интеграции систем хранения",
+      "proposed_summary_ru": "Модуль SODA Terra API связывает системы хранения с платформами Kubernetes, OpenStack и VMware. Он предоставляет программный интерфейс управления хранилищем.",
+      "evidence": [
+        {
+          "url": "https://github.com/sodafoundation/api",
+          "quote": "an open source implementation of SODA API connecting storage to platforms like Kubernetes, OpenStack, and VMware",
+          "supports": "Исходная ссылка ведёт на изображение. Репозиторий идентифицирует модуль Terra API, который интегрирует хранилище с платформами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Исходная ссылка ведёт на изображение. Репозиторий идентифицирует модуль Terra API, который интегрирует хранилище с платформами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stash-by-appscode",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система резервного копирования приложений Kubernetes",
+      "proposed_summary_ru": "Stash создаёт резервные копии приложений Kubernetes и их постоянных данных. Команда задаёт правила копирования и восстановления на уровне кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/stashed/stash",
+          "quote": "Backup your Kubernetes Stateful Applications",
+          "supports": "Резервное копирование и восстановление данных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Резервное копирование и восстановление данных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "storpool",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://kb.storpool.com/intro/index.html",
+          "quote": "It pools the attached storage (HDDs, SSDs or NVMe drives) of standard servers to create a single pool of shared storage.",
+          "supports": "Общий пул дисков предоставляет блочные тома клиентам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Общий пул дисков предоставляет блочные тома клиентам."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "swift",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённое объектное хранилище OpenStack",
+      "proposed_summary_ru": "OpenStack Swift хранит объекты на нескольких узлах и предоставляет к ним доступ через HTTP API. В облачной архитектуре он служит уровнем хранения файлов и других данных, передаваемых как объекты.",
+      "evidence": [
+        {
+          "url": "https://docs.openstack.org/swift/latest/",
+          "quote": "Object Storage v1 REST API Documentation",
+          "supports": "Предоставляет объектное хранение и отдельный программный интерфейс."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет объектное хранение и отдельный программный интерфейс."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "trilio",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа резервного копирования и восстановления",
+      "proposed_summary_ru": "Trilio создаёт резервные копии нагрузок Kubernetes и OpenStack и помогает восстанавливать их после сбоев. Продукты для этих платформ работают с данными и конфигурацией приложений.",
+      "evidence": [
+        {
+          "url": "https://www.trilio.io/",
+          "quote": "Kubernetes Backup and Recovery",
+          "supports": "Резервное копирование и восстановление облачных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Резервное копирование и восстановление облачных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "triton-object-storage",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "объектное хранилище Triton",
+      "proposed_summary_ru": "Triton Object Storage, или Manta, хранит данные как объекты и предоставляет доступ к ним через HTTP. Приложения используют его как отдельный слой хранения.",
+      "evidence": [
+        {
+          "url": "https://github.com/TritonDataCenter/manta",
+          "quote": "Manta is a scalable HTTP-based object store",
+          "supports": "HTTP-доступ к объектам. Репозиторий идентифицирует Manta."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "HTTP-доступ к объектам. Репозиторий идентифицирует Manta."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "velero",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/velero-io/velero",
+          "quote": "back up and restore your Kubernetes cluster resources and persistent volumes.",
+          "supports": "Резервное копирование объектов Kubernetes и постоянных томов с восстановлением в кластере."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Резервное копирование объектов Kubernetes и постоянных томов с восстановлением в кластере."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "xsky",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "портфель программно-определяемых систем хранения",
+      "proposed_summary_ru": "XSKY предлагает системы блочного, файлового и объектного хранения. Например, XEOS предоставляет объектный доступ, а XGFS обслуживает файловые данные.",
+      "evidence": [
+        {
+          "url": "https://www.xsky.com/en",
+          "quote": "XEOS",
+          "supports": "Запись обозначает портфель поставщика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запись обозначает портфель поставщика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "yrcloudfile",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступном тексте https://www.yanrongyun.com/en-us/products/yrfs не удалось подтвердить, какие именно интерфейсы и сценарии поддерживает YRCloudFile."
+        }
+      ],
+      "comment": "В доступном тексте https://www.yanrongyun.com/en-us/products/yrfs не удалось подтвердить, какие именно интерфейсы и сценарии поддерживает YRCloudFile."
+    },
+    {
+      "id": "zenko",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллер доступа к данным в нескольких хранилищах",
+      "proposed_summary_ru": "Zenko предоставляет общий интерфейс доступа к данным, размещённым в локальном или облачном хранилище. Приложения работают с единым пространством имён поверх этих систем.",
+      "evidence": [
+        {
+          "url": "https://github.com/scality/zenko",
+          "quote": "Zenko provides a unified namespace, access API, and search capabilities",
+          "supports": "Унифицирует доступ к объектным данным нескольких поставщиков."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-storage",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Унифицирует доступ к объектным данным нескольких поставщиков."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "composefs",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/containers/composefs",
+          "quote": "read-only mountable filesystem trees",
+          "supports": "Подготавливает монтируемое файловое представление образа на узле. В рубрике Container Runtime работает как компонент файлового слоя."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Подготавливает монтируемое файловое представление образа на узле. В рубрике Container Runtime работает как компонент файлового слоя."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "containerd",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/containerd/containerd",
+          "quote": "can manage the complete container lifecycle of its host system",
+          "supports": "В обоих размещениях работает на узле и управляет образами и жизненным циклом контейнеров, включая контейнеры с ИИ-нагрузками."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обоих размещениях работает на узле и управляет образами и жизненным циклом контейнеров, включая контейнеры с ИИ-нагрузками."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обоих размещениях работает на узле и управляет образами и жизненным циклом контейнеров, включая контейнеры с ИИ-нагрузками."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "cri-o",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения контейнеров для Kubernetes",
+      "proposed_summary_ru": "CRI-O принимает запросы kubelet через Container Runtime Interface и запускает OCI-контейнеры. Он работает на узле и управляет жизненным циклом контейнеров пода.",
+      "evidence": [
+        {
+          "url": "https://github.com/cri-o/cri-o",
+          "quote": "OCI Kubernetes Container Runtime daemon",
+          "supports": "В обеих рубриках отвечает за запуск контейнеров на узле, включая контейнеры с ИИ-нагрузками."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках отвечает за запуск контейнеров на узле, включая контейнеры с ИИ-нагрузками."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках отвечает за запуск контейнеров на узле, включая контейнеры с ИИ-нагрузками."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "firecracker",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "монитор микровиртуальных машин",
+      "proposed_summary_ru": "Firecracker создаёт микровиртуальные машины для изоляции нагрузок. Платформы могут запускать внутри них контейнерные или функциональные сервисы.",
+      "evidence": [
+        {
+          "url": "https://github.com/firecracker-microvm/firecracker",
+          "quote": "a virtual machine monitor (VMM) that uses the Linux Kernel Virtual Machine (KVM) to create and run microVMs.",
+          "supports": "В общем размещении изолирует нагрузки виртуализацией. В ИИ-инфраструктуре пригоден как слой изоляции выполнения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общем размещении изолирует нагрузки виртуализацией. В ИИ-инфраструктуре пригоден как слой изоляции выполнения."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общем размещении изолирует нагрузки виртуализацией. В ИИ-инфраструктуре пригоден как слой изоляции выполнения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gvisor",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/gvisor/gvisor",
+          "quote": "an application kernel that implements a",
+          "supports": "В обоих размещениях изолирует рабочие нагрузки от ядра хоста. В ИИ-инфраструктуре может служить средой изоляции процессов агентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обоих размещениях изолирует рабочие нагрузки от ядра хоста. В ИИ-инфраструктуре может служить средой изоляции процессов агентов."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обоих размещениях изолирует рабочие нагрузки от ядра хоста. В ИИ-инфраструктуре может служить средой изоляции процессов агентов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "hyperlight",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "встраиваемая библиотека изолированного выполнения кода",
+      "proposed_summary_ru": "Hyperlight позволяет приложению запускать гостевой код в микровиртуальной машине без гостевой операционной системы. Приложение вызывает функции гостя через границу виртуальной машины.",
+      "evidence": [
+        {
+          "url": "https://github.com/hyperlight-dev/hyperlight",
+          "quote": "You embed it as a library in your Rust application",
+          "supports": "Изоляция кода в среде выполнения. Библиотека встраивается в хост-приложение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Изоляция кода в среде выполнения. Библиотека встраивается в хост-приложение."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "inclavare-containers",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда запуска контейнеров в доверенных средах",
+      "proposed_summary_ru": "Inclavare Containers запускает приложения с использованием аппаратно изолированных анклавов. Этот слой предназначен для конфиденциального выполнения контейнерных нагрузок.",
+      "evidence": [
+        {
+          "url": "https://github.com/inclavare-containers/inclavare-containers",
+          "quote": "for cloud-native confidential computing and enclave runtime ecosystem.",
+          "supports": "Встроенная изоляция при запуске конфиденциальных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Встроенная изоляция при запуске конфиденциальных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

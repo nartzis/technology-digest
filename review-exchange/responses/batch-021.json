@@ -1,0 +1,756 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-021",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T10:08:19.965018+00:00",
+  "completed_at": "2026-12-04T11:04:49.843326+00:00",
+  "results": [
+    {
+      "id": "apicurio-registry",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реестр схем и контрактов API",
+      "proposed_summary_ru": "Apicurio Registry хранит версии схем данных и контрактов API. В системе обмена сообщениями производители и потребители могут использовать реестр для получения схем и проверки совместимости их версий.",
+      "evidence": [
+        {
+          "url": "https://github.com/Apicurio/apicurio-registry",
+          "quote": "An API/Schema registry - stores and retrieves APIs and Schemas.",
+          "supports": "Сопровождает схему сообщений и её изменения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сопровождает схему сообщений и её изменения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "arkflow",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок потоковой обработки данных на Rust",
+      "proposed_summary_ru": "ArkFlow принимает события из подключённых источников, пропускает их через цепочку обработчиков и передаёт результаты получателям.",
+      "evidence": [
+        {
+          "url": "https://github.com/arkflow-rs/arkflow",
+          "quote": "supports multiple input/output sources and processors",
+          "supports": "Потоковые преобразования между источниками и получателями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Потоковые преобразования между источниками и получателями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "automq",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "Kafka-совместимая платформа потоковой передачи событий",
+      "proposed_summary_ru": "AutoMQ принимает и отдаёт события через интерфейсы Kafka. Журнал событий может храниться в объектном хранилище S3 отдельно от вычислительных ресурсов брокеров.",
+      "evidence": [
+        {
+          "url": "https://github.com/AutoMQ/automq",
+          "quote": "create logs on S3 instead of a local disk",
+          "supports": "Потоковая доставка событий и внешнее хранение журнала."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Потоковая доставка событий и внешнее хранение журнала."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "azure-event-hubs",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис приёма и передачи событий",
+      "proposed_summary_ru": "Azure Event Hubs принимает потоки событий от приложений и устройств. Потребители считывают записи для дальнейшей обработки и анализа.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about",
+          "quote": "Event Hubs is built as a cloud-native broker engine",
+          "supports": "Управляемый брокер между источниками и потребителями потоков."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемый брокер между источниками и потребителями потоков."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "beam",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "модель и SDK для пакетной и потоковой обработки данных",
+      "proposed_summary_ru": "Apache Beam позволяет описывать конвейеры обработки пакетных и потоковых данных через общую модель. Описанный конвейер выполняет выбранный совместимый движок.",
+      "evidence": [
+        {
+          "url": "https://beam.apache.org/",
+          "quote": "The Unified Apache Beam Model",
+          "supports": "Задаёт конвейер потоковых преобразований и передаёт его исполнителю."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Задаёт конвейер потоковых преобразований и передаёт его исполнителю."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cdevents",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "спецификация событий CI/CD",
+      "proposed_summary_ru": "CDEvents задаёт общий формат событий сборки и доставки. Инструменты конвейера используют его для обмена сведениями о выполненных операциях.",
+      "evidence": [
+        {
+          "url": "https://cdevents.dev",
+          "quote": "to define a common language for CI/CD ecosystem events",
+          "supports": "Совместимость форматов событий между инструментами доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Совместимость форматов событий между инструментами доставки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cloudevents",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/cloudevents/spec",
+          "quote": "A specification for describing event data in a common way",
+          "supports": "Общий формат описания событий между источниками и потребителями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Общий формат описания событий между источниками и потребителями."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "clush-eduplace",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Страница https://www.clush.ai/clushworkplace не дала проверяемого описания EduPlace. Связь между названиями EduPlace и Workplace и функции платформы требуют подтверждения."
+        }
+      ],
+      "comment": "Страница https://www.clush.ai/clushworkplace не дала проверяемого описания EduPlace. Связь между названиями EduPlace и Workplace и функции платформы требуют подтверждения."
+    },
+    {
+      "id": "deepstream",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер синхронизации данных для приложений",
+      "proposed_summary_ru": "deepstream.io синхронизирует записи между клиентами, поддерживает подписку на события и удалённые вызовы. Приложения используют сервер для обмена обновлениями в реальном времени.",
+      "evidence": [
+        {
+          "url": "https://github.com/deepstreamIO/deepstream.io",
+          "quote": "deepstream has three core concepts for enabling realtime application development",
+          "supports": "Доставляет обновления и события клиентам приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Доставляет обновления и события клиентам приложения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "drasi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа обработки изменений данных",
+      "proposed_summary_ru": "Drasi отслеживает изменения в источниках данных и пересчитывает результаты непрерывных запросов. При выполнении заданных условий система запускает реакцию.",
+      "evidence": [
+        {
+          "url": "https://drasi.io/",
+          "quote": "evaluates them against your queries in real-time, and triggers reactions when conditions are met.",
+          "supports": "Обрабатывает поток изменений между источниками данных и прикладными реакциями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обрабатывает поток изменений между источниками данных и прикладными реакциями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "emqx",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "брокер сообщений MQTT",
+      "proposed_summary_ru": "EMQX принимает сообщения от MQTT-клиентов и доставляет их подписчикам по темам. Его используют для обмена данными между устройствами и приложениями.",
+      "evidence": [
+        {
+          "url": "https://github.com/emqx/emqx",
+          "quote": "MQTT broker for AI, IoT, IIoT and connected vehicles",
+          "supports": "Брокер между издателями и подписчиками MQTT."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Брокер между издателями и подписчиками MQTT."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "flink",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок распределённой обработки данных",
+      "proposed_summary_ru": "Apache Flink выполняет вычисления над непрерывными потоками событий и конечными наборами данных. Для потоков он поддерживает состояние и обработку с учётом времени событий.",
+      "evidence": [
+        {
+          "url": "https://flink.apache.org/what-is-flink/flink-architecture/",
+          "quote": "Apache Flink excels at processing unbounded and bounded data sets.",
+          "supports": "Вычислительный слой потокового конвейера. Удалить новостную ленту из карточки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Вычислительный слой потокового конвейера. Удалить новостную ленту из карточки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "fluvio",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/infinyon/fluvio",
+          "quote": "Fluvio applies wasm based stream processing and data transformations.",
+          "supports": "Хранит, передаёт и преобразует потоки записей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранит, передаёт и преобразует потоки записей."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "glassflow",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступном тексте официального репозитория https://github.com/glassflow/clickhouse-etl не удалось проверить перечисленные операции и поддерживаемые источники."
+        }
+      ],
+      "comment": "В доступном тексте официального репозитория https://github.com/glassflow/clickhouse-etl не удалось проверить перечисленные операции и поддерживаемые источники."
+    },
+    {
+      "id": "google-cloud-dataflow",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис пакетной и потоковой обработки данных",
+      "proposed_summary_ru": "Google Cloud Dataflow выполняет конвейеры Apache Beam. Сервис выделяет рабочие машины для обработки потоков или пакетов данных и управляет ими в течение задания.",
+      "evidence": [
+        {
+          "url": "https://docs.cloud.google.com/dataflow/docs/overview",
+          "quote": "Dataflow is a fully managed service.",
+          "supports": "Управляемый исполнитель конвейера обработки данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемый исполнитель конвейера обработки данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubemq",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubemq-io/kubemq-community",
+          "quote": "KubeMQ is a Kubernetes native message queue broker",
+          "supports": "Брокер связывает производителей и потребителей сообщений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Брокер связывает производителей и потребителей сообщений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "lightbend",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа разработки распределённых приложений",
+      "proposed_summary_ru": "Lightbend работает под именем Akka. Платформа Akka предоставляет средства для разработки и запуска распределённых приложений, в том числе приложений, реагирующих на события.",
+      "evidence": [
+        {
+          "url": "https://akka.io/",
+          "quote": "Lightbend, Inc. dba Akka.",
+          "supports": "Размещение относится к программной платформе для событийных приложений. Lightbend — имя компании."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Размещение относится к программной платформе для событийных приложений. Lightbend — имя компании."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "memphis",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "брокер сообщений и потоков данных",
+      "proposed_summary_ru": "Memphis принимает сообщения от производителей и доставляет их потребителям через потоковые каналы. Его размещают между сервисами для асинхронного обмена данными.",
+      "evidence": [
+        {
+          "url": "https://github.com/memphisdev/memphis",
+          "quote": "Production-ready message broker in under 3 minutes",
+          "supports": "Брокер между источниками и потребителями данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Брокер между источниками и потребителями данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nats",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система обмена сообщениями",
+      "proposed_summary_ru": "NATS передаёт сообщения между приложениями по именованным темам. Подсистема JetStream добавляет сохранение и повторное чтение сообщений.",
+      "evidence": [
+        {
+          "url": "https://github.com/nats-io/nats-server",
+          "quote": "the cloud and edge native messaging system",
+          "supports": "Асинхронная связь между распределёнными приложениями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Асинхронная связь между распределёнными приложениями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "numaflow",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок потоковой обработки для Kubernetes",
+      "proposed_summary_ru": "Numaflow соединяет источники, обработчики и получателей в конвейеры, работающие в Kubernetes. Компоненты конвейера масштабируются независимо по мере изменения нагрузки.",
+      "evidence": [
+        {
+          "url": "https://github.com/numaproj/numaflow",
+          "quote": "A Kubernetes-native, serverless platform for stream processing or real-time data processing.",
+          "supports": "В потоковой рубрике преобразует события, в архитектуре данных связывает источники с обработчиками и получателями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В потоковой рубрике преобразует события, в архитектуре данных связывает источники с обработчиками и получателями."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В потоковой рубрике преобразует события, в архитектуре данных связывает источники с обработчиками и получателями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "olake",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система репликации данных в озеро данных",
+      "proposed_summary_ru": "OLake Go копирует данные из баз и потоковых источников в таблицы Iceberg или файлы Parquet. Сопровождение таблиц вынесено в отдельный компонент OLake Fusion.",
+      "evidence": [
+        {
+          "url": "https://github.com/datazip-inc/olake",
+          "quote": "replication from databases, Kafka and S3 to Apache Iceberg and Parquet",
+          "supports": "Переносит данные из операционных систем в аналитическое хранилище."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Переносит данные из операционных систем в аналитическое хранилище."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openmessaging",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "стандарт интерфейсов обмена сообщениями",
+      "proposed_summary_ru": "OpenMessaging описывает общие интерфейсы распределённого обмена сообщениями и потоками. Приложения и поставщики брокеров могут использовать их для совместимой интеграции.",
+      "evidence": [
+        {
+          "url": "https://github.com/openmessaging/openmessaging-java",
+          "quote": "A vendor-neutral open standard for distributed messaging and streaming",
+          "supports": "Стандартизирует взаимодействие приложений с системами обмена сообщениями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Стандартизирует взаимодействие приложений с системами обмена сообщениями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pachyderm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система конвейеров обработки и версионирования данных",
+      "proposed_summary_ru": "Pachyderm выполняет многоэтапные преобразования данных и сохраняет версии наборов и сведения об их происхождении. Команды используют эти записи для воспроизведения конвейеров.",
+      "evidence": [
+        {
+          "url": "https://github.com/pachyderm/pachyderm",
+          "quote": "parallelized processing of multi-stage, language-agnostic pipelines with data versioning and data lineage tracking.",
+          "supports": "Оркестрация преобразований и отслеживание происхождения данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Оркестрация преобразований и отслеживание происхождения данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pulsar",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://pulsar.apache.org/",
+          "quote": "an open-source, distributed messaging and streaming platform built for the cloud.",
+          "supports": "В потоковой рубрике доставляет сообщения подписчикам. В архитектуре данных передаёт события между источниками и приложениями обработки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В потоковой рубрике доставляет сообщения подписчикам. В архитектуре данных передаёт события между источниками и приложениями обработки."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В потоковой рубрике доставляет сообщения подписчикам. В архитектуре данных передаёт события между источниками и приложениями обработки."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "rabbitmq",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "брокер сообщений с поддержкой нескольких протоколов",
+      "proposed_summary_ru": "RabbitMQ принимает сообщения от приложений и передаёт их потребителям через очереди или потоки. Он позволяет сервисам обмениваться данными асинхронно.",
+      "evidence": [
+        {
+          "url": "https://github.com/rabbitmq/rabbitmq-server",
+          "quote": "multi-protocol messaging and streaming broker.",
+          "supports": "Брокер связывает производителей и потребителей сообщений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Брокер связывает производителей и потребителей сообщений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "redpanda",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "Kafka-совместимая платформа потоковой передачи событий",
+      "proposed_summary_ru": "Redpanda записывает события в темы и предоставляет их потребителям через совместимый с Kafka API. Она работает как посредник между источниками и приложениями обработки.",
+      "evidence": [
+        {
+          "url": "https://github.com/redpanda-data/redpanda",
+          "quote": "Redpanda is a streaming data platform for developers. Kafka API compatible.",
+          "supports": "Хранение и доставка потоков событий."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и доставка потоков событий."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "seatunnel",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/apache/seatunnel",
+          "quote": "Batch-Stream Integration: Easily adaptable connectors simplify data integration management.",
+          "supports": "Пакетная и потоковая передача данных через подключаемые источники и приёмники."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Пакетная и потоковая передача данных через подключаемые источники и приёмники."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "siddhi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок потоковой обработки и анализа событий",
+      "proposed_summary_ru": "Siddhi выполняет непрерывные запросы к потокам событий. Правила позволяют преобразовывать записи и выявлять заданные сочетания событий по мере поступления.",
+      "evidence": [
+        {
+          "url": "https://github.com/siddhi-io/siddhi",
+          "quote": "Stream Processing and Complex Event Processing Engine",
+          "supports": "Обработка и анализ событий в потоке."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обработка и анализ событий в потоке."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "strimzi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор операторов Apache Kafka для Kubernetes",
+      "proposed_summary_ru": "Strimzi развёртывает и сопровождает кластеры Apache Kafka в Kubernetes. Операторы применяют конфигурацию брокеров и других компонентов по декларативному описанию.",
+      "evidence": [
+        {
+          "url": "https://strimzi.io/",
+          "quote": "Use the Kafka operators to deploy and configure an Apache Kafka cluster on Kubernetes.",
+          "supports": "Управляет жизненным циклом брокеров Kafka."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет жизненным циклом брокеров Kafka."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "talend-data-streams",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://www.talend.com/resources/what-streaming-data не удалось подтвердить, что описанная функциональность относится именно к отдельному продукту Talend Data Streams и что он сейчас доступен."
+        }
+      ],
+      "comment": "В доступных материалах https://www.talend.com/resources/what-streaming-data не удалось подтвердить, что описанная функциональность относится именно к отдельному продукту Talend Data Streams и что он сейчас доступен."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scenes": 692,
+  "spoken_scenes": 602,
+  "silent_scenes": 90,
+  "silent_duration_seconds": 540.0,
+  "categories": 14,
+  "subcategories": 73,
+  "cards": 338,
+  "full_cards": 312,
+  "repeat_cards": 26,
+  "unique_cards": 312,
+  "remaining_placements": 1256,
+  "total_placements": 1594,
+  "directory_names_per_slide": 21,
+  "scene_kinds": {
+    "cover": 1,
+    "points": 3,
+    "map": 8,
+    "example": 1,
+    "section": 87,
+    "text": 91,
+    "overview": 73,
+    "product": 338,
+    "directory": 90
+  },
+  "output": "content/video-short-scenes.json"
+}

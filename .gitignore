@@ -1,9 +1,39 @@
-# В репозиторий входят только скрипты сборки и этот файл.
+# Белый список исходников, редакционного контента и текстовых результатов.
 *
 !.gitignore
+!01-*.md
+!02-*.md
+!03-*.md
+!04-*.md
+!article.md
+!article-short.md
+!narration-*.txt
+
 !scripts/
 scripts/*
 !scripts/*.py
+
+!content/
+!content/**
+
+!data/
+data/*
+!data/inventory.json
+!data/editorial.ru.json
+!data/editorial-short.ru.json
+!data/enrichment.json
+!data/translations.ru.json
+
+!reports/
+!reports/**
+!review-exchange/
+!review-exchange/**
+
+!video/
+video/*
+!video/short/
+video/short/*
+!video/short/youtube-*.txt
 
 # Секреты и локальные учётные данные не включаются даже при изменении правил выше.
 .env

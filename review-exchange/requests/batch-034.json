@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-034",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "kubeelasti",
+    "nuclio",
+    "openfaas",
+    "pipelineai",
+    "slimfaas",
+    "bucket",
+    "bucketeer",
+    "devcycle",
+    "featurehub",
+    "flagsmith",
+    "flipt",
+    "go-feature-flag",
+    "launchdarkly",
+    "openfeature",
+    "split",
+    "unleash",
+    "chaos-mesh",
+    "chaos-toolkit",
+    "chaosblade",
+    "chaoskube",
+    "chaosmeta",
+    "gremlin",
+    "krkn",
+    "kubeinvaders",
+    "litmus",
+    "powerfulseal",
+    "steadybit",
+    "akamas",
+    "bmc-helix",
+    "cast-ai"
+  ],
+  "cards": [
+    {
+      "id": "kubeelasti",
+      "source_name": "KubeElasti",
+      "current": {
+        "display_name": "KubeElasti",
+        "homepage_url": "https://kubeelasti.dev",
+        "type": "устанавливаемая serverless-платформа",
+        "summary_ru": "Автоматическое масштабирование модулей до нуля в режиме ожидания и масштабирование модулей при поступлении трафика без потери запросов. KubeElasti использует интеллектуальный прокси-сервер, который ставит входящие запросы в очередь при масштабировании целевых объектов, гарантируя отсутствие потери запросов. Он работает с существующими сервисами и развертываниями Kubernetes, не требуя внесения изменений в код.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubeelasti.dev",
+        "repository_url": "https://github.com/KubeElasti/KubeElasti",
+        "cncf_status": "sandbox",
+        "original_text": "Auto scale-to-zero pods when idle and scale up pods when traffic arrives, without losing any requests. KubeElasti uses a smart proxy that queues incoming requests while scaling up targets, ensuring no request loss. It works with existing Kubernetes services and deployments without requiring code changes.",
+        "fact_source": "https://kubeelasti.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeElasti",
+            "homepage_url": "https://kubeelasti.dev",
+            "repository_url": "https://github.com/KubeElasti/KubeElasti"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nuclio",
+      "source_name": "Nuclio",
+      "current": {
+        "display_name": "Nuclio",
+        "homepage_url": "https://nuclio.io/",
+        "type": "устанавливаемая serverless-платформа",
+        "summary_ru": "Nuclio поддерживает бессерверные функции, позволяя разработчикам сосредоточиться на создании и запуске приложений с автоматическим масштабированием, не беспокоясь об управлении серверами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nuclio.io/",
+        "repository_url": "https://github.com/nuclio/nuclio",
+        "cncf_status": null,
+        "original_text": "Nuclio powers serverless functions allowing developers to focus on building and running auto-scaling applications without worrying about managing servers.",
+        "fact_source": "https://nuclio.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nuclio",
+            "homepage_url": "https://nuclio.io/",
+            "repository_url": "https://github.com/nuclio/nuclio"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openfaas",
+      "source_name": "OpenFaaS",
+      "current": {
+        "display_name": "OpenFaaS",
+        "homepage_url": "https://www.openfaas.com",
+        "type": "устанавливаемая serverless-платформа",
+        "summary_ru": "Бессерверные функции стали проще с Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.openfaas.com",
+        "repository_url": "https://github.com/openfaas/faas",
+        "cncf_status": null,
+        "original_text": "Serverless Functions Made Simple with Kubernetes.",
+        "fact_source": "https://www.openfaas.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenFaaS",
+            "homepage_url": "https://www.openfaas.com",
+            "repository_url": "https://github.com/openfaas/faas"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pipelineai",
+      "source_name": "PipelineAI",
+      "current": {
+        "display_name": "PipelineAI",
+        "homepage_url": "https://www.datascienceonaws.com",
+        "type": "платформа конвейеров и выполнения моделей машинного обучения",
+        "summary_ru": "PipelineAI связывает подготовку моделей, конвейеры данных и публикацию сервисов машинного обучения. Платформа помогает развёртывать ML-рабочие процессы в контейнерной среде и предоставлять модели как масштабируемые вычислительные сервисы.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.datascienceonaws.com",
+        "repository_url": "https://github.com/pipelineai/pipeline",
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://github.com/pipelineai/pipeline",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "PipelineAI",
+            "homepage_url": "https://www.datascienceonaws.com",
+            "repository_url": "https://github.com/pipelineai/pipeline"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "slimfaas",
+      "source_name": "SlimFaaS",
+      "current": {
+        "display_name": "SlimFaaS",
+        "homepage_url": "https://github.com/SlimPlanet/SlimFaas",
+        "type": "устанавливаемая serverless-платформа",
+        "summary_ru": "Самая тонкая и простая функция как услуга",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/SlimPlanet/SlimFaas",
+        "repository_url": "https://github.com/SlimPlanet/SlimFaas",
+        "cncf_status": "sandbox",
+        "original_text": "The slimest and simplest Function As A Service",
+        "fact_source": "https://github.com/SlimPlanet/SlimFaas",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SlimFaaS",
+            "homepage_url": "https://github.com/SlimPlanet/SlimFaas",
+            "repository_url": "https://github.com/SlimPlanet/SlimFaas"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bucket",
+      "source_name": "Bucket",
+      "current": {
+        "display_name": "Bucket",
+        "homepage_url": "https://bucket.co",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "Маркировка функций, специально разработанная для продуктов B2B SaaS",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://bucket.co",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Feature flagging purpose-built for B2B SaaS products",
+        "fact_source": "https://bucket.co",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Bucket",
+            "homepage_url": "https://bucket.co",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bucketeer",
+      "source_name": "Bucketeer",
+      "current": {
+        "display_name": "Bucketeer",
+        "homepage_url": "https://bucketeer.io",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "Платформа управления флагами функций, созданная, чтобы помочь командам принимать более обоснованные решения, сократить время развертывания и снизить риски с помощью флагов функций.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://bucketeer.io",
+        "repository_url": "https://github.com/bucketeer-io/bucketeer",
+        "cncf_status": null,
+        "original_text": "A feature flag management platform created to help teams make better decisions, reduce deployment lead time, and release risk through feature flags.",
+        "fact_source": "https://bucketeer.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Bucketeer",
+            "homepage_url": "https://bucketeer.io",
+            "repository_url": "https://github.com/bucketeer-io/bucketeer"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "devcycle",
+      "source_name": "DevCycle",
+      "current": {
+        "display_name": "DevCycle",
+        "homepage_url": "https://devcycle.com",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "DevCycle — это первая и единственная платформа управления флагами функций OpenFeature. Создано членами правления OpenFeature. Выполняйте развертывание быстрее, снижайте риски и избегайте привязки к поставщику с помощью лучшего поставщика OpenFeature.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://devcycle.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "DevCycle is the first and only OpenFeature-native feature flag management platform. Built by OpenFeature governance board members. Deploy faster, reduce risk, and avoid vendor lock-in with the best OpenFeature provider.",
+        "fact_source": "https://devcycle.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DevCycle",
+            "homepage_url": "https://devcycle.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "featurehub",
+      "source_name": "FeatureHub",
+      "current": {
+        "display_name": "FeatureHub",
+        "homepage_url": "https://www.featurehub.io/",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "FeatureHub — это облачная платформа для флагов функций, удаленной настройки и A/B-тестирования, подходящая для мобильных, веб- и серверных приложений и доступная с различными SDK. Доступны варианты с открытым исходным кодом или SaaS с самостоятельным размещением.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.featurehub.io/",
+        "repository_url": "https://github.com/featurehub-io/featurehub",
+        "cncf_status": null,
+        "original_text": "FeatureHub is a Cloud Native Feature Flags, Remote Configuration and A/B Testing Platform suitable for mobile, web and server applications and available with the variety of SDKs. Self-hosted open source or SaaS options are available. ",
+        "fact_source": "https://www.featurehub.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "FeatureHub",
+            "homepage_url": "https://www.featurehub.io/",
+            "repository_url": "https://github.com/featurehub-io/featurehub"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flagsmith",
+      "source_name": "Flagsmith",
+      "current": {
+        "display_name": "Flagsmith",
+        "homepage_url": "https://www.flagsmith.com/",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "Flagsmith позволяет легко создавать флаги функций и управлять ими. Развертывайте, сегментируйте и оптимизируйте. Обеспечьте безопасность с помощью локального и частного облачного хостинга.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.flagsmith.com/",
+        "repository_url": "https://github.com/Flagsmith/flagsmith",
+        "cncf_status": null,
+        "original_text": "Flagsmith makes it easy to create and manage feature flags. Roll out, segment, and optimise. Stay secure with on-premise and private cloud hosting.",
+        "fact_source": "https://www.flagsmith.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Flagsmith",
+            "homepage_url": "https://www.flagsmith.com/",
+            "repository_url": "https://github.com/Flagsmith/flagsmith"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flipt",
+      "source_name": "Flipt",
+      "current": {
+        "display_name": "Flipt",
+        "homepage_url": "https://flipt.io",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "Открытый исходный код, самостоятельное размещение, в первую очередь разработчик, служба пометки функций и динамической настройки",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://flipt.io",
+        "repository_url": "https://github.com/flipt-io/flipt",
+        "cncf_status": null,
+        "original_text": "Open source, self-hosted, developer first, feature flagging and dynamic configuration service",
+        "fact_source": "https://flipt.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Flipt",
+            "homepage_url": "https://flipt.io",
+            "repository_url": "https://github.com/flipt-io/flipt"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "go-feature-flag",
+      "source_name": "GO Feature Flag",
+      "current": {
+        "display_name": "GO Feature Flag",
+        "homepage_url": "https://gofeatureflag.org",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "GO Feature Flag — это простое и легкое решение для флагов функций со 100% открытым исходным кодом. Получите полный опыт использования флагов функций с помощью OpenFeature и GO Feature Flag.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gofeatureflag.org",
+        "repository_url": "https://github.com/thomaspoignant/go-feature-flag",
+        "cncf_status": null,
+        "original_text": "GO Feature Flag is a simple and lightweight feature flag solution, 100% Open Source. Get the full feature flag experience with OpenFeature and GO Feature Flag.",
+        "fact_source": "https://gofeatureflag.org",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "GO Feature Flag",
+            "homepage_url": "https://gofeatureflag.org",
+            "repository_url": "https://github.com/thomaspoignant/go-feature-flag"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "launchdarkly",
+      "source_name": "LaunchDarkly",
+      "current": {
+        "display_name": "LaunchDarkly",
+        "homepage_url": "https://launchdarkly.com",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "LaunchDarkly помогает командам безопасно управлять кодом и агентами искусственного интеллекта в рабочей среде с помощью флагов функций, прогрессивной доставки, автоматического отката и контроля во время выполнения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://launchdarkly.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "LaunchDarkly helps teams safely manage code and AI agents in production with feature flags, progressive delivery, automated rollback, and runtime control.",
+        "fact_source": "https://launchdarkly.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LaunchDarkly",
+            "homepage_url": "https://launchdarkly.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openfeature",
+      "source_name": "OpenFeature",
+      "current": {
+        "display_name": "OpenFeature",
+        "homepage_url": "https://openfeature.dev/",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "Стандартизация маркировки функций для всех",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openfeature.dev/",
+        "repository_url": "https://github.com/open-feature/spec",
+        "cncf_status": "incubating",
+        "original_text": "Standardizing Feature Flagging for Everyone",
+        "fact_source": "https://openfeature.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenFeature",
+            "homepage_url": "https://openfeature.dev/",
+            "repository_url": "https://github.com/open-feature/spec"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "source_name": "Split",
+      "current": {
+        "display_name": "Split",
+        "homepage_url": "https://split.io",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "Флаги функций Split.io объединяют данные о критических последствиях и предупреждают вас о том, улучшают или ухудшают ситуацию изменения вашего программного обеспечения. Управление функциями и экспериментирование — это переход к более безопасной, быстрой и эффективной доставке программного обеспечения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://split.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Split.io feature flags connects critical impact data and alerts you whether your software changes are making things better or worse. Feature Management & Experimentation is a shift to safer, faster, more impactful software delivery.",
+        "fact_source": "https://www.split.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Split",
+            "homepage_url": "https://split.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "unleash",
+      "source_name": "Unleash",
+      "current": {
+        "display_name": "Unleash",
+        "homepage_url": "https://www.getunleash.io/",
+        "type": "система управления функциональными флагами и выпуском функций",
+        "summary_ru": "Платформа управления функциями с открытым исходным кодом",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.getunleash.io/",
+        "repository_url": "https://github.com/Unleash/unleash",
+        "cncf_status": null,
+        "original_text": "Open-source feature management platform",
+        "fact_source": "https://www.getunleash.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Unleash",
+            "homepage_url": "https://www.getunleash.io/",
+            "repository_url": "https://github.com/Unleash/unleash"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "category": "Observability and Analysis",
+          "subcategory": "Feature Flagging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chaos-mesh",
+      "source_name": "Chaos Mesh",
+      "current": {
+        "display_name": "Chaos Mesh",
+        "homepage_url": "https://chaos-mesh.org/",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "Платформа Chaos Engineering для Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://chaos-mesh.org/",
+        "repository_url": "https://github.com/chaos-mesh/chaos-mesh",
+        "cncf_status": "incubating",
+        "original_text": "A Chaos Engineering Platform for Kubernetes",
+        "fact_source": "https://chaos-mesh.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Chaos Mesh",
+            "homepage_url": "https://chaos-mesh.org/",
+            "repository_url": "https://github.com/chaos-mesh/chaos-mesh"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chaos-toolkit",
+      "source_name": "Chaos Toolkit",
+      "current": {
+        "display_name": "Chaos Toolkit",
+        "homepage_url": "https://chaostoolkit.org/",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "Набор инструментов Хаоса",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://chaostoolkit.org/",
+        "repository_url": "https://github.com/chaostoolkit/chaostoolkit",
+        "cncf_status": null,
+        "original_text": "Chaos Toolkit",
+        "fact_source": "https://chaostoolkit.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Chaos Toolkit",
+            "homepage_url": "https://chaostoolkit.org/",
+            "repository_url": "https://github.com/chaostoolkit/chaostoolkit"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chaosblade",
+      "source_name": "Chaosblade",
+      "current": {
+        "display_name": "Chaosblade",
+        "homepage_url": "https://chaosblade.io/",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "Простой в использовании и мощный набор инструментов для экспериментов по созданию хаоса.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://chaosblade.io/",
+        "repository_url": "https://github.com/chaosblade-io/chaosblade",
+        "cncf_status": "sandbox",
+        "original_text": "An easy to use and powerful chaos engineering experiment toolkit.",
+        "fact_source": "https://chaosblade.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Chaosblade",
+            "homepage_url": "https://chaosblade.io/",
+            "repository_url": "https://github.com/chaosblade-io/chaosblade"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chaoskube",
+      "source_name": "chaoskube",
+      "current": {
+        "display_name": "chaoskube",
+        "homepage_url": "https://github.com/linki/chaoskube",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "chaoskube периодически убивает случайные модули в вашем кластере Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/linki/chaoskube",
+        "repository_url": "https://github.com/linki/chaoskube",
+        "cncf_status": null,
+        "original_text": "chaoskube periodically kills random pods in your Kubernetes cluster.",
+        "fact_source": "https://github.com/linki/chaoskube",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "chaoskube",
+            "homepage_url": "https://github.com/linki/chaoskube",
+            "repository_url": "https://github.com/linki/chaoskube"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chaosmeta",
+      "source_name": "ChaosMeta",
+      "current": {
+        "display_name": "ChaosMeta",
+        "homepage_url": "https://chaosmeta.gitbook.io/chaosmeta-en",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "Предоставляет универсальную платформу для всего жизненного цикла обнаружения доступа, внедрения ошибок, измерения ошибок, измерения восстановления, восстановления внедрения и т. д., а также имеет встроенную богатую библиотеку внедрения ошибок для бизнеса, приложений, ресурсов и т. д., которая может быстро выявить потенциальные риски прикладной системы и проверить возможность аварийного обновления.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://chaosmeta.gitbook.io/chaosmeta-en",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Provides a one-stop drill platform for the whole life cycle of access detection, fault injection, fault measurement, recovery measurement, injection recovery, etc., and has a built-in rich risk fault injection library for business, application, resources, etc., which can quickly mine the potential risks of the application system and Check the emergency fresh-keeping ability.",
+        "fact_source": "https://chaosmeta.gitbook.io/chaosmeta-en",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ChaosMeta",
+            "homepage_url": "https://chaosmeta.gitbook.io/chaosmeta-en",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gremlin",
+      "source_name": "Gremlin",
+      "current": {
+        "display_name": "Gremlin",
+        "homepage_url": "https://www.gremlin.com/",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "Сократите время простоя, повысьте устойчивость и защитите доходы. Gremlin помогает командам увидеть, где системы выходят из строя, исправить их в первую очередь и доказать результаты.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.gremlin.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Reduce downtime, improve resilience, and protect revenue. Gremlin helps teams see where systems will fail, fix them first, and prove the results.",
+        "fact_source": "https://www.gremlin.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Gremlin",
+            "homepage_url": "https://www.gremlin.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "krkn",
+      "source_name": "Krkn",
+      "current": {
+        "display_name": "Krkn",
+        "homepage_url": "https://krkn-chaos.github.io/krkn",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "Инструмент тестирования хаоса для Kubernetes, позволяющий выявлять узкие места и повышать устойчивость и производительность в условиях сбоев.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://krkn-chaos.github.io/krkn",
+        "repository_url": "https://github.com/krkn-chaos/krkn",
+        "cncf_status": "sandbox",
+        "original_text": "Chaos testing tool for Kubernetes to identify bottlenecks and improve resilience and performance under failure conditions.",
+        "fact_source": "https://krkn-chaos.github.io/krkn",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Krkn",
+            "homepage_url": "https://krkn-chaos.github.io/krkn",
+            "repository_url": "https://github.com/krkn-chaos/krkn"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeinvaders",
+      "source_name": "Kubeinvaders",
+      "current": {
+        "display_name": "Kubeinvaders",
+        "homepage_url": "https://github.com/lucky-sideburn/kubeinvaders",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "Инструмент геймифицированного хаоса для K8s",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/lucky-sideburn/kubeinvaders",
+        "repository_url": "https://github.com/lucky-sideburn/kubeinvaders",
+        "cncf_status": null,
+        "original_text": "Gamified Chaos Engineering Tool for K8s",
+        "fact_source": "https://github.com/lucky-sideburn/kubeinvaders",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeinvaders",
+            "homepage_url": "https://github.com/lucky-sideburn/kubeinvaders",
+            "repository_url": "https://github.com/lucky-sideburn/kubeinvaders"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "litmus",
+      "source_name": "Litmus",
+      "current": {
+        "display_name": "Litmus",
+        "homepage_url": "https://litmuschaos.io/",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "Litmus — это платформа Chaos Engineering с открытым исходным кодом, которая позволяет командам выявлять слабые места и потенциальные сбои в инфраструктуре путем контролируемого проведения тестов хаоса.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://litmuschaos.io/",
+        "repository_url": "https://github.com/litmuschaos/litmus",
+        "cncf_status": "incubating",
+        "original_text": "Litmus is an open source Chaos Engineering platform that enables teams to identify weaknesses & potential outages in infrastructures by inducing chaos tests in a controlled way",
+        "fact_source": "https://litmuschaos.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Litmus",
+            "homepage_url": "https://litmuschaos.io/",
+            "repository_url": "https://github.com/litmuschaos/litmus"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "powerfulseal",
+      "source_name": "PowerfulSeal",
+      "current": {
+        "display_name": "PowerfulSeal",
+        "homepage_url": "https://github.com/powerfulseal/powerfulseal",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "Мощный инструмент тестирования кластеров Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/powerfulseal/powerfulseal",
+        "repository_url": "https://github.com/powerfulseal/powerfulseal",
+        "cncf_status": null,
+        "original_text": "A powerful testing tool for Kubernetes clusters.",
+        "fact_source": "https://github.com/powerfulseal/powerfulseal",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "PowerfulSeal",
+            "homepage_url": "https://github.com/powerfulseal/powerfulseal",
+            "repository_url": "https://github.com/powerfulseal/powerfulseal"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "steadybit",
+      "source_name": "steadybit",
+      "current": {
+        "display_name": "steadybit",
+        "homepage_url": "https://www.steadybit.com/",
+        "type": "инструмент хаос-инжиниринга и проверки устойчивости",
+        "summary_ru": "Выявляйте риски надежности на ранней стадии с помощью самого интуитивно понятного инструмента хаос-инжиниринга для команд. Создайте культуру надежности с помощью простых в проведении экспериментов с хаосом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.steadybit.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Reveal reliability risks early with the most intuitive chaos engineering tool for teams. Build a culture of reliability with easy-to-run chaos experiments.",
+        "fact_source": "https://steadybit.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "steadybit",
+            "homepage_url": "https://www.steadybit.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "category": "Observability and Analysis",
+          "subcategory": "Chaos Engineering",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "akamas",
+      "source_name": "Akamas",
+      "current": {
+        "display_name": "Akamas",
+        "homepage_url": "https://www.akamas.io/",
+        "type": "платформа автономной оптимизации производительности",
+        "summary_ru": "Akamas подбирает параметры конфигурации приложений и инфраструктуры на основании заданных целей производительности и стоимости. Платформа проводит управляемые эксперименты и помогает выбирать настройки без постоянного ручного перебора вариантов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.akamas.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.akamas.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Akamas",
+            "homepage_url": "https://www.akamas.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bmc-helix",
+      "source_name": "BMC Helix",
+      "current": {
+        "display_name": "BMC Helix",
+        "homepage_url": "https://www.bmc.com/it-solutions/bmc-helix.html",
+        "type": "платформа управления ИТ-услугами и AIOps",
+        "summary_ru": "BMC Helix объединяет данные об инфраструктуре, событиях и ИТ-услугах для автоматизации эксплуатации. Возможности AIOps помогают связывать события, анализировать причины проблем и оптимизировать обслуживание систем.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.bmc.com/it-solutions/bmc-helix.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.bmc.com/it-solutions/bmc-helix.html",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "BMC Helix",
+            "homepage_url": "https://www.bmc.com/it-solutions/bmc-helix.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cast-ai",
+      "source_name": "cast.ai",
+      "current": {
+        "display_name": "cast.ai",
+        "homepage_url": "https://cast.ai/",
+        "type": "платформа автоматизации и оптимизации Kubernetes",
+        "summary_ru": "CAST AI анализирует потребности рабочих нагрузок Kubernetes и автоматизирует подбор и масштабирование облачных ресурсов. Основная задача — поддерживать требуемую производительность, уменьшая простой ресурсов и стоимость кластера.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://cast.ai/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://cast.ai/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "cast.ai",
+            "homepage_url": "https://cast.ai/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "category": "Observability and Analysis",
+          "subcategory": "Continuous Optimization",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

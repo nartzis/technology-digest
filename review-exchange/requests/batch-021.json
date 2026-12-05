@@ -1,0 +1,1195 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-021",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "apicurio-registry",
+    "arkflow",
+    "automq",
+    "azure-event-hubs",
+    "beam",
+    "cdevents",
+    "cloudevents",
+    "clush-eduplace",
+    "deepstream",
+    "drasi",
+    "emqx",
+    "flink",
+    "fluvio",
+    "glassflow",
+    "google-cloud-dataflow",
+    "kubemq",
+    "lightbend",
+    "memphis",
+    "nats",
+    "numaflow",
+    "olake",
+    "openmessaging",
+    "pachyderm",
+    "pulsar",
+    "rabbitmq",
+    "redpanda",
+    "seatunnel",
+    "siddhi",
+    "strimzi",
+    "talend-data-streams"
+  ],
+  "cards": [
+    {
+      "id": "apicurio-registry",
+      "source_name": "Apicurio Registry",
+      "current": {
+        "display_name": "Apicurio Registry",
+        "homepage_url": "https://www.apicur.io",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Apicurio Registry — это реестр с открытым исходным кодом для артефактов API и схем (OpenAPI, AsyncAPI, Avro, Protobuf, JSON Schema, GraphQL и т. д.) и артефактов агентов ИИ (карты агентов A2A, определения инструментов MCP, шаблоны подсказок, схемы моделей) с неизменяемым управлением версиями, правилами достоверности и совместимости, контролем доступа на основе ролей и обнаружением на основе стандартов через каталог AI и общеизвестные конечные точки ARD.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.apicur.io",
+        "repository_url": "https://github.com/Apicurio/apicurio-registry",
+        "cncf_status": "sandbox",
+        "original_text": "Apicurio Registry is an open-source registry for API and schema artifacts (OpenAPI, AsyncAPI, Avro, Protobuf, JSON Schema, GraphQL and more) and AI agent artifacts (A2A Agent Cards, MCP tool definitions, prompt templates, model schemas), with immutable versioning, validity and compatibility rules, role-based access control, and standards-based discovery through AI Catalog and ARD well-known endpoints.",
+        "fact_source": "https://www.apicur.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apicurio Registry",
+            "homepage_url": "https://www.apicur.io",
+            "repository_url": "https://github.com/Apicurio/apicurio-registry"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "arkflow",
+      "source_name": "ArkFlow",
+      "current": {
+        "display_name": "ArkFlow",
+        "homepage_url": "https://arkflow-rs.com/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Высокопроизводительный механизм обработки потоков Rust, обеспечивающий мощные возможности обработки потоков данных, поддерживающий несколько источников и процессоров ввода/вывода.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://arkflow-rs.com/",
+        "repository_url": "https://github.com/arkflow-rs/arkflow",
+        "cncf_status": null,
+        "original_text": "High-performance Rust stream processing engine, providing powerful data stream processing capabilities, supporting multiple input/output sources and processors.",
+        "fact_source": "https://arkflow-rs.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ArkFlow",
+            "homepage_url": "https://arkflow-rs.com/",
+            "repository_url": "https://github.com/arkflow-rs/arkflow"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "automq",
+      "source_name": "AutoMQ",
+      "current": {
+        "display_name": "AutoMQ",
+        "homepage_url": "https://www.automq.com",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "AutoMQ — это облачная версия Kafka, в которой хранилище разделено на S3. В 10 раз экономичнее. Автомасштабирование за секунды.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.automq.com",
+        "repository_url": "https://github.com/AutoMQ/automq",
+        "cncf_status": null,
+        "original_text": "AutoMQ is a cloud-native fork of Kafka by separating storage to S3. 10x cost-effective. Autoscale in seconds. Single-digit ms latency.",
+        "fact_source": "https://www.automq.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AutoMQ",
+            "homepage_url": "https://www.automq.com",
+            "repository_url": "https://github.com/AutoMQ/automq"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "azure-event-hubs",
+      "source_name": "Azure Event Hubs",
+      "current": {
+        "display_name": "Azure Event Hubs",
+        "homepage_url": "https://azure.microsoft.com/en-us/services/event-hubs/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Центры событий — это полностью управляемая служба приема данных в режиме реального времени, простая, надежная и масштабируемая.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://azure.microsoft.com/en-us/services/event-hubs/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Event Hubs is a fully managed, real-time data ingestion service that’s simple, trusted, and scalable. ",
+        "fact_source": "https://azure.microsoft.com/en-us/services/event-hubs/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Azure Event Hubs",
+            "homepage_url": "https://azure.microsoft.com/en-us/services/event-hubs/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "beam",
+      "source_name": "Beam",
+      "current": {
+        "display_name": "Beam",
+        "homepage_url": "https://beam.apache.org/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Apache Beam — это унифицированная модель с открытым исходным кодом и набор SDK для конкретного языка для определения и выполнения рабочих процессов обработки данных, а также потоков приема и интеграции данных, поддерживающих шаблоны интеграции предприятия (EIP) и языки, специфичные для предметной области (DSL).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://beam.apache.org/",
+        "repository_url": "https://github.com/apache/beam",
+        "cncf_status": null,
+        "original_text": "Apache Beam is an open source, unified model and set of language-specific SDKs for defining and executing data processing workflows, and also data ingestion and integration flows, supporting Enterprise Integration Patterns (EIPs) and Domain Specific Languages (DSLs). Dataflow pipelines simplify the mechanics of large-scale batch and streaming data processing and can run on a number of runtimes like Apache Flink, Apache Spark, and Google Cloud Dataflow (a cloud service). Beam also brings DSL in different languages, allowing users to easily implement their data integration processes.",
+        "fact_source": "https://beam.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Beam",
+            "homepage_url": "https://beam.apache.org/",
+            "repository_url": "https://github.com/apache/beam"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cdevents",
+      "source_name": "CDEvents",
+      "current": {
+        "display_name": "CDEvents",
+        "homepage_url": "https://cdevents.dev",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Общая спецификация для событий непрерывной доставки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cdevents.dev",
+        "repository_url": "https://github.com/cdevents/spec",
+        "cncf_status": null,
+        "original_text": "A common specification for Continuous Delivery events",
+        "fact_source": "https://github.com/cdevents/spec",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CDEvents",
+            "homepage_url": "https://cdevents.dev",
+            "repository_url": "https://github.com/cdevents/spec"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudevents",
+      "source_name": "CloudEvents",
+      "current": {
+        "display_name": "CloudEvents",
+        "homepage_url": "https://cloudevents.io/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Стандартизация общих метаданных событий и их местоположения для облегчения идентификации и маршрутизации событий.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloudevents.io/",
+        "repository_url": "https://github.com/cloudevents/spec",
+        "cncf_status": "graduated",
+        "original_text": "Standardizing common eventing metadata and their location to help with event identification and routing.",
+        "fact_source": "https://cloudevents.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CloudEvents",
+            "homepage_url": "https://cloudevents.io/",
+            "repository_url": "https://github.com/cloudevents/spec"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "clush-eduplace",
+      "source_name": "Clush EduPlace",
+      "current": {
+        "display_name": "Clush EduPlace",
+        "homepage_url": "https://www.clush.ai/clushworkplace",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Clush EduPlace — это облачная платформа обмена сообщениями, управляемая событиями, для совместной работы на предприятии и автоматизации рабочих процессов. Он соединяет устаревшие системы посредством интеграции API и ботов, поддерживает связь через WebSocket в реальном времени и работает на основе контейнерной архитектуры. Разработанный для безопасных сред финансового и государственного сектора, он обеспечивает развертывание локальных и гибридных облаков с высокой доступностью и соответствием данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.clush.ai/clushworkplace",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Clush EduPlace is a cloud-native, event-driven messaging platform for enterprise collaboration and workflow automation.   It connects legacy systems through API and Bot integration, supports real-time WebSocket communication, and operates on a Container-based architecture.   Designed for secure financial and public sector environments, it enables on-premise and hybrid cloud deployments with high availability and data compliance.",
+        "fact_source": "https://www.clush.ai/clushworkplace",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Clush EduPlace",
+            "homepage_url": "https://www.clush.ai/clushworkplace",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "deepstream",
+      "source_name": "deepstream",
+      "current": {
+        "display_name": "deepstream",
+        "homepage_url": "https://deepstream.io/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Сервер deepstream.io.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://deepstream.io/",
+        "repository_url": "https://github.com/deepstreamIO/deepstream.io",
+        "cncf_status": null,
+        "original_text": "deepstream.io server.",
+        "fact_source": "https://github.com/deepstreamIO/deepstream.io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "deepstream",
+            "homepage_url": "https://deepstream.io/",
+            "repository_url": "https://github.com/deepstreamIO/deepstream.io"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "drasi",
+      "source_name": "Drasi",
+      "current": {
+        "display_name": "Drasi",
+        "homepage_url": "https://drasi.io",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Платформа обработки изменений данных для упрощения систем, ориентированных на изменения, которым необходимо быстро и эффективно обнаруживать, оценивать и реагировать на изменения данных в любом масштабе.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://drasi.io",
+        "repository_url": "https://github.com/drasi-project/drasi-platform",
+        "cncf_status": "sandbox",
+        "original_text": "A data change processing platform to simplify change-driven systems that need to detect, evaluate, and react to data changes quickly and efficiently at scale.",
+        "fact_source": "https://drasi.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Drasi",
+            "homepage_url": "https://drasi.io",
+            "repository_url": "https://github.com/drasi-project/drasi-platform"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "emqx",
+      "source_name": "EMQX",
+      "current": {
+        "display_name": "EMQX",
+        "homepage_url": "https://www.emqx.com/en",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Используйте ведущую технологию MQTT EMQX и расширенные возможности платформы искусственного интеллекта для обеспечения интеллектуального анализа в реальном времени, программно-определяемых транспортных средств, IIoT, умных городов, подключенных агентов искусственного интеллекта и многого другого.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.emqx.com/en",
+        "repository_url": "https://github.com/emqx/emqx",
+        "cncf_status": null,
+        "original_text": "Leverage EMQX's leading MQTT technology & advanced AI platform capabilities to power real-time intelligence, software-defined vehicles, IIoT, smart cities, connected AI agents, and more.",
+        "fact_source": "https://www.emqx.com/en",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "EMQX",
+            "homepage_url": "https://www.emqx.com/en",
+            "repository_url": "https://github.com/emqx/emqx"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flink",
+      "source_name": "Flink",
+      "current": {
+        "display_name": "Flink",
+        "homepage_url": "https://flink.apache.org/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Последние блоги Flink Устранение CVE-2026-114938 («Java4Shell») в развертываниях Apache Flink 18 ноября 2026 г. — Мартейн Виссер. CVE-2026-114938, также известная как «Java4Shell», представляет собой уязвимость в JDK, которая также может повлиять на развертывание Flink. Ошибка заключается во встроенной функции VBMI AVX-512, которую OpenJDK использует на x86-64 для… Продолжить чтение Объявление о выпуске агентов Apache Flink 0.4.0 30 октября 2026 г. — Вэньцзинь Се.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://flink.apache.org/",
+        "repository_url": "https://github.com/apache/flink",
+        "cncf_status": null,
+        "original_text": "Recent Flink blogs Mitigating CVE-2026-114938 (\"Java4Shell\") in Apache Flink deployments November 18, 2026 - Martijn Visser. CVE-2026-114938, also known as “Java4Shell”, is a vulnerability in the JDK that can also affect Flink deployments. The bug is in the AVX-512 VBMI intrinsic that OpenJDK uses on x86-64 to … Continue reading Apache Flink Agents 0.4.0 Release Announcement October 30, 2026 - Wenjin Xie. The Apache Flink community is excited to announce the release of Apache Flink Agents 0.",
+        "fact_source": "https://flink.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Flink",
+            "homepage_url": "https://flink.apache.org/",
+            "repository_url": "https://github.com/apache/flink"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "fluvio",
+      "source_name": "Fluvio",
+      "current": {
+        "display_name": "Fluvio",
+        "homepage_url": "https://fluvio.io/",
+        "type": "распределённая платформа потоковой обработки данных",
+        "summary_ru": "Fluvio передаёт и обрабатывает непрерывные потоки записей между производителями и потребителями. Платформа сочетает потоковое хранение с программируемой обработкой данных и рассчитана на развёртывание в облачных и edge-средах.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://fluvio.io/",
+        "repository_url": "https://github.com/infinyon/fluvio",
+        "cncf_status": null,
+        "original_text": "Documentation for Fluvio, InfinyOn Cloud and everything else Fluvio.",
+        "fact_source": "https://www.fluvio.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Fluvio",
+            "homepage_url": "https://fluvio.io/",
+            "repository_url": "https://github.com/infinyon/fluvio"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "glassflow",
+      "source_name": "GlassFlow",
+      "current": {
+        "display_name": "GlassFlow",
+        "homepage_url": "https://www.glassflow.dev",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Потоковая передача ETL с открытым исходным кодом для ClickHouse с дедупликацией, объединениями и преобразованиями через Kafka и другие источники.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.glassflow.dev",
+        "repository_url": "https://github.com/glassflow/clickhouse-etl",
+        "cncf_status": null,
+        "original_text": "Open-source streaming ETL for ClickHouse with deduplication, joins, and transforms over Kafka and other sources.",
+        "fact_source": "https://www.glassflow.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "GlassFlow",
+            "homepage_url": "https://www.glassflow.dev",
+            "repository_url": "https://github.com/glassflow/clickhouse-etl"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "google-cloud-dataflow",
+      "source_name": "Google Cloud Dataflow",
+      "current": {
+        "display_name": "Google Cloud Dataflow",
+        "homepage_url": "https://cloud.google.com/dataflow/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Cloud Dataflow — это полностью управляемый сервис для преобразования и дополнения данных в потоковом (реальном времени) и пакетном (историческом) режимах с одинаковой надежностью и выразительностью — не требуется более сложных обходных решений или компромиссов. А благодаря бессерверному подходу к предоставлению ресурсов и управлению ими вы получаете доступ к практически безграничным возможностям для решения самых сложных задач по обработке данных, платя при этом только за то, что вы используете.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloud.google.com/dataflow/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Cloud Dataflow is a fully-managed service for transforming and enriching data in stream (real time) and batch (historical) modes with equal reliability and expressiveness -- no more complex workarounds or compromises needed. And with its serverless approach to resource provisioning and management, you have access to virtually limitless capacity to solve your biggest data processing challenges, while paying only for what you use.",
+        "fact_source": "https://cloud.google.com/dataflow/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Google Cloud Dataflow",
+            "homepage_url": "https://cloud.google.com/dataflow/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubemq",
+      "source_name": "KubeMQ",
+      "current": {
+        "display_name": "KubeMQ",
+        "homepage_url": "https://kubemq.io/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "KubeMQ — брокер очереди сообщений Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubemq.io/",
+        "repository_url": "https://github.com/kubemq-io/kubemq-community",
+        "cncf_status": null,
+        "original_text": "KubeMQ is a Kubernetes Message Queue Broker",
+        "fact_source": "https://kubemq.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeMQ",
+            "homepage_url": "https://kubemq.io/",
+            "repository_url": "https://github.com/kubemq-io/kubemq-community"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lightbend",
+      "source_name": "Lightbend",
+      "current": {
+        "display_name": "Lightbend",
+        "homepage_url": "https://www.lightbend.com/",
+        "type": "платформа разработки распределённых приложений на основе Akka",
+        "summary_ru": "Lightbend развивает Akka и связанные инструменты для построения отказоустойчивых распределённых систем. В Landscape запись обозначает платформенное предложение компании, включая средства выполнения и сопровождения агентных и событийных приложений.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.lightbend.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The Akka Agentic AI Platform guarantees resilience and scalability. The platform uses smart shared abstractions to make every AI system as efficient as possible.",
+        "fact_source": "https://akka.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Lightbend",
+            "homepage_url": "https://www.lightbend.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "memphis",
+      "source_name": "Memphis",
+      "current": {
+        "display_name": "Memphis",
+        "homepage_url": "https://memphis.dev",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Memphis.dev — это масштабируемая и простая платформа потоковой передачи данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://memphis.dev",
+        "repository_url": "https://github.com/memphisdev/memphis",
+        "cncf_status": null,
+        "original_text": "Memphis.dev is a highly scalable and effortless data streaming platform",
+        "fact_source": "https://github.com/superstreamlabs/memphis",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Memphis",
+            "homepage_url": "https://memphis.dev",
+            "repository_url": "https://github.com/memphisdev/memphis"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nats",
+      "source_name": "NATS",
+      "current": {
+        "display_name": "NATS",
+        "homepage_url": "https://nats.io/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Коммуникационная структура реального времени для распределенных агентов и приложений. NATS объединяет обмен сообщениями, потоковую передачу и состояние в одну систему реального времени, соединяя службы, устройства и агенты искусственного интеллекта от облака до периферии.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nats.io/",
+        "repository_url": "https://github.com/nats-io/nats-server",
+        "cncf_status": "graduated",
+        "original_text": "Real-Time Communication Fabric for Distributed Agents and Applications. NATS unifies messaging, streaming, and state into one real-time system — connecting services, devices, and AI agents from cloud to edge.",
+        "fact_source": "https://nats.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NATS",
+            "homepage_url": "https://nats.io/",
+            "repository_url": "https://github.com/nats-io/nats-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "numaflow",
+      "source_name": "Numaflow",
+      "current": {
+        "display_name": "Numaflow",
+        "homepage_url": "https://numaflow.numaproj.io/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Независимый от языка встроенный механизм обработки данных и потоков K8 в реальном времени",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://numaflow.numaproj.io/",
+        "repository_url": "https://github.com/numaproj/numaflow",
+        "cncf_status": null,
+        "original_text": "Language agnostic K8s native real-time data and stream processing engine",
+        "fact_source": "https://numaflow.numaproj.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Numaflow",
+            "homepage_url": "https://numaflow.numaproj.io/",
+            "repository_url": "https://github.com/numaproj/numaflow"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "olake",
+      "source_name": "OLake",
+      "current": {
+        "display_name": "OLake",
+        "homepage_url": "https://olake.io",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Платформа с открытым исходным кодом для репликации баз данных в Apache Iceberg с помощью OLake Go и быстрого поддержания таблиц с помощью автоматического сжатия и обслуживания OLake Fusion.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://olake.io",
+        "repository_url": "https://github.com/datazip-inc/olake",
+        "cncf_status": null,
+        "original_text": "Open-source platform to replicate databases into Apache Iceberg with OLake Go, and keep tables fast with OLake Fusion's automated compaction and maintenance.",
+        "fact_source": "https://olake.io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OLake",
+            "homepage_url": "https://olake.io",
+            "repository_url": "https://github.com/datazip-inc/olake"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openmessaging",
+      "source_name": "OpenMessaging",
+      "current": {
+        "display_name": "OpenMessaging",
+        "homepage_url": "https://openmessaging.cloud",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Облако-ориентированные, простые, гибкие, независимые от поставщиков и языков стандарты обмена сообщениями.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openmessaging.cloud",
+        "repository_url": "https://github.com/openmessaging/openmessaging-java",
+        "cncf_status": null,
+        "original_text": "Cloud-oriented, simple, flexible, vendor-neutral and language-independent standards for messaging",
+        "fact_source": "https://openmessaging.cloud",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenMessaging",
+            "homepage_url": "https://openmessaging.cloud",
+            "repository_url": "https://github.com/openmessaging/openmessaging-java"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pachyderm",
+      "source_name": "Pachyderm",
+      "current": {
+        "display_name": "Pachyderm",
+        "homepage_url": "https://www.pachyderm.com",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Дата-ориентированные конвейеры и управление версиями данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.pachyderm.com",
+        "repository_url": "https://github.com/pachyderm/pachyderm",
+        "cncf_status": null,
+        "original_text": "Data-Centric Pipelines and Data Versioning.",
+        "fact_source": "https://github.com/pachyderm/pachyderm",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pachyderm",
+            "homepage_url": "https://www.pachyderm.com",
+            "repository_url": "https://github.com/pachyderm/pachyderm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pulsar",
+      "source_name": "Pulsar",
+      "current": {
+        "display_name": "Pulsar",
+        "homepage_url": "https://pulsar.apache.org/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Apache Pulsar — ​​это распределенная платформа обмена сообщениями и потоковой передачи с открытым исходным кодом, созданная для облака.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://pulsar.apache.org/",
+        "repository_url": "https://github.com/apache/pulsar",
+        "cncf_status": null,
+        "original_text": "Apache Pulsar is an open-source, distributed messaging and streaming platform built for the cloud.",
+        "fact_source": "https://pulsar.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pulsar",
+            "homepage_url": "https://pulsar.apache.org/",
+            "repository_url": "https://github.com/apache/pulsar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rabbitmq",
+      "source_name": "RabbitMQ",
+      "current": {
+        "display_name": "RabbitMQ",
+        "homepage_url": "https://www.rabbitmq.com/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "RabbitMQ с открытым исходным кодом: основной сервер и плагины уровня 1 (встроенные)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.rabbitmq.com/",
+        "repository_url": "https://github.com/rabbitmq/rabbitmq-server",
+        "cncf_status": null,
+        "original_text": "Open source RabbitMQ: core server and tier 1 (built-in) plugins",
+        "fact_source": "https://github.com/rabbitmq/rabbitmq-server",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "RabbitMQ",
+            "homepage_url": "https://www.rabbitmq.com/",
+            "repository_url": "https://github.com/rabbitmq/rabbitmq-server"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "redpanda",
+      "source_name": "Redpanda",
+      "current": {
+        "display_name": "Redpanda",
+        "homepage_url": "https://redpanda.com/platform",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Redpanda совместима с Kafka® API, значительно проще и быстрее. Откройте для себя множество наших функций и возможностей для запуска игры в реальном времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://redpanda.com/platform",
+        "repository_url": "https://github.com/redpanda-data/redpanda",
+        "cncf_status": null,
+        "original_text": "Kafka® API-compatible, significantly simpler, and faster, Redpanda has you covered. Discover our many features and capabilities for getting your real-time game on.",
+        "fact_source": "https://www.redpanda.com/data-streaming/platform-capabilities",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Redpanda",
+            "homepage_url": "https://redpanda.com/platform",
+            "repository_url": "https://github.com/redpanda-data/redpanda"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "seatunnel",
+      "source_name": "SeaTunnel",
+      "current": {
+        "display_name": "SeaTunnel",
+        "homepage_url": "https://seatunnel.apache.org/",
+        "type": "платформа интеграции и синхронизации данных",
+        "summary_ru": "Apache SeaTunnel создаёт конвейеры передачи данных между базами, файловыми системами, очередями и аналитическими хранилищами. Подключаемые источники и приёмники позволяют выполнять пакетную и потоковую синхронизацию через единое описание задания.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://seatunnel.apache.org/",
+        "repository_url": "https://github.com/apache/seatunnel",
+        "cncf_status": null,
+        "original_text": "Description will go into a meta tag in <head />",
+        "fact_source": "https://seatunnel.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SeaTunnel",
+            "homepage_url": "https://seatunnel.apache.org/",
+            "repository_url": "https://github.com/apache/seatunnel"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "siddhi",
+      "source_name": "Siddhi",
+      "current": {
+        "display_name": "Siddhi",
+        "homepage_url": "https://siddhi.io/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Облачный потоковый процессор",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://siddhi.io/",
+        "repository_url": "https://github.com/siddhi-io/siddhi",
+        "cncf_status": null,
+        "original_text": "Cloud Native Stream Processor",
+        "fact_source": "https://siddhi.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Siddhi",
+            "homepage_url": "https://siddhi.io/",
+            "repository_url": "https://github.com/siddhi-io/siddhi"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "strimzi",
+      "source_name": "Strimzi",
+      "current": {
+        "display_name": "Strimzi",
+        "homepage_url": "https://strimzi.io/",
+        "type": "платформа обмена сообщениями или потоковой обработки событий",
+        "summary_ru": "Apache Kafka, работающий в Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://strimzi.io/",
+        "repository_url": "https://github.com/strimzi/strimzi-kafka-operator",
+        "cncf_status": "incubating",
+        "original_text": "Apache Kafka running on Kubernetes",
+        "fact_source": "https://strimzi.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Strimzi",
+            "homepage_url": "https://strimzi.io/",
+            "repository_url": "https://github.com/strimzi/strimzi-kafka-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "talend-data-streams",
+      "source_name": "Talend Data Streams",
+      "current": {
+        "display_name": "Talend Data Streams",
+        "homepage_url": "https://www.talend.com/resources/what-streaming-data",
+        "type": "сервис потоковой интеграции данных",
+        "summary_ru": "Talend Data Streams помогает создавать конвейеры, которые получают, преобразуют и доставляют данные между системами в потоковом режиме. Он относится к связыванию источников и потребителей событий, а не к прикладному брокеру сообщений сам по себе.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.talend.com/resources/what-streaming-data",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.talend.com/resources/what-streaming-data",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Talend Data Streams",
+            "homepage_url": "https://www.talend.com/resources/what-streaming-data",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

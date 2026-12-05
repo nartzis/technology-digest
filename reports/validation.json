@@ -1,0 +1,44 @@
+{
+  "validated_at": "2026-12-05T04:59:43.430246+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "technologies": 1460,
+  "placements": 1594,
+  "full_cards": 1460,
+  "article_words": 62033,
+  "estimated_audio_minutes_at_130_wpm": 477.2,
+  "review_statuses": {
+    "reviewed": 1371,
+    "needs_review": 89
+  },
+  "description_sources": {
+    "homepage_metadata": 468,
+    "landscape": 905,
+    "unavailable": 87
+  },
+  "duplicate_description_groups": [],
+  "language_review_candidates": {
+    "expontech": [
+      "нового поколения"
+    ],
+    "hpe-ezmeral-runtime-enterprise": [
+      "корпоративного уровня"
+    ],
+    "isscloud": [
+      "корпоративного уровня"
+    ],
+    "kubeservice-stack": [
+      "корпоративного уровня"
+    ],
+    "kyma": [
+      "корпоративного уровня"
+    ],
+    "msap-ai": [
+      "нового поколения"
+    ],
+    "sandstone": [
+      "корпоративного уровня"
+    ]
+  },
+  "errors": [],
+  "warnings": []
+}

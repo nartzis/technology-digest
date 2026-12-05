@@ -1,0 +1,1195 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-005",
+  "status": "assigned",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "boundary",
+    "bpfman",
+    "bunkerweb",
+    "capsule8",
+    "cartography",
+    "casdoor",
+    "cedar",
+    "cerbos",
+    "cert-manager",
+    "chaitin-tech",
+    "check-point",
+    "checkov",
+    "chef-inspec",
+    "china-mobile-cloud-cloud-native-application-security",
+    "clair",
+    "cloudmatos",
+    "confidential-containers",
+    "containerssh",
+    "copa",
+    "cordum",
+    "datica",
+    "dex",
+    "dosec",
+    "ejbca-community",
+    "external-secrets",
+    "fairwinds-insights",
+    "falco",
+    "ferriskey",
+    "fossa",
+    "fossid"
+  ],
+  "cards": [
+    {
+      "id": "boundary",
+      "source_name": "Boundary",
+      "current": {
+        "display_name": "Boundary",
+        "homepage_url": "https://www.boundaryproject.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Boundary предназначен для предоставления доступа к критически важным системам с использованием принципа наименьших привилегий, решая проблемы, с которыми сталкиваются организации, когда пользователям необходим безопасный доступ к приложениям и машинам.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.boundaryproject.io/",
+        "repository_url": "https://github.com/hashicorp/boundary",
+        "cncf_status": null,
+        "original_text": "Boundary is designed to grant access to critical systems using the principle of least privilege, solving challenges organizations encounter when users need to securely access applications and machines.",
+        "fact_source": "https://www.boundaryproject.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Boundary",
+            "homepage_url": "https://www.boundaryproject.io/",
+            "repository_url": "https://github.com/hashicorp/boundary"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bpfman",
+      "source_name": "bpfman",
+      "current": {
+        "display_name": "bpfman",
+        "homepage_url": "https://bpfman.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Менеджер eBPF для Linux и Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://bpfman.io/",
+        "repository_url": "https://github.com/bpfman/bpfman",
+        "cncf_status": "sandbox",
+        "original_text": "An eBPF Manager for Linux and Kubernetes",
+        "fact_source": "https://bpfman.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "bpfman",
+            "homepage_url": "https://bpfman.io/",
+            "repository_url": "https://github.com/bpfman/bpfman"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bunkerweb",
+      "source_name": "BunkerWeb",
+      "current": {
+        "display_name": "BunkerWeb",
+        "homepage_url": "https://www.bunkerweb.io/",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "BunkerWeb — это брандмауэр веб-приложений нового поколения с открытым исходным кодом (WAF/WAAP), обратный прокси-сервер, контроллер входящего трафика и контроллер шлюза API.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.bunkerweb.io/",
+        "repository_url": "https://github.com/bunkerity/bunkerweb",
+        "cncf_status": null,
+        "original_text": "BunkerWeb is a next-generation, open-source Web Application Firewall (WAF/WAAP), reverse proxy, ingress controller, and API gateway controller.",
+        "fact_source": "https://www.bunkerweb.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "BunkerWeb",
+            "homepage_url": "https://www.bunkerweb.io/",
+            "repository_url": "https://github.com/bunkerity/bunkerweb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "capsule8",
+      "source_name": "Capsule8",
+      "current": {
+        "display_name": "Capsule8",
+        "homepage_url": "https://capsule8.com/",
+        "type": "система runtime-защиты Linux-нагрузок",
+        "summary_ru": "Capsule8 отслеживает поведение процессов и системные события для обнаружения атак на работающие Linux-системы. Решение относится к защите серверов и контейнерных нагрузок во время выполнения, а не только к предварительному сканированию образов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://capsule8.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://capsule8.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Capsule8",
+            "homepage_url": "https://capsule8.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cartography",
+      "source_name": "Cartography",
+      "current": {
+        "display_name": "Cartography",
+        "homepage_url": "https://cartography.dev",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Картография — это инструмент Python, который объединяет активы инфраструктуры и связи между ними в интуитивно понятном графическом представлении.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cartography.dev",
+        "repository_url": "https://github.com/cartography-cncf/cartography",
+        "cncf_status": "sandbox",
+        "original_text": "Cartography is a Python tool that consolidates infrastructure assets and the relationships between them in an intuitive graph view.",
+        "fact_source": "https://cartography.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cartography",
+            "homepage_url": "https://cartography.dev",
+            "repository_url": "https://github.com/cartography-cncf/cartography"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "casdoor",
+      "source_name": "Casdoor",
+      "current": {
+        "display_name": "Casdoor",
+        "homepage_url": "https://casdoor.org/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Casdoor — это платформа управления доступом к идентификационным данным (IAM)/единого входа (SSO) с открытым исходным кодом, ориентированная на пользовательский интерфейс, с веб-интерфейсом, поддерживающим OAuth 2.0, OIDC, SAML и CAS.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://casdoor.org/",
+        "repository_url": "https://github.com/casdoor/casdoor",
+        "cncf_status": null,
+        "original_text": "Casdoor is an open-source UI-first identity access management (IAM) / Single-Sign-On (SSO) platform with web UI supporting OAuth 2.0, OIDC, SAML and CAS.",
+        "fact_source": "https://casdoor.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Casdoor",
+            "homepage_url": "https://casdoor.org/",
+            "repository_url": "https://github.com/casdoor/casdoor"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cedar",
+      "source_name": "Cedar",
+      "current": {
+        "display_name": "Cedar",
+        "homepage_url": "https://cedarpolicy.com",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Cedar — это язык политики авторизации с открытым исходным кодом, который позволяет разработчикам выражать детальные разрешения в виде простых для понимания политик, применяемых в их приложениях, и отделять контроль доступа от логики приложения. Cedar спроектирован так, чтобы быть эргономичным, быстрым, безопасным и поддающимся анализу с использованием автоматизированных рассуждений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cedarpolicy.com",
+        "repository_url": "https://github.com/cedar-policy/cedar",
+        "cncf_status": "sandbox",
+        "original_text": "Cedar is an open source authorization policy language that enables developers to express fine-grained permissions as easy-to-understand policies enforced in their applications, and decouple access control from application logic. Cedar is designed to be ergonomic, fast, safe, and analyzable using automated reasoning. Cedar's simple and intuitive syntax supports common authorization use-cases with readable policies, naturally expressing concepts from role-based, attribute-based, and relation-based access control models. Cedar's policy structure enables authorization requests to be decided quickly. Its policy validator uses optional typing to help policy writers avoid mistakes, but not get in their way. Cedar's design has been finely balanced to allow for a sound, complete, and decidable logical encoding, which enables precise automated analysis of Cedar policies, e.g., to ensure that policy refactoring preserves existing permissions. Cedar's language specification has been formally verified using a theorem prover to satisfy key security properties like `deny trumps allow,` and its implementation in Rust undergoes rigorous differential random testing against its formal specification. By combining mathematical rigor with developer-friendly design, Cedar offers a practical approach to secure, maintainable authorization for modern applications.",
+        "fact_source": "https://cedarpolicy.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cedar",
+            "homepage_url": "https://cedarpolicy.com",
+            "repository_url": "https://github.com/cedar-policy/cedar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cerbos",
+      "source_name": "Cerbos",
+      "current": {
+        "display_name": "Cerbos",
+        "homepage_url": "https://www.cerbos.dev/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Cerbos — это платформа управления авторизацией с открытым ядром, предназначенная для авторизации каждого удостоверения и управления всеми действиями в приложениях, шлюзах, рабочих нагрузках и агентах ИИ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cerbos.dev/",
+        "repository_url": "https://github.com/cerbos/cerbos",
+        "cncf_status": null,
+        "original_text": "Cerbos is an open-core authorization management platform for authorizing every identity and governing every action across applications, gateways, workloads, and AI agents.",
+        "fact_source": "https://github.com/cerbos/cerbos",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cerbos",
+            "homepage_url": "https://www.cerbos.dev/",
+            "repository_url": "https://github.com/cerbos/cerbos"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cert-manager",
+      "source_name": "cert-manager",
+      "current": {
+        "display_name": "cert-manager",
+        "homepage_url": "https://cert-manager.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Автоматически предоставляйте сертификаты TLS и управляйте ими в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cert-manager.io/",
+        "repository_url": "https://github.com/cert-manager/cert-manager",
+        "cncf_status": "graduated",
+        "original_text": "Automatically provision and manage TLS certificates in Kubernetes",
+        "fact_source": "https://cert-manager.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "cert-manager",
+            "homepage_url": "https://cert-manager.io/",
+            "repository_url": "https://github.com/cert-manager/cert-manager"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chaitin-tech",
+      "source_name": "Chaitin Tech",
+      "current": {
+        "display_name": "Chaitin Tech",
+        "homepage_url": "https://www.chaitin.cn/en/",
+        "type": "набор решений для защиты приложений и облачной инфраструктуры",
+        "summary_ru": "Chaitin Tech развивает средства обнаружения атак, защиты веб-приложений и анализа безопасности инфраструктуры. В Landscape запись представляет поставщика технологий защиты сетевого и прикладного уровня.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.chaitin.cn/en/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.chaitin.cn/en/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Chaitin Tech",
+            "homepage_url": "https://www.chaitin.cn/en/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "check-point",
+      "source_name": "Check Point",
+      "current": {
+        "display_name": "Check Point",
+        "homepage_url": "https://www.checkpoint.com",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Check Point Software Technologies Ltd. — ведущий поставщик решений кибербезопасности для корпоративных предприятий и правительств во всем мире. Check Point защищает более 100 000 организаций всех размеров.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.checkpoint.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Check Point Software Technologies Ltd. is a leading provider of cyber security solutions to corporate enterprises and governments globally. Check Point protects over 100,000 organizations of all sizes.",
+        "fact_source": "https://www.checkpoint.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Check Point",
+            "homepage_url": "https://www.checkpoint.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "checkov",
+      "source_name": "Checkov",
+      "current": {
+        "display_name": "Checkov",
+        "homepage_url": "https://www.checkov.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Checkov сканирует конфигурации облачной инфраструктуры, чтобы обнаружить неправильные конфигурации перед их развертыванием. Checkov управляет и анализирует результаты сканирования инфраструктуры как кода (IaC) на таких платформах, как Terraform, CloudFormation, Kubernetes, Helm, шаблоны ARM и бессерверная среда.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.checkov.io/",
+        "repository_url": "https://github.com/bridgecrewio/checkov",
+        "cncf_status": null,
+        "original_text": "Checkov scans cloud infrastructure configurations to find misconfigurations before they are deployed. Checkov manages and analyzes infrastructure as code (IaC) scan results across platforms such as Terraform, CloudFormation, Kubernetes, Helm, ARM Templates and Serverless framework.",
+        "fact_source": "https://www.checkov.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Checkov",
+            "homepage_url": "https://www.checkov.io/",
+            "repository_url": "https://github.com/bridgecrewio/checkov"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chef-inspec",
+      "source_name": "Chef InSpec",
+      "current": {
+        "display_name": "Chef InSpec",
+        "homepage_url": "https://community.chef.io/tools/chef-inspec",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Превратите свои требования к соответствию, безопасности и другим политикам в автоматизированные тесты.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://community.chef.io/tools/chef-inspec",
+        "repository_url": "https://github.com/inspec/inspec",
+        "cncf_status": null,
+        "original_text": "Turn your compliance, security, and other policy requirements into automated tests.",
+        "fact_source": "https://community.chef.io/tools/chef-inspec",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Chef InSpec",
+            "homepage_url": "https://community.chef.io/tools/chef-inspec",
+            "repository_url": "https://github.com/inspec/inspec"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "china-mobile-cloud-cloud-native-application-security",
+      "source_name": "China Mobile Cloud Cloud-native Application Security",
+      "current": {
+        "display_name": "China Mobile Cloud Cloud-native Application Security",
+        "homepage_url": "https://ecloud.10086.cn/portal/product/cnappsec",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "China Mobile Cloud Cloud-native Application Security — это платформа защиты приложений, основанная на контейнерной технологии, обеспечивающая комплексные возможности обнаружения и защиты безопасности для облачных сред.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ecloud.10086.cn/portal/product/cnappsec",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "China Mobile Cloud Cloud-native Application Security is an application protection platform based on container technology, providing comprehensive security detection and protection capabilities for cloud-native environments.",
+        "fact_source": "https://ecloud.10086.cn/portal/product/cnappsec",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "China Mobile Cloud Cloud-native Application Security",
+            "homepage_url": "https://ecloud.10086.cn/portal/product/cnappsec",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "clair",
+      "source_name": "Clair",
+      "current": {
+        "display_name": "Clair",
+        "homepage_url": "https://www.redhat.com/en/topics/containers/what-is-clair",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Clair — инструмент с открытым исходным кодом для мониторинга безопасности контейнеров посредством анализа уязвимостей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.redhat.com/en/topics/containers/what-is-clair",
+        "repository_url": "https://github.com/quay/clair",
+        "cncf_status": null,
+        "original_text": "Clair is an open source tool to monitor the security of containers through the analysis of vulnerabilities.",
+        "fact_source": "https://www.redhat.com/en/topics/containers/what-is-clair",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Clair",
+            "homepage_url": "https://www.redhat.com/en/topics/containers/what-is-clair",
+            "repository_url": "https://github.com/quay/clair"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudmatos",
+      "source_name": "CloudMatos",
+      "current": {
+        "display_name": "CloudMatos",
+        "homepage_url": "https://www.cloudmatos.com",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Будучи пионером в мире самовосстановления, самосознания, самоподдержания, самоустойчивости, самобезопасности и интеллектуального исправления, MatosSphere предлагает комплексное облачное решение для обеспечения безопасности и управления вашей облачной инфраструктурой.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cloudmatos.com",
+        "repository_url": "https://github.com/cloudmatos/matos",
+        "cncf_status": null,
+        "original_text": "Pioneering the world of self-healing, self-aware, self-sustaining, self-resilient, self-secure and intelligent remediation, MatosSphere brings a complete cloud security and governance solution for your cloud infrastructure.",
+        "fact_source": "https://www.cloudmatos.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CloudMatos",
+            "homepage_url": "https://www.cloudmatos.com",
+            "repository_url": "https://github.com/cloudmatos/matos"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "confidential-containers",
+      "source_name": "Confidential Containers",
+      "current": {
+        "display_name": "Confidential Containers",
+        "homepage_url": "https://confidentialcontainers.org/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Confidential Containers — это сообщество с открытым исходным кодом, работающее над обеспечением облачных конфиденциальных вычислений за счет использования доверенных сред выполнения для защиты контейнеров и данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://confidentialcontainers.org/",
+        "repository_url": "https://github.com/confidential-containers/confidential-containers",
+        "cncf_status": "incubating",
+        "original_text": "Confidential Containers is an open source community working to enable cloud native  confidential computing by leveraging Trusted Execution Environments to protect  containers and data.",
+        "fact_source": "https://confidentialcontainers.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Confidential Containers",
+            "homepage_url": "https://confidentialcontainers.org/",
+            "repository_url": "https://github.com/confidential-containers/confidential-containers"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "containerssh",
+      "source_name": "ContainerSSH",
+      "current": {
+        "display_name": "ContainerSSH",
+        "homepage_url": "https://containerssh.io",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "ContainerSSH запускает новый контейнер для каждого SSH-соединения в Kubernetes, Podman или Docker. Пользователь прозрачно помещается в контейнер, а контейнер удаляется, когда пользователь отключается. Аутентификация и настройка контейнера являются динамическими с использованием веб-перехватчиков и не требуют участия пользователей системы.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://containerssh.io",
+        "repository_url": "https://github.com/containerssh/containerssh",
+        "cncf_status": "sandbox",
+        "original_text": "ContainerSSH launches a new container for each SSH connection in Kubernetes, Podman or Docker. The user is transparently dropped in the container and the container is removed when the user disconnects. Authentication and container configuration are dynamic using webhooks, no system users required.",
+        "fact_source": "https://containerssh.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ContainerSSH",
+            "homepage_url": "https://containerssh.io",
+            "repository_url": "https://github.com/containerssh/containerssh"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "copa",
+      "source_name": "Copa",
+      "current": {
+        "display_name": "Copa",
+        "homepage_url": "https://project-copacetic.github.io/copacetic/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Инструмент CLI для прямого исправления уязвимостей образа контейнера.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://project-copacetic.github.io/copacetic/",
+        "repository_url": "https://github.com/project-copacetic/copacetic",
+        "cncf_status": "sandbox",
+        "original_text": "CLI tool for directly patching container image vulnerabilities",
+        "fact_source": "https://project-copacetic.github.io/copacetic/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Copa",
+            "homepage_url": "https://project-copacetic.github.io/copacetic/",
+            "repository_url": "https://github.com/project-copacetic/copacetic"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cordum",
+      "source_name": "Cordum",
+      "current": {
+        "display_name": "Cordum",
+        "homepage_url": "https://cordum.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Управляемая клиентом брандмауэр политики и одобрения действий ИИ-агента с оценкой политики перед отправкой, утверждениями людьми и отредактированными доказательствами аудита для инструментов агента кодирования, встроенных инструментов MCP и рабочих процессов агента.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cordum.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Customer-managed policy and approval firewall for AI-agent actions, with pre-dispatch policy evaluation, human approvals, and redacted audit evidence for coding-agent tools, built-in MCP tools, and agent workflows.",
+        "fact_source": "https://cordum.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cordum",
+            "homepage_url": "https://cordum.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "datica",
+      "source_name": "Datica",
+      "current": {
+        "display_name": "Datica",
+        "homepage_url": "https://www.linkedin.com/company/datica-inc/about/",
+        "type": "платформа соответствия требованиям для облачных медицинских приложений",
+        "summary_ru": "Datica помогает развёртывать медицинские приложения с учётом требований защиты регулируемых данных. Решение сочетает облачную инфраструктуру, контроли безопасности и процессы соответствия отраслевым нормам.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.linkedin.com/company/datica-inc/about/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.linkedin.com/company/datica-inc/about/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Datica",
+            "homepage_url": "https://www.linkedin.com/company/datica-inc/about/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dex",
+      "source_name": "Dex",
+      "current": {
+        "display_name": "Dex",
+        "homepage_url": "https://dexidp.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Идентификация OpenID Connect (OIDC) и поставщик OAuth 2.0 со подключаемыми соединителями",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://dexidp.io/",
+        "repository_url": "https://github.com/dexidp/dex",
+        "cncf_status": "sandbox",
+        "original_text": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
+        "fact_source": "https://dexidp.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dex",
+            "homepage_url": "https://dexidp.io/",
+            "repository_url": "https://github.com/dexidp/dex"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dosec",
+      "source_name": "Dosec",
+      "current": {
+        "display_name": "Dosec",
+        "homepage_url": "https://www.dosec.cn/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Платформа безопасности Dosec обеспечивает возможности защиты для контейнеров, Kubernetes, микросервисов, бессерверных систем и DevOps.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.dosec.cn/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Dosec Security Platform provides security protection capabilities for containers, kubernetes, microservices, serverless, and DevOps.",
+        "fact_source": "https://www.dosec.cn/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dosec",
+            "homepage_url": "https://www.dosec.cn/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ejbca-community",
+      "source_name": "EJBCA Community",
+      "current": {
+        "display_name": "EJBCA Community",
+        "homepage_url": "https://www.ejbca.org/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Выпускайте сертификаты для всех рабочих нагрузок Kubernetes с помощью инфраструктуры открытых ключей (PKI) с открытым исходным кодом и программного обеспечения центра сертификации (CA) EJBCA.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.ejbca.org/",
+        "repository_url": "https://github.com/Keyfactor/ejbca-ce",
+        "cncf_status": null,
+        "original_text": "Issue certificates for all your Kubernetes workloads with the open-source public key infrastructure (PKI) and certificate authority (CA) software EJBCA. ",
+        "fact_source": "https://www.ejbca.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "EJBCA Community",
+            "homepage_url": "https://www.ejbca.org/",
+            "repository_url": "https://github.com/Keyfactor/ejbca-ce"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "external-secrets",
+      "source_name": "external-secrets",
+      "current": {
+        "display_name": "external-secrets",
+        "homepage_url": "https://external-secrets.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Оператор внешних секретов считывает информацию из стороннего сервиса, такого как AWS Secrets Manager, и автоматически вводит значения в качестве секретов Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://external-secrets.io/",
+        "repository_url": "https://github.com/external-secrets/external-secrets",
+        "cncf_status": "sandbox",
+        "original_text": "External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.",
+        "fact_source": "https://external-secrets.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "external-secrets",
+            "homepage_url": "https://external-secrets.io/",
+            "repository_url": "https://github.com/external-secrets/external-secrets"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "fairwinds-insights",
+      "source_name": "Fairwinds Insights",
+      "current": {
+        "display_name": "Fairwinds Insights",
+        "homepage_url": "https://fairwinds.com/insights",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Fairwinds Insights предназначен для команд разработчиков платформ, использующих Kubernetes, для стандартизации и внедрения лучших практик разработки. Выявление и исправление неправильных конфигураций Kubernetes | Снизить риск | Оптимизируйте расходы на облако",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://fairwinds.com/insights",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Fairwinds Insights is for platform teams running Kubernetes to standardize and enable development best practices. Identify & remediate Kubernetes misconfigurations | Reduce risk | Optimize cloud spend",
+        "fact_source": "https://www.fairwinds.com/insights",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Fairwinds Insights",
+            "homepage_url": "https://fairwinds.com/insights",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "falco",
+      "source_name": "Falco",
+      "current": {
+        "display_name": "Falco",
+        "homepage_url": "https://falco.org/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Falco, облачный проект безопасности во время выполнения, фактически является механизмом обнаружения угроз Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://falco.org/",
+        "repository_url": "https://github.com/falcosecurity/falco",
+        "cncf_status": "graduated",
+        "original_text": "Falco, the cloud-native runtime security project, is the de facto Kubernetes threat detection engine",
+        "fact_source": "https://falco.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Falco",
+            "homepage_url": "https://falco.org/",
+            "repository_url": "https://github.com/falcosecurity/falco"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ferriskey",
+      "source_name": "FerrisKey",
+      "current": {
+        "display_name": "FerrisKey",
+        "homepage_url": "https://ferriskey.rs",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Сервер управления идентификацией и доступом с открытым исходным кодом, написанный на Rust, с поддержкой OpenID Connect, OAuth 2.0 и SAML и оператором Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ferriskey.rs",
+        "repository_url": "https://github.com/ferriskey/ferriskey",
+        "cncf_status": null,
+        "original_text": "Open source identity and access management server written in Rust, with OpenID Connect, OAuth 2.0 and SAML support and a Kubernetes operator.",
+        "fact_source": "https://ferriskey.rs",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "FerrisKey",
+            "homepage_url": "https://ferriskey.rs",
+            "repository_url": "https://github.com/ferriskey/ferriskey"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "fossa",
+      "source_name": "FOSSA",
+      "current": {
+        "display_name": "FOSSA",
+        "homepage_url": "https://fossa.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Быстрый, портативный и надежный анализ зависимостей для любой базы кода. Поддерживает сканирование лицензий и уязвимостей для больших монолитов. Языконезависимый; интегрируется с более чем 20 системами сборки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://fossa.com/",
+        "repository_url": "https://github.com/fossas/fossa-cli",
+        "cncf_status": null,
+        "original_text": "Fast, portable and reliable dependency analysis for any codebase. Supports license & vulnerability scanning for large monoliths. Language-agnostic; integrates with 20+ build systems.",
+        "fact_source": "https://github.com/fossas/fossa-cli",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "FOSSA",
+            "homepage_url": "https://fossa.com/",
+            "repository_url": "https://github.com/fossas/fossa-cli"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "fossid",
+      "source_name": "FOSSID",
+      "current": {
+        "display_name": "FOSSID",
+        "homepage_url": "https://www.fossid.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Точно знайте, что находится в вашем программном обеспечении. FossID сканирует всю вашу кодовую базу на наличие кода с открытым исходным кодом, кода, созданного искусственным интеллектом, и сторонних компонентов, не замедляя работу вашей команды.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.fossid.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Know exactly what's in your software. FossID scans your entire codebase for open source, AI-generated code, and third-party components - without slowing your team down.",
+        "fact_source": "https://fossid.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "FOSSID",
+            "homepage_url": "https://www.fossid.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

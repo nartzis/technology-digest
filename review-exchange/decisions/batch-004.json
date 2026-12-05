@@ -1,0 +1,602 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-004",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-004-r2.json",
+  "original_response": "responses/batch-004.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 30,
+    "revise": 25,
+    "confirmed": 3,
+    "uncertain": 2,
+    "deferred": 2,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "terranetes",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/appvia/terranetes-controller",
+          "quote": "The Terranetes Controller manages the lifecycle of an OpenTofu or Terraform resource",
+          "supports": "Подготовка инфраструктуры через Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "tinkerbell",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/tinkerbell/tinkerbell",
+          "quote": "Tinkerbell is a bare metal provisioning engine.",
+          "supports": "Начальная подготовка физических узлов."
+        }
+      ]
+    },
+    {
+      "id": "updatecli",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/updatecli/updatecli",
+          "quote": "each Updatecli \"run\" detects if a file needs to be updated using a tailored update policy then apply changes.",
+          "supports": "Автоматизирует сопровождение конфигураций и зависимостей."
+        }
+      ]
+    },
+    {
+      "id": "vmware-vsphere",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "official_page_metadata_partial",
+      "verification": "Официальная страница подтверждает тождество и общий класс продукта через заголовок и метаданные; исходная краткая цитата ревьюера в доступном тексте не найдена.",
+      "evidence": [
+        {
+          "url": "https://www.vmware.com/products/vsphere.html",
+          "quote": "Basic server virtualization for smaller scale environments.",
+          "supports": "Подготовка виртуальной вычислительной инфраструктуры."
+        }
+      ]
+    },
+    {
+      "id": "xoap",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://xoap.io/",
+          "quote": "building images, configurations, packages and scripted actions from one console.",
+          "supports": "Подготовка образов и настройка систем."
+        }
+      ]
+    },
+    {
+      "id": "alibaba-cloud-container-registry-acr",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/en/product/container-registry",
+          "quote": "Allows you to easily scan the image security status",
+          "supports": "Управляемый реестр образов с проверкой безопасности."
+        }
+      ]
+    },
+    {
+      "id": "amazon-elastic-container-registry-ecr",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html",
+          "quote": "Docker images, Open Container Initiative (OCI) images, and OCI compatible artifacts",
+          "supports": "Хранение и доставка образов в AWS."
+        }
+      ]
+    },
+    {
+      "id": "azure-registry",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro",
+          "quote": "Azure Container Registry is a managed registry service",
+          "supports": "Реестр между сборкой и развёртыванием."
+        }
+      ]
+    },
+    {
+      "id": "distribution",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/distribution/distribution",
+          "quote": "An implementation of the",
+          "supports": "Реализация API реестра OCI."
+        }
+      ]
+    },
+    {
+      "id": "dragonfly",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/dragonflyoss/dragonfly",
+          "quote": "data distribution and acceleration powered by P2P technology",
+          "supports": "Ускоряет доставку содержимого реестра к потребителям."
+        }
+      ]
+    },
+    {
+      "id": "harbor",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/goharbor/harbor",
+          "quote": "container registry to manage container images and other OCI artifacts",
+          "supports": "Реестр с проверками безопасности."
+        }
+      ]
+    },
+    {
+      "id": "ibm-cloud-container-registry",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://cloud.ibm.com/docs/Registry?topic=Registry-getting-started",
+          "quote": "provides a multi-tenant private image",
+          "supports": "Хранение и доставка образов в IBM Cloud."
+        }
+      ]
+    },
+    {
+      "id": "jfrog-artifactory",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://jfrog.com/artifactory/",
+          "quote": "your build tools or package managers will be configured to resolve dependencies from your Artifactory repositories",
+          "supports": "Хранение артефактов на пути от сборки к развёртыванию."
+        }
+      ]
+    },
+    {
+      "id": "kraken",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/uber/kraken",
+          "quote": "Kraken is a P2P-powered Docker registry",
+          "supports": "Распространяет образы между узлами."
+        }
+      ]
+    },
+    {
+      "id": "quay",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.redhat.com/en/technologies/cloud-computing/quay",
+          "quote": "Red Hat Quay.io is a fully-managed hosted container image registry",
+          "supports": "Управляемый реестр между сборкой и развёртыванием."
+        }
+      ]
+    },
+    {
+      "id": "spegel",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/spegel-org/spegel",
+          "quote": "Spegel, mirror in Swedish, is a stateless cluster local OCI registry mirror.",
+          "supports": "Ускоряет доставку образов внутри кластера."
+        }
+      ]
+    },
+    {
+      "id": "zot",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/project-zot/zot",
+          "quote": "vendor-neutral OCI-native container image/artifact registry",
+          "supports": "Хранение и доставка артефактов по спецификации OCI."
+        }
+      ]
+    },
+    {
+      "id": "airlock",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://www.airlock.com/",
+          "quote": "Kombiniert Web Application Firewall (WAF) und API Security Gateway",
+          "supports": "Защита приложений и API в серии Airlock. Цитата подтверждает функции Gateway."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://www.airlock.com/"
+      }
+    },
+    {
+      "id": "alcide",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "apiclarity",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/openclarity/apiclarity",
+          "quote": "capture and analyze API traffic",
+          "supports": "Наблюдает за доступными API и помогает выявлять риски."
+        }
+      ]
+    },
+    {
+      "id": "apolicy",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "aqua",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.aquasec.com/",
+          "quote": "It evaluates images before deployment, observes workloads in production and enforces policy at runtime",
+          "supports": "Защита образов и работающих нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "armo",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.armosec.io",
+          "quote": "Detect, contextualize and remediate cloud risks across clouds",
+          "supports": "Оценка рисков с учётом поведения работающих приложений."
+        }
+      ]
+    },
+    {
+      "id": "aserto",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.aserto.com/",
+          "quote": "managing access across applications",
+          "supports": "Политики доступа на уровне приложений."
+        }
+      ]
+    },
+    {
+      "id": "authelia",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/authelia/authelia",
+          "quote": "providing two-factor authentication and single sign-on (SSO) for your applications via a web portal",
+          "supports": "Поддерживает вход пользователей в веб-приложения и контроль запросов через обратный прокси."
+        }
+      ]
+    },
+    {
+      "id": "authentik",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/goauthentik/authentik",
+          "quote": "Identity Provider (IdP) for modern SSO",
+          "supports": "Аутентификация и единый вход."
+        }
+      ]
+    },
+    {
+      "id": "bank-vaults",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/bank-vaults/bank-vaults",
+          "quote": "A CLI tool to init, unseal and configure Vault",
+          "supports": "Автоматизация эксплуатации хранилища секретов."
+        }
+      ]
+    },
+    {
+      "id": "black-duck",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.blackduck.com/software-composition-analysis-tools/black-duck-sca.html",
+          "quote": "component and version verification for dynamic and transitive dependencies",
+          "supports": "Анализ зависимостей при сборке и выпуске."
+        }
+      ]
+    },
+    {
+      "id": "bloombase",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.bloombase.com",
+          "quote": "Bloombase StoreSafe Intelligent Storage Firewall",
+          "supports": "Шифрование данных на уровне систем хранения."
+        }
+      ]
+    },
+    {
+      "id": "bouncy-castle",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.bouncycastle.org/",
+          "quote": "Java, Java FIPS, Java LTS, C# .NET, C# .NET FIPS",
+          "supports": "Криптографические операции в приложениях."
+        }
+      ]
+    }
+  ]
+}

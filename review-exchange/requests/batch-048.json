@@ -1,0 +1,1188 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-048",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "tensorflow",
+    "xgboost",
+    "deepspeed",
+    "horovod",
+    "kubeflow-mpi-operator",
+    "kubeflow-training-operator",
+    "megatron-lm",
+    "open-mpi",
+    "pytorch-distributeddataparallel-ddp",
+    "tensorflow-distributed",
+    "torchx",
+    "axolotl",
+    "kubeflow-katib",
+    "llamafactory",
+    "openrl",
+    "optuna",
+    "unsloth",
+    "verl",
+    "lm-evaluation-harness",
+    "opencompass",
+    "agent-sandbox",
+    "kuberay",
+    "kueue",
+    "leaderworkerset",
+    "nvidia-nemo",
+    "sandboxsched",
+    "topograph",
+    "yunikorn",
+    "cubesandbox",
+    "e2b"
+  ],
+  "cards": [
+    {
+      "id": "tensorflow",
+      "source_name": "TensorFlow",
+      "current": {
+        "display_name": "TensorFlow",
+        "homepage_url": "https://www.tensorflow.org",
+        "type": "инструмент анализа данных и вычислительных исследований",
+        "summary_ru": "Платформа машинного обучения с открытым исходным кодом для всех",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tensorflow.org",
+        "repository_url": "https://github.com/tensorflow",
+        "cncf_status": null,
+        "original_text": "An Open Source Machine Learning Framework for Everyone",
+        "fact_source": "https://www.tensorflow.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TensorFlow",
+            "homepage_url": "https://www.tensorflow.org",
+            "repository_url": "https://github.com/tensorflow"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "category": "Data",
+          "subcategory": "Data Science",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "xgboost",
+      "source_name": "XGBoost",
+      "current": {
+        "display_name": "XGBoost",
+        "homepage_url": "https://xgboost.readthedocs.io/en/stable/",
+        "type": "инструмент анализа данных и вычислительных исследований",
+        "summary_ru": "Оптимизированная распределенная библиотека повышения градиента для машинного обучения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://xgboost.readthedocs.io/en/stable/",
+        "repository_url": "https://github.com/dmlc/xgboost",
+        "cncf_status": null,
+        "original_text": "An optimized distributed gradient boosting library for machine learning.",
+        "fact_source": "https://xgboost.readthedocs.io/en/stable/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "XGBoost",
+            "homepage_url": "https://xgboost.readthedocs.io/en/stable/",
+            "repository_url": "https://github.com/dmlc/xgboost"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "category": "Data",
+          "subcategory": "Data Science",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "deepspeed",
+      "source_name": "DeepSpeed",
+      "current": {
+        "display_name": "DeepSpeed",
+        "homepage_url": "https://github.com/microsoft/DeepSpeed",
+        "type": "библиотека оптимизации обучения и выполнения моделей",
+        "summary_ru": "DeepSpeed оптимизирует обучение и применение нейросетевых моделей. Библиотека поддерживает распределённые вычисления и методы экономии памяти для больших моделей.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/microsoft/DeepSpeed",
+        "repository_url": "https://github.com/microsoft/DeepSpeed",
+        "cncf_status": null,
+        "original_text": "Deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
+        "fact_source": "https://github.com/microsoft/DeepSpeed",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DeepSpeed",
+            "homepage_url": "https://github.com/microsoft/DeepSpeed",
+            "repository_url": "https://github.com/microsoft/DeepSpeed"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "category": "Training",
+          "subcategory": "Distributed Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "horovod",
+      "source_name": "Horovod",
+      "current": {
+        "display_name": "Horovod",
+        "homepage_url": "https://horovod.ai/",
+        "type": "каркас распределённого обучения моделей",
+        "summary_ru": "Распределенная платформа обучения глубокому обучению для TensorFlow, Keras, PyTorch и Apache MXNet.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://horovod.ai/",
+        "repository_url": "https://github.com/horovod/horovod",
+        "cncf_status": null,
+        "original_text": "Distributed deep learning training framework for TensorFlow, Keras, PyTorch, and Apache MXNet.",
+        "fact_source": "https://horovod.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Horovod",
+            "homepage_url": "https://horovod.ai/",
+            "repository_url": "https://github.com/horovod/horovod"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "category": "Training",
+          "subcategory": "Distributed Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeflow-mpi-operator",
+      "source_name": "Kubeflow MPI Operator",
+      "current": {
+        "display_name": "Kubeflow MPI Operator",
+        "homepage_url": "https://www.kubeflow.org/docs/components/trainer/legacy-v1/",
+        "type": "каркас распределённого обучения моделей",
+        "summary_ru": "Оператор MPI для управления полностью распределенным обучением и рабочими нагрузками HPC.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubeflow.org/docs/components/trainer/legacy-v1/",
+        "repository_url": "https://github.com/kubeflow/mpi-operator",
+        "cncf_status": null,
+        "original_text": "MPI Operator to manage all-reduce distributed training and HPC workloads.",
+        "fact_source": "https://www.kubeflow.org/docs/components/trainer/legacy-v1/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeflow MPI Operator",
+            "homepage_url": "https://www.kubeflow.org/docs/components/trainer/legacy-v1/",
+            "repository_url": "https://github.com/kubeflow/mpi-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "category": "Training",
+          "subcategory": "Distributed Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeflow-training-operator",
+      "source_name": "Kubeflow Training Operator",
+      "current": {
+        "display_name": "Kubeflow Training Operator",
+        "homepage_url": "https://www.kubeflow.org/docs/components/training",
+        "type": "каркас распределённого обучения моделей",
+        "summary_ru": "Обучение операторов работе с Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubeflow.org/docs/components/training",
+        "repository_url": "https://github.com/kubeflow/training-operator",
+        "cncf_status": null,
+        "original_text": "Training operators on Kubernetes",
+        "fact_source": "https://www.kubeflow.org/docs/components/training",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeflow Training Operator",
+            "homepage_url": "https://www.kubeflow.org/docs/components/training",
+            "repository_url": "https://github.com/kubeflow/training-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "category": "Training",
+          "subcategory": "Distributed Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "megatron-lm",
+      "source_name": "Megatron-LM",
+      "current": {
+        "display_name": "Megatron-LM",
+        "homepage_url": "https://github.com/NVIDIA/Megatron-LM",
+        "type": "каркас распределённого обучения моделей",
+        "summary_ru": "Оптимизированные для графического процессора методы обучения моделей трансформаторов в масштабе",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/NVIDIA/Megatron-LM",
+        "repository_url": "https://github.com/NVIDIA/Megatron-LM",
+        "cncf_status": null,
+        "original_text": "GPU optimized techniques for training transformer models at-scale",
+        "fact_source": "https://github.com/NVIDIA/Megatron-LM",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Megatron-LM",
+            "homepage_url": "https://github.com/NVIDIA/Megatron-LM",
+            "repository_url": "https://github.com/NVIDIA/Megatron-LM"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "category": "Training",
+          "subcategory": "Distributed Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "open-mpi",
+      "source_name": "Open MPI",
+      "current": {
+        "display_name": "Open MPI",
+        "homepage_url": "https://www-lb.open-mpi.org/",
+        "type": "каркас распределённого обучения моделей",
+        "summary_ru": "Высокопроизводительная библиотека передачи сообщений",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www-lb.open-mpi.org/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "A High Performance Message Passing Library",
+        "fact_source": "https://www-lb.open-mpi.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Open MPI",
+            "homepage_url": "https://www-lb.open-mpi.org/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "category": "Training",
+          "subcategory": "Distributed Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pytorch-distributeddataparallel-ddp",
+      "source_name": "Pytorch DistributedDataParallel (DDP)",
+      "current": {
+        "display_name": "Pytorch DistributedDataParallel (DDP)",
+        "homepage_url": "https://pytorch.org/tutorials/intermediate/ddp_tutorial.html",
+        "type": "каркас распределённого обучения моделей",
+        "summary_ru": "DistributedDataParallel (DDP) реализует параллелизм данных на уровне модуля, который может работать на нескольких машинах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://pytorch.org/tutorials/intermediate/ddp_tutorial.html",
+        "repository_url": "https://github.com/pytorch/pytorch",
+        "cncf_status": null,
+        "original_text": "DistributedDataParallel (DDP) implements data parallelism at the module level which can run across multiple machines.",
+        "fact_source": "https://pytorch.org/tutorials/intermediate/ddp_tutorial.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pytorch DistributedDataParallel (DDP)",
+            "homepage_url": "https://pytorch.org/tutorials/intermediate/ddp_tutorial.html",
+            "repository_url": "https://github.com/pytorch/pytorch"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "category": "Training",
+          "subcategory": "Distributed Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tensorflow-distributed",
+      "source_name": "Tensorflow Distributed",
+      "current": {
+        "display_name": "Tensorflow Distributed",
+        "homepage_url": "https://www.tensorflow.org/guide/distributed_training",
+        "type": "каркас распределённого обучения моделей",
+        "summary_ru": "API TensorFlow для распределения обучения между несколькими графическими процессорами, несколькими компьютерами или TPU. Используя этот API, вы можете распространять существующие модели и обучающий код с минимальными изменениями кода.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tensorflow.org/guide/distributed_training",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "TensorFlow API to distribute training across multiple GPUs, multiple machines, or TPUs. Using this API, you can distribute your existing models and training code with minimal code changes.",
+        "fact_source": "https://www.tensorflow.org/guide/distributed_training",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tensorflow Distributed",
+            "homepage_url": "https://www.tensorflow.org/guide/distributed_training",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "category": "Training",
+          "subcategory": "Distributed Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "torchx",
+      "source_name": "Torchx",
+      "current": {
+        "display_name": "Torchx",
+        "homepage_url": "https://pytorch.org/torchx/latest",
+        "type": "каркас распределённого обучения моделей",
+        "summary_ru": "Универсальный модуль запуска заданий для приложений PyTorch. TorchX спроектирован так, чтобы обеспечить быстрое время итерации для обучения/исследований и поддержки конвейеров машинного обучения для производства E2E, когда вы будете готовы.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://pytorch.org/torchx/latest",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Universal job launcher for PyTorch applications. TorchX is designed to have fast iteration time for training/research and support for E2E production ML pipelines when you're ready.",
+        "fact_source": "https://pytorch.org/torchx/latest",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Torchx",
+            "homepage_url": "https://pytorch.org/torchx/latest",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "distributed-training",
+          "category": "Training",
+          "subcategory": "Distributed Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "axolotl",
+      "source_name": "Axolotl",
+      "current": {
+        "display_name": "Axolotl",
+        "homepage_url": "https://github.com/axolotl-ai-cloud/axolotl",
+        "type": "инструмент тонкой настройки языковых моделей",
+        "summary_ru": "Axolotl автоматизирует конфигурацию и запуск тонкой настройки open-source LLM. Он объединяет распространённые форматы данных, методы адаптации и параметры обучения в воспроизводимый рабочий процесс.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/axolotl-ai-cloud/axolotl",
+        "repository_url": "https://github.com/axolotl-ai-cloud/axolotl",
+        "cncf_status": null,
+        "original_text": "Go ahead and axolotl questions",
+        "fact_source": "https://github.com/axolotl-ai-cloud/axolotl",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Axolotl",
+            "homepage_url": "https://github.com/axolotl-ai-cloud/axolotl",
+            "repository_url": "https://github.com/axolotl-ai-cloud/axolotl"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "category": "Training",
+          "subcategory": "Post Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeflow-katib",
+      "source_name": "Kubeflow Katib",
+      "current": {
+        "display_name": "Kubeflow Katib",
+        "homepage_url": "https://www.kubeflow.org/docs/components/katib/overview/",
+        "type": "инструмент дополнительного обучения и адаптации моделей",
+        "summary_ru": "Автоматизированное машинное обучение в Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubeflow.org/docs/components/katib/overview/",
+        "repository_url": "https://github.com/kubeflow/katib",
+        "cncf_status": null,
+        "original_text": "Automated Machine Learning on Kubernetes",
+        "fact_source": "https://www.kubeflow.org/docs/components/katib/overview/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeflow Katib",
+            "homepage_url": "https://www.kubeflow.org/docs/components/katib/overview/",
+            "repository_url": "https://github.com/kubeflow/katib"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "category": "Training",
+          "subcategory": "Post Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "llamafactory",
+      "source_name": "LlamaFactory",
+      "current": {
+        "display_name": "LlamaFactory",
+        "homepage_url": "https://llamafactory.readthedocs.io/en/latest/",
+        "type": "инструмент дополнительного обучения и адаптации моделей",
+        "summary_ru": "Унифицированная эффективная точная настройка более 100 LLM и VLM",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://llamafactory.readthedocs.io/en/latest/",
+        "repository_url": "https://github.com/hiyouga/LlamaFactory",
+        "cncf_status": null,
+        "original_text": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs",
+        "fact_source": "https://llamafactory.readthedocs.io/en/latest/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LlamaFactory",
+            "homepage_url": "https://llamafactory.readthedocs.io/en/latest/",
+            "repository_url": "https://github.com/hiyouga/LlamaFactory"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "category": "Training",
+          "subcategory": "Post Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openrl",
+      "source_name": "OpenRL",
+      "current": {
+        "display_name": "OpenRL",
+        "homepage_url": "https://openrl.dev/",
+        "type": "платформа дополнительного обучения LLM",
+        "summary_ru": "OpenRL предоставляет самостоятельно размещаемый API для SFT и обучения с подкреплением больших языковых моделей. Kubernetes-native архитектура и совместимость с Tinker SDK помогают запускать и масштабировать задания постобучения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://openrl.dev/",
+        "repository_url": "https://github.com/openrl-dev/openrl",
+        "cncf_status": "sandbox",
+        "original_text": "OpenRL is a self-hosted, Kubernetes-native post-training (SFT and RL) API for LLMs, compatible with the Tinker SDK.",
+        "fact_source": "https://openrl.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenRL",
+            "homepage_url": "https://openrl.dev/",
+            "repository_url": "https://github.com/openrl-dev/openrl"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "category": "Training",
+          "subcategory": "Post Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "optuna",
+      "source_name": "Optuna",
+      "current": {
+        "display_name": "Optuna",
+        "homepage_url": "https://optuna.org/",
+        "type": "инструмент дополнительного обучения и адаптации моделей",
+        "summary_ru": "Структура оптимизации гиперпараметров",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://optuna.org/",
+        "repository_url": "https://github.com/optuna/optuna",
+        "cncf_status": null,
+        "original_text": "A hyperparameter optimization framework",
+        "fact_source": "https://optuna.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Optuna",
+            "homepage_url": "https://optuna.org/",
+            "repository_url": "https://github.com/optuna/optuna"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "category": "Training",
+          "subcategory": "Post Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "unsloth",
+      "source_name": "Unsloth",
+      "current": {
+        "display_name": "Unsloth",
+        "homepage_url": "https://unsloth.ai/",
+        "type": "инструмент дополнительного обучения и адаптации моделей",
+        "summary_ru": "Unsloth Studio — это веб-интерфейс для обучения и локального запуска открытых моделей, таких как Gemma 4, Qwen3.5, DeepSeek, gpt-oss.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://unsloth.ai/",
+        "repository_url": "https://github.com/unslothai/unsloth",
+        "cncf_status": null,
+        "original_text": "Unsloth Studio is a web UI for training and running open models like Gemma 4, Qwen3.5, DeepSeek, gpt-oss locally.",
+        "fact_source": "https://unsloth.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Unsloth",
+            "homepage_url": "https://unsloth.ai/",
+            "repository_url": "https://github.com/unslothai/unsloth"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "category": "Training",
+          "subcategory": "Post Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "verl",
+      "source_name": "verl",
+      "current": {
+        "display_name": "verl",
+        "homepage_url": "https://verl.readthedocs.io/en/latest/index.html",
+        "type": "инструмент дополнительного обучения и адаптации моделей",
+        "summary_ru": "Обучение усилению двигателей Volcano для студентов LLM",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://verl.readthedocs.io/en/latest/index.html",
+        "repository_url": "https://github.com/verl-project/verl",
+        "cncf_status": null,
+        "original_text": "Volcano Engine Reinforcement Learning for LLMs",
+        "fact_source": "https://verl.readthedocs.io/en/latest/index.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "verl",
+            "homepage_url": "https://verl.readthedocs.io/en/latest/index.html",
+            "repository_url": "https://github.com/verl-project/verl"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "category": "Training",
+          "subcategory": "Post Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lm-evaluation-harness",
+      "source_name": "lm-evaluation-harness",
+      "current": {
+        "display_name": "lm-evaluation-harness",
+        "homepage_url": "https://www.eleuther.ai/",
+        "type": "инструмент оценки моделей машинного обучения",
+        "summary_ru": "Структура для поэтапной оценки языковых моделей",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.eleuther.ai/",
+        "repository_url": "https://github.com/EleutherAI/lm-evaluation-harness",
+        "cncf_status": null,
+        "original_text": "A framework for few-shot evaluation of language models",
+        "fact_source": "https://www.eleuther.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "lm-evaluation-harness",
+            "homepage_url": "https://www.eleuther.ai/",
+            "repository_url": "https://github.com/EleutherAI/lm-evaluation-harness"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "evaluation",
+          "category": "Training",
+          "subcategory": "Evaluation",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opencompass",
+      "source_name": "opencompass",
+      "current": {
+        "display_name": "opencompass",
+        "homepage_url": "https://opencompass.org.cn/home",
+        "type": "инструмент оценки моделей машинного обучения",
+        "summary_ru": "OpenCompass — это оценочная платформа LLM, поддерживающая широкий спектр моделей (Llama3, Mistral, InternLM2, GPT-4, LLaMa2, Qwen, GLM, Claude и т. д.) более 100+ наборов данных.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opencompass.org.cn/home",
+        "repository_url": "https://github.com/open-compass/opencompass",
+        "cncf_status": null,
+        "original_text": "OpenCompass is an LLM evaluation platform, supporting a wide range of models (Llama3, Mistral, InternLM2,GPT-4,LLaMa2, Qwen,GLM, Claude, etc) over 100+ datasets",
+        "fact_source": "https://opencompass.org.cn/home",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "opencompass",
+            "homepage_url": "https://opencompass.org.cn/home",
+            "repository_url": "https://github.com/open-compass/opencompass"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "evaluation",
+          "category": "Training",
+          "subcategory": "Evaluation",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "agent-sandbox",
+      "source_name": "agent-sandbox",
+      "current": {
+        "display_name": "agent-sandbox",
+        "homepage_url": "https://agent-sandbox.sigs.k8s.io/",
+        "type": "оркестратор или планировщик ИИ-нагрузок",
+        "summary_ru": "Agent-sandbox обеспечивает простое управление изолированными одноэлементными рабочими нагрузками с отслеживанием состояния, что идеально подходит для таких случаев использования, как среда выполнения агентов искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://agent-sandbox.sigs.k8s.io/",
+        "repository_url": "https://github.com/kubernetes-sigs/agent-sandbox",
+        "cncf_status": null,
+        "original_text": "agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes.",
+        "fact_source": "https://agent-sandbox.sigs.k8s.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "agent-sandbox",
+            "homepage_url": "https://agent-sandbox.sigs.k8s.io/",
+            "repository_url": "https://github.com/kubernetes-sigs/agent-sandbox"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kuberay",
+      "source_name": "KubeRay",
+      "current": {
+        "display_name": "KubeRay",
+        "homepage_url": "https://github.com/kuberay-project/kuberay",
+        "type": "оркестратор или планировщик ИИ-нагрузок",
+        "summary_ru": "Набор инструментов для запуска приложений Ray в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/kuberay-project/kuberay",
+        "repository_url": "https://github.com/kuberay-project/kuberay",
+        "cncf_status": "sandbox",
+        "original_text": "A toolkit to run Ray applications on Kubernetes",
+        "fact_source": "https://github.com/kuberay-project/kuberay",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeRay",
+            "homepage_url": "https://github.com/kuberay-project/kuberay",
+            "repository_url": "https://github.com/kuberay-project/kuberay"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kueue",
+      "source_name": "Kueue",
+      "current": {
+        "display_name": "Kueue",
+        "homepage_url": "https://kueue.sigs.k8s.io/",
+        "type": "оркестратор или планировщик ИИ-нагрузок",
+        "summary_ru": "Облачная система очередей заданий для пакетных операций, высокопроизводительных вычислений, искусственного интеллекта и машинного обучения и аналогичных приложений в кластере Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kueue.sigs.k8s.io/",
+        "repository_url": "https://github.com/kubernetes-sigs/kueue",
+        "cncf_status": null,
+        "original_text": "Cloud-native job queueing system for batch, HPC, AI/ML, and similar applications in a Kubernetes cluster.",
+        "fact_source": "https://kueue.sigs.k8s.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kueue",
+            "homepage_url": "https://kueue.sigs.k8s.io/",
+            "repository_url": "https://github.com/kubernetes-sigs/kueue"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "leaderworkerset",
+      "source_name": "LeaderWorkerSet",
+      "current": {
+        "display_name": "LeaderWorkerSet",
+        "homepage_url": "https://lws.sigs.k8s.io/",
+        "type": "оркестратор или планировщик ИИ-нагрузок",
+        "summary_ru": "API для развертывания группы модулей как единицы репликации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://lws.sigs.k8s.io/",
+        "repository_url": "https://github.com/kubernetes-sigs/lws",
+        "cncf_status": null,
+        "original_text": "An API for deploying a group of pods as a unit of replication.",
+        "fact_source": "https://lws.sigs.k8s.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LeaderWorkerSet",
+            "homepage_url": "https://lws.sigs.k8s.io/",
+            "repository_url": "https://github.com/kubernetes-sigs/lws"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-nemo",
+      "source_name": "Nvidia NeMo",
+      "current": {
+        "display_name": "Nvidia NeMo",
+        "homepage_url": "https://docs.nvidia.com/deeplearning/nemo/user-guide/docs/en/stable/index.html",
+        "type": "оркестратор или планировщик ИИ-нагрузок",
+        "summary_ru": "Основа для генеративного искусственного интеллекта",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.nvidia.com/deeplearning/nemo/user-guide/docs/en/stable/index.html",
+        "repository_url": "https://github.com/NVIDIA/NeMo",
+        "cncf_status": null,
+        "original_text": "A framework for generative AI",
+        "fact_source": "https://docs.nvidia.com/deeplearning/nemo/user-guide/docs/en/stable/index.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nvidia NeMo",
+            "homepage_url": "https://docs.nvidia.com/deeplearning/nemo/user-guide/docs/en/stable/index.html",
+            "repository_url": "https://github.com/NVIDIA/NeMo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sandboxsched",
+      "source_name": "SandboxSched",
+      "current": {
+        "display_name": "SandboxSched",
+        "homepage_url": "https://www.openfuyao.cn/en/project/sandboxsched.html",
+        "type": "оркестратор или планировщик ИИ-нагрузок",
+        "summary_ru": "SandboxSched — это высокопроизводительная многоисполняемая система планирования Kubernetes для песочниц AI Agent.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.openfuyao.cn/en/project/sandboxsched.html",
+        "repository_url": "https://gitcode.com/openFuyao/SandboxSched",
+        "cncf_status": null,
+        "original_text": "SandboxSched is a Kubernetes-native, high-performance, multi-runtime scheduling system for AI Agent sandboxes.",
+        "fact_source": "https://www.openfuyao.cn/en/project/sandboxsched.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SandboxSched",
+            "homepage_url": "https://www.openfuyao.cn/en/project/sandboxsched.html",
+            "repository_url": "https://gitcode.com/openFuyao/SandboxSched"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "topograph",
+      "source_name": "Topograph",
+      "current": {
+        "display_name": "Topograph",
+        "homepage_url": "https://docs.nvidia.com/topograph",
+        "type": "оркестратор или планировщик ИИ-нагрузок",
+        "summary_ru": "Обнаруживает топологию физической сети кластера и предоставляет ее планировщикам, позволяя принимать решения по планированию с учетом топологии в Kubernetes, Slinky и Slurm.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.nvidia.com/topograph",
+        "repository_url": "https://github.com/NVIDIA/topograph",
+        "cncf_status": null,
+        "original_text": "Discovers the physical network topology of a cluster and exposes it to schedulers, enabling topology-aware scheduling decisions across Kubernetes, Slinky, and Slurm.",
+        "fact_source": "https://docs.nvidia.com/topograph",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Topograph",
+            "homepage_url": "https://docs.nvidia.com/topograph",
+            "repository_url": "https://github.com/NVIDIA/topograph"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "accelerator-and-superpod",
+          "category": "AI Native Infra",
+          "subcategory": "Accelerator and SuperPod",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "yunikorn",
+      "source_name": "Yunikorn",
+      "current": {
+        "display_name": "Yunikorn",
+        "homepage_url": "https://yunikorn.apache.org/",
+        "type": "оркестратор или планировщик ИИ-нагрузок",
+        "summary_ru": "Раскройте возможности планирования ресурсов для запуска пакетной обработки данных и машинного обучения в Kubernetes!",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://yunikorn.apache.org/",
+        "repository_url": "https://github.com/apache/yunikorn-core/",
+        "cncf_status": null,
+        "original_text": "Unleash the power of resource scheduling for running Batch, Data & ML on Kubernetes!",
+        "fact_source": "https://yunikorn.apache.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Yunikorn",
+            "homepage_url": "https://yunikorn.apache.org/",
+            "repository_url": "https://github.com/apache/yunikorn-core/"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cubesandbox",
+      "source_name": "CubeSandbox",
+      "current": {
+        "display_name": "CubeSandbox",
+        "homepage_url": "https://cubesandbox.com",
+        "type": "среда выполнения ИИ-нагрузок",
+        "summary_ru": "Высокопроизводительная инфраструктура песочницы для выполнения агента AI с загрузкой 60 мс и объемом памяти 5 МБ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cubesandbox.com",
+        "repository_url": "https://github.com/TencentCloud/CubeSandbox",
+        "cncf_status": null,
+        "original_text": "A high-performance sandbox infrastructure for AI Agent execution with 60ms startup and 5MB memory footprint.",
+        "fact_source": "https://cubesandbox.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CubeSandbox",
+            "homepage_url": "https://cubesandbox.com",
+            "repository_url": "https://github.com/TencentCloud/CubeSandbox"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "e2b",
+      "source_name": "e2b",
+      "current": {
+        "display_name": "e2b",
+        "homepage_url": "https://e2b.dev",
+        "type": "среда выполнения ИИ-нагрузок",
+        "summary_ru": "Безопасная среда с открытым исходным кодом и реальными инструментами для агентов корпоративного уровня.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://e2b.dev",
+        "repository_url": "https://github.com/e2b-dev/infra",
+        "cncf_status": null,
+        "original_text": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
+        "fact_source": "https://e2b.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "e2b",
+            "homepage_url": "https://e2b.dev",
+            "repository_url": "https://github.com/e2b-dev/infra"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

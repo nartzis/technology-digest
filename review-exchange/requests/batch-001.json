@@ -1,0 +1,1223 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-001",
+  "status": "assigned",
+  "created_at": "2026-12-03T13:34:12.432296+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "airship",
+    "bootc",
+    "aks-engine-for-azure-stack",
+    "apache-camel-k",
+    "google-container-registry",
+    "algorithmia",
+    "rbg",
+    "deepflow",
+    "triton",
+    "hyperopt",
+    "lunatic",
+    "docling",
+    "containerd-wasm",
+    "envoy",
+    "prisma-cloud-by-palo-alto-networks",
+    "kafka",
+    "redis",
+    "google-kubernetes-engine-gke",
+    "guardrails-ai",
+    "chroma",
+    "etcd",
+    "avro",
+    "docker-compose",
+    "apache-ignite",
+    "logstash",
+    "cloudsmith",
+    "qdrant",
+    "apache-carbondata",
+    "agola",
+    "aeraki-mesh"
+  ],
+  "cards": [
+    {
+      "id": "airship",
+      "source_name": "Airship",
+      "current": {
+        "display_name": "Airship",
+        "homepage_url": "https://www.airshipit.org/",
+        "type": "набор инструментов декларативного развёртывания инфраструктуры",
+        "summary_ru": "Airship декларативно автоматизирует подготовку инфраструктуры и развёртывание Kubernetes. Набор взаимосвязанных инструментов управляет жизненным циклом среды от bare-metal-ресурсов до кластера и развёрнутых в нём компонентов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.airshipit.org/",
+        "repository_url": "https://github.com/airshipit/treasuremap",
+        "cncf_status": null,
+        "original_text": "Reference Airship manifests, CICD, and reference architecture.",
+        "fact_source": "https://www.airshipit.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Airship",
+            "homepage_url": "https://www.airshipit.org/",
+            "repository_url": "https://github.com/airshipit/treasuremap"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "automation-configuration",
+          "category": "Provisioning",
+          "subcategory": "Automation & Configuration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "bootc",
+      "source_name": "bootc",
+      "current": {
+        "display_name": "bootc",
+        "homepage_url": "https://bootc.dev",
+        "type": "инструмент транзакционного обновления операционной системы",
+        "summary_ru": "bootc доставляет загружаемую операционную систему узла и её обновления в виде OCI-образов. Он применяет контейнерную модель слоёв к базовой ОС, но не является средой запуска прикладных контейнеров.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://bootc.dev",
+        "repository_url": "https://github.com/bootc-dev/bootc",
+        "cncf_status": "sandbox",
+        "original_text": "The bootc project provides transactional, in-place operating system images and updates using OCI/Docker container images. This project applies the Docker container layering model to bootable host systems, using standard OCI/Docker containers as a transport and delivery format for base operating system updates.",
+        "fact_source": "https://bootc.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "bootc",
+            "homepage_url": "https://bootc.dev",
+            "repository_url": "https://github.com/bootc-dev/bootc"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aks-engine-for-azure-stack",
+      "source_name": "AKS Engine for Azure Stack",
+      "current": {
+        "display_name": "AKS Engine for Azure Stack",
+        "homepage_url": "https://docs.microsoft.com/en-us/azure-stack/user/azure-stack-kubernetes-aks-engine-overview?view=azs-2501",
+        "type": "утилита командной строки для кластеров Kubernetes в Azure Stack",
+        "summary_ru": "AKS Engine создаёт, обновляет и удаляет кластеры Kubernetes на ресурсах Azure Stack. Это инструмент развёртывания и сопровождения кластера, а не управляемый сервис Kubernetes.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://docs.microsoft.com/en-us/azure-stack/user/azure-stack-kubernetes-aks-engine-overview?view=azs-2501",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "AKS Engine provides convenient tooling to quickly bootstrap Kubernetes clusters on Azure Stack. By leveraging ARM (Azure Resource Manager), AKS Engine helps create, destroy and maintain clusters provisioned with basic IaaS resources in Azure Stack.",
+        "fact_source": "https://docs.microsoft.com/en-us/azure-stack/user/azure-stack-kubernetes-aks-engine-overview?view=azs-2501",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AKS Engine for Azure Stack",
+            "homepage_url": "https://docs.microsoft.com/en-us/azure-stack/user/azure-stack-kubernetes-aks-engine-overview?view=azs-2501",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-camel-k",
+      "source_name": "Apache Camel K",
+      "current": {
+        "display_name": "Apache Camel K",
+        "homepage_url": "https://camel.apache.org",
+        "type": "оператор Kubernetes для интеграций Apache Camel",
+        "summary_ru": "Apache Camel K собирает и запускает интеграционные маршруты Camel в Kubernetes. Оператор управляет их жизненным циклом и использует коннекторы Camel для связи приложений, API, баз данных и брокеров сообщений.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://camel.apache.org",
+        "repository_url": "https://github.com/apache/camel-k",
+        "cncf_status": null,
+        "original_text": "Apache Camel is an open source integration framework with 350+ connectors for databases, APIs, message brokers, and cloud services. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone with the Camel CLI. In production since 2007. Apache License 2.0.",
+        "fact_source": "https://camel.apache.org",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Camel K",
+            "homepage_url": "https://camel.apache.org",
+            "repository_url": "https://github.com/apache/camel-k"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "google-container-registry",
+      "source_name": "Google Container Registry",
+      "current": {
+        "display_name": "Google Container Registry",
+        "homepage_url": "https://cloud.google.com/container-registry/",
+        "type": "прежний управляемый реестр контейнерных образов",
+        "summary_ru": "Google Container Registry хранил образы Docker и управлял доступом к ним в Google Cloud. Google прекратил работу сервиса в 2025 году; вместо него предлагается Artifact Registry.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://cloud.google.com/container-registry/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Container Registry is a single place for your team to manage Docker images, perform vulnerability analysis, and decide who can access what with fine-grained access control.",
+        "fact_source": "https://cloud.google.com/container-registry/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Google Container Registry",
+            "homepage_url": "https://cloud.google.com/container-registry/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "algorithmia",
+      "source_name": "Algorithmia",
+      "current": {
+        "display_name": "Algorithmia",
+        "homepage_url": "https://algorithmia.com/product",
+        "type": "платформа развёртывания и обслуживания ML-моделей",
+        "summary_ru": "Algorithmia помогала публиковать модели машинного обучения как масштабируемые сервисы и управлять их выполнением. Компания была приобретена DataRobot; запись относится к платформе Algorithmia, а не ко всему пакету DataRobot.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://algorithmia.com/product",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Develop, deliver, and govern AI solutions with the DataRobot Enterprise AI Suite. Tour the product to see inside the leading AI platform for business.",
+        "fact_source": "https://www.datarobot.com/product/ai-platform/?redirect_source=algorithmia.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Algorithmia",
+            "homepage_url": "https://algorithmia.com/product",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "hosted-platform",
+          "category": "Serverless",
+          "subcategory": "Hosted Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rbg",
+      "source_name": "RBG",
+      "current": {
+        "display_name": "RoleBasedGroup (RBG)",
+        "homepage_url": "https://rolebasedgroup.github.io/",
+        "type": "Kubernetes API и контроллер многоролевых ИИ-сервисов",
+        "summary_ru": "RoleBasedGroup описывает распределённый ИИ-сервис как группу ролей, например маршрутизатора и узлов prefill и decode. Контроллер координирует запуск, обнаружение, масштабирование и обновление связанных групп подов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.sglang.io/",
+        "repository_url": "https://github.com/sgl-project/rbg",
+        "cncf_status": null,
+        "original_text": "Kubernetes API for orchestrating distributed, stateful AI inference workloads with multi-role collaboration and built-in service discovery.",
+        "fact_source": "https://github.com/sgl-project/rbg",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "RBG",
+            "homepage_url": "https://www.sglang.io/",
+            "repository_url": "https://github.com/sgl-project/rbg"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "category": "Inference",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "deepflow",
+      "source_name": "DeepFlow",
+      "current": {
+        "display_name": "DeepFlow",
+        "homepage_url": "https://deepflow.io/",
+        "type": "система наблюдаемости на основе eBPF",
+        "summary_ru": "DeepFlow собирает метрики, распределённые трассировки и профили с помощью eBPF без обязательного изменения кода приложений. Он связывает телеметрию сервисов и инфраструктуры для диагностики облачных и ИИ-систем.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://deepflow.io/",
+        "repository_url": "https://github.com/deepflowio/deepflow",
+        "cncf_status": null,
+        "original_text": "DeepFlow leverages eBPF to collect signals such as performance metrics, distributed tracing, and CPU & GPU profiling. Its goal is to provide zero-code observability for complex cloud-native and AI applications, particularly those involving LLM training and inference using frameworks like PyTorch.",
+        "fact_source": "https://github.com/deepflowio/deepflow",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DeepFlow",
+            "homepage_url": "https://deepflow.yunshan.net/community.html",
+            "repository_url": "https://github.com/deepflowys/deepflow"
+          },
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DeepFlow",
+            "homepage_url": "https://deepflow.io/",
+            "repository_url": "https://github.com/deepflowio/deepflow"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": "Для ИИ-систем DeepFlow дополнительно связывает наблюдения за обучением, выполнением моделей и инфраструктурой ускорителей."
+        }
+      ]
+    },
+    {
+      "id": "triton",
+      "source_name": "Triton",
+      "current": {
+        "display_name": "Triton",
+        "homepage_url": "https://triton-lang.org/",
+        "type": "язык и компилятор параллельных вычислительных ядер GPU",
+        "summary_ru": "Triton позволяет писать параллельные вычислительные ядра для GPU на Python-подобном языке. Компилятор преобразует их в код ускорителя; инструмент не управляет кластером или распределением устройств.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://triton-lang.org/",
+        "repository_url": "https://github.com/triton-lang/triton",
+        "cncf_status": null,
+        "original_text": "Triton is a language and compiler for parallel programming.",
+        "fact_source": "https://triton-lang.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Triton",
+            "homepage_url": "https://triton-lang.org/",
+            "repository_url": "https://github.com/triton-lang/triton"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "accelerator-and-superpod",
+          "category": "AI Native Infra",
+          "subcategory": "Accelerator and SuperPod",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hyperopt",
+      "source_name": "Hyperopt",
+      "current": {
+        "display_name": "Hyperopt",
+        "homepage_url": "https://hyperopt.github.io/hyperopt/",
+        "type": "библиотека поиска гиперпараметров",
+        "summary_ru": "Hyperopt подбирает гиперпараметры алгоритмов и моделей через последовательный поиск на основе байесовской оптимизации. Он поддерживает асинхронные распределённые эксперименты, но сам не выполняет дополнительное обучение модели.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://hyperopt.github.io/hyperopt/",
+        "repository_url": "https://github.com/hyperopt/hyperopt/",
+        "cncf_status": null,
+        "original_text": "Distributed Asynchronous Hyper-parameter Optimization",
+        "fact_source": "https://hyperopt.github.io/hyperopt/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hyperopt",
+            "homepage_url": "https://hyperopt.github.io/hyperopt/",
+            "repository_url": "https://github.com/hyperopt/hyperopt/"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "training",
+          "subcategory_id": "post-training",
+          "category": "Training",
+          "subcategory": "Post Training",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lunatic",
+      "source_name": "Lunatic",
+      "current": {
+        "display_name": "Lunatic",
+        "homepage_url": "https://lunatic.solutions/",
+        "type": "среда выполнения WebAssembly с изолированными процессами",
+        "summary_ru": "Lunatic запускает WebAssembly-модули как лёгкие изолированные процессы с обменом сообщениями. Его модель процессов вдохновлена Erlang, хотя сама среда не основана на Erlang.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://lunatic.solutions/",
+        "repository_url": "https://github.com/lunatic-solutions/lunatic",
+        "cncf_status": null,
+        "original_text": "Lunatic is an Erlang-inspired runtime for WebAssembly",
+        "fact_source": "https://github.com/lunatic-solutions/lunatic",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Lunatic",
+            "homepage_url": "https://lunatic.solutions/",
+            "repository_url": "https://github.com/lunatic-solutions/lunatic"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "docling",
+      "source_name": "Docling",
+      "current": {
+        "display_name": "Docling",
+        "homepage_url": "https://www.docling.ai/",
+        "type": "инструмент разбора и преобразования документов",
+        "summary_ru": "Docling извлекает текст, таблицы и структуру из документов и преобразует их в машинно читаемые форматы. В RAG-конвейере результат затем разбивают на фрагменты, индексируют и используют для поиска контекста.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.docling.ai/",
+        "repository_url": "https://github.com/docling-project/docling",
+        "cncf_status": null,
+        "original_text": "Get your documents ready for gen AI",
+        "fact_source": "https://www.docling.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Docling",
+            "homepage_url": "https://www.docling.ai/",
+            "repository_url": "https://github.com/docling-project/docling"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "rag",
+          "category": "AI Agent",
+          "subcategory": "RAG",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "containerd-wasm",
+      "source_name": "containerd (Wasm)",
+      "current": {
+        "display_name": "containerd (Wasm)",
+        "homepage_url": "https://containerd.io/",
+        "type": "интеграция containerd для запуска WebAssembly-нагрузок",
+        "summary_ru": "Интеграция containerd с адаптерами runwasi позволяет запускать WebAssembly-нагрузки на узле через привычный контейнерный интерфейс. containerd управляет их жизненным циклом, а исполнение Wasm-модуля выполняет совместимая среда.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://containerd.io/",
+        "repository_url": "https://github.com/containerd/containerd",
+        "cncf_status": null,
+        "original_text": "An industry-standard container runtime with an emphasis on simplicity, robustness, and portability",
+        "fact_source": "https://containerd.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "containerd (Wasm)",
+            "homepage_url": "https://containerd.io/",
+            "repository_url": "https://github.com/containerd/containerd"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "envoy",
+      "source_name": "Envoy",
+      "current": {
+        "display_name": "Envoy",
+        "homepage_url": "https://www.envoyproxy.io",
+        "type": "прокси для входящего трафика и связи между сервисами",
+        "summary_ru": "Envoy принимает и перенаправляет сетевой трафик, балансирует запросы и применяет правила маршрутизации. Он работает на границе системы или рядом с сервисами, предоставляя данные для наблюдения за соединениями.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.envoyproxy.io",
+        "repository_url": "https://github.com/envoyproxy/envoy",
+        "cncf_status": "graduated",
+        "original_text": "Envoy is an open source edge and service proxy, designed for cloud-native applications",
+        "fact_source": "https://www.envoyproxy.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Envoy",
+            "homepage_url": "https://www.envoyproxy.io",
+            "repository_url": "https://github.com/envoyproxy/envoy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "prisma-cloud-by-palo-alto-networks",
+      "source_name": "Prisma Cloud by Palo Alto Networks",
+      "current": {
+        "display_name": "Prisma Cloud by Palo Alto Networks",
+        "homepage_url": "https://www.paloaltonetworks.com/prisma/cloud",
+        "type": "платформа защиты облачных приложений CNAPP",
+        "summary_ru": "Prisma Cloud by Palo Alto Networks проверяет безопасность кода, образов, облачных конфигураций и работающих приложений. Платформа CNAPP связывает уязвимости, права доступа и сетевые риски в мультиоблачных и гибридных средах.",
+        "role_ru": "В serverless-сценарии платформа проверяет код и конфигурацию функций, права доступа и связанные облачные ресурсы.",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.paloaltonetworks.com/prisma/cloud",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Prisma Cloud is the most complete Cloud Native Application Protection Platform (CNAPP) for code to cloud security in any cloud, multicloud, and hybrid environment.",
+        "fact_source": "https://www.paloaltonetworks.com/prisma/cloud",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Prisma Cloud by Palo Alto Networks",
+            "homepage_url": "https://www.paloaltonetworks.com/prisma/cloud",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "security",
+          "category": "Serverless",
+          "subcategory": "Security",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kafka",
+      "source_name": "Kafka",
+      "current": {
+        "display_name": "Kafka",
+        "homepage_url": "https://kafka.apache.org/",
+        "type": "распределённая платформа потоковой передачи событий",
+        "summary_ru": "Apache Kafka — распределённая платформа потоковой передачи событий. Производители записывают события в темы, а потребители читают их для обработки или передачи в другие системы.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://kafka.apache.org/",
+        "repository_url": "https://github.com/apache/kafka",
+        "cncf_status": null,
+        "original_text": "Learn More Download More than 80% of all Fortune 100 companies trust, and use Apache Kafka. Apache Kafka Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications. Manufacturing 10 OUT OF 10 Banks 7 OUT OF 10 Insurance 10 OUT OF 10 Telecom 8 OUT OF 10 Transportation 8 OUT OF 10 Energy and Utilities 10 OUT OF 10",
+        "fact_source": "https://kafka.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kafka",
+            "homepage_url": "https://kafka.apache.org/",
+            "repository_url": "https://github.com/apache/kafka"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "category": "App Definition and Development",
+          "subcategory": "Streaming & Messaging",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": "В конвейере данных Kafka передаёт поток событий от источников к обработчикам."
+        }
+      ]
+    },
+    {
+      "id": "redis",
+      "source_name": "Redis",
+      "current": {
+        "display_name": "Redis",
+        "homepage_url": "https://redis.io/",
+        "type": "хранилище структур данных в памяти",
+        "summary_ru": "Redis хранит структуры данных в памяти и предоставляет к ним быстрый доступ по ключу. Приложения используют его, в частности, как кэш для часто запрашиваемых данных, а также для очередей и других сценариев.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://redis.io/",
+        "repository_url": "https://github.com/redis/redis",
+        "cncf_status": null,
+        "original_text": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+        "fact_source": "https://github.com/redis/redis",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Redis",
+            "homepage_url": "https://redis.io/",
+            "repository_url": "https://github.com/redis/redis"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "google-kubernetes-engine-gke",
+      "source_name": "Google Kubernetes Engine (GKE)",
+      "current": {
+        "display_name": "Google Kubernetes Engine (GKE)",
+        "homepage_url": "https://cloud.google.com/kubernetes-engine/",
+        "type": "управляемый сервис Kubernetes",
+        "summary_ru": "Google Kubernetes Engine (GKE) — управляемый сервис Kubernetes в Google Cloud. Он предоставляет кластер для контейнерных приложений и берёт на себя эксплуатацию плоскости управления — компонентов, которые принимают желаемую конфигурацию и управляют состоянием кластера.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://cloud.google.com/kubernetes-engine/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "GKE is an enterprise-grade platform for containerized applications, including stateful and stateless, AI and ML, Linux and Windows, complex and simple web apps, API, and backend services.",
+        "fact_source": "https://cloud.google.com/kubernetes-engine/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Google Kubernetes Engine (GKE)",
+            "homepage_url": "https://cloud.google.com/kubernetes-engine/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "guardrails-ai",
+      "source_name": "Guardrails AI",
+      "current": {
+        "display_name": "Guardrails AI",
+        "homepage_url": "https://guardrailsai.com/",
+        "type": "библиотека проверки результатов языковых моделей",
+        "summary_ru": "Guardrails AI проверяет результаты языковой модели по заданным правилам. Проверки помогают обнаруживать нарушения формата и содержания и запускать повторную генерацию при необходимости.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://guardrailsai.com/",
+        "repository_url": "https://github.com/guardrails-ai/guardrails",
+        "cncf_status": null,
+        "original_text": "Adding guardrails to large language models.",
+        "fact_source": "https://guardrailsai.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Guardrails AI",
+            "homepage_url": "https://guardrailsai.com/",
+            "repository_url": "https://github.com/guardrails-ai/guardrails"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "guardrail",
+          "category": "AI Agent",
+          "subcategory": "Guardrail",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chroma",
+      "source_name": "Chroma",
+      "current": {
+        "display_name": "Chroma",
+        "homepage_url": "https://github.com/chroma-core/chroma",
+        "type": "векторная база данных",
+        "summary_ru": "Chroma хранит векторные представления объектов и находит похожие объекты по числовой близости векторов. Такой поиск передаёт ИИ-приложению семантически связанный контекст.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/chroma-core/chroma",
+        "repository_url": "https://github.com/chroma-core/chroma",
+        "cncf_status": null,
+        "original_text": "The AI-native open-source embedding database.",
+        "fact_source": "https://github.com/chroma-core/chroma",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Chroma",
+            "homepage_url": "https://github.com/chroma-core/chroma",
+            "repository_url": "https://github.com/chroma-core/chroma"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "category": "AI Agent",
+          "subcategory": "Vector Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "etcd",
+      "source_name": "etcd",
+      "current": {
+        "display_name": "etcd",
+        "homepage_url": "https://etcd.io/",
+        "type": "система координации или обнаружения сервисов",
+        "summary_ru": "etcd — это строго согласованное, распределенное хранилище значений ключей, которое обеспечивает надежный способ хранения данных, к которым должен иметь доступ распределенная система или кластер компьютеров. Он изящно обрабатывает выборы лидера во время разделения сети и может допустить сбой машины даже в ведущем узле. Узнать больше",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://etcd.io/",
+        "repository_url": "https://github.com/etcd-io/etcd",
+        "cncf_status": "graduated",
+        "original_text": "etcd is a strongly consistent, distributed key-value store that provides a reliable way to store data that needs to be accessed by a distributed system or cluster of machines. It gracefully handles leader elections during network partitions and can tolerate machine failure, even in the leader node. Learn more",
+        "fact_source": "https://etcd.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "etcd",
+            "homepage_url": "https://etcd.io/",
+            "repository_url": "https://github.com/etcd-io/etcd"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "coordination-service-discovery",
+          "category": "Orchestration & Management",
+          "subcategory": "Coordination & Service Discovery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "avro",
+      "source_name": "Avro",
+      "current": {
+        "display_name": "Avro",
+        "homepage_url": "https://avro.apache.org/",
+        "type": "RPC-каркас для связи между сервисами",
+        "summary_ru": "Apache Avro™ Узнать больше Загрузите систему сериализации данных Apache Avro™ — это ведущий формат сериализации для записи данных и лучший выбор для конвейеров потоковой передачи данных. Он предлагает отличную эволюцию схемы и имеет реализации для JVM (Java, Kotlin, Scala,…), Python, C/C++/C#, PHP, Ruby, Rust, JavaScript и даже Perl. Начало работы с Java Для пользователей Java/JVM узнайте все, что вам нужно знать об указании схемы, (де)сериализации данных Avro и генерации кода.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://avro.apache.org/",
+        "repository_url": "https://github.com/apache/avro",
+        "cncf_status": null,
+        "original_text": "Apache Avro™ Learn More Download a data serialization system Apache Avro™ is the leading serialization format for record data, and first choice for streaming data pipelines. It offers excellent schema evolution, and has implementations for the JVM (Java, Kotlin, Scala, …), Python, C/C++/C#, PHP, Ruby, Rust, JavaScript, and even Perl. Getting started with Java For Java / JVM users, find out everything you need to know about specifying a schema, (de)serializing Avro data and code generation.",
+        "fact_source": "https://avro.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Avro",
+            "homepage_url": "https://avro.apache.org/",
+            "repository_url": "https://github.com/apache/avro"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "remote-procedure-call",
+          "category": "Orchestration & Management",
+          "subcategory": "Remote Procedure Call",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "docker-compose",
+      "source_name": "Docker Compose",
+      "current": {
+        "display_name": "Docker Compose",
+        "homepage_url": "https://docs.docker.com/compose/",
+        "type": "инструмент описания приложений или сборки образов",
+        "summary_ru": "Узнайте, как использовать Docker Compose для определения и запуска многоконтейнерных приложений, из этого подробного введения в этот инструмент.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.docker.com/compose/",
+        "repository_url": "https://github.com/docker/compose",
+        "cncf_status": null,
+        "original_text": "Learn how to use Docker Compose to define and run multi-container applications with this detailed introduction to the tool.",
+        "fact_source": "https://docs.docker.com/compose/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Docker Compose",
+            "homepage_url": "https://docs.docker.com/compose/",
+            "repository_url": "https://github.com/docker/compose"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "application-definition-image-build",
+          "category": "App Definition and Development",
+          "subcategory": "Application Definition & Image Build",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-ignite",
+      "source_name": "Apache Ignite",
+      "current": {
+        "display_name": "Apache Ignite",
+        "homepage_url": "https://ignite.apache.org",
+        "type": "база данных или система управления данными",
+        "summary_ru": "Apache Ignite — ведущая система управления распределенными базами данных для высокопроизводительных вычислений со скоростью работы в памяти. Узнайте, как использовать децентрализованную систему баз данных Ignite, и начните работу.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ignite.apache.org",
+        "repository_url": "https://github.com/apache/ignite",
+        "cncf_status": null,
+        "original_text": "Apache Ignite is a leading distributed database management system for high-performance computing with in-memory speed. Learn how to use the Ignite decentralized database system and get started.",
+        "fact_source": "https://ignite.apache.org",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Ignite",
+            "homepage_url": "https://ignite.apache.org",
+            "repository_url": "https://github.com/apache/ignite"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "logstash",
+      "source_name": "Logstash",
+      "current": {
+        "display_name": "Logstash",
+        "homepage_url": "https://www.elastic.co/logstash",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Logstash (часть Elastic Stack) интегрирует данные из любого источника в любом формате с помощью этого гибкого конвейера сбора, анализа и обогащения с открытым исходным кодом. Скачать бесплатно.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.elastic.co/logstash",
+        "repository_url": "https://github.com/elastic/logstash",
+        "cncf_status": null,
+        "original_text": "Logstash (part of the Elastic Stack) integrates data from any source, in any format with this flexible, open source collection, parsing, and enrichment pipeline. Download for free.",
+        "fact_source": "https://www.elastic.co/logstash",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Logstash",
+            "homepage_url": "https://www.elastic.co/logstash",
+            "repository_url": "https://github.com/elastic/logstash"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudsmith",
+      "source_name": "Cloudsmith",
+      "current": {
+        "display_name": "Cloudsmith",
+        "homepage_url": "https://cloudsmith.com/",
+        "type": "реестр контейнерных образов и артефактов",
+        "summary_ru": "Единый источник истины для каждого артефакта и контейнера. Cloudsmith — это мощное облачное решение для управления артефактами корпоративного уровня.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloudsmith.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "A single source of truth for every artifact and container. Cloudsmith is a powerful, cloud native, enterprise-grade artifact management solution.",
+        "fact_source": "https://cloudsmith.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cloudsmith",
+            "homepage_url": "https://cloudsmith.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "container-registry",
+          "category": "Provisioning",
+          "subcategory": "Container Registry",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "qdrant",
+      "source_name": "Qdrant",
+      "current": {
+        "display_name": "Qdrant",
+        "homepage_url": "https://qdrant.tech",
+        "type": "база данных или система управления данными",
+        "summary_ru": "База данных векторов для нового поколения приложений искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://qdrant.tech",
+        "repository_url": "https://github.com/qdrant/qdrant",
+        "cncf_status": null,
+        "original_text": "Vector Database for the next generation of AI applications.",
+        "fact_source": "https://qdrant.tech",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Qdrant",
+            "homepage_url": "https://qdrant.tech",
+            "repository_url": "https://github.com/qdrant/qdrant"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "category": "AI Agent",
+          "subcategory": "Vector Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-carbondata",
+      "source_name": "Apache CarbonData",
+      "current": {
+        "display_name": "Apache CarbonData",
+        "homepage_url": "https://carbondata.apache.org/",
+        "type": "колоночный формат хранения аналитических данных",
+        "summary_ru": "Apache CarbonData хранит большие аналитические наборы в колоночном формате с индексами. Формат ускоряет выборку нужных столбцов и диапазонов данных в распределённых вычислительных системах.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://carbondata.apache.org/",
+        "repository_url": "https://github.com/apache/carbondata",
+        "cncf_status": null,
+        "original_text": "High performance data store solution.",
+        "fact_source": "https://github.com/apache/carbondata",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache CarbonData",
+            "homepage_url": "https://carbondata.apache.org/",
+            "repository_url": "https://github.com/apache/carbondata"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "category": "App Definition and Development",
+          "subcategory": "Database",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "agola",
+      "source_name": "Agola",
+      "current": {
+        "display_name": "Agola",
+        "homepage_url": "https://agola.io",
+        "type": "система непрерывной интеграции и доставки",
+        "summary_ru": "Agola запускает конвейеры сборки, тестирования и доставки по описанию в репозитории. Система координирует выполнение заданий и сохраняет их состояние, связывая изменения кода с выпуском артефактов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://agola.io",
+        "repository_url": "https://github.com/agola-io/agola",
+        "cncf_status": null,
+        "original_text": "Open Source CI/CD platform with advanced features and architecture. Powerful, reproducible and containerized workflows (called Runs), git based workflow (integrates with all the primary git repositories like GitHub, GitLab, Gitea), restart Runs from failed tasks, user direct runs (test your local changes to a remote Agola server with just one command), distributed and high available by design and runs everywhere (Kubernetes, docker, IaaS, bare metal).",
+        "fact_source": "https://agola.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Agola",
+            "homepage_url": "https://agola.io",
+            "repository_url": "https://github.com/agola-io/agola"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "category": "App Definition and Development",
+          "subcategory": "Continuous Integration & Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aeraki-mesh",
+      "source_name": "Aeraki Mesh",
+      "current": {
+        "display_name": "Aeraki Mesh",
+        "homepage_url": "https://www.aeraki.net/",
+        "type": "расширение Istio для протоколов уровня приложения",
+        "summary_ru": "Aeraki Mesh расширяет сервисную сеть поддержкой дополнительных протоколов уровня приложения. Он позволяет Istio управлять их трафиком наряду с HTTP.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.aeraki.net/",
+        "repository_url": "https://github.com/aeraki-mesh/aeraki",
+        "cncf_status": "sandbox",
+        "original_text": "Aeraki Mesh allows you to manage any layer-7 traffic in a service mesh",
+        "fact_source": "https://www.aeraki.net/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Aeraki Mesh",
+            "homepage_url": "https://www.aeraki.net/",
+            "repository_url": "https://github.com/aeraki-mesh/aeraki"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-mesh",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Mesh",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

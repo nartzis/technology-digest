@@ -1,0 +1,760 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-045",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T23:24:45.029282+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "eos",
+      "verdict": "revise",
+      "proposed_display_name": "Vaulta (ранее EOS Network)",
+      "proposed_homepage_url": "https://www.vaulta.com/protocol",
+      "proposed_type": "блокчейн со смарт-контрактами",
+      "proposed_summary_ru": "Vaulta, ранее EOS Network, — блокчейн для транзакций и смарт-контрактов. Его нативная виртуальная машина выполняет смарт-контракты WebAssembly.",
+      "evidence": [
+        {
+          "url": "https://docs.vaulta.com/docs/latest/advanced-topics/upgrading-to-vaulta/",
+          "quote": "The EOS Network has rebranded to Vaulta.",
+          "supports": "Документация подтверждает переименование, а спецификация протокола описывает нативный Wasm-движок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает переименование, а спецификация протокола описывает нативный Wasm-движок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "filecoin",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "виртуальная машина блокчейна",
+      "proposed_summary_ru": "Reference FVM — эталонная реализация виртуальной машины Filecoin. Она выполняет код акторов, то есть программных компонентов сети, в изолированных экземплярах WebAssembly.",
+      "evidence": [
+        {
+          "url": "https://github.com/filecoin-project/ref-fvm",
+          "quote": "the WASM instance + sandbox under which a given actor in the call stack runs.",
+          "supports": "README подтверждает среду исполнения Wasm для акторов Filecoin."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает среду исполнения Wasm для акторов Filecoin."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gear",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения смарт-контрактов",
+      "proposed_summary_ru": "Gear предоставляет движок для выполнения программ WebAssembly в блокчейнах, включая Vara Network. Он обрабатывает сообщения между программами и хранит их состояние.",
+      "evidence": [
+        {
+          "url": "https://github.com/gear-tech/gear",
+          "quote": "Programs run in a Wasm VM",
+          "supports": "Официальный репозиторий подтверждает Wasm VM, программную модель и связь с Vara."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает Wasm VM, программную модель и связь с Vara."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "near",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "блокчейн со смарт-контрактами",
+      "proposed_summary_ru": "NEAR — блокчейн с поддержкой смарт-контрактов. Узлы сети выполняют их в среде WebAssembly.",
+      "evidence": [
+        {
+          "url": "https://github.com/near/nearcore/tree/master/runtime/near-vm-runner",
+          "quote": "112.33ms deserialize_wasmer",
+          "supports": "В репозитории реализации протокола документируется исполнение в near-vm-runner и тестирование Wasm-движка. Числовые обещания исходного текста исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В репозитории реализации протокола документируется исполнение в near-vm-runner и тестирование Wasm-движка. Числовые обещания исходного текста исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "quai-network",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/dominant-strategies/go-quai",
+          "quote": "Official Go Implementation of the Quai Network",
+          "supports": "Репозиторий подтверждает реализацию узла на Go. Сайт Quai документирует смарт-контракты EVM, а использование Wasm для этой рубрики не подтверждено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает реализацию узла на Go. Сайт Quai документирует смарт-контракты EVM, а использование Wasm для этой рубрики не подтверждено."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "ripple",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "компания и поставщик платёжной инфраструктуры",
+      "proposed_summary_ru": "Ripple разрабатывает продукты для расчётов с цифровыми активами. XRP Ledger — отдельный публичный блокчейн с нативным активом XRP. Интеграция виртуальной машины WebAssembly в XRPL описана в черновике XLS-0102.",
+      "evidence": [
+        {
+          "url": "https://ripple.com/faq/",
+          "quote": "Ripple is a technology company and XRP is an open-source digital asset native to the XRP Ledger blockchain.",
+          "supports": "Ripple различает компанию, реестр и актив. Реестр XLS помечает интеграцию Wasm VM как Draft."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "verdict": "revise",
+          "proposed_role_ru": "Связана с экосистемой XRP Ledger. WebAssembly VM для XRPL описана в проекте спецификации XLS-0102.",
+          "comment": "Ripple различает компанию, реестр и актив. Реестр XLS помечает интеграцию Wasm VM как Draft."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "modsurfer",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/dylibso/modsurfer",
+          "quote": "Modsurfer runs validation tests on compiled .wasm binaries.",
+          "supports": "Репозиторий подтверждает проверку двоичных Wasm-модулей и анализ их свойств."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "debugging-observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает проверку двоичных Wasm-модулей и анализ их свойств."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "observe-sdk",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/dylibso/observe-sdk",
+          "quote": "Runtime SDKs and the Adapters necessary to have live profiling & tracing",
+          "supports": "Репозиторий подтверждает получение телеметрии от Wasm-сред и её передачу через адаптеры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "debugging-observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает получение телеметрии от Wasm-сред и её передачу через адаптеры."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "wasi-logging",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "проект интерфейса журналирования WASI",
+      "proposed_summary_ru": "wasi-logging определяет интерфейс, через который компонент WebAssembly может передавать сообщения журналирования хосту WASI.",
+      "evidence": [
+        {
+          "url": "https://github.com/WebAssembly/wasi-logging",
+          "quote": "The logging API can be used to log simple messages:",
+          "supports": "Репозиторий описывает интерфейс журналирования и уровни сообщений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "debugging-observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает интерфейс журналирования и уровни сообщений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "crates-io",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реестр пакетов Rust",
+      "proposed_summary_ru": "crates.io хранит и распространяет пакеты Rust, в том числе библиотеки и инструменты для проектов WebAssembly. Пакеты публикуют и подключают через Cargo.",
+      "evidence": [
+        {
+          "url": "https://doc.rust-lang.org/cargo/reference/publishing.html",
+          "quote": "The registry will perform some additional checks on the uploaded package",
+          "supports": "Руководство подтверждает роль реестра пакетов Rust. Прямая доставка готовых Wasm-модулей этой карточкой не подтверждена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "packaging-registries-application-delivery",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Руководство подтверждает роль реестра пакетов Rust. Прямая доставка готовых Wasm-модулей этой карточкой не подтверждена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "docker-hub",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный реестр образов",
+      "proposed_summary_ru": "Docker Hub хранит и распространяет контейнерные образы. В описанном Docker рабочем процессе он также принимает образы с нагрузками WebAssembly, упакованные для платформы wasi/wasm.",
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/desktop/features/wasm/",
+          "quote": "Build and push the image specifying the `wasi/wasm` architecture.",
+          "supports": "Руководство Docker подтверждает публикацию Wasm-образа. Предупреждение об устаревании относится к выполнению Wasm в Docker Desktop."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "packaging-registries-application-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Руководство Docker подтверждает публикацию Wasm-образа. Предупреждение об устаревании относится к выполнению Wasm в Docker Desktop."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "harbor-wasm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://goharbor.io/docs/main/working-with-projects/working-with-images/repositories/",
+          "quote": "Harbor can manage different kinds of artifacts that are bundled in OCI-compatible format",
+          "supports": "Документация подтверждает хранение OCI-артефактов. В приведённом перечне отсутствуют Wasm-пакеты, и проверяемый официальный пример их доставки не найден."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "packaging-registries-application-delivery",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает хранение OCI-артефактов. В приведённом перечне отсутствуют Wasm-пакеты, и проверяемый официальный пример их доставки не найден."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "warg",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "протокол реестра пакетов WebAssembly",
+      "proposed_summary_ru": "Warg — развиваемый протокол реестра пакетов WebAssembly. Он предоставляет индекс имён пакетов и позволяет проверять сведения о публикациях независимо от места хранения содержимого.",
+      "evidence": [
+        {
+          "url": "https://warg.io/",
+          "quote": "an in-development open source registry protocol for",
+          "supports": "Официальный сайт подтверждает тип протокола и индекс пакетов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "packaging-registries-application-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает тип протокола и индекс пакетов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasmer-registry",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реестр пакетов WebAssembly",
+      "proposed_summary_ru": "Wasmer Registry хранит и распространяет Wasm-пакеты в формате WebC. Опубликованные пакеты можно загрузить или выполнить через Wasmer.",
+      "evidence": [
+        {
+          "url": "https://docs.wasmer.io/registry/",
+          "quote": "Every published package is stored as a webc container",
+          "supports": "Документация подтверждает формат пакетов и доставку через Wasmer CLI."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "packaging-registries-application-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает формат пакетов и доставку через Wasmer CLI."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "agent-development-kit",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк разработки ИИ-агентов",
+      "proposed_summary_ru": "Google Agent Development Kit (ADK) предоставляет средства создания, отладки, оценки и развёртывания ИИ-агентов. Помимо Python, доступны реализации для TypeScript, Go, Java и Kotlin.",
+      "evidence": [
+        {
+          "url": "https://google.github.io/adk-docs/",
+          "quote": "Available in Python, TypeScript, Go, Java, and Kotlin.",
+          "supports": "Документация подтверждает тип фреймворка и перечисляет языки. Репозиторий adk-python относится к одной реализации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает тип фреймворка и перечисляет языки. Репозиторий adk-python относится к одной реализации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "agno",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа разработки и исполнения ИИ-агентов",
+      "proposed_summary_ru": "Agno предоставляет средства создания ИИ-агентов и запуска их как долгоживущих сервисов в AgentOS. Платформа поддерживает сохранение хода выполнения и управление доступом.",
+      "evidence": [
+        {
+          "url": "https://github.com/agno-agi/agno",
+          "quote": "Run them as durable services on AgentOS.",
+          "supports": "README подтверждает разработку агентов и их эксплуатацию в AgentOS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает разработку агентов и их эксплуатацию в AgentOS."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "autogen",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "архивированный фреймворк ИИ-агентов",
+      "proposed_summary_ru": "Microsoft AutoGen предоставлял инструменты для разработки приложений с несколькими взаимодействующими ИИ-агентами. Репозиторий архивирован 20 ноября 2026 года. Microsoft направляет новые проекты к Microsoft Agent Framework.",
+      "evidence": [
+        {
+          "url": "https://github.com/microsoft/autogen",
+          "quote": "This repository was archived by the owner on Nov 20, 2026.",
+          "supports": "Официальный репозиторий подтверждает архивацию и рекомендует преемника."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "revise",
+          "proposed_role_ru": "Исторический фреймворк многоагентных приложений. Репозиторий архивирован.",
+          "comment": "Официальный репозиторий подтверждает архивацию и рекомендует преемника."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "camel",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк многоагентных приложений",
+      "proposed_summary_ru": "CAMEL позволяет строить системы из взаимодействующих ИИ-агентов. Команды могут задавать агентам роли и описывать, как они совместно выполняют задачи.",
+      "evidence": [
+        {
+          "url": "https://github.com/camel-ai/camel",
+          "quote": "CAMEL: The first and the best multi-agent framework.",
+          "supports": "Репозиторий подтверждает фреймворк и ролевое взаимодействие. Заявления о превосходстве исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает фреймворк и ролевое взаимодействие. Заявления о превосходстве исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "crew-ai",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк многоагентных приложений",
+      "proposed_summary_ru": "CrewAI — фреймворк Python для организации команд ИИ-агентов. Он позволяет назначать роли и задачи и управлять их взаимодействием в рабочих процессах.",
+      "evidence": [
+        {
+          "url": "https://github.com/crewAIInc/crewAI",
+          "quote": "a standalone Python framework with its own primitives for agents, tasks, crews, flows, tools, and orchestration.",
+          "supports": "README перечисляет агентов, задачи, команды и процессы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README перечисляет агентов, задачи, команды и процессы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "langchain",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк приложений на языковых моделях",
+      "proposed_summary_ru": "LangChain предоставляет интерфейсы для подключения языковых моделей и инструментов и создания агентов. Для исполнения агентных процессов используется LangGraph.",
+      "evidence": [
+        {
+          "url": "https://docs.langchain.com/oss/python/langchain/overview",
+          "quote": "LangChain’s agents are built on top of LangGraph.",
+          "supports": "Документация подтверждает отношение между двумя проектами и роль LangChain в создании агентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает отношение между двумя проектами и роль LangChain в создании агентов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "langgraph",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк оркестрации ИИ-агентов",
+      "proposed_summary_ru": "LangGraph описывает агентные процессы как граф шагов с общим состоянием. Среда выполнения умеет сохранять ход работы, продолжать его после остановки и запрашивать решение человека.",
+      "evidence": [
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+          "quote": "Low-level orchestration framework and runtime for long-running, stateful agents",
+          "supports": "Документация подтверждает графы, состояние и длительное выполнение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает графы, состояние и длительное выполнение."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pydantic-ai",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк ИИ-агентов для Python",
+      "proposed_summary_ru": "Pydantic AI позволяет создавать ИИ-агентов на Python, подключать модели и инструменты и проверять типы структурированных результатов.",
+      "evidence": [
+        {
+          "url": "https://ai.pydantic.dev/",
+          "quote": "Pydantic AI's system of",
+          "supports": "Документация показывает типизированную настройку агента, зависимости и инструменты."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация показывает типизированную настройку агента, зависимости и инструменты."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "semantic-kernel",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "SDK приложений на языковых моделях",
+      "proposed_summary_ru": "Semantic Kernel — SDK Microsoft для подключения моделей и инструментов к приложениям и построения ИИ-агентов. Microsoft Agent Framework продолжает развитие этих возможностей.",
+      "evidence": [
+        {
+          "url": "https://github.com/microsoft/semantic-kernel",
+          "quote": "Microsoft Agent Framework (MAF) is the enterprise‑ready successor to Semantic Kernel.",
+          "supports": "Официальный репозиторий подтверждает преемника и перечисляет функции для создания агентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает преемника и перечисляет функции для создания агентов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "smolagents",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека разработки ИИ-агентов",
+      "proposed_summary_ru": "smolagents — библиотека Hugging Face для создания ИИ-агентов. Она поддерживает вызов инструментов и агентов, которые выражают действия фрагментами Python.",
+      "evidence": [
+        {
+          "url": "https://github.com/huggingface/smolagents",
+          "quote": "writes its actions as Python code snippets.",
+          "supports": "README отличает CodeAgent от ToolCallingAgent."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README отличает CodeAgent от ToolCallingAgent."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "strands",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "SDK разработки ИИ-агентов",
+      "proposed_summary_ru": "Strands Agents SDK помогает строить агентов, в которых языковая модель выбирает очередное действие и вызывает подключённые инструменты.",
+      "evidence": [
+        {
+          "url": "https://github.com/strands-agents/sdk-python",
+          "quote": "A model-driven approach to building AI agents",
+          "supports": "Репозиторий подтверждает SDK и управление циклом действий со стороны модели."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает SDK и управление циклом действий со стороны модели."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "browser-use",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/browser-use/browser-use",
+          "quote": "open source browser agent infrastructure",
+          "supports": "README подтверждает браузерную инфраструктуру для ИИ-агентов и автоматизацию действий в браузере."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-tool",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает браузерную инфраструктуру для ИИ-агентов и автоматизацию действий в браузере."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "composio",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа интеграций ИИ-агентов",
+      "proposed_summary_ru": "Composio подключает ИИ-агентов к внешним приложениям через готовые инструменты. Платформа управляет авторизацией пользователей и выполнением вызовов.",
+      "evidence": [
+        {
+          "url": "https://docs.composio.dev/",
+          "quote": "Give your agents tools, managed authentication, and secure execution",
+          "supports": "Документация подтверждает инструменты, авторизацию и управляемое исполнение. Изменяемое число интеграций исключено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-tool",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает инструменты, авторизацию и управляемое исполнение. Изменяемое число интеграций исключено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "firecrawl",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "API получения веб-данных",
+      "proposed_summary_ru": "Firecrawl ищет страницы, извлекает их содержимое и преобразует его в Markdown или структурированные данные. Агенты используют API, чтобы получать веб-материалы для обработки.",
+      "evidence": [
+        {
+          "url": "https://github.com/firecrawl/firecrawl",
+          "quote": "Markdown, HTML, raw HTML and links",
+          "supports": "Репозиторий подтверждает форматы и функции получения страниц."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-tool",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает форматы и функции получения страниц."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "jina-reader",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/jina-ai/reader",
+          "quote": "Convert any URL to an LLM-friendly input with a simple prefix",
+          "supports": "README подтверждает преобразование содержимого URL в текстовый ввод для моделей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-tool",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает преобразование содержимого URL в текстовый ввод для моделей."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "selenium-grid",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая инфраструктура автоматизации браузеров",
+      "proposed_summary_ru": "Selenium Grid маршрутизирует команды WebDriver к браузерам на разных узлах. Его используют для параллельного запуска браузерных тестов и других сценариев автоматизации.",
+      "evidence": [
+        {
+          "url": "https://www.selenium.dev/documentation/grid/",
+          "quote": "Provide an easy way to run tests in parallel on multiple machines",
+          "supports": "Документация подтверждает распределённый запуск тестов. Самостоятельная роль как инструмента ИИ-агента не установлена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-tool",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает распределённый запуск тестов. Самостоятельная роль как инструмента ИИ-агента не установлена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

@@ -1,0 +1,845 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-012",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T07:09:53.631000+00:00",
+  "completed_at": "2026-12-04T07:13:32.125756+00:00",
+  "results": [
+    {
+      "id": "interlink",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "слой интеграции Kubernetes с удалёнными средами запуска",
+      "proposed_summary_ru": "interLink передаёт запуск подов Kubernetes удалённым вычислительным системам через интерфейс виртуального узла. Подключаемый адаптер связывает кластер со средой, которая фактически выполняет нагрузку.",
+      "evidence": [
+        {
+          "url": "https://github.com/interlink-hq/interLink",
+          "quote": "execution of a Kubernetes pod on any remote resource capable of managing a Container execution lifecycle",
+          "supports": "В Container Runtime делегирует запуск удалённой среде. В Installable Platform устанавливается как компонент расширения кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Container Runtime делегирует запуск удалённой среде. В Installable Platform устанавливается как компонент расширения кластера."
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Container Runtime делегирует запуск удалённой среде. В Installable Platform устанавливается как компонент расширения кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "isulad",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://atomgit.com/openeuler/iSulad",
+      "proposed_type": "среда запуска контейнеров",
+      "proposed_summary_ru": "iSulad работает на узле и управляет запуском контейнеров. Проект openEuler предназначен для облачной инфраструктуры и устройств Интернета вещей.",
+      "evidence": [
+        {
+          "url": "https://atomgit.com/openeuler/iSulad",
+          "quote": "iSulad is a light weight container runtime daemon which is designed for IOT and Cloud infrastructure.",
+          "supports": "В обеих рубриках запускает контейнеры на узле. Старый адрес проекта сообщает о переносе на AtomGit."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках запускает контейнеры на узле. Старый адрес проекта сообщает о переносе на AtomGit."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках запускает контейнеры на узле. Старый адрес проекта сообщает о переносе на AtomGit."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kata-containers",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения контейнеров с изоляцией виртуальными машинами",
+      "proposed_summary_ru": "Kata Containers запускает контейнерные нагрузки в лёгких виртуальных машинах. Kubernetes работает с ними через контейнерный интерфейс, а границу изоляции обеспечивает виртуализация.",
+      "evidence": [
+        {
+          "url": "https://github.com/kata-containers/kata-containers",
+          "quote": "lightweight Virtual Machines (VMs) that feel and perform like containers",
+          "supports": "В обеих рубриках обеспечивает изоляцию при запуске контейнеров, в том числе для ИИ-нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках обеспечивает изоляцию при запуске контейнеров, в том числе для ИИ-нагрузок."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках обеспечивает изоляцию при запуске контейнеров, в том числе для ИИ-нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kuasar",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kuasar-io/kuasar",
+          "quote": "A multi-sandbox container runtime",
+          "supports": "В обеих рубриках предоставляет единый слой запуска нагрузок с разными механизмами изоляции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках предоставляет единый слой запуска нагрузок с разными механизмами изоляции."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках предоставляет единый слой запуска нагрузок с разными механизмами изоляции."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "lima",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/lima-vm/lima",
+          "quote": "launches Linux virtual machines with automatic file sharing and port forwarding",
+          "supports": "Предоставляет гостевую Linux-среду для запуска контейнерных инструментов на компьютере разработчика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет гостевую Linux-среду для запуска контейнерных инструментов на компьютере разработчика."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "lxd",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://documentation.ubuntu.com/lxd/latest/",
+      "proposed_type": "система управления системными контейнерами и виртуальными машинами",
+      "proposed_summary_ru": "LXD создаёт и запускает системные контейнеры и виртуальные машины из образов. Администратор управляет этими экземплярами на одном сервере или в кластере.",
+      "evidence": [
+        {
+          "url": "https://documentation.ubuntu.com/lxd/latest/",
+          "quote": "LXD runs workloads on system containers or virtual machines.",
+          "supports": "Управляет жизненным циклом системных контейнеров и виртуальных машин. Исходная страница проекта Linux Containers представляет другой набор технологий."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет жизненным циклом системных контейнеров и виртуальных машин. Исходная страница проекта Linux Containers представляет другой набор технологий."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "podman-container-tools",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "набор инструментов работы с OCI-контейнерами и образами",
+      "proposed_summary_ru": "Podman создаёт и запускает контейнеры без постоянно работающего управляющего демона. В том же наборе Buildah специализируется на сборке образов, а Skopeo — на их проверке и переносе между хранилищами.",
+      "evidence": [
+        {
+          "url": "https://docs.podman.io/en/latest/",
+          "quote": "Podman is a daemonless, open source, Linux native tool",
+          "supports": "Набор охватывает запуск, сборку и перенос образов. Свойства Podman не следует обобщать на каждый режим всех утилит."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Набор охватывает запуск, сборку и перенос образов. Свойства Podman не следует обобщать на каждый режим всех утилит."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "runc",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/opencontainers/runc",
+          "quote": "a CLI tool for spawning and running containers on Linux according to the OCI specification.",
+          "supports": "В обеих рубриках выполняет запуск OCI-контейнеров на узле Linux."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках выполняет запуск OCI-контейнеров на узле Linux."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В обеих рубриках выполняет запуск OCI-контейнеров на узле Linux."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "singularity",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://github.com/sylabs/singularity",
+      "proposed_type": "контейнерная платформа для высокопроизводительных вычислений",
+      "proposed_summary_ru": "SingularityCE от Sylabs запускает контейнерные приложения на общих вычислительных системах и HPC-кластерах. Её используют для упаковки переносимого окружения вычислительных задач.",
+      "evidence": [
+        {
+          "url": "https://github.com/sylabs/singularity",
+          "quote": "SingularityCE is the Community Edition of Singularity",
+          "supports": "Обе рубрики относятся к запуску вычислительных контейнеров. Репозиторий в задании архивирует ветвь проекта Apptainer, а сайт Sylabs обозначает SingularityCE."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обе рубрики относятся к запуску вычислительных контейнеров. Репозиторий в задании архивирует ветвь проекта Apptainer, а сайт Sylabs обозначает SingularityCE."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обе рубрики относятся к запуску вычислительных контейнеров. Репозиторий в задании архивирует ветвь проекта Apptainer, а сайт Sylabs обозначает SingularityCE."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "smartos",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "операционная система и гипервизор для серверной виртуализации",
+      "proposed_summary_ru": "SmartOS предоставляет среду запуска изолированных нагрузок на физическом сервере и служит основой платформы Triton. Triton добавляет к ней управление облачными ресурсами.",
+      "evidence": [
+        {
+          "url": "https://www.tritondatacenter.com/smartos",
+          "quote": "SmartOS on its own is a hypervisor.",
+          "supports": "В рубрике Container Runtime работает на уровне ОС и гипервизора."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике Container Runtime работает на уровне ОС и гипервизора."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stratovirt",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Старый адрес https://gitee.com/openeuler/stratovirt сообщает о переносе. В доступном тексте нового репозитория https://atomgit.com/openeuler/stratovirt и зеркала GitHub не удалось подтвердить роль проекта в обоих размещениях."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Старый адрес https://gitee.com/openeuler/stratovirt сообщает о переносе. В доступном тексте нового репозитория https://atomgit.com/openeuler/stratovirt и зеркала GitHub не удалось подтвердить роль проекта в обоих размещениях."
+        }
+      ],
+      "comment": "Старый адрес https://gitee.com/openeuler/stratovirt сообщает о переносе. В доступном тексте нового репозитория https://atomgit.com/openeuler/stratovirt и зеркала GitHub не удалось подтвердить роль проекта в обоих размещениях."
+    },
+    {
+      "id": "sysbox",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения системных контейнеров",
+      "proposed_summary_ru": "Sysbox запускает системные контейнеры, внутри которых могут работать обычные службы Linux и вложенные контейнерные инструменты. На узле Sysbox может использоваться рядом с другими OCI-совместимыми средами запуска.",
+      "evidence": [
+        {
+          "url": "https://github.com/nestybox/sysbox",
+          "quote": "Sysbox was forked from the excellent",
+          "supports": "Запуск системных контейнеров с изоляцией на уровне среды выполнения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запуск системных контейнеров с изоляцией на уровне среды выполнения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "urunc",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда запуска уникернелов из OCI-образов",
+      "proposed_summary_ru": "urunc запускает unikernel, то есть специализированный образ приложения с минимальной средой ОС, из OCI-образа. В зависимости от настроек код выполняется в виртуальной машине или другой поддерживаемой изолированной среде.",
+      "evidence": [
+        {
+          "url": "https://github.com/urunc-dev/urunc",
+          "quote": "Unikernels are packaged inside OCI-compatible images",
+          "supports": "Интеграция специализированных нагрузок в контейнерный процесс доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Интеграция специализированных нагрузок в контейнерный процесс доставки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "virtual-kubelet",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реализация виртуального узла Kubernetes",
+      "proposed_summary_ru": "Virtual Kubelet представляет внешнюю систему выполнения как узел Kubernetes. Когда планировщик назначает на этот узел под, адаптер передаёт запуск внешней системе.",
+      "evidence": [
+        {
+          "url": "https://github.com/virtual-kubelet/virtual-kubelet",
+          "quote": "connecting Kubernetes to other APIs",
+          "supports": "В Container Runtime связывает оркестратор с исполнителем. В Installable Platform устанавливается как компонент расширения кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Container Runtime связывает оркестратор с исполнителем. В Installable Platform устанавливается как компонент расширения кластера."
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Container Runtime связывает оркестратор с исполнителем. В Installable Platform устанавливается как компонент расширения кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vsphere-pods",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "механизм запуска подов в виртуальных машинах vSphere",
+      "proposed_summary_ru": "vSphere Pods запускает один или несколько контейнеров внутри виртуальной машины под управлением ESX. Этот механизм изолирует контейнерную нагрузку средствами гипервизора в VMware Cloud Foundation.",
+      "evidence": [
+        {
+          "url": "https://blogs.vmware.com/cloud-foundation/2026/05/05/platform-security-vcf-9-1/",
+          "quote": "run containers directly inside ESX-managed VMs",
+          "supports": "Запуск контейнеров в отдельной виртуальной машине на уровне vSphere."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запуск контейнеров в отдельной виртуальной машине на уровне vSphere."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "wasmedge-runtime",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "среда выполнения WebAssembly",
+      "proposed_summary_ru": "WasmEdge запускает модули WebAssembly в облачных и периферийных системах. Его можно встроить в приложение или подключить к инфраструктуре запуска для выполнения Wasm-нагрузок.",
+      "evidence": [
+        {
+          "url": "https://github.com/WasmEdge/WasmEdge",
+          "quote": "extensible WebAssembly runtime for cloud native, edge, and decentralized applications.",
+          "supports": "В Container Runtime и Workload Runtime служит исполнителем Wasm-модулей. В Wasm Runtimes это основная роль. В Application Frameworks предоставляет среду запуска для приложений и расширений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Container Runtime и Workload Runtime служит исполнителем Wasm-модулей. В Wasm Runtimes это основная роль. В Application Frameworks предоставляет среду запуска для приложений и расширений."
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Container Runtime и Workload Runtime служит исполнителем Wasm-модулей. В Wasm Runtimes это основная роль. В Application Frameworks предоставляет среду запуска для приложений и расширений."
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Container Runtime и Workload Runtime служит исполнителем Wasm-модулей. В Wasm Runtimes это основная роль. В Application Frameworks предоставляет среду запуска для приложений и расширений."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Container Runtime и Workload Runtime служит исполнителем Wasm-модулей. В Wasm Runtimes это основная роль. В Application Frameworks предоставляет среду запуска для приложений и расширений."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "youki",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/youki-dev/youki",
+          "quote": "Rust is one of the best languages to implement the oci-runtime spec.",
+          "supports": "Низкоуровневый OCI-исполнитель процессов контейнера на Linux."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Низкоуровневый OCI-исполнитель процессов контейнера на Linux."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "antrea",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сетевой плагин для Kubernetes",
+      "proposed_summary_ru": "Antrea подключает поды Kubernetes к сети и управляет передачей трафика через Open vSwitch. Команды могут задавать сетевые политики и использовать балансировку трафика сервисов.",
+      "evidence": [
+        {
+          "url": "https://github.com/antrea-io/antrea",
+          "quote": "Antrea relies on Open vSwitch to implement all networking functions",
+          "supports": "Межузловая сеть и правила передачи трафика Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Межузловая сеть и правила передачи трафика Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "aviatrix",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.aviatrix.com/",
+          "quote": "Zero Trust Network Segmentation",
+          "supports": "Сетевой уровень облачной инфраструктуры с централизованным контролем связности и сегментации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сетевой уровень облачной инфраструктуры с централизованным контролем связности и сегментации."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "chelsio-t6-unified-wire-100gbe-adapters",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.chelsio.com/wp-content/uploads/resources/Chelsio-Terminator-6-Brief.pdf",
+          "quote": "sixth-generation TCP offload (TOE) design",
+          "supports": "Аппаратные адаптеры серверного уровня с разгрузкой сетевых протоколов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аппаратные адаптеры серверного уровня с разгрузкой сетевых протоколов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "cilium",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сетевой плагин и средства наблюдения для Kubernetes",
+      "proposed_summary_ru": "Cilium соединяет рабочие нагрузки, применяет сетевые политики и собирает данные о трафике с помощью eBPF. Он работает на узлах кластера, в том числе в кластерах для ИИ.",
+      "evidence": [
+        {
+          "url": "https://github.com/cilium/cilium",
+          "quote": "eBPF-based Networking, Security, and Observability",
+          "supports": "В общей сети подключает поды и контролирует трафик. В ИИ-инфраструктуре предоставляет сетевой слой Kubernetes для вычислительных нагрузок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общей сети подключает поды и контролирует трафик. В ИИ-инфраструктуре предоставляет сетевой слой Kubernetes для вычислительных нагрузок."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В общей сети подключает поды и контролирует трафик. В ИИ-инфраструктуре предоставляет сетевой слой Kubernetes для вычислительных нагрузок."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "container-network-interface-cni",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "спецификация подключения контейнеров к сети",
+      "proposed_summary_ru": "CNI определяет интерфейс между средой запуска и сетевыми плагинами. Плагин настраивает сетевой интерфейс контейнера и освобождает выделенные ресурсы при его удалении.",
+      "evidence": [
+        {
+          "url": "https://github.com/containernetworking/cni",
+          "quote": "a specification and libraries for writing plugins to configure network interfaces in Linux containers",
+          "supports": "Обе рубрики описывают интерфейс подключения к сети, в том числе для контейнеров с ИИ-нагрузками."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обе рубрики описывают интерфейс подключения к сети, в том числе для контейнеров с ИИ-нагрузками."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обе рубрики описывают интерфейс подключения к сети, в том числе для контейнеров с ИИ-нагрузками."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cumulus",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.nvidia.com/en-us/networking/ethernet-switching/cumulus-linux/",
+      "proposed_type": "сетевая операционная система для коммутаторов",
+      "proposed_summary_ru": "NVIDIA Cumulus Linux управляет Ethernet-коммутаторами на базе Linux. Администратор настраивает через неё коммутацию и маршрутизацию в сети центра обработки данных.",
+      "evidence": [
+        {
+          "url": "https://www.nvidia.com/en-us/networking/ethernet-switching/cumulus-linux/",
+          "quote": "open network operating system",
+          "supports": "Сетевым оборудованием управляет Cumulus Linux. NVIDIA Spectrum обозначает аппаратную линейку."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сетевым оборудованием управляет Cumulus Linux. NVIDIA Spectrum обозначает аппаратную линейку."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "fd-io",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "программная платформа обработки сетевых пакетов",
+      "proposed_summary_ru": "FD.io развивает VPP, программный стек обработки пакетов. VPP может выполнять функции коммутатора или маршрутизатора на серверном процессоре.",
+      "evidence": [
+        {
+          "url": "https://github.com/FDio/vpp",
+          "quote": "a high performance, packet-processing stack that can run on commodity CPUs.",
+          "supports": "VPP работает в тракте передачи сетевых пакетов. Репозиторий представляет его реализацию."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "VPP работает в тракте передачи сетевых пакетов. Репозиторий представляет его реализацию."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "flannel",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сеть уровня IP для Kubernetes",
+      "proposed_summary_ru": "Flannel организует IP-связность между узлами Kubernetes. Он переносит трафик между узлами, чтобы поды в разных частях кластера могли обмениваться данными.",
+      "evidence": [
+        {
+          "url": "https://github.com/flannel-io/flannel",
+          "quote": "providing a layer 3 IPv4 network between multiple nodes in a cluster.",
+          "supports": "Межузловая сеть Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Межузловая сеть Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "guardicore-centra",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.akamai.com/products/akamai-guardicore-segmentation",
+      "proposed_type": "платформа микросегментации сети",
+      "proposed_summary_ru": "Guardicore Centra показывает сетевые связи рабочих нагрузок и позволяет ограничивать их политиками микросегментации. Текущий продукт поставщика называется Akamai Guardicore Segmentation.",
+      "evidence": [
+        {
+          "url": "https://www.akamai.com/products/akamai-guardicore-segmentation",
+          "quote": "See what’s communicating in your network",
+          "supports": "Наблюдает за потоками и ограничивает сетевой обмен."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Наблюдает за потоками и ограничивает сетевой обмен."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "isovalent",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "поставщик решений для сетей и безопасности Kubernetes",
+      "proposed_summary_ru": "Isovalent развивает Cilium и Tetragon. Cilium предоставляет связность и контроль сетевого трафика Kubernetes, а Tetragon наблюдает за системными событиями рабочих нагрузок.",
+      "evidence": [
+        {
+          "url": "https://isovalent.com/",
+          "quote": "the creators of Cilium, Tetragon, and eBPF.",
+          "supports": "Запись обозначает поставщика. Сетевую роль в его портфеле выполняет Cilium."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запись обозначает поставщика. Сетевую роль в его портфеле выполняет Cilium."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kilo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оверлейная сеть Kubernetes на базе WireGuard",
+      "proposed_summary_ru": "Kilo связывает узлы Kubernetes через туннели WireGuard. Это позволяет подам обмениваться трафиком между узлами в разных сетях и облаках.",
+      "evidence": [
+        {
+          "url": "https://github.com/squat/kilo",
+          "quote": "multi-cloud network overlay built on WireGuard and designed for Kubernetes",
+          "supports": "Межузловая сеть Kubernetes поверх существующей инфраструктуры."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Межузловая сеть Kubernetes поверх существующей инфраструктуры."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kube-ovn",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сетевой плагин Kubernetes на основе OVN",
+      "proposed_summary_ru": "Kube-OVN использует OVN для создания виртуальных сетей Kubernetes. Плагин подключает рабочие нагрузки к этим сетям и поддерживает их разделение между арендаторами.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeovn/kube-ovn",
+          "quote": "integrates OVN-based Network Virtualization with Kubernetes.",
+          "supports": "Виртуализация и разделение сетей Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Виртуализация и разделение сетей Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kube-router",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сетевой компонент маршрутизации и балансировки Kubernetes",
+      "proposed_summary_ru": "kube-router распространяет маршруты к подам между узлами через BGP. Для сервисов Kubernetes он может балансировать трафик между экземплярами с помощью IPVS.",
+      "evidence": [
+        {
+          "url": "https://github.com/cloudnativelabs/kube-router",
+          "quote": "BGP for inter-node Pod networking and IPVS for load balanced proxy Services",
+          "supports": "Межузловая маршрутизация и балансировка сервисного трафика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Межузловая маршрутизация и балансировка сервисного трафика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

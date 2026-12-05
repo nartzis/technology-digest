@@ -1,0 +1,583 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-005",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-005.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 32,
+    "revise": 23,
+    "confirmed": 3,
+    "uncertain": 4,
+    "deferred": 4,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "boundary",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/boundary",
+          "quote": "Boundary enables identity-based access management for dynamic infrastructure.",
+          "supports": "Управляет доступом к инфраструктуре по удостоверениям."
+        }
+      ]
+    },
+    {
+      "id": "bpfman",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/bpfman/bpfman",
+          "quote": "using the CLI to install eBPF programs on the host",
+          "supports": "Управляет компонентами eBPF на узлах, в том числе для задач безопасности."
+        }
+      ]
+    },
+    {
+      "id": "bunkerweb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/bunkerity/bunkerweb",
+          "quote": "as a reverse proxy and is fully configurable",
+          "supports": "Защита приложений на входе."
+        }
+      ]
+    },
+    {
+      "id": "capsule8",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.sophos.com/en-us/press/press-releases/2021/07/sophos-acquires-capsule8",
+          "quote": "runtime visibility, detection and response for Linux production servers and containers",
+          "supports": "Историческая технология защиты работающих нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "cartography",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/cartography-cncf/cartography",
+          "quote": "pulls infrastructure assets and their relationships into a Neo4j graph database.",
+          "supports": "Граф активов и связей для анализа инфраструктуры."
+        }
+      ]
+    },
+    {
+      "id": "casdoor",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/casdoor/casdoor",
+          "quote": "Casdoor is a single sign-on (SSO) and authentication server with a web console.",
+          "supports": "Централизует вход и управление учётными записями."
+        }
+      ]
+    },
+    {
+      "id": "cedar",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/cedar-policy/cedar",
+          "quote": "Your applications then authorize access requests by calling Cedar's authorization engine.",
+          "supports": "Управляет разрешениями на уровне приложения."
+        }
+      ]
+    },
+    {
+      "id": "cerbos",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/cerbos/cerbos",
+          "quote": "Cerbos is an open-core authorization management platform",
+          "supports": "Вычисляет решения о доступе для приложений и сервисов."
+        }
+      ]
+    },
+    {
+      "id": "cert-manager",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/cert-manager/cert-manager",
+          "quote": "cert-manager also ensures certificates remain valid and up to date",
+          "supports": "Автоматизирует управление сертификатами в Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "chaitin-tech",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://github.com/chaitin",
+          "quote": "SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy",
+          "supports": "Запись обозначает поставщика. SafeLine служит конкретным примером его средств защиты веб-приложений."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://github.com/chaitin"
+      }
+    },
+    {
+      "id": "check-point",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "checkov",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/bridgecrewio/checkov",
+          "quote": "detects security and compliance misconfigurations using graph-based scanning",
+          "supports": "Проверка деклараций инфраструктуры до применения."
+        }
+      ]
+    },
+    {
+      "id": "chef-inspec",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/inspec/inspec",
+          "quote": "InSpec: Auditing and Testing Framework",
+          "supports": "Аудит настроек и проверка выполнения требований."
+        }
+      ]
+    },
+    {
+      "id": "china-mobile-cloud-cloud-native-application-security",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "clair",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/quay/clair",
+          "quote": "static analysis",
+          "supports": "Статический анализ образов на этапе хранения и доставки."
+        }
+      ]
+    },
+    {
+      "id": "cloudmatos",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/cloudmatos/matos",
+          "quote": "Matos is an open-source cloud security tool for analyzing multi-cloud infrastructure security.",
+          "supports": "Проверка безопасности инфраструктуры. Репозиторий описывает Matos. Возможности MatosSphere требуют отдельного источника."
+        }
+      ]
+    },
+    {
+      "id": "confidential-containers",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/confidential-containers/confidential-containers",
+          "quote": "to protect containers and data and to deliver cloud native confidential computing.",
+          "supports": "Защита контейнерных нагрузок на уровне среды выполнения."
+        }
+      ]
+    },
+    {
+      "id": "containerssh",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/containerssh/containerssh",
+          "quote": "ContainerSSH: Launch containers on demand",
+          "supports": "Изолирует удалённые сеансы путём запуска контейнеров по запросу."
+        }
+      ]
+    },
+    {
+      "id": "copa",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/project-copacetic/copacetic",
+          "quote": "can be used to directly patch container images without full rebuilds",
+          "supports": "Исправление уязвимых пакетов до публикации и развёртывания образа."
+        }
+      ]
+    },
+    {
+      "id": "cordum",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://cordum.io/",
+          "quote": "The policy and approval firewall for AI-agent actions.",
+          "supports": "Контроль действий агентов на границе с их инструментами."
+        }
+      ]
+    },
+    {
+      "id": "datica",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "dex",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/dexidp/dex",
+          "quote": "A \"connector\" is a strategy used by dex for authenticating a user against another identity provider.",
+          "supports": "Связывает приложения с существующими системами удостоверений."
+        }
+      ]
+    },
+    {
+      "id": "dosec",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "ejbca-community",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/Keyfactor/ejbca-ce",
+          "quote": "covers the full certificate lifecycle, from enrollment and management to validation.",
+          "supports": "Выпуск сертификатов и управление их жизненным циклом."
+        }
+      ]
+    },
+    {
+      "id": "external-secrets",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/external-secrets/external-secrets",
+          "quote": "automatically injects the values as Kubernetes Secrets.",
+          "supports": "Переносит значения из внешнего хранилища в объекты Secret Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "fairwinds-insights",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.fairwinds.com/insights",
+          "quote": "Manage costs, right-size containers, and fix misconfigurations across multiple clusters and teams.",
+          "supports": "Контроль конфигурации Kubernetes на разных этапах доставки."
+        }
+      ]
+    },
+    {
+      "id": "falco",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/falcosecurity/falco",
+          "quote": "a cloud native runtime security tool for Linux operating systems",
+          "supports": "Выявляет подозрительные события после запуска нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "ferriskey",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/ferriskey/ferriskey",
+          "quote": "FerrisKey is an identity and access management (IAM) server written in Rust.",
+          "supports": "Обеспечивает централизованную идентификацию и выдачу разрешений."
+        }
+      ]
+    },
+    {
+      "id": "fossa",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/fossas/fossa-cli",
+          "quote": "integrates with",
+          "supports": "Проверяет сторонние компоненты в процессе сборки и выпуска."
+        }
+      ]
+    },
+    {
+      "id": "fossid",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://fossid.com/",
+          "quote": "FossID helps teams identify proprietary code fragments before they leave your environment",
+          "supports": "Поддерживает аудит кода перед выпуском и передачей."
+        }
+      ]
+    }
+  ]
+}

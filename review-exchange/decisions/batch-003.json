@@ -1,0 +1,617 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-003",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted",
+  "response": "responses/batch-003.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 31,
+    "revise": 29,
+    "confirmed": 1,
+    "deferred": 0,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "kratix",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/syntasso/kratix",
+          "quote": "Kratix is an open-source framework for building platforms",
+          "supports": "Подготовка ресурсов платформы по запросу."
+        }
+      ]
+    },
+    {
+      "id": "kubara",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubara-io/kubara",
+          "quote": "A CLI and package manager for building, distributing, and bootstrapping multi-cluster Kubernetes platforms via pure GitOps.",
+          "supports": "Начальная настройка платформы Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "kubean",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubean-io/kubean",
+          "quote": "run the kubespray job",
+          "supports": "Автоматизация операций с кластерами."
+        }
+      ]
+    },
+    {
+      "id": "kubectl-mcp-server",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/rohitg00/kubectl-mcp-server",
+          "quote": "translating natural language requests into kubectl operations",
+          "supports": "Предоставляет операции сопровождения кластера клиенту MCP."
+        }
+      ]
+    },
+    {
+      "id": "kubeedge",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeedge/kubeedge",
+          "quote": "extends native containerized application orchestration and device management to hosts at the Edge",
+          "supports": "Автоматизирует развёртывание и управление на периферийных узлах."
+        }
+      ]
+    },
+    {
+      "id": "kubefirst",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubefirst/kubefirst",
+          "quote": "The Kubefirst CLI creates instant GitOps platforms",
+          "supports": "Подготовка платформы Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "kubezoo",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/kubezoo",
+          "quote": "KubeZoo provides view-level isolation among tenants by capturing and transforming the requests and responses.",
+          "supports": "Поддерживает совместное использование кластера."
+        }
+      ]
+    },
+    {
+      "id": "kusionstack",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/KusionStack/kusion",
+          "quote": "your developers only need to write a single application specification",
+          "supports": "Автоматизирует подготовку ресурсов приложения."
+        }
+      ]
+    },
+    {
+      "id": "linuxkit",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/linuxkit/linuxkit",
+          "quote": "a toolkit for building custom minimal, immutable Linux distributions",
+          "supports": "Подготавливает ОС для контейнерной среды."
+        }
+      ]
+    },
+    {
+      "id": "maas",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/canonical/maas",
+          "quote": "provision bare metal with the same workflows you use for the cloud",
+          "supports": "Автоматизирует выделение и подготовку физических узлов."
+        }
+      ]
+    },
+    {
+      "id": "manageiq",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/ManageIQ/manageiq",
+          "quote": "Provisioning, Workload Management and Orchestration.",
+          "supports": "Автоматизация инфраструктурных операций у разных поставщиков."
+        }
+      ]
+    },
+    {
+      "id": "massdriver",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.massdriver.cloud/",
+          "quote": "Developers, CI, automation, business workflows, and AI agents request changes through the same control plane.",
+          "supports": "Организует подготовку инфраструктуры по запросу."
+        }
+      ]
+    },
+    {
+      "id": "meshery",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/meshery/meshery",
+          "quote": "the design and management of all Kubernetes-based infrastructure and applications",
+          "supports": "Проектирование и сопровождение конфигураций Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "metal3-io",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/metal3-io/baremetal-operator",
+          "quote": "The Bare Metal Operator implements a Kubernetes API for managing bare metal hosts.",
+          "supports": "Подготовка физических узлов через декларативные ресурсы."
+        }
+      ]
+    },
+    {
+      "id": "mist-io",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/mistio/mist-ce",
+          "quote": "With Mist you can perform common management tasks like provisioning, orchestration, monitoring, automation and cost analysis.",
+          "supports": "Подготовка и сопровождение ресурсов нескольких облаков."
+        }
+      ]
+    },
+    {
+      "id": "nmstate",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/nmstate/nmstate",
+          "quote": "Nmstate is a library with an accompanying command line tool that manages host networking settings in a declarative manner.",
+          "supports": "Автоматизирует настройку сети узлов."
+        }
+      ]
+    },
+    {
+      "id": "omni",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/siderolabs/omni",
+          "quote": "Omni manages Kubernetes on bare metal, virtual machines, or in a cloud.",
+          "supports": "Автоматизация жизненного цикла кластеров и ОС узлов."
+        }
+      ]
+    },
+    {
+      "id": "openstack",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.openstack.org/software/",
+          "quote": "controls large pools of compute, storage, and networking resources throughout a datacenter",
+          "supports": "Подготовка инфраструктуры через облачные API."
+        }
+      ]
+    },
+    {
+      "id": "opentofu",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://opentofu.org/",
+          "quote": "OpenTofu is a Terraform fork",
+          "supports": "Декларативная подготовка и сопровождение инфраструктуры."
+        }
+      ]
+    },
+    {
+      "id": "openyurt",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/openyurtio/openyurt",
+          "quote": "Extending your native Kubernetes to edge",
+          "supports": "Автоматизирует управление инфраструктурой на периферии сети."
+        }
+      ]
+    },
+    {
+      "id": "project-syn",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/projectsyn/commodore",
+          "quote": "Commodore fetches any components that are required for a given configuration before running Kapitan",
+          "supports": "Автоматизирует сборку конфигурации. Репозиторий описывает компонент Commodore."
+        }
+      ]
+    },
+    {
+      "id": "pulumi",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/pulumi/pulumi",
+          "quote": "Pulumi Infrastructure as Code is the easiest way to build and deploy infrastructure",
+          "supports": "Декларативная подготовка ресурсов из программного описания."
+        }
+      ]
+    },
+    {
+      "id": "puppet",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/puppetlabs/puppet",
+          "quote": "Puppet Enterprise (PE)",
+          "supports": "Конфигурация узлов. В репозитории Puppet Enterprise обозначен отдельно."
+        }
+      ]
+    },
+    {
+      "id": "rundeck",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/rundeck/rundeck",
+          "quote": "Rundeck by PagerDuty is an open source runbook automation service",
+          "supports": "Автоматизация типовых операций эксплуатации."
+        }
+      ]
+    },
+    {
+      "id": "runme-notebooks",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/runmedev/runme",
+          "quote": "Runme persists your runbooks in markdown",
+          "supports": "Связывает эксплуатационную документацию с выполнением команд."
+        }
+      ]
+    },
+    {
+      "id": "salt-project",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/saltstack/salt",
+          "quote": "Salt has many possible uses, including configuration management",
+          "supports": "Настройка узлов и повторяемые административные операции."
+        }
+      ]
+    },
+    {
+      "id": "sdc",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://docs.sdcio.dev/",
+          "quote": "Manages the lifecycle of schemas using Schema Custom Resources (CR).",
+          "supports": "Декларативная подготовка и применение сетевой конфигурации."
+        }
+      ]
+    },
+    {
+      "id": "shifu",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/edgenesis/shifu",
+          "quote": "a Kubernetes CRD for integrating IoT devices into the cluster.",
+          "supports": "Представляет внешние устройства как управляемые компоненты кластера."
+        }
+      ]
+    },
+    {
+      "id": "spinifex",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/mulgadc/spinifex",
+          "quote": "Open-source, AWS-compatible cloud for bare-metal, edge and on-premise.",
+          "supports": "Подготовка собственной облачной инфраструктуры через совместимые API."
+        }
+      ]
+    },
+    {
+      "id": "terraform",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/terraform",
+          "quote": "codifies APIs into declarative configuration files that can be shared amongst team members",
+          "supports": "Подготовка и сопровождение инфраструктуры по декларативному описанию."
+        }
+      ]
+    }
+  ]
+}

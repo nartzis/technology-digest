@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-041",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "vector",
+    "victoriametrics",
+    "virtasant",
+    "vmware-aria-operations-for-applications",
+    "vmware-tanzu-cloudhealth",
+    "volcano-engine-apmplus",
+    "volcano-engine-vmp",
+    "whatap",
+    "zabbix",
+    "zipkin",
+    "6wind-virtual-service-router-vsr",
+    "big-ip-next-edge-firewall-cnf",
+    "containerized-routing-protocol-daemon",
+    "containerized-security-router-and-switch-csrx",
+    "huawei-convergent-billing-system-cbs",
+    "matrixx-digital-commerce",
+    "net",
+    "c",
+    "c-398a3a7c",
+    "componentize-js",
+    "dart",
+    "golang",
+    "grain",
+    "haskell",
+    "javy",
+    "kotlin",
+    "moonbit",
+    "pyodide",
+    "rust",
+    "tinygo"
+  ],
+  "cards": [
+    {
+      "id": "vector",
+      "source_name": "Vector",
+      "current": {
+        "display_name": "Vector",
+        "homepage_url": "https://vector.dev/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Высокопроизводительный конвейер данных наблюдения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://vector.dev/",
+        "repository_url": "https://github.com/vectordotdev/vector",
+        "cncf_status": null,
+        "original_text": "A high-performance observability data pipeline.",
+        "fact_source": "https://github.com/vectordotdev/vector",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Vector",
+            "homepage_url": "https://vector.dev/",
+            "repository_url": "https://github.com/vectordotdev/vector"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "victoriametrics",
+      "source_name": "VictoriaMetrics",
+      "current": {
+        "display_name": "VictoriaMetrics",
+        "homepage_url": "https://victoriametrics.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Мониторинг и наблюдение за метриками, журналами и трассировками. Быстрые, высокопроизводительные решения для баз данных с открытым исходным кодом от VictoriaMetrics.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://victoriametrics.com/",
+        "repository_url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
+        "cncf_status": null,
+        "original_text": "Monitoring & observability for metrics, logs and traces. Fast, high-performance, open source database solutions from VictoriaMetrics.",
+        "fact_source": "https://victoriametrics.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "VictoriaMetrics",
+            "homepage_url": "https://victoriametrics.com/",
+            "repository_url": "https://github.com/VictoriaMetrics/VictoriaMetrics"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "virtasant",
+      "source_name": "Virtasant",
+      "current": {
+        "display_name": "Virtasant",
+        "homepage_url": "https://www.virtasant.com/services/cloud-cost-optimization",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Решение Virtasant Cloud Optimization включает в себя настройку программы, глобальный опыт облачных технологий и запатентованную технологическую платформу, которая предлагает полную комплексную автоматизацию для управления программами Cloud FinOps и оптимизации облачных ресурсов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.virtasant.com/services/cloud-cost-optimization",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Virtasant’s Cloud Optimization solution includes program setup, global cloud expertise, and a proprietary technology platform that offers complete end-to-end automation to manage Cloud FinOps programs and optimize cloud resources.",
+        "fact_source": "https://www.virtasant.com/services/cloud-cost-optimization",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Virtasant",
+            "homepage_url": "https://www.virtasant.com/services/cloud-cost-optimization",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vmware-aria-operations-for-applications",
+      "source_name": "VMware Aria Operations for Applications",
+      "current": {
+        "display_name": "VMware Aria Operations for Applications",
+        "homepage_url": "https://www.vmware.com/products/aria-operations-for-applications",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "VMware Aria Operations for Applications объединяет метрики, трассировки и журналы в одном решении для более глубокого анализа бизнеса и масштабируемости.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.vmware.com/products/aria-operations-for-applications",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "VMware Aria Operations for Applications brings together metrics, traces, and logs in one solution for greater business insights and scalability",
+        "fact_source": "https://www.vmware.com/products/aria-operations-for-applications",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "VMware Aria Operations for Applications",
+            "homepage_url": "https://www.vmware.com/products/aria-operations-for-applications",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vmware-tanzu-cloudhealth",
+      "source_name": "VMware Tanzu CloudHealth",
+      "current": {
+        "display_name": "VMware Tanzu CloudHealth",
+        "homepage_url": "https://cloudhealth.vmware.com",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Tanzu CloudHealth — это мультиоблачная платформа FinOps, которая помогает организациям разобраться в своих облачных данных, оптимизировать и контролировать расходы на облако, а также улучшить практику управления облаком.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloudhealth.vmware.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Tanzu CloudHealth is a multi-cloud FinOps platform that helps organizations make sense of their cloud data, optimize and control cloud spend, and enhance their cloud management practice.",
+        "fact_source": "https://cloudhealth.vmware.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "VMware Tanzu CloudHealth",
+            "homepage_url": "https://cloudhealth.vmware.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "volcano-engine-apmplus",
+      "source_name": "Volcano Engine APMPlus",
+      "current": {
+        "display_name": "Volcano Engine APMPlus",
+        "homepage_url": "https://www.volcengine.com/product/apmplus",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "APMPlus (Application Performance Management Plus) на Volcano Engine обеспечивает сквозное наблюдение для современных облачных сред, обеспечивая точный анализ первопричин и настройку производительности с помощью унифицированных метрик, распределенной трассировки и корреляции журналов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.volcengine.com/product/apmplus",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "APMPlus (Application Performance Management Plus) on Volcano Engine delivers end-to-end observability for modern cloud-native environments, enabling precise root cause analysis and performance tuning through unified metrics, distributed tracing, and log correlation. It provides full-stack monitoring from client devices to server-side infrastructure, with specialized support for AI-native workloads such as large language models (LLMs), ensuring visibility across hybrid architectures and alignment with cloud-native best practices.",
+        "fact_source": "https://www.volcengine.com/product/apmplus",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Volcano Engine APMPlus",
+            "homepage_url": "https://www.volcengine.com/product/apmplus",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "volcano-engine-vmp",
+      "source_name": "Volcano Engine VMP",
+      "current": {
+        "display_name": "Volcano Engine VMP",
+        "homepage_url": "https://www.volcengine.com/product/prometheus",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Volcengine Managed Service for Prometheus (VMP) — это полностью управляемая, не требующая обслуживания облачная система мониторинга, которая наследует и расширяет экосистему Prometheus с открытым исходным кодом. Сервис обеспечивает готовый сбор данных наблюдения, оповещения и практические аналитические данные, позволяя пользователям быстро устанавливать возможности сквозного мониторинга в Kubernetes, службах искусственного интеллекта и мультиоблачных средах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.volcengine.com/product/prometheus",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Volcengine Managed Service for Prometheus (VMP) is a fully managed, maintenance-free cloud-native monitoring system that inherits and extends the open-source Prometheus ecosystem. The service delivers out-of-the-box observability data collection, alerting and actionable insights, enabling users to quickly establish end-to-end monitoring capabilities across Kubernetes, AI services, and multi-cloud environments.",
+        "fact_source": "https://www.volcengine.com/product/prometheus",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Volcano Engine VMP",
+            "homepage_url": "https://www.volcengine.com/product/prometheus",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "whatap",
+      "source_name": "WhaTap",
+      "current": {
+        "display_name": "WhaTap",
+        "homepage_url": "https://whatap.io/en",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "WhaTap Labs предоставляет интегрированную службу мониторинга для DevOps, которая анализирует проблемы с производительностью приложений, работающих в Kubernetes, в режиме реального времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://whatap.io/en",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "WhaTap Labs provides an integrated monitoring service for DevOps that analyzes application performance issue running on kubernetes in real time.",
+        "fact_source": "https://whatap.io/en",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WhaTap",
+            "homepage_url": "https://whatap.io/en",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "zabbix",
+      "source_name": "Zabbix",
+      "current": {
+        "display_name": "Zabbix",
+        "homepage_url": "https://www.zabbix.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Zabbix — это решение корпоративного класса с открытым исходным кодом, которое упрощает мониторинг сети и приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.zabbix.com/",
+        "repository_url": "https://github.com/zabbix/zabbix",
+        "cncf_status": null,
+        "original_text": "Zabbix is an enterprise-class, open-source monitoring solution that makes network and application monitoring simple.",
+        "fact_source": "https://www.zabbix.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Zabbix",
+            "homepage_url": "https://www.zabbix.com/",
+            "repository_url": "https://github.com/zabbix/zabbix"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "zipkin",
+      "source_name": "Zipkin",
+      "current": {
+        "display_name": "Zipkin",
+        "homepage_url": "https://zipkin.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Zipkin — это распределенная система отслеживания.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://zipkin.io/",
+        "repository_url": "https://github.com/openzipkin/zipkin",
+        "cncf_status": null,
+        "original_text": "Zipkin is a distributed tracing system.",
+        "fact_source": "https://github.com/openzipkin/zipkin",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Zipkin",
+            "homepage_url": "https://zipkin.io/",
+            "repository_url": "https://github.com/openzipkin/zipkin"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "6wind-virtual-service-router-vsr",
+      "source_name": "6WIND Virtual Service Router (VSR)",
+      "current": {
+        "display_name": "6WIND Virtual Service Router (VSR)",
+        "homepage_url": "https://www.6wind.com/",
+        "type": "программный маршрутизатор для виртуальных и облачных сетей",
+        "summary_ru": "6WIND VSR передаёт и маршрутизирует трафик между сегментами виртуальной или облачной сети. В разделе сертификации запись обозначает сетевую функцию, оформленную для cloud-native-эксплуатации.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.6wind.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "6WIND VSR is a Virtual Service Router that leverages 6WIND's core technology to deliver network services solutions into virtual and cloud environments quickly, efficiently, and cost-effectively. 6WIND VSR enables CSPs, Enterprises, and Cloud Providers to benefit from our leading high-performance network services for building efficient, flexible, and reliable networks.",
+        "fact_source": "https://www.6wind.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "6WIND Virtual Service Router (VSR)",
+            "homepage_url": "https://www.6wind.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "category": "Special",
+          "subcategory": "Certified CNFs",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "big-ip-next-edge-firewall-cnf",
+      "source_name": "BIG-IP NEXT Edge Firewall CNF",
+      "current": {
+        "display_name": "BIG-IP NEXT Edge Firewall CNF",
+        "homepage_url": "https://f5.com",
+        "type": "облачная сетевая функция",
+        "summary_ru": "BIG-IP NEXT Edge Firewall обеспечивает возможности межсетевого экрана, DDoS-атак и предотвращения вторжений и является частью консолидированного набора CNF компании F5.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://f5.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "BIG-IP NEXT Edge Firewall provides Firewall, DDoS and Intrusion Prevention capabilities and is part of F5's Consolidated suite of CNFs.",
+        "fact_source": "https://f5.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "BIG-IP NEXT Edge Firewall CNF",
+            "homepage_url": "https://f5.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "category": "Special",
+          "subcategory": "Certified CNFs",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "containerized-routing-protocol-daemon",
+      "source_name": "Containerized Routing Protocol Daemon",
+      "current": {
+        "display_name": "Containerized Routing Protocol Daemon",
+        "homepage_url": "http://www.juniper.net/",
+        "type": "облачная сетевая функция",
+        "summary_ru": "Демон контейнерного протокола маршрутизации Junos® (cRPD) предлагает расширенные функциональные возможности маршрутизации в контейнере для облачных развертываний.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "http://www.juniper.net/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The Junos® containerized routing protocol daemon (cRPD) offers deployment-hardened feature-rich routing functionality in a container for cloud-native deployments.",
+        "fact_source": "http://www.juniper.net/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Containerized Routing Protocol Daemon",
+            "homepage_url": "http://www.juniper.net/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "category": "Special",
+          "subcategory": "Certified CNFs",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "containerized-security-router-and-switch-csrx",
+      "source_name": "Containerized Security Router and Switch (cSRX)",
+      "current": {
+        "display_name": "Containerized Security Router and Switch (cSRX)",
+        "homepage_url": "https://www.juniper.net/us/en/products/security/srx-series/csrx-containerized-firewall.html",
+        "type": "облачная сетевая функция",
+        "summary_ru": "Контейнерный межсетевой экран cSRX защищает контейнерные приложения и среды с помощью расширенных служб безопасности, включая систему безопасности контента и предотвращения вторжений (IPS). Межсетевой экран следующего поколения cSRX, специально созданный для контейнеров, можно развернуть или выключить менее чем за секунду, что обеспечивает гибкость, необходимую для управления временными контейнерными средами, такими как Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.juniper.net/us/en/products/security/srx-series/csrx-containerized-firewall.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The cSRX Container Firewall protects containerized applications and environments with advanced security services, including content security and intrusion prevention system (IPS). Purpose-built for containers, the cSRX next-generation firewall can be spun up or down in less than a second for the agility needed to manage transitory container environments like Kubernetes.",
+        "fact_source": "https://www.juniper.net/us/en/products/security/srx-series/csrx-containerized-firewall.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Containerized Security Router and Switch (cSRX)",
+            "homepage_url": "https://www.juniper.net/us/en/products/security/srx-series/csrx-containerized-firewall.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "category": "Special",
+          "subcategory": "Certified CNFs",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "huawei-convergent-billing-system-cbs",
+      "source_name": "Huawei Convergent Billing System (CBS)",
+      "current": {
+        "display_name": "Huawei Convergent Billing System (CBS)",
+        "homepage_url": "https://carrier.huawei.com/en/products/service-and-software/software-business",
+        "type": "облачная сетевая функция",
+        "summary_ru": "Конвергентная биллинговая система нового поколения (CBS) помогает операторам связи сокращать расходы и повышать эффективность с помощью передовых методов монетизации 5G и облачных технологий, позволяя операторам монетизировать производительность 5G, выходя за рамки возможности подключения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://carrier.huawei.com/en/products/service-and-software/software-business",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The next-generation convergent billing system(CBS) helps carriers reduce costs and improve efficiency with leading 5G monetization practices and cloud-native technologies, enabling carriers to monetize 5G productivity beyond connectivity.",
+        "fact_source": "https://carrier.huawei.com/en/products/service-and-software/software-business",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Huawei Convergent Billing System (CBS)",
+            "homepage_url": "https://carrier.huawei.com/en/products/service-and-software/software-business",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "category": "Special",
+          "subcategory": "Certified CNFs",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "matrixx-digital-commerce",
+      "source_name": "MATRIXX Digital Commerce",
+      "current": {
+        "display_name": "MATRIXX Digital Commerce",
+        "homepage_url": "https://www.matrixx.com/",
+        "type": "облачная сетевая функция",
+        "summary_ru": "Платформа цифровой коммерции MATRIXX (DCP) — это облачный механизм монетизации в режиме реального времени, обеспечивающий соответствующие отраслевым стандартам функции оценки и взимания платы, а также богатый набор возможностей цифровой коммерции, таких как управление подписками, потоковая передача событий и управление ими, персонализация и цифровые платежи.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.matrixx.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The MATRIXX Digital Commerce Platform (DCP) is a cloud-native, real-time monetization engine delivering industry-compliant rating and charging functionality along with a rich array of digital commerce capabilities such as subscription management, event streaming and management, personalization, and digital payments.",
+        "fact_source": "https://www.matrixx.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MATRIXX Digital Commerce",
+            "homepage_url": "https://www.matrixx.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "special",
+          "subcategory_id": "certified-cnfs",
+          "category": "Special",
+          "subcategory": "Certified CNFs",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "net",
+      "source_name": ".NET",
+      "current": {
+        "display_name": ".NET",
+        "homepage_url": "https://dot.net/",
+        "type": "платформа разработки с поддержкой WebAssembly",
+        "summary_ru": ".NET объединяет языки C#, F# и Visual Basic с общей библиотекой и инструментами выполнения. Через Blazor и соответствующие runtime-компоненты приложения .NET могут выполняться в браузере на основе WebAssembly.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://dot.net/",
+        "repository_url": "https://github.com/dotnet/runtime",
+        "cncf_status": null,
+        "original_text": "Managed language",
+        "fact_source": "https://dot.net/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": ".NET",
+            "homepage_url": "https://dot.net/",
+            "repository_url": "https://github.com/dotnet/runtime"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "source_name": "C",
+      "current": {
+        "display_name": "C",
+        "homepage_url": "https://www.open-std.org/jtc1/sc22/wg14/",
+        "type": "компилируемый язык с поддержкой WebAssembly",
+        "summary_ru": "C используется для системного и переносимого программирования, а соответствующие компиляторы позволяют собирать программы в WebAssembly. Это даёт возможность переносить существующие библиотеки и низкоуровневый код в изолированную Wasm-среду.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.open-std.org/jtc1/sc22/wg14/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Compiled language to Wasm",
+        "fact_source": "https://www.open-std.org/jtc1/sc22/wg14/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "C",
+            "homepage_url": "https://www.open-std.org/jtc1/sc22/wg14/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "c-398a3a7c",
+      "source_name": "C++",
+      "current": {
+        "display_name": "C++",
+        "homepage_url": "https://isocpp.org/",
+        "type": "компилируемый язык с поддержкой WebAssembly",
+        "summary_ru": "C++ позволяет компилировать объектно-ориентированный и высокопроизводительный код в WebAssembly через инструментальные цепочки вроде Emscripten. Так переносят вычислительные библиотеки, игры и существующие приложения в браузерные и серверные Wasm-среды.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://isocpp.org/",
+        "repository_url": "https://github.com/cplusplus/draft",
+        "cncf_status": null,
+        "original_text": "Compiled language to Wasm",
+        "fact_source": "https://isocpp.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "C++",
+            "homepage_url": "https://isocpp.org/",
+            "repository_url": "https://github.com/cplusplus/draft"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "componentize-js",
+      "source_name": "componentize-js",
+      "current": {
+        "display_name": "componentize-js",
+        "homepage_url": "https://github.com/bytecodealliance/ComponentizeJS",
+        "type": "инструмент преобразования JavaScript в компоненты WebAssembly",
+        "summary_ru": "componentize-js встраивает JavaScript-движок и пользовательский сценарий в компонент WebAssembly. Инструмент позволяет упаковывать JS-логику в переносимый Wasm-интерфейс, пригодный для выполнения в поддерживающих Component Model средах.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/bytecodealliance/ComponentizeJS",
+        "repository_url": "https://github.com/bytecodealliance/ComponentizeJS",
+        "cncf_status": null,
+        "original_text": "Scripting languages that support Wasm",
+        "fact_source": "https://github.com/bytecodealliance/ComponentizeJS",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "componentize-js",
+            "homepage_url": "https://github.com/bytecodealliance/ComponentizeJS",
+            "repository_url": "https://github.com/bytecodealliance/ComponentizeJS"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dart",
+      "source_name": "Dart",
+      "current": {
+        "display_name": "Dart",
+        "homepage_url": "https://dart.dev/",
+        "type": "язык и инструментальная платформа с поддержкой WebAssembly",
+        "summary_ru": "Dart применяется для клиентских и серверных приложений и особенно известен как язык Flutter. Компиляция в WebAssembly даёт возможность выполнять поддерживаемый Dart-код в браузере и других Wasm-средах.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://dart.dev/",
+        "repository_url": "https://github.com/dart-lang/sdk",
+        "cncf_status": null,
+        "original_text": "Managed language",
+        "fact_source": "https://dart.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dart",
+            "homepage_url": "https://dart.dev/",
+            "repository_url": "https://github.com/dart-lang/sdk"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "golang",
+      "source_name": "Golang",
+      "current": {
+        "display_name": "Golang",
+        "homepage_url": "https://go.dev/",
+        "type": "компилируемый язык с поддержкой WebAssembly",
+        "summary_ru": "Go сочетает статическую типизацию, встроенные средства параллелизма и компиляцию в самостоятельные исполняемые программы. Поддержка WebAssembly позволяет собирать Go-код для переносимых модулей, хотя возможности зависят от целевой среды и runtime.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://go.dev/",
+        "repository_url": "https://github.com/golang/go",
+        "cncf_status": null,
+        "original_text": "Compiled language to Wasm",
+        "fact_source": "https://go.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Golang",
+            "homepage_url": "https://go.dev/",
+            "repository_url": "https://github.com/golang/go"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "grain",
+      "source_name": "Grain",
+      "current": {
+        "display_name": "Grain",
+        "homepage_url": "https://grain-lang.org/",
+        "type": "язык программирования, ориентированный на WebAssembly",
+        "summary_ru": "Grain — функциональный язык со статической типизацией, созданный специально для компиляции в WebAssembly. Он использует возможности Wasm как основную целевую платформу, а не дополнительный backend универсального языка.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://grain-lang.org/",
+        "repository_url": "https://github.com/grain-lang/grain",
+        "cncf_status": null,
+        "original_text": "WASM focused languages",
+        "fact_source": "https://grain-lang.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Grain",
+            "homepage_url": "https://grain-lang.org/",
+            "repository_url": "https://github.com/grain-lang/grain"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "haskell",
+      "source_name": "Haskell",
+      "current": {
+        "display_name": "Haskell",
+        "homepage_url": "https://www.haskell.org",
+        "type": "язык или инструментальная цепочка для WebAssembly",
+        "summary_ru": "Чисто функциональный язык с бэкэндом Wasm",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.haskell.org",
+        "repository_url": "https://gitlab.haskell.org/ghc/ghc",
+        "cncf_status": null,
+        "original_text": "Purely functional language with wasm backend",
+        "fact_source": "https://www.haskell.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Haskell",
+            "homepage_url": "https://www.haskell.org",
+            "repository_url": "https://gitlab.haskell.org/ghc/ghc"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "javy",
+      "source_name": "Javy",
+      "current": {
+        "display_name": "Javy",
+        "homepage_url": "https://github.com/bytecodealliance/javy",
+        "type": "компилятор JavaScript в WebAssembly",
+        "summary_ru": "Javy объединяет JavaScript-код с компактным движком QuickJS и формирует Wasm-модуль. Это даёт возможность выполнять сценарии JavaScript в средах WebAssembly, включая расширения и серверные функции.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/bytecodealliance/javy",
+        "repository_url": "https://github.com/bytecodealliance/javy",
+        "cncf_status": null,
+        "original_text": "Scripting languages that support Wasm",
+        "fact_source": "https://github.com/bytecodealliance/javy",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Javy",
+            "homepage_url": "https://github.com/bytecodealliance/javy",
+            "repository_url": "https://github.com/bytecodealliance/javy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kotlin",
+      "source_name": "Kotlin",
+      "current": {
+        "display_name": "Kotlin",
+        "homepage_url": "https://kotlinlang.org/",
+        "type": "язык JVM с компиляцией в WebAssembly",
+        "summary_ru": "Kotlin сочетает объектно-ориентированное и функциональное программирование и поддерживает несколько целевых платформ. Цель Kotlin/Wasm позволяет компилировать подходящий код в WebAssembly для браузерных и других поддерживаемых сред.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://kotlinlang.org/",
+        "repository_url": "https://github.com/JetBrains/kotlin",
+        "cncf_status": null,
+        "original_text": "Managed language",
+        "fact_source": "https://kotlinlang.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kotlin",
+            "homepage_url": "https://kotlinlang.org/",
+            "repository_url": "https://github.com/JetBrains/kotlin"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "moonbit",
+      "source_name": "MoonBit",
+      "current": {
+        "display_name": "MoonBit",
+        "homepage_url": "https://www.moonbitlang.com/",
+        "type": "язык и инструментальная цепочка для WebAssembly",
+        "summary_ru": "MoonBit — язык программирования и компилятор, ориентированные на компактный и производительный код для облачных и edge-сред. Поддержка WebAssembly позволяет создавать переносимые приложения и компоненты с использованием возможностей Wasm.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.moonbitlang.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "WASM focused languages",
+        "fact_source": "https://www.moonbitlang.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MoonBit",
+            "homepage_url": "https://www.moonbitlang.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pyodide",
+      "source_name": "Pyodide",
+      "current": {
+        "display_name": "Pyodide",
+        "homepage_url": "https://pyodide.org/en/stable/",
+        "type": "язык или инструментальная цепочка для WebAssembly",
+        "summary_ru": "Pyodide — это дистрибутив Python для браузера и базы WebAssembly Node.js.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://pyodide.org/en/stable/",
+        "repository_url": "https://github.com/pyodide/pyodide",
+        "cncf_status": null,
+        "original_text": "Pyodide is a Python distribution for the browser and Node.js base WebAssembly",
+        "fact_source": "https://pyodide.org/en/stable/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pyodide",
+            "homepage_url": "https://pyodide.org/en/stable/",
+            "repository_url": "https://github.com/pyodide/pyodide"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rust",
+      "source_name": "Rust",
+      "current": {
+        "display_name": "Rust",
+        "homepage_url": "https://www.rust-lang.org/",
+        "type": "компилируемый язык с развитой поддержкой WebAssembly",
+        "summary_ru": "Rust обеспечивает контроль памяти без сборщика мусора и имеет развитые инструменты сборки WebAssembly. Язык применяют для Wasm-модулей, runtime-компонентов и расширений, где важны производительность, изоляция и переносимость.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.rust-lang.org/",
+        "repository_url": "https://github.com/rust-lang/rust",
+        "cncf_status": null,
+        "original_text": "Compiled language to Wasm",
+        "fact_source": "https://www.rust-lang.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Rust",
+            "homepage_url": "https://www.rust-lang.org/",
+            "repository_url": "https://github.com/rust-lang/rust"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tinygo",
+      "source_name": "TinyGo",
+      "current": {
+        "display_name": "TinyGo",
+        "homepage_url": "https://tinygo.org/",
+        "type": "компилятор Go для компактных сред и WebAssembly",
+        "summary_ru": "TinyGo компилирует подмножество Go для микроконтроллеров, WebAssembly и других ограниченных сред. Оптимизированная реализация уменьшает размер и потребление ресурсов по сравнению со стандартным компилятором в поддерживаемых сценариях.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://tinygo.org/",
+        "repository_url": "https://github.com/tinygo-org/tinygo",
+        "cncf_status": null,
+        "original_text": "Compiled language to Wasm",
+        "fact_source": "https://tinygo.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TinyGo",
+            "homepage_url": "https://tinygo.org/",
+            "repository_url": "https://github.com/tinygo-org/tinygo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "languages",
+          "category": "Wasm",
+          "subcategory": "Languages",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

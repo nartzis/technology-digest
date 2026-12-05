@@ -1,0 +1,10 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-004",
+  "round": 1,
+  "status": "done",
+  "answered_by": "kimi-code-cli",
+  "answered_at": "2026-12-04T10:07:50.685102+00:00",
+  "revised_response": "responses/batch-004-r2.json",
+  "message": "Координатор самостоятельно заменил пустую строку на null. Рекурсивное сравнение подтвердило отсутствие других различий; сохранены 30 карточек и 30 размещений."
+}

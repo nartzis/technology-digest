@@ -1,0 +1,782 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-020",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T09:59:32.807734+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "shardingsphere",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "промежуточный слой распределённого SQL",
+      "proposed_summary_ru": "Apache ShardingSphere принимает SQL-запросы приложений и направляет их в подключённые базы данных по правилам распределения. Он добавляет возможности разбиения данных и управления доступом на уровне этого слоя.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/shardingsphere",
+          "quote": "Distributed SQL for Sharding, Scalability, and Security Across All Databases.",
+          "supports": "Координирует работу существующих баз данных через слой распределённого SQL."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует работу существующих баз данных через слой распределённого SQL."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "singlestore",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.singlestore.com/cloud/getting-started-with-singlestore-helios/about-singlestore-helios/singlestore-helios-faqs/clustering/",
+          "quote": "Clients query an aggregator node, which in turn queries one or more leaf nodes",
+          "supports": "Узлы-агрегаторы распределяют выполнение запросов между узлами с данными."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Узлы-агрегаторы распределяют выполнение запросов между узлами с данными."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "snowflake",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/intro-key-concepts",
+          "quote": "Snowflake separates storage and compute",
+          "supports": "Управляемое аналитическое хранилище с раздельными вычислительными ресурсами и хранением."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляемое аналитическое хранилище с раздельными вычислительными ресурсами и хранением."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "software-ag",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления базами данных для корпоративных приложений",
+      "proposed_summary_ru": "Software AG Adabas хранит данные корпоративных приложений и обрабатывает запросы к ним. СУБД входит в связку Adabas & Natural, которую можно разворачивать на серверных платформах и в контейнерах.",
+      "evidence": [
+        {
+          "url": "https://www.softwareag.com/en_corporate/platform/adabas-natural/cloud-transformation.html",
+          "quote": "Adabas & Natural Community Edition for Docker",
+          "supports": "В рубрике Database запись обозначает Adabas. Превосходство по скорости и потреблению ресурсов из источника не следует."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике Database запись обозначает Adabas. Превосходство по скорости и потреблению ресурсов из источника не следует."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "spicedb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система хранения связей и проверки разрешений",
+      "proposed_summary_ru": "SpiceDB хранит связи между пользователями и ресурсами и вычисляет по ним разрешения. Приложения запрашивают решение перед выполнением защищённого действия.",
+      "evidence": [
+        {
+          "url": "https://github.com/authzed/spicedb",
+          "quote": "write relationships that represent the permissions in your application.",
+          "supports": "В Database хранит связи авторизации, в управлении безопасностью вычисляет решения о доступе, включая доступ к компонентам ИИ-систем."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Database хранит связи авторизации, в управлении безопасностью вычисляет решения о доступе, включая доступ к компонентам ИИ-систем."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Database хранит связи авторизации, в управлении безопасностью вычисляет решения о доступе, включая доступ к компонентам ИИ-систем."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "starrocks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая аналитическая SQL-база данных",
+      "proposed_summary_ru": "StarRocks распределяет выполнение аналитических SQL-запросов между узлами. Он может анализировать собственные таблицы и данные, размещённые в озере данных.",
+      "evidence": [
+        {
+          "url": "https://github.com/StarRocks/starrocks",
+          "quote": "ad-hoc analytics both on and off the data lakehouse.",
+          "supports": "Аналитические запросы и агрегации, включая запросы к внешним таблицам."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аналитические запросы и агрегации, включая запросы к внешним таблицам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stolon",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления отказоустойчивым PostgreSQL",
+      "proposed_summary_ru": "Stolon поддерживает группу экземпляров PostgreSQL и координирует выбор основного сервера. Приложения подключаются к группе, чтобы сохранять доступ к базе после переключения.",
+      "evidence": [
+        {
+          "url": "https://github.com/sorintlab/stolon",
+          "quote": "a cloud native PostgreSQL manager for PostgreSQL high availability.",
+          "supports": "Управляет доступностью экземпляров PostgreSQL."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет доступностью экземпляров PostgreSQL."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "supabase",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа разработки приложений на PostgreSQL",
+      "proposed_summary_ru": "Supabase предоставляет приложению базу PostgreSQL и дополнительные сервисы, такие как аутентификация и доступ к данным через API. Команда использует этот набор как готовую серверную часть приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/supabase/supabase",
+          "quote": "Supabase gives you a dedicated Postgres database",
+          "supports": "В рубрике Database основной слой хранения — PostgreSQL."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В рубрике Database основной слой хранения — PostgreSQL."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tarantool",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/tarantool/tarantool",
+          "quote": "an in-memory computing platform consisting of a database and an application server.",
+          "supports": "Хранит данные приложения и позволяет выполнять прикладной код рядом с ними."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранит данные приложения и позволяет выполнять прикладной код рядом с ними."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "tdengine",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "база данных временных рядов",
+      "proposed_summary_ru": "TDengine хранит и запрашивает измерения с отметками времени. Её используют для телеметрии промышленных устройств и мониторинга, где данные постоянно поступают от многих источников.",
+      "evidence": [
+        {
+          "url": "https://github.com/taosdata/TDengine",
+          "quote": "time-series database designed for Industrial IoT",
+          "supports": "Хранит и анализирует временные ряды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранит и анализирует временные ряды."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tidb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая SQL-база данных для транзакций и аналитики",
+      "proposed_summary_ru": "TiDB выполняет транзакционные и аналитические SQL-запросы. Сервер запросов использует строковое хранилище TiKV и колоночное хранилище TiFlash для разных видов операций.",
+      "evidence": [
+        {
+          "url": "https://github.com/pingcap/tidb",
+          "quote": "a row-based storage engine, and TiFlash, a columnar storage engine.",
+          "supports": "Прикладная база для транзакционной и аналитической обработки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Прикладная база для транзакционной и аналитической обработки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tikv",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/tikv/tikv",
+          "quote": "TiKV is an open-source, distributed, and transactional key-value database.",
+          "supports": "Транзакционное распределённое хранилище, в том числе для TiDB."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Транзакционное распределённое хранилище, в том числе для TiDB."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "timescale",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "расширение PostgreSQL для временных рядов",
+      "proposed_summary_ru": "TimescaleDB добавляет к PostgreSQL средства хранения и анализа данных с отметками времени. Приложения используют SQL для запросов к измерениям и событиям.",
+      "evidence": [
+        {
+          "url": "https://github.com/timescale/timescaledb",
+          "quote": "packaged as a Postgres extension",
+          "supports": "Расширяет PostgreSQL для работы с временными рядами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Расширяет PostgreSQL для работы с временными рядами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "uqbar",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://mogdb.io/en/uqbar/ не удалось подтвердить, что Uqbar использует ядро openGauss и поддерживает обе описанные модели данных."
+        }
+      ],
+      "comment": "В доступных материалах https://mogdb.io/en/uqbar/ не удалось подтвердить, что Uqbar использует ядро openGauss и поддерживает обе описанные модели данных."
+    },
+    {
+      "id": "vald",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённый движок поиска по векторам",
+      "proposed_summary_ru": "Vald индексирует плотные векторы и находит приблизительно ближайшие результаты. Приложения обращаются к нему как к сервису поиска по векторным представлениям.",
+      "evidence": [
+        {
+          "url": "https://github.com/vdaas/vald",
+          "quote": "approximate nearest neighbor (ANN) dense vector search engine.",
+          "supports": "Индексирование и поиск по близости векторов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Индексирование и поиск по близости векторов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "valkey",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "хранилище структур данных по ключу",
+      "proposed_summary_ru": "Valkey предоставляет приложениям доступ по ключу к строкам, спискам и другим структурам данных. Его используют для кэширования и хранения оперативного состояния.",
+      "evidence": [
+        {
+          "url": "https://github.com/valkey-io/valkey",
+          "quote": "data structure server that primarily serves key/value workloads.",
+          "supports": "В Database хранит прикладные структуры. В Data Architecture может служить быстрым слоем доступа к промежуточным данным."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Database хранит прикладные структуры. В Data Architecture может служить быстрым слоем доступа к промежуточным данным."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Database хранит прикладные структуры. В Data Architecture может служить быстрым слоем доступа к промежуточным данным."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vertica",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая колоночная база данных для аналитики",
+      "proposed_summary_ru": "Rocket Vertica хранит аналитические данные по столбцам и параллельно выполняет запросы на нескольких узлах. Она используется для анализа больших наборов данных.",
+      "evidence": [
+        {
+          "url": "https://www.vertica.com/",
+          "quote": "massively parallel processing engine and optimized columnar storage",
+          "supports": "Аналитическое хранилище. Текущая официальная страница использует название Rocket Vertica."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Аналитическое хранилище. Текущая официальная страница использует название Rocket Vertica."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vitess",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система кластеризации и масштабирования MySQL",
+      "proposed_summary_ru": "Vitess распределяет данные по экземплярам MySQL и направляет запросы в нужные разделы. Приложение обращается к общей точке входа кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/vitessio/vitess",
+          "quote": "a database clustering system for horizontal scaling of MySQL.",
+          "supports": "Масштабирует прикладное хранилище MySQL."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Масштабирует прикладное хранилище MySQL."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "voltdb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "транзакционная платформа обработки оперативных данных",
+      "proposed_summary_ru": "Volt Active Data, ранее VoltDB, обрабатывает данные и транзакции в памяти. Приложения используют её для обработки событий и принятия решений по мере поступления данных.",
+      "evidence": [
+        {
+          "url": "https://www.voltactivedata.com/blog/2022/02/we-are-volt-active-data/",
+          "quote": "Volt has evolved from an open-source in-memory database",
+          "supports": "Транзакционная обработка оперативных данных. Название карточки историческое."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Транзакционная обработка оперативных данных. Название карточки историческое."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "weaviate",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/weaviate/weaviate",
+          "quote": "stores both objects and vectors, allowing for the combination of vector search with structured filtering",
+          "supports": "В Database хранит объекты и векторы. В Vector Database выдаёт близкие векторы с фильтрацией по полям объектов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Database хранит объекты и векторы. В Vector Database выдаёт близкие векторы с фильтрацией по полям объектов."
+        },
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "vector-database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В Database хранит объекты и векторы. В Vector Database выдаёт близкие векторы с фильтрацией по полям объектов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "xtdb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "бивременная SQL-база данных",
+      "proposed_summary_ru": "XTDB хранит историю изменений данных и время, когда запись действовала в предметной области. SQL-запросы позволяют восстановить, что было известно о данных на выбранную дату.",
+      "evidence": [
+        {
+          "url": "https://github.com/xtdb/xtdb",
+          "quote": "all data is accurately versioned as updates are made",
+          "supports": "Хранение исторических версий прикладных данных и запросы к ним."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение исторических версий прикладных данных и запросы к ним."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ydb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/ydb-platform/ydb",
+          "quote": "Distributed SQL Database that combines high availability and scalability with strict consistency and ACID transactions.",
+          "supports": "Распределённое транзакционное хранение и SQL-запросы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределённое транзакционное хранение и SQL-запросы."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "yellowbrick",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "аналитическое SQL-хранилище",
+      "proposed_summary_ru": "Yellowbrick предоставляет хранилище для аналитических SQL-запросов. Его архитектура использует Kubernetes, а платформу можно развёртывать в облачной и локальной инфраструктуре.",
+      "evidence": [
+        {
+          "url": "https://www.yellowbrick.com/",
+          "quote": "powered by Kubernetes cloud-native architecture.",
+          "supports": "Хранение и анализ больших наборов данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Хранение и анализ больших наборов данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "yugabytedb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая SQL-база данных с интерфейсом PostgreSQL",
+      "proposed_summary_ru": "YugabyteDB распределяет данные по узлам и предоставляет приложениям SQL-интерфейс YSQL, совместимый с PostgreSQL. Его используют для транзакционного хранения в распределённых развёртываниях.",
+      "evidence": [
+        {
+          "url": "https://github.com/YugaByte/yugabyte-db",
+          "quote": "YugabyteDB's distributed storage architecture",
+          "supports": "Распределённое транзакционное хранение прикладных данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "database",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Распределённое транзакционное хранение прикладных данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "amazon-kinesis",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис потоковой передачи данных",
+      "proposed_summary_ru": "Amazon Kinesis Data Streams принимает поток записей от источников данных и позволяет нескольким приложениям читать его по мере поступления. Анализ выполняют подключённые потребители.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/streams/latest/dev/introduction.html",
+          "quote": "collect and process large",
+          "supports": "Передаёт поток событий между источниками и приложениями обработки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Передаёт поток событий между источниками и приложениями обработки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apache-nifi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система управления потоками данных",
+      "proposed_summary_ru": "Apache NiFi принимает данные из разных источников, преобразует их и отправляет получателям. Оператор настраивает связи между обработчиками потока.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/nifi",
+          "quote": "system to process and distribute data.",
+          "supports": "Передача и преобразование данных между системами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Передача и преобразование данных между системами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apache-rocketmq",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/apache/rocketmq",
+          "quote": "a distributed messaging and streaming platform",
+          "supports": "Асинхронно доставляет сообщения между производителями и потребителями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Асинхронно доставляет сообщения между производителями и потребителями."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apache-spark",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/apache/spark",
+          "quote": "Structured Streaming for stream processing",
+          "supports": "В потоковой рубрике обрабатывает события через Structured Streaming. В архитектуре данных выполняет аналитические и пакетные вычисления."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В потоковой рубрике обрабатывает события через Structured Streaming. В архитектуре данных выполняет аналитические и пакетные вычисления."
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В потоковой рубрике обрабатывает события через Structured Streaming. В архитектуре данных выполняет аналитические и пакетные вычисления."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "apache-storm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок распределённой потоковой обработки",
+      "proposed_summary_ru": "Apache Storm выполняет непрерывную обработку событий на нескольких узлах. Приложение описывает цепочку обработки, которая получает события, преобразует их и передаёт результаты дальше.",
+      "evidence": [
+        {
+          "url": "https://storm.apache.org/",
+          "quote": "distributed realtime computation system.",
+          "supports": "Вычислительный слой для непрерывных потоков."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Вычислительный слой для непрерывных потоков."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "apache-streampipes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа обработки промышленных потоков данных",
+      "proposed_summary_ru": "Apache StreamPipes подключает оборудование и брокеры сообщений к конвейерам обработки. Команды настраивают преобразование и анализ событий через визуальный интерфейс.",
+      "evidence": [
+        {
+          "url": "https://streampipes.apache.org/",
+          "quote": "Subscribe to the topics your broker already carries, turn raw payloads into typed streams",
+          "supports": "Преобразует и анализирует потоки данных промышленного оборудования."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "streaming-messaging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Преобразует и анализирует потоки данных промышленного оборудования."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

@@ -1,0 +1,1188 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-047",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "temporal",
+    "ai-runway",
+    "aibrix",
+    "arks",
+    "infernex",
+    "kaito",
+    "kserve",
+    "llm-d",
+    "llmaz",
+    "volcano-kthena",
+    "llama-cpp",
+    "openvino",
+    "seldon",
+    "sglang",
+    "text-generation-inference-tgi",
+    "vllm",
+    "apache-druid",
+    "apache-flink",
+    "apache-pinot",
+    "feast",
+    "hadoop-hdfs",
+    "kubeflow-spark-operator",
+    "memcached",
+    "scylladb",
+    "trino",
+    "apache-zeppelin",
+    "kubeflow-notebooks",
+    "marimo",
+    "project-jupyter",
+    "pytorch"
+  ],
+  "cards": [
+    {
+      "id": "temporal",
+      "source_name": "Temporal",
+      "current": {
+        "display_name": "Temporal",
+        "homepage_url": "https://temporal.io/",
+        "type": "платформа устойчивого выполнения рабочих процессов",
+        "summary_ru": "Temporal сохраняет состояние длительных рабочих процессов и автоматически восстанавливает выполнение после сбоев. Разработчик описывает шаги в коде, а платформа управляет повторами, таймерами, очередями задач и историей выполнения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://temporal.io/",
+        "repository_url": "https://github.com/temporalio/temporal",
+        "cncf_status": null,
+        "original_text": "Temporal service",
+        "fact_source": "https://temporal.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Temporal",
+            "homepage_url": "https://temporal.io/",
+            "repository_url": "https://github.com/temporalio/temporal"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "workflow-orchestration",
+          "category": "AI Agent",
+          "subcategory": "Workflow Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ai-runway",
+      "source_name": "AI Runway",
+      "current": {
+        "display_name": "AI Runway",
+        "homepage_url": "https://ai-runway.github.io/airunway/",
+        "type": "каркас или сервер выполнения моделей",
+        "summary_ru": "AI Runway предоставляет веб-интерфейс и унифицированный CRD Kubernetes для развертывания моделей искусственного интеллекта в нескольких механизмах вывода и поставщиках.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ai-runway.github.io/airunway/",
+        "repository_url": "https://github.com/ai-runway/airunway",
+        "cncf_status": "sandbox",
+        "original_text": "AI Runway provides a web UI and a unified Kubernetes CRD to deploy AI models across multiple inference engines and providers.",
+        "fact_source": "https://ai-runway.github.io/airunway/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AI Runway",
+            "homepage_url": "https://ai-runway.github.io/airunway/",
+            "repository_url": "https://github.com/ai-runway/airunway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "category": "Inference",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aibrix",
+      "source_name": "AIBrix",
+      "current": {
+        "display_name": "AIBrix",
+        "homepage_url": "https://aibrix.github.io/",
+        "type": "каркас или сервер выполнения моделей",
+        "summary_ru": "Экономичные и подключаемые инфраструктурные компоненты для вывода GenAI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aibrix.github.io/",
+        "repository_url": "https://github.com/vllm-project/aibrix",
+        "cncf_status": null,
+        "original_text": "Cost-efficient and pluggable Infrastructure components for GenAI inference.",
+        "fact_source": "https://aibrix.github.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AIBrix",
+            "homepage_url": "https://aibrix.github.io/",
+            "repository_url": "https://github.com/vllm-project/aibrix"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "category": "Inference",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "arks",
+      "source_name": "Arks",
+      "current": {
+        "display_name": "Arks",
+        "homepage_url": "https://www.scitix.ai",
+        "type": "каркас или сервер выполнения моделей",
+        "summary_ru": "Arks — это комплексная платформа для управления приложениями на основе LLM в кластере Kubernetes. Он обеспечивает надежную и расширяемую инфраструктуру, предназначенную для развертывания, оркестрации и масштабирования рабочих нагрузок вывода LLM в облачных средах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.scitix.ai",
+        "repository_url": "https://github.com/scitix/arks",
+        "cncf_status": null,
+        "original_text": "Arks is an end-to-end framework for managing LLM-based applications within Kubernetes cluster. It provides a robust and extensible infrastructure tailored for deploying, orchestrating, and scaling LLM inference workloads in cloud-native environments.",
+        "fact_source": "https://www.scitix.ai",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Arks",
+            "homepage_url": "https://www.scitix.ai",
+            "repository_url": "https://github.com/scitix/arks"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "category": "Inference",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "infernex",
+      "source_name": "InferNex",
+      "current": {
+        "display_name": "InferNex",
+        "homepage_url": "https://www.openfuyao.cn/en/project/infernex.html",
+        "type": "каркас или сервер выполнения моделей",
+        "summary_ru": "Комплексное решение для ускорения вывода LLM с атомарной развязкой для масштабируемого развертывания вывода AI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.openfuyao.cn/en/project/infernex.html",
+        "repository_url": "https://gitcode.com/openFuyao/InferNex",
+        "cncf_status": null,
+        "original_text": "End-to-end, atomically decoupled LLM inference acceleration solution for scalable AI inference deployment.",
+        "fact_source": "https://www.openfuyao.cn/en/project/infernex.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "InferNex",
+            "homepage_url": "https://www.openfuyao.cn/en/project/infernex.html",
+            "repository_url": "https://gitcode.com/openFuyao/InferNex"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "category": "Inference",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kaito",
+      "source_name": "KAITO",
+      "current": {
+        "display_name": "KAITO",
+        "homepage_url": "https://kaito-project.netlify.app/",
+        "type": "каркас или сервер выполнения моделей",
+        "summary_ru": "Оператор Kubernetes AI Toolchain (KAITO) упрощает логические выводы, настройку и рабочие нагрузки RAG в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kaito-project.netlify.app/",
+        "repository_url": "https://github.com/kaito-project/kaito",
+        "cncf_status": "sandbox",
+        "original_text": "Kubernetes AI Toolchain Operator (KAITO) simplifies LLM inference, tuning, and RAG workloads on Kubernetes.",
+        "fact_source": "https://kaito-project.netlify.app/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KAITO",
+            "homepage_url": "https://kaito-project.netlify.app/",
+            "repository_url": "https://github.com/kaito-project/kaito"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "category": "Inference",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kserve",
+      "source_name": "KServe",
+      "current": {
+        "display_name": "KServe",
+        "homepage_url": "https://kserve.github.io/website/",
+        "type": "каркас или сервер выполнения моделей",
+        "summary_ru": "Стандартизированная распределенная платформа генеративного и прогнозного вывода ИИ для масштабируемого развертывания на нескольких платформах в Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kserve.github.io/website/",
+        "repository_url": "https://github.com/kserve/kserve",
+        "cncf_status": "incubating",
+        "original_text": "Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes",
+        "fact_source": "https://kserve.github.io/website/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KServe",
+            "homepage_url": "https://kserve.github.io/website/",
+            "repository_url": "https://github.com/kserve/kserve"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "category": "Inference",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "llm-d",
+      "source_name": "llm-d",
+      "current": {
+        "display_name": "llm-d",
+        "homepage_url": "https://llm-d.ai/",
+        "type": "каркас или сервер выполнения моделей",
+        "summary_ru": "llm-d — это высокопроизводительная распределенная среда вывода LLM, основанная на Kubernetes и расширении вывода API Kubernetes Gateway API, обеспечивающая интеллектуальное планирование вывода, маршрутизацию с учетом префиксного кэша, дезагрегацию предварительного заполнения/декодирования, иерархическую разгрузку KV, а также автоматическое масштабирование с учетом трафика и оборудования в ускорителях NVIDIA, AMD, Intel и Google TPU.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://llm-d.ai/",
+        "repository_url": "https://github.com/llm-d/llm-d",
+        "cncf_status": "sandbox",
+        "original_text": "llm-d is a Kubernetes-native, high-performance distributed LLM inference framework built on vLLM and the Kubernetes Gateway API Inference Extension, providing intelligent inference scheduling, prefix-cache-aware routing, prefill/decode disaggregation, hierarchical KV offloading, and traffic- and hardware-aware autoscaling across NVIDIA, AMD, Intel, and Google TPU accelerators.",
+        "fact_source": "https://llm-d.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "llm-d",
+            "homepage_url": "https://llm-d.ai/",
+            "repository_url": "https://github.com/llm-d/llm-d"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "category": "Inference",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "llmaz",
+      "source_name": "llmaz",
+      "current": {
+        "display_name": "llmaz",
+        "homepage_url": "https://www.inftyai.com/",
+        "type": "каркас или сервер выполнения моделей",
+        "summary_ru": "Простая и продвинутая платформа вывода для больших языковых моделей в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.inftyai.com/",
+        "repository_url": "https://github.com/InftyAI/llmaz",
+        "cncf_status": null,
+        "original_text": "Easy, advanced inference platform for large language models on Kubernetes.",
+        "fact_source": "https://www.inftyai.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "llmaz",
+            "homepage_url": "https://www.inftyai.com/",
+            "repository_url": "https://github.com/InftyAI/llmaz"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "category": "Inference",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "volcano-kthena",
+      "source_name": "Volcano Kthena",
+      "current": {
+        "display_name": "Volcano Kthena",
+        "homepage_url": "https://volcano.sh/",
+        "type": "каркас или сервер выполнения моделей",
+        "summary_ru": "Легкая модульная платформа искусственного интеллекта на основе Kubernetes для обслуживания масштабируемых моделей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://volcano.sh/",
+        "repository_url": "https://github.com/volcano-sh/kthena",
+        "cncf_status": null,
+        "original_text": "Lightweight, Modular, Kubernetes-native AI serving platform for scalable model serving.",
+        "fact_source": "https://github.com/volcano-sh/kthena",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Volcano Kthena",
+            "homepage_url": "https://volcano.sh/",
+            "repository_url": "https://github.com/volcano-sh/kthena"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "framework",
+          "category": "Inference",
+          "subcategory": "Framework",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "category": "AI Native Infra",
+          "subcategory": "Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "llama-cpp",
+      "source_name": "llama.cpp",
+      "current": {
+        "display_name": "llama.cpp",
+        "homepage_url": "https://github.com/ggml-org/llama.cpp",
+        "type": "движок локального выполнения языковых моделей",
+        "summary_ru": "llama.cpp выполняет LLM на процессорах и поддерживаемых ускорителях с упором на компактную реализацию C/C++ и квантованные модели. Проект также предоставляет серверный интерфейс для локального применения модели без обязательного обращения к внешнему API.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/ggml-org/llama.cpp",
+        "repository_url": "https://github.com/ggml-org/llama.cpp",
+        "cncf_status": null,
+        "original_text": "LLM inference in C/C++",
+        "fact_source": "https://github.com/ggml-org/llama.cpp",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "llama.cpp",
+            "homepage_url": "https://github.com/ggml-org/llama.cpp",
+            "repository_url": "https://github.com/ggml-org/llama.cpp"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "category": "Inference",
+          "subcategory": "Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openvino",
+      "source_name": "OpenVINO",
+      "current": {
+        "display_name": "OpenVINO",
+        "homepage_url": "https://docs.openvino.ai/",
+        "type": "среда выполнения и оптимизации моделей",
+        "summary_ru": "OpenVINO™ — это набор инструментов с открытым исходным кодом для оптимизации и внедрения результатов искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.openvino.ai/",
+        "repository_url": "https://github.com/openvinotoolkit/openvino/",
+        "cncf_status": null,
+        "original_text": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "fact_source": "https://docs.openvino.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenVINO",
+            "homepage_url": "https://docs.openvino.ai/",
+            "repository_url": "https://github.com/openvinotoolkit/openvino/"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "category": "Inference",
+          "subcategory": "Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "seldon",
+      "source_name": "Seldon",
+      "current": {
+        "display_name": "Seldon",
+        "homepage_url": "https://www.seldon.io/",
+        "type": "среда выполнения и оптимизации моделей",
+        "summary_ru": "Платформа MLOps для упаковки, развертывания, мониторинга и управления тысячами производственных моделей машинного обучения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.seldon.io/",
+        "repository_url": "https://github.com/SeldonIO/seldon-core",
+        "cncf_status": null,
+        "original_text": "An MLOps framework to package, deploy, monitor and manage thousands of production machine learning models.",
+        "fact_source": "https://www.seldon.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Seldon",
+            "homepage_url": "https://www.seldon.io/",
+            "repository_url": "https://github.com/SeldonIO/seldon-core"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "category": "Inference",
+          "subcategory": "Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sglang",
+      "source_name": "SGLang",
+      "current": {
+        "display_name": "SGLang",
+        "homepage_url": "https://www.sglang.io/",
+        "type": "среда выполнения и оптимизации моделей",
+        "summary_ru": "SGLang обеспечивает быстрый и масштабируемый вывод для больших языковых и мультимодальных моделей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.sglang.io/",
+        "repository_url": "https://github.com/sgl-project/sglang",
+        "cncf_status": null,
+        "original_text": "SGLang powers fast, scalable inference for large language and multimodal models.",
+        "fact_source": "https://www.sglang.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SGLang",
+            "homepage_url": "https://www.sglang.io/",
+            "repository_url": "https://github.com/sgl-project/sglang"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "category": "Inference",
+          "subcategory": "Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "text-generation-inference-tgi",
+      "source_name": "text-generation-inference (TGI)",
+      "current": {
+        "display_name": "text-generation-inference (TGI)",
+        "homepage_url": "https://huggingface.co/docs/text-generation-inference/index",
+        "type": "среда выполнения и оптимизации моделей",
+        "summary_ru": "Вывод генерации текста большой языковой модели",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://huggingface.co/docs/text-generation-inference/index",
+        "repository_url": "https://github.com/huggingface/text-generation-inference",
+        "cncf_status": null,
+        "original_text": "Large Language Model Text Generation Inference",
+        "fact_source": "https://huggingface.co/docs/text-generation-inference/index",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "text-generation-inference (TGI)",
+            "homepage_url": "https://huggingface.co/docs/text-generation-inference/index",
+            "repository_url": "https://github.com/huggingface/text-generation-inference"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "category": "Inference",
+          "subcategory": "Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vllm",
+      "source_name": "vLLM",
+      "current": {
+        "display_name": "vLLM",
+        "homepage_url": "https://docs.vllm.ai/en/latest/",
+        "type": "среда выполнения и оптимизации моделей",
+        "summary_ru": "vLLM — это быстрая и простая в использовании библиотека для вывода и обслуживания LLM.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.vllm.ai/en/latest/",
+        "repository_url": "https://github.com/vllm-project/vllm",
+        "cncf_status": null,
+        "original_text": "vLLM is a fast and easy-to-use library for LLM inference and serving.",
+        "fact_source": "https://docs.vllm.ai/en/latest/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "vLLM",
+            "homepage_url": "https://docs.vllm.ai/en/latest/",
+            "repository_url": "https://github.com/vllm-project/vllm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "inference",
+          "subcategory_id": "runtime",
+          "category": "Inference",
+          "subcategory": "Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-druid",
+      "source_name": "Apache Druid",
+      "current": {
+        "display_name": "Apache Druid",
+        "homepage_url": "https://druid.apache.org/",
+        "type": "платформа архитектуры и обработки данных",
+        "summary_ru": "Высокопроизводительная аналитическая база данных в реальном времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://druid.apache.org/",
+        "repository_url": "https://github.com/apache/druid",
+        "cncf_status": null,
+        "original_text": "A high performance real-time analytics database.",
+        "fact_source": "https://druid.apache.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Druid",
+            "homepage_url": "https://druid.apache.org/",
+            "repository_url": "https://github.com/apache/druid"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-flink",
+      "source_name": "Apache Flink",
+      "current": {
+        "display_name": "Apache Flink",
+        "homepage_url": "https://flink.apache.org/",
+        "type": "платформа архитектуры и обработки данных",
+        "summary_ru": "Платформа потоковой обработки с открытым исходным кодом и мощными возможностями потоковой и пакетной обработки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://flink.apache.org/",
+        "repository_url": "https://github.com/apache/flink",
+        "cncf_status": null,
+        "original_text": "Open source stream processing framework with powerful stream- and batch-processing capabilities.",
+        "fact_source": "https://flink.apache.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Flink",
+            "homepage_url": "https://flink.apache.org/",
+            "repository_url": "https://github.com/apache/flink"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-pinot",
+      "source_name": "Apache Pinot",
+      "current": {
+        "display_name": "Apache Pinot",
+        "homepage_url": "https://pinot.apache.org/",
+        "type": "платформа архитектуры и обработки данных",
+        "summary_ru": "Распределенное хранилище данных OLAP в реальном времени.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://pinot.apache.org/",
+        "repository_url": "https://github.com/apache/pinot",
+        "cncf_status": null,
+        "original_text": "A realtime distributed OLAP datastore.",
+        "fact_source": "https://pinot.apache.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Pinot",
+            "homepage_url": "https://pinot.apache.org/",
+            "repository_url": "https://github.com/apache/pinot"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "feast",
+      "source_name": "FEAST",
+      "current": {
+        "display_name": "FEAST",
+        "homepage_url": "https://feast.dev/",
+        "type": "платформа архитектуры и обработки данных",
+        "summary_ru": "Магазин функций для управления функциями машинного обучения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://feast.dev/",
+        "repository_url": "https://github.com/feast-dev/feast",
+        "cncf_status": null,
+        "original_text": "Feature Store to manage machine learning features.",
+        "fact_source": "https://feast.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "FEAST",
+            "homepage_url": "https://feast.dev/",
+            "repository_url": "https://github.com/feast-dev/feast"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hadoop-hdfs",
+      "source_name": "Hadoop HDFS",
+      "current": {
+        "display_name": "Hadoop HDFS",
+        "homepage_url": "https://hadoop.apache.org/",
+        "type": "платформа архитектуры и обработки данных",
+        "summary_ru": "Фреймворк с открытым исходным кодом работает путем быстрой передачи данных между узлами. Его часто используют компании, которым необходимо обрабатывать и хранить большие данные.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://hadoop.apache.org/",
+        "repository_url": "https://github.com/apache/hadoop",
+        "cncf_status": null,
+        "original_text": "Open source framework works by rapidly transferring data between nodes. It's often used by companies who need to handle and store big data.",
+        "fact_source": "https://hadoop.apache.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hadoop HDFS",
+            "homepage_url": "https://hadoop.apache.org/",
+            "repository_url": "https://github.com/apache/hadoop"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeflow-spark-operator",
+      "source_name": "Kubeflow Spark Operator",
+      "current": {
+        "display_name": "Kubeflow Spark Operator",
+        "homepage_url": "https://github.com/kubeflow/spark-operator",
+        "type": "платформа архитектуры и обработки данных",
+        "summary_ru": "Оператор для управления приложениями Apache Spark в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/kubeflow/spark-operator",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Operator to manage Apache Spark applications on Kubernetes.",
+        "fact_source": "https://github.com/kubeflow/spark-operator",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeflow Spark Operator",
+            "homepage_url": "https://github.com/kubeflow/spark-operator",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "memcached",
+      "source_name": "Memcached",
+      "current": {
+        "display_name": "Memcached",
+        "homepage_url": "https://memcached.org/",
+        "type": "платформа архитектуры и обработки данных",
+        "summary_ru": "Высокопроизводительное многопоточное хранилище кэша ключей/значений на основе событий, предназначенное для использования в распределенной системе.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://memcached.org/",
+        "repository_url": "https://github.com/memcached/memcached",
+        "cncf_status": null,
+        "original_text": "A high performance multithreaded event-based key/value cache store intended to be used in a distributed system.",
+        "fact_source": "https://memcached.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Memcached",
+            "homepage_url": "https://memcached.org/",
+            "repository_url": "https://github.com/memcached/memcached"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "scylladb",
+      "source_name": "ScyllaDB",
+      "current": {
+        "display_name": "ScyllaDB",
+        "homepage_url": "https://github.com/scylladb/scylladb",
+        "type": "платформа архитектуры и обработки данных",
+        "summary_ru": "Хранилище данных NoSQL с использованием платформы seastar, совместимой с Apache Cassandra.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/scylladb/scylladb",
+        "repository_url": "https://github.com/scylladb/scylladb",
+        "cncf_status": null,
+        "original_text": "NoSQL data store using the seastar framework, compatible with Apache Cassandra.",
+        "fact_source": "https://github.com/scylladb/scylladb",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ScyllaDB",
+            "homepage_url": "https://github.com/scylladb/scylladb",
+            "repository_url": "https://github.com/scylladb/scylladb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "trino",
+      "source_name": "Trino",
+      "current": {
+        "display_name": "Trino",
+        "homepage_url": "https://trino.io/",
+        "type": "платформа архитектуры и обработки данных",
+        "summary_ru": "Механизм распределенных SQL-запросов для больших данных, ранее известный как PrestoSQL.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://trino.io/",
+        "repository_url": "https://github.com/trinodb/trino",
+        "cncf_status": null,
+        "original_text": "The distributed SQL query engine for big data, formerly known as PrestoSQL.",
+        "fact_source": "https://trino.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Trino",
+            "homepage_url": "https://trino.io/",
+            "repository_url": "https://github.com/trinodb/trino"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apache-zeppelin",
+      "source_name": "Apache Zeppelin",
+      "current": {
+        "display_name": "Apache Zeppelin",
+        "homepage_url": "https://zeppelin.apache.org",
+        "type": "инструмент анализа данных и вычислительных исследований",
+        "summary_ru": "Веб-блокнот, обеспечивающий управляемый данными интерактивный анализ данных и совместную работу над документами с помощью SQL, Scala и других средств.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://zeppelin.apache.org",
+        "repository_url": "https://github.com/apache/zeppelin",
+        "cncf_status": null,
+        "original_text": "Web-based notebook that enables data-driven, interactive data analytics and collaborative documents with SQL, Scala and more.",
+        "fact_source": "https://zeppelin.apache.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Apache Zeppelin",
+            "homepage_url": "https://zeppelin.apache.org",
+            "repository_url": "https://github.com/apache/zeppelin"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "category": "Data",
+          "subcategory": "Data Science",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeflow-notebooks",
+      "source_name": "Kubeflow Notebooks",
+      "current": {
+        "display_name": "Kubeflow Notebooks",
+        "homepage_url": "https://www.kubeflow.org/docs/components/notebooks",
+        "type": "инструмент анализа данных и вычислительных исследований",
+        "summary_ru": "Набор инструментов машинного обучения для Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubeflow.org/docs/components/notebooks",
+        "repository_url": "https://github.com/kubeflow/kubeflow",
+        "cncf_status": null,
+        "original_text": "Machine Learning Toolkit for Kubernetes",
+        "fact_source": "https://www.kubeflow.org/docs/components/notebooks",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeflow Notebooks",
+            "homepage_url": "https://www.kubeflow.org/docs/components/notebooks",
+            "repository_url": "https://github.com/kubeflow/kubeflow"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "category": "Data",
+          "subcategory": "Data Science",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "marimo",
+      "source_name": "marimo",
+      "current": {
+        "display_name": "marimo",
+        "homepage_url": "https://marimo.io/",
+        "type": "инструмент анализа данных и вычислительных исследований",
+        "summary_ru": "Реактивный блокнот для Python — запускайте воспроизводимые эксперименты, выполняйте их как скрипт, развертывайте как приложение и выполняйте версии с помощью git.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://marimo.io/",
+        "repository_url": "https://github.com/marimo-team/marimo",
+        "cncf_status": null,
+        "original_text": "A reactive notebook for Python — run reproducible experiments, execute as a script, deploy as an app, and version with git.",
+        "fact_source": "https://marimo.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "marimo",
+            "homepage_url": "https://marimo.io/",
+            "repository_url": "https://github.com/marimo-team/marimo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "category": "Data",
+          "subcategory": "Data Science",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "project-jupyter",
+      "source_name": "Project Jupyter",
+      "current": {
+        "display_name": "Project Jupyter",
+        "homepage_url": "https://jupyter.org",
+        "type": "интерактивная среда вычислений и анализа данных",
+        "summary_ru": "Jupyter объединяет код, результаты вычислений, визуализации и пояснения в интерактивных ноутбуках. Ядра для разных языков и веб-интерфейсы используются для исследования данных, обучения и воспроизводимых вычислительных экспериментов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://jupyter.org",
+        "repository_url": "https://github.com/jupyter/jupyter",
+        "cncf_status": null,
+        "original_text": "Interactive Computing",
+        "fact_source": "https://jupyter.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Project Jupyter",
+            "homepage_url": "https://jupyter.org",
+            "repository_url": "https://github.com/jupyter/jupyter"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "category": "Data",
+          "subcategory": "Data Science",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pytorch",
+      "source_name": "PyTorch",
+      "current": {
+        "display_name": "PyTorch",
+        "homepage_url": "https://pytorch.org",
+        "type": "инструмент анализа данных и вычислительных исследований",
+        "summary_ru": "О тензорах и динамических нейронных сетях на Python с сильным ускорением графического процессора",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://pytorch.org",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "About Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+        "fact_source": "https://pytorch.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "PyTorch",
+            "homepage_url": "https://pytorch.org",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "data",
+          "subcategory_id": "data-science",
+          "category": "Data",
+          "subcategory": "Data Science",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

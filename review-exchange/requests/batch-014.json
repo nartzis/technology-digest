@@ -1,0 +1,1314 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-014",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "fluid",
+    "godel-scheduler",
+    "hami",
+    "isscloud",
+    "k0rdent",
+    "k0s",
+    "k2s",
+    "kai-scheduler",
+    "karmada",
+    "katalyst",
+    "kcp",
+    "keda",
+    "kestra",
+    "knative",
+    "koordinator",
+    "kube-green",
+    "kube-rs",
+    "kubeadmiral",
+    "kubefleet",
+    "kubeflow",
+    "kubernetes",
+    "kubeslice",
+    "kubestellar",
+    "kured",
+    "nomad",
+    "open-cluster-management",
+    "openfunction",
+    "opennebula",
+    "opensandbox",
+    "prefect"
+  ],
+  "cards": [
+    {
+      "id": "fluid",
+      "source_name": "Fluid",
+      "current": {
+        "display_name": "Fluid",
+        "homepage_url": "https://fluid-cloudnative.github.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Fluid — это платформа оркестрации для эластичного абстрагирования и ускорения данных в облачной среде.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://fluid-cloudnative.github.io/",
+        "repository_url": "https://github.com/fluid-cloudnative/fluid",
+        "cncf_status": "incubating",
+        "original_text": "Fluid is an orchestration platform for elastic data abstraction and acceleration in cloud native environment.",
+        "fact_source": "https://fluid-cloudnative.github.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Fluid",
+            "homepage_url": "https://fluid-cloudnative.github.io/",
+            "repository_url": "https://github.com/fluid-cloudnative/fluid"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "data",
+          "subcategory_id": "data-architecture",
+          "category": "Data",
+          "subcategory": "Data Architecture",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "godel-scheduler",
+      "source_name": "Godel-Scheduler",
+      "current": {
+        "display_name": "Godel-Scheduler",
+        "homepage_url": "https://github.com/kubewharf/godel-scheduler",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Godel-Scheduler — единый планировщик для онлайн- и офлайн-задач.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/kubewharf/godel-scheduler",
+        "repository_url": "https://github.com/kubewharf/godel-scheduler",
+        "cncf_status": null,
+        "original_text": "Godel-Scheduler is a unified scheduler for both online and offline tasks.",
+        "fact_source": "https://github.com/kubewharf/godel-scheduler",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Godel-Scheduler",
+            "homepage_url": "https://github.com/kubewharf/godel-scheduler",
+            "repository_url": "https://github.com/kubewharf/godel-scheduler"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hami",
+      "source_name": "HAMi",
+      "current": {
+        "display_name": "HAMi",
+        "homepage_url": "https://project-hami.github.io/HAMi/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Промежуточное программное обеспечение для виртуализации гетерогенных вычислений с искусственным интеллектом",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://project-hami.github.io/HAMi/",
+        "repository_url": "https://github.com/Project-HAMi/HAMi",
+        "cncf_status": "incubating",
+        "original_text": "Heterogeneous AI Computing Virtualization Middleware",
+        "fact_source": "https://project-hami.github.io/HAMi/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "HAMi",
+            "homepage_url": "https://project-hami.github.io/HAMi/",
+            "repository_url": "https://github.com/Project-HAMi/HAMi"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "isscloud",
+      "source_name": "iSSCloud",
+      "current": {
+        "display_name": "iSSCloud",
+        "homepage_url": "https://www.isoftstone.com/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "iSoftStone Multi-cloud Management System — это платформа управления облаком корпоративного уровня, применяемая в сценариях нескольких публичных облаков и государственно-частных гибридных облаков.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.isoftstone.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "iSoftStone Multi-cloud Management System is an enterprise-level cloud management platform applied in multiple public  clouds and public-private hybrid cloud scenarios. It provides consistent self-service and operation management capabilities  on heterogeneous resources which include centralized resource management and control, automated resource delivery, intelligent  operation analysis and O&M management to reduce the costs of hybrid cloud management.",
+        "fact_source": "https://www.isoftstone.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "iSSCloud",
+            "homepage_url": "https://www.isoftstone.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "k0rdent",
+      "source_name": "k0rdent",
+      "current": {
+        "display_name": "k0rdent",
+        "homepage_url": "https://k0rdent.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "k0rdent — это собственная распределенная среда управления контейнерами Kubernetes с открытым исходным кодом для инженеров платформ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://k0rdent.io/",
+        "repository_url": "https://github.com/k0rdent/k0rdent",
+        "cncf_status": null,
+        "original_text": "k0rdent is an open-source, Kubernetes-native distributed container management environment for platform engineers.",
+        "fact_source": "https://k0rdent.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "k0rdent",
+            "homepage_url": "https://k0rdent.io/",
+            "repository_url": "https://github.com/k0rdent/k0rdent"
+          },
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "k0rdent",
+            "homepage_url": "https://k0rdent.io/",
+            "repository_url": "https://github.com/k0rdent/kcm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "k0s",
+      "source_name": "k0s",
+      "current": {
+        "display_name": "k0s",
+        "homepage_url": "https://k0sproject.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "k0s — это облегченный дистрибутив Kubernetes, сертифицированный CNCF, с нулевыми зависимостями и нулевым мнением.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://k0sproject.io/",
+        "repository_url": "https://github.com/k0sproject/k0s",
+        "cncf_status": "sandbox",
+        "original_text": "k0s is a CNCF-certified lightweight, Kubernetes distribution with zero dependencies and zero opinion.",
+        "fact_source": "https://k0sproject.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "k0s",
+            "homepage_url": "https://k0sproject.io/",
+            "repository_url": "https://github.com/k0sproject/k0s"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Distribution",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "k2s",
+      "source_name": "K2s",
+      "current": {
+        "display_name": "K2s",
+        "homepage_url": "https://k2s-project.github.io/k2s/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "K2s — это легкий дистрибутив Kubernetes для выполнения смешанных рабочих нагрузок Windows и Linux с мощной поддержкой автономных и изолированных сред.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://k2s-project.github.io/k2s/",
+        "repository_url": "https://github.com/k2s-project/k2s",
+        "cncf_status": "sandbox",
+        "original_text": "K2s is a lightweight Kubernetes distribution for running mixed Windows and Linux workloads, with strong support for offline and air-gapped environments.",
+        "fact_source": "https://k2s-project.github.io/k2s/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "K2s",
+            "homepage_url": "https://k2s-project.github.io/k2s/",
+            "repository_url": "https://github.com/k2s-project/k2s"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kai-scheduler",
+      "source_name": "KAI Scheduler",
+      "current": {
+        "display_name": "KAI Scheduler",
+        "homepage_url": "https://kai-scheduler.dev",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "KAI Scheduler — это надежный, эффективный и масштабируемый планировщик Kubernetes, который оптимизирует распределение ресурсов графического процессора для рабочих нагрузок ИИ в крупномасштабных кластерах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kai-scheduler.dev",
+        "repository_url": "https://github.com/kai-scheduler/KAI-Scheduler",
+        "cncf_status": "sandbox",
+        "original_text": "KAI Scheduler is a robust, efficient, and scalable Kubernetes scheduler that optimizes GPU resource allocation for AI workloads in large-scale clusters.",
+        "fact_source": "https://kai-scheduler.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KAI Scheduler",
+            "homepage_url": "https://kai-scheduler.dev",
+            "repository_url": "https://github.com/kai-scheduler/KAI-Scheduler"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "karmada",
+      "source_name": "Karmada",
+      "current": {
+        "display_name": "Karmada",
+        "homepage_url": "https://karmada.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Открытая, мультиоблачная, мультикластерная оркестровка Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://karmada.io/",
+        "repository_url": "https://github.com/karmada-io/karmada",
+        "cncf_status": "graduated",
+        "original_text": "Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration",
+        "fact_source": "https://karmada.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Karmada",
+            "homepage_url": "https://karmada.io/",
+            "repository_url": "https://github.com/karmada-io/karmada"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "katalyst",
+      "source_name": "Katalyst",
+      "current": {
+        "display_name": "Katalyst",
+        "homepage_url": "https://gokatalyst.io",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Katalyst — это система управления ресурсами на основе QoS для совместного размещения рабочей нагрузки в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gokatalyst.io",
+        "repository_url": "https://github.com/kubewharf/katalyst-core",
+        "cncf_status": null,
+        "original_text": "Katalyst is a QoS-based resource management system for workload colocation on kubernetes",
+        "fact_source": "https://gokatalyst.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Katalyst",
+            "homepage_url": "https://gokatalyst.io",
+            "repository_url": "https://github.com/kubewharf/katalyst-core"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kcp",
+      "source_name": "kcp",
+      "current": {
+        "display_name": "kcp",
+        "homepage_url": "https://kcp.io",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Горизонтально масштабируемая плоскость управления для API Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kcp.io",
+        "repository_url": "https://github.com/kcp-dev/kcp",
+        "cncf_status": "sandbox",
+        "original_text": "Horizontally Scalable Control Plane for Kubernetes APIs",
+        "fact_source": "https://www.kcp.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kcp",
+            "homepage_url": "https://kcp.io",
+            "repository_url": "https://github.com/kcp-dev/kcp"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "keda",
+      "source_name": "KEDA",
+      "current": {
+        "display_name": "KEDA",
+        "homepage_url": "https://keda.sh/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "KEDA — это компонент автоматического масштабирования, управляемый событиями, на основе Kubernetes. Он обеспечивает масштабирование на основе событий для любого контейнера, работающего в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://keda.sh/",
+        "repository_url": "https://github.com/kedacore/keda",
+        "cncf_status": "graduated",
+        "original_text": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
+        "fact_source": "https://keda.sh/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KEDA",
+            "homepage_url": "https://keda.sh/",
+            "repository_url": "https://github.com/kedacore/keda"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kestra",
+      "source_name": "Kestra",
+      "current": {
+        "display_name": "Kestra",
+        "homepage_url": "https://kestra.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Масштабируемая, управляемая событиями, не зависящая от языка платформа оркестрации и планирования для декларативного управления миллионами рабочих процессов в коде.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kestra.io/",
+        "repository_url": "https://github.com/kestra-io/kestra",
+        "cncf_status": null,
+        "original_text": "Scalable, event-driven, language-agnostic orchestration and scheduling platform to manage millions of workflows declaratively in code.",
+        "fact_source": "https://kestra.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kestra",
+            "homepage_url": "https://kestra.io/",
+            "repository_url": "https://github.com/kestra-io/kestra"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "knative",
+      "source_name": "Knative",
+      "current": {
+        "display_name": "Knative",
+        "homepage_url": "https://knative.dev",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Knative — это уровень бессерверных приложений, ориентированный на разработчиков, который является отличным дополнением к существующим конструкциям приложений Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://knative.dev",
+        "repository_url": "https://github.com/knative/serving",
+        "cncf_status": "graduated",
+        "original_text": "Knative is a developer-focused serverless application layer which is a great complement to the existing Kubernetes application constructs. Knative consists of three components: an HTTP-triggered autoscaling container runtime called “Knative Serving”, a CloudEvents-over-HTTP asynchronous routing layer called “Knative Eventing”, and a developer-focused function framework which leverages the Serving and Eventing components, called \"Knative Functions\".",
+        "fact_source": "https://knative.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Knative",
+            "homepage_url": "https://knative.dev",
+            "repository_url": "https://github.com/knative/serving"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "koordinator",
+      "source_name": "Koordinator",
+      "current": {
+        "display_name": "Koordinator",
+        "homepage_url": "https://koordinator.sh",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Система планирования на основе QoS для рабочих нагрузок гибридной оркестрации в Kubernetes, обеспечивающая наилучшее расположение и статус рабочих нагрузок.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://koordinator.sh",
+        "repository_url": "https://github.com/koordinator-sh/koordinator",
+        "cncf_status": "sandbox",
+        "original_text": "QoS based scheduling system for hybrid orchestration workloads on Kubernetes, bringing workloads the best layout and status.",
+        "fact_source": "https://koordinator.sh",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Koordinator",
+            "homepage_url": "https://koordinator.sh",
+            "repository_url": "https://github.com/koordinator-sh/koordinator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kube-green",
+      "source_name": "kube-green",
+      "current": {
+        "display_name": "kube-green",
+        "homepage_url": "https://kube-green.dev/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "kube-green — это простой аддон для k8s, который автоматически отключает (некоторые) ваши ресурсы, когда они вам не нужны.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kube-green.dev/",
+        "repository_url": "https://github.com/kube-green/kube-green",
+        "cncf_status": null,
+        "original_text": "kube-green is a simple k8s addon that automatically shuts down (some of) your resources when you don't need them.",
+        "fact_source": "https://kube-green.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kube-green",
+            "homepage_url": "https://kube-green.dev/",
+            "repository_url": "https://github.com/kube-green/kube-green"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kube-rs",
+      "source_name": "kube-rs",
+      "current": {
+        "display_name": "kube-rs",
+        "homepage_url": "https://kube.rs",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "kube-rs — это основная экосистема Rust для создания приложений для Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kube.rs",
+        "repository_url": "https://github.com/kube-rs/kube",
+        "cncf_status": "sandbox",
+        "original_text": "kube-rs is the core Rust ecosystem for building applications against Kubernetes",
+        "fact_source": "https://kube.rs",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kube-rs",
+            "homepage_url": "https://kube.rs",
+            "repository_url": "https://github.com/kube-rs/kube"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeadmiral",
+      "source_name": "KubeAdmiral",
+      "current": {
+        "display_name": "KubeAdmiral",
+        "homepage_url": "https://github.com/kubewharf/kubeadmiral",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "KubeAdmiral — это многокластерная система планирования и оркестрации для Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/kubewharf/kubeadmiral",
+        "repository_url": "https://github.com/kubewharf/kubeadmiral",
+        "cncf_status": null,
+        "original_text": "KubeAdmiral is a multi-cluster scheduling and orchestration system for Kubernetes.",
+        "fact_source": "https://github.com/kubewharf/kubeadmiral",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeAdmiral",
+            "homepage_url": "https://github.com/kubewharf/kubeadmiral",
+            "repository_url": "https://github.com/kubewharf/kubeadmiral"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubefleet",
+      "source_name": "KubeFleet",
+      "current": {
+        "display_name": "KubeFleet",
+        "homepage_url": "https://kubefleet.dev/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Мультикластерное решение, которое позволяет пользователям эффективно управлять своими приложениями, работающими в нескольких кластерах Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubefleet.dev/",
+        "repository_url": "https://github.com/kubefleet-dev/kubefleet",
+        "cncf_status": "sandbox",
+        "original_text": "A multi-cluster solution that enables users to effectively manage their applications running in multiple Kubernetes clusters.",
+        "fact_source": "https://kubefleet.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeFleet",
+            "homepage_url": "https://kubefleet.dev/",
+            "repository_url": "https://github.com/kubefleet-dev/kubefleet"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeflow",
+      "source_name": "Kubeflow",
+      "current": {
+        "display_name": "Kubeflow",
+        "homepage_url": "https://kubeflow.org",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Kubeflow — это основа инструментов для платформ искусственного интеллекта в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubeflow.org",
+        "repository_url": "https://github.com/kubeflow/kubeflow",
+        "cncf_status": "graduated",
+        "original_text": "Kubeflow is the foundation of tools for AI Platforms on Kubernetes.",
+        "fact_source": "https://kubeflow.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeflow",
+            "homepage_url": "https://kubeflow.org",
+            "repository_url": "https://github.com/kubeflow/kubeflow"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "source_name": "Kubernetes",
+      "current": {
+        "display_name": "Kubernetes",
+        "homepage_url": "https://kubernetes.io/",
+        "type": "система оркестрации контейнеров",
+        "summary_ru": "Kubernetes автоматизирует развёртывание, масштабирование и управление контейнеризированными приложениями. Он распределяет рабочие нагрузки по кластеру, следит за их состоянием и приводит фактическое состояние к заданному.",
+        "role_ru": "В общей архитектуре Kubernetes обычно служит основой платформы, а сеть, хранение, доставку приложений и наблюдаемость дополняют отдельные инструменты.",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://kubernetes.io/",
+        "repository_url": "https://github.com/kubernetes/kubernetes",
+        "cncf_status": "graduated",
+        "original_text": "Kubernetes is an open-source system for automating deployment, scaling, and management of containerized applications",
+        "fact_source": "https://kubernetes.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubernetes",
+            "homepage_url": "https://kubernetes.io/",
+            "repository_url": "https://github.com/kubernetes/kubernetes"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": "Для Wasm Kubernetes назначает рабочие нагрузки на узлы, а запуск модулей обеспечивают совместимые среды выполнения."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "orchestration-and-scheduling",
+          "category": "AI Native Infra",
+          "subcategory": "Orchestration and Scheduling",
+          "current_role_ru": "Для заданий ИИ Kubernetes управляет размещением подов и желаемым состоянием, а специализированные контроллеры добавляют очереди и работу с ускорителями."
+        }
+      ]
+    },
+    {
+      "id": "kubeslice",
+      "source_name": "KubeSlice",
+      "current": {
+        "display_name": "KubeSlice",
+        "homepage_url": "https://kubeslice.io",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Приложения, предоставленные Avesha Systems, готовые к запуску в Kubernetes с использованием Kubernetes Helm.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubeslice.io",
+        "repository_url": "https://github.com/kubeslice/kubeslice",
+        "cncf_status": "sandbox",
+        "original_text": "Applications provided by Avesha Systems, ready to launch on Kubernetes using Kubernetes Helm",
+        "fact_source": "https://kubeslice.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeSlice",
+            "homepage_url": "https://kubeslice.io",
+            "repository_url": "https://github.com/kubeslice/kubeslice"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubestellar",
+      "source_name": "KubeStellar",
+      "current": {
+        "display_name": "KubeStellar",
+        "homepage_url": "https://kubestellar.io",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "KubeStellar — гибкое решение задач, связанных с управлением мультикластерной конфигурацией для периферийных, мультиоблачных и гибридных облаков.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubestellar.io",
+        "repository_url": "https://github.com/kubestellar/kubestellar",
+        "cncf_status": "sandbox",
+        "original_text": "KubeStellar - a flexible solution for challenges associated with multi-cluster configuration management for edge, multi-cloud, and hybrid cloud",
+        "fact_source": "https://kubestellar.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeStellar",
+            "homepage_url": "https://kubestellar.io",
+            "repository_url": "https://github.com/kubestellar/kubestellar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kured",
+      "source_name": "Kured",
+      "current": {
+        "display_name": "Kured",
+        "homepage_url": "https://kured.dev",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Kured (KUbernetes REboot Daemon) — это набор демонов Kubernetes, который выполняет безопасную автоматическую перезагрузку узла, когда на необходимость этого указывает система управления пакетами базовой ОС.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kured.dev",
+        "repository_url": "https://github.com/kubereboot/kured",
+        "cncf_status": "sandbox",
+        "original_text": "Kured (KUbernetes REboot Daemon) is a Kubernetes daemonset that performs safe automatic node reboots when the need to do so is indicated by the package management system of the underlying OS",
+        "fact_source": "https://kured.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kured",
+            "homepage_url": "https://kured.dev",
+            "repository_url": "https://github.com/kubereboot/kured"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nomad",
+      "source_name": "Nomad",
+      "current": {
+        "display_name": "Nomad",
+        "homepage_url": "https://www.nomadproject.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Nomad — это простой в использовании, гибкий и производительный оркестратор рабочих нагрузок, который может развертывать сочетание микросервисных, пакетных, контейнерных и неконтейнеризованных приложений. Nomad прост в эксплуатации и масштабировании, а также имеет встроенную интеграцию Consul и Vault.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.nomadproject.io/",
+        "repository_url": "https://github.com/hashicorp/nomad",
+        "cncf_status": null,
+        "original_text": "Nomad is an easy-to-use, flexible, and performant workload orchestrator that can deploy a mix of microservice, batch, containerized, and non-containerized applications. Nomad is easy to operate and scale and has native Consul and Vault integrations.",
+        "fact_source": "https://github.com/hashicorp/nomad",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nomad",
+            "homepage_url": "https://www.nomadproject.io/",
+            "repository_url": "https://github.com/hashicorp/nomad"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "open-cluster-management",
+      "source_name": "Open Cluster Management",
+      "current": {
+        "display_name": "Open Cluster Management",
+        "homepage_url": "https://open-cluster-management.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Облегченный открытый стандарт для управления несколькими кластерами Kubernetes, построенный на звездообразной архитектуре.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://open-cluster-management.io/",
+        "repository_url": "https://github.com/open-cluster-management-io/ocm",
+        "cncf_status": "incubating",
+        "original_text": "A lightweight, open standard for multi-cluster Kubernetes management built on a hub-spoke architecture.",
+        "fact_source": "https://open-cluster-management.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Open Cluster Management",
+            "homepage_url": "https://open-cluster-management.io/",
+            "repository_url": "https://github.com/open-cluster-management-io/ocm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openfunction",
+      "source_name": "OpenFunction",
+      "current": {
+        "display_name": "OpenFunction",
+        "homepage_url": "https://openfunction.dev",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Облачная платформа «функция как услуга» (проект песочницы CNCF)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openfunction.dev",
+        "repository_url": "https://github.com/OpenFunction/OpenFunction",
+        "cncf_status": "sandbox",
+        "original_text": "Cloud Native Function-as-a-Service Platform (CNCF Sandbox Project)",
+        "fact_source": "https://openfunction.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenFunction",
+            "homepage_url": "https://openfunction.dev",
+            "repository_url": "https://github.com/OpenFunction/OpenFunction"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "embedded-functions",
+          "category": "Wasm",
+          "subcategory": "Embedded Functions",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opennebula",
+      "source_name": "OpenNebula",
+      "current": {
+        "display_name": "OpenNebula",
+        "homepage_url": "https://opennebula.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Платформа облачных и периферийных вычислений с открытым исходным кодом, обеспечивающая настоящую свободу в вашем корпоративном облаке 🚀",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opennebula.io/",
+        "repository_url": "https://github.com/OpenNebula/one",
+        "cncf_status": null,
+        "original_text": "The open source Cloud & Edge Computing Platform bringing real freedom to your Enterprise Cloud 🚀",
+        "fact_source": "https://github.com/OpenNebula/one",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenNebula",
+            "homepage_url": "https://opennebula.io/",
+            "repository_url": "https://github.com/OpenNebula/one"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opensandbox",
+      "source_name": "OpenSandbox",
+      "current": {
+        "display_name": "OpenSandbox",
+        "homepage_url": "https://open-sandbox.ai/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "OpenSandbox — это универсальная платформа «песочницы» для приложений ИИ, предлагающая многоязычные SDK, унифицированные API-интерфейсы «песочницы» и среды выполнения Docker/Kubernetes для таких сценариев, как агенты кодирования, агенты с графическим интерфейсом, оценка агентов, выполнение кода ИИ и обучение RL.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://open-sandbox.ai/",
+        "repository_url": "https://github.com/alibaba/OpenSandbox",
+        "cncf_status": null,
+        "original_text": "OpenSandbox is a general-purpose sandbox platform for AI applications, offering multi-language SDKs, unified sandbox APIs, and Docker/Kubernetes runtimes for scenarios like Coding Agents, GUI Agents, Agent Evaluation, AI Code Execution, and RL Training.",
+        "fact_source": "https://open-sandbox.ai/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenSandbox",
+            "homepage_url": "https://open-sandbox.ai/",
+            "repository_url": "https://github.com/alibaba/OpenSandbox"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "prefect",
+      "source_name": "Prefect",
+      "current": {
+        "display_name": "Prefect",
+        "homepage_url": "https://docs.prefect.io/",
+        "type": "платформа планирования или оркестрации рабочих нагрузок",
+        "summary_ru": "Prefect — это платформа оркестрации рабочих процессов для создания отказоустойчивых конвейеров данных на Python.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.prefect.io/",
+        "repository_url": "https://github.com/PrefectHQ/prefect",
+        "cncf_status": null,
+        "original_text": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
+        "fact_source": "https://github.com/PrefectHQ/prefect",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Prefect",
+            "homepage_url": "https://docs.prefect.io/",
+            "repository_url": "https://github.com/PrefectHQ/prefect"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "scheduling-orchestration",
+          "category": "Orchestration & Management",
+          "subcategory": "Scheduling & Orchestration",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

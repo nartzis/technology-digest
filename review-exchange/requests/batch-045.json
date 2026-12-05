@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-045",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "eos",
+    "filecoin",
+    "gear",
+    "near",
+    "quai-network",
+    "ripple",
+    "modsurfer",
+    "observe-sdk",
+    "wasi-logging",
+    "crates-io",
+    "docker-hub",
+    "harbor-wasm",
+    "warg",
+    "wasmer-registry",
+    "agent-development-kit",
+    "agno",
+    "autogen",
+    "camel",
+    "crew-ai",
+    "langchain",
+    "langgraph",
+    "pydantic-ai",
+    "semantic-kernel",
+    "smolagents",
+    "strands",
+    "browser-use",
+    "composio",
+    "firecrawl",
+    "jina-reader",
+    "selenium-grid"
+  ],
+  "cards": [
+    {
+      "id": "eos",
+      "source_name": "EOS",
+      "current": {
+        "display_name": "EOS",
+        "homepage_url": "https://eos.io/",
+        "type": "блокчейн-платформа смарт-контрактов WebAssembly",
+        "summary_ru": "EOS использует WebAssembly как формат исполнения смарт-контрактов в децентрализованной сети. Платформа предоставляет учётные записи, транзакции и механизм консенсуса для приложений, состояние которых изменяется контрактами.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://eos.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://eos.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "EOS",
+            "homepage_url": "https://eos.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "category": "Wasm",
+          "subcategory": "Decentralized Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "filecoin",
+      "source_name": "Filecoin",
+      "current": {
+        "display_name": "Filecoin",
+        "homepage_url": "https://filecoin.io/",
+        "type": "децентрализованная платформа на основе WebAssembly",
+        "summary_ru": "Эталонная реализация виртуальной машины Filecoin",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://filecoin.io/",
+        "repository_url": "https://github.com/filecoin-project/ref-fvm",
+        "cncf_status": null,
+        "original_text": "Reference implementation of the Filecoin Virtual Machine",
+        "fact_source": "https://github.com/filecoin-project/ref-fvm",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Filecoin",
+            "homepage_url": "https://filecoin.io/",
+            "repository_url": "https://github.com/filecoin-project/ref-fvm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "category": "Wasm",
+          "subcategory": "Decentralized Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gear",
+      "source_name": "GEAR",
+      "current": {
+        "display_name": "GEAR",
+        "homepage_url": "https://gear-tech.io/",
+        "type": "децентрализованная платформа на основе WebAssembly",
+        "summary_ru": "Ультимативный механизм выполнения Web3.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gear-tech.io/",
+        "repository_url": "https://github.com/gear-tech/gear",
+        "cncf_status": null,
+        "original_text": "Web3 Ultimate Execution Engine.",
+        "fact_source": "https://github.com/gear-tech/gear",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "GEAR",
+            "homepage_url": "https://gear-tech.io/",
+            "repository_url": "https://github.com/gear-tech/gear"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "category": "Wasm",
+          "subcategory": "Decentralized Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "near",
+      "source_name": "NEAR",
+      "current": {
+        "display_name": "NEAR",
+        "homepage_url": "https://near.org/",
+        "type": "децентрализованная платформа на основе WebAssembly",
+        "summary_ru": "NEAR — это открытая инфраструктура, питающая агентскую экономику. NEAR объединяет ликвидность в более чем 35 цепочках, сохраняет конфиденциальность исполнения и вывода и масштабируется до более чем 1 миллиона TPS.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://near.org/",
+        "repository_url": "https://github.com/near/nearcore",
+        "cncf_status": null,
+        "original_text": "NEAR is the open infrastructure powering the agent economy. NEAR unifies liquidity across 35+ chains, keeps execution and inference confidential, and scales to over 1 million TPS.",
+        "fact_source": "https://near.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NEAR",
+            "homepage_url": "https://near.org/",
+            "repository_url": "https://github.com/near/nearcore"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "category": "Wasm",
+          "subcategory": "Decentralized Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "quai-network",
+      "source_name": "Quai Network",
+      "current": {
+        "display_name": "Quai Network",
+        "homepage_url": "https://qu.ai/",
+        "type": "децентрализованная платформа на основе WebAssembly",
+        "summary_ru": "Официальная реализация Go сети Quai.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://qu.ai/",
+        "repository_url": "https://github.com/dominant-strategies/go-quai",
+        "cncf_status": null,
+        "original_text": "Official Go Implementation of the Quai Network.",
+        "fact_source": "https://github.com/dominant-strategies/go-quai",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Quai Network",
+            "homepage_url": "https://qu.ai/",
+            "repository_url": "https://github.com/dominant-strategies/go-quai"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "category": "Wasm",
+          "subcategory": "Decentralized Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ripple",
+      "source_name": "Ripple",
+      "current": {
+        "display_name": "Ripple",
+        "homepage_url": "https://ripple.com/",
+        "type": "сеть распределённого реестра и цифровых платежей",
+        "summary_ru": "Ripple относится к инфраструктуре распределённых реестров и расчётов с цифровыми активами. В контексте Wasm такая платформа представляет децентрализованную среду, где правила выполнения и состояние транзакций распределяются между участниками сети.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://ripple.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://ripple.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Ripple",
+            "homepage_url": "https://ripple.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "category": "Wasm",
+          "subcategory": "Decentralized Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "modsurfer",
+      "source_name": "Modsurfer",
+      "current": {
+        "display_name": "Modsurfer",
+        "homepage_url": "https://dev.dylib.so/docs/modsurfer/",
+        "type": "инструмент отладки или наблюдаемости WebAssembly",
+        "summary_ru": "Инструменты разработчика для проверки, аудита и исследования двоичных файлов WebAssembly.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://dev.dylib.so/docs/modsurfer/",
+        "repository_url": "https://github.com/dylibso/modsurfer",
+        "cncf_status": null,
+        "original_text": "Devtools to validate, audit and investigate WebAssembly binaries.",
+        "fact_source": "https://github.com/dylibso/modsurfer",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Modsurfer",
+            "homepage_url": "https://dev.dylib.so/docs/modsurfer/",
+            "repository_url": "https://github.com/dylibso/modsurfer"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "debugging-observability",
+          "category": "Wasm",
+          "subcategory": "Debugging & Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "observe-sdk",
+      "source_name": "Observe SDK",
+      "current": {
+        "display_name": "Observe SDK",
+        "homepage_url": "https://dev.dylib.so/docs/observe/overview",
+        "type": "инструмент отладки или наблюдаемости WebAssembly",
+        "summary_ru": "SDK для непрерывного наблюдения во время выполнения для мониторинга кода WebAssembly.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://dev.dylib.so/docs/observe/overview",
+        "repository_url": "https://github.com/dylibso/observe-sdk",
+        "cncf_status": null,
+        "original_text": "Continuous runtime observablity SDKs to monitor WebAssembly code.",
+        "fact_source": "https://github.com/dylibso/observe-sdk",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Observe SDK",
+            "homepage_url": "https://dev.dylib.so/docs/observe/overview",
+            "repository_url": "https://github.com/dylibso/observe-sdk"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "debugging-observability",
+          "category": "Wasm",
+          "subcategory": "Debugging & Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasi-logging",
+      "source_name": "wasi-logging",
+      "current": {
+        "display_name": "wasi-logging",
+        "homepage_url": "https://github.com/WebAssembly/wasi-logging",
+        "type": "инструмент отладки или наблюдаемости WebAssembly",
+        "summary_ru": "API регистрации WASI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/WebAssembly/wasi-logging",
+        "repository_url": "https://github.com/WebAssembly/wasi-logging",
+        "cncf_status": null,
+        "original_text": "WASI logging API.",
+        "fact_source": "https://github.com/WebAssembly/wasi-logging",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "wasi-logging",
+            "homepage_url": "https://github.com/WebAssembly/wasi-logging",
+            "repository_url": "https://github.com/WebAssembly/wasi-logging"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "debugging-observability",
+          "category": "Wasm",
+          "subcategory": "Debugging & Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "crates-io",
+      "source_name": "crates.io",
+      "current": {
+        "display_name": "crates.io",
+        "homepage_url": "https://crates.io/",
+        "type": "инструмент упаковки, хранения или доставки WebAssembly-артефактов",
+        "summary_ru": "Реестр пакетов Rust.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://crates.io/",
+        "repository_url": "https://github.com/rust-lang/crates.io",
+        "cncf_status": null,
+        "original_text": "The Rust package registry.",
+        "fact_source": "https://github.com/rust-lang/crates.io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "crates.io",
+            "homepage_url": "https://crates.io/",
+            "repository_url": "https://github.com/rust-lang/crates.io"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "packaging-registries-application-delivery",
+          "category": "Wasm",
+          "subcategory": "Packaging, Registries & Application Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "docker-hub",
+      "source_name": "Docker Hub",
+      "current": {
+        "display_name": "Docker Hub",
+        "homepage_url": "https://hub.docker.com/",
+        "type": "инструмент упаковки, хранения или доставки WebAssembly-артефактов",
+        "summary_ru": "Добро пожаловать в крупнейший в мире реестр контейнеров, созданный для разработчиков и участников открытого исходного кода, позволяющих находить, использовать и делиться своими образами контейнеров. Стройте, толкайте и тяните.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://hub.docker.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Welcome to the world's largest container registry built for developers and open source contributors to find, use, and share their container images. Build, push and pull.",
+        "fact_source": "https://hub.docker.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Docker Hub",
+            "homepage_url": "https://hub.docker.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "packaging-registries-application-delivery",
+          "category": "Wasm",
+          "subcategory": "Packaging, Registries & Application Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "harbor-wasm",
+      "source_name": "Harbor (Wasm)",
+      "current": {
+        "display_name": "Harbor (Wasm)",
+        "homepage_url": "https://goharbor.io/",
+        "type": "инструмент упаковки, хранения или доставки WebAssembly-артефактов",
+        "summary_ru": "Harbor — это расширенный реестр контейнеров с открытым исходным кодом CNCF, предназначенный для безопасного управления образами контейнеров и другими артефактами OCI с помощью политик, контроля доступа на основе ролей, сканирования уязвимостей и подписи.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://goharbor.io/",
+        "repository_url": "https://github.com/goharbor/harbor",
+        "cncf_status": null,
+        "original_text": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+        "fact_source": "https://github.com/goharbor/harbor",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Harbor (Wasm)",
+            "homepage_url": "https://goharbor.io/",
+            "repository_url": "https://github.com/goharbor/harbor"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "packaging-registries-application-delivery",
+          "category": "Wasm",
+          "subcategory": "Packaging, Registries & Application Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "warg",
+      "source_name": "warg",
+      "current": {
+        "display_name": "warg",
+        "homepage_url": "https://warg.io/",
+        "type": "инструмент упаковки, хранения или доставки WebAssembly-артефактов",
+        "summary_ru": "Безопасный протокол реестра для пакетов Wasm.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://warg.io/",
+        "repository_url": "https://github.com/bytecodealliance/registry",
+        "cncf_status": null,
+        "original_text": "A secure registry protocol for Wasm packages",
+        "fact_source": "https://warg.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "warg",
+            "homepage_url": "https://warg.io/",
+            "repository_url": "https://github.com/bytecodealliance/registry"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "packaging-registries-application-delivery",
+          "category": "Wasm",
+          "subcategory": "Packaging, Registries & Application Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasmer-registry",
+      "source_name": "Wasmer Registry",
+      "current": {
+        "display_name": "Wasmer Registry",
+        "homepage_url": "https://wasmer.io/products/registry",
+        "type": "инструмент упаковки, хранения или доставки WebAssembly-артефактов",
+        "summary_ru": "Исследуйте, запускайте и делитесь пакетами Wasmer с сообществом",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wasmer.io/products/registry",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Explore, Run and Share Wasmer packages with the community",
+        "fact_source": "https://wasmer.io/products/registry",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Wasmer Registry",
+            "homepage_url": "https://wasmer.io/products/registry",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "packaging-registries-application-delivery",
+          "category": "Wasm",
+          "subcategory": "Packaging, Registries & Application Delivery",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "agent-development-kit",
+      "source_name": "Agent Development Kit",
+      "current": {
+        "display_name": "Agent Development Kit",
+        "homepage_url": "https://google.github.io/adk-docs/",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "Набор инструментов Python с открытым исходным кодом, предназначенный для создания, оценки и развертывания сложных агентов искусственного интеллекта с гибкостью и контролем.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://google.github.io/adk-docs/",
+        "repository_url": "https://github.com/google/adk-python",
+        "cncf_status": null,
+        "original_text": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+        "fact_source": "https://google.github.io/adk-docs/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Agent Development Kit",
+            "homepage_url": "https://google.github.io/adk-docs/",
+            "repository_url": "https://github.com/google/adk-python"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "agno",
+      "source_name": "Agno",
+      "current": {
+        "display_name": "Agno",
+        "homepage_url": "https://www.agno.com/",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "Создавайте, запускайте и управляйте агентским программным обеспечением в любом масштабе",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.agno.com/",
+        "repository_url": "https://github.com/agno-agi/agno",
+        "cncf_status": null,
+        "original_text": "Build, run, manage agentic software at scale",
+        "fact_source": "https://www.agno.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Agno",
+            "homepage_url": "https://www.agno.com/",
+            "repository_url": "https://github.com/agno-agi/agno"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "autogen",
+      "source_name": "Autogen",
+      "current": {
+        "display_name": "Autogen",
+        "homepage_url": "https://microsoft.github.io/autogen/",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "Фреймворк программирования для агентного ИИ",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://microsoft.github.io/autogen/",
+        "repository_url": "https://github.com/microsoft/autogen",
+        "cncf_status": null,
+        "original_text": "A programming framework for agentic AI",
+        "fact_source": "https://microsoft.github.io/autogen/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Autogen",
+            "homepage_url": "https://microsoft.github.io/autogen/",
+            "repository_url": "https://github.com/microsoft/autogen"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "camel",
+      "source_name": "CAMEL",
+      "current": {
+        "display_name": "CAMEL",
+        "homepage_url": "https://www.camel-ai.org/",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "Первый и лучший мультиагентный фреймворк. Нахождение закона масштабирования агентов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.camel-ai.org/",
+        "repository_url": "https://github.com/camel-ai/camel",
+        "cncf_status": null,
+        "original_text": "The first and the best multi-agent framework. Finding the Scaling Law of Agents.",
+        "fact_source": "https://www.camel-ai.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CAMEL",
+            "homepage_url": "https://www.camel-ai.org/",
+            "repository_url": "https://github.com/camel-ai/camel"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "crew-ai",
+      "source_name": "Crew AI",
+      "current": {
+        "display_name": "Crew AI",
+        "homepage_url": "https://www.crewai.com/",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "Платформа для организации ролевых игр, автономных агентов ИИ. Способствуя совместной разведке, CrewAI позволяет агентам беспрепятственно работать вместе, решая сложные задачи.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.crewai.com/",
+        "repository_url": "https://github.com/crewAIInc/crewAI",
+        "cncf_status": null,
+        "original_text": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+        "fact_source": "https://www.crewai.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Crew AI",
+            "homepage_url": "https://www.crewai.com/",
+            "repository_url": "https://github.com/crewAIInc/crewAI"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "langchain",
+      "source_name": "LangChain",
+      "current": {
+        "display_name": "LangChain",
+        "homepage_url": "https://docs.langchain.com/oss/python/langchain/",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "Агентская инженерная платформа",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.langchain.com/oss/python/langchain/",
+        "repository_url": "https://github.com/langchain-ai/langchain",
+        "cncf_status": null,
+        "original_text": "The agent engineering platform",
+        "fact_source": "https://docs.langchain.com/oss/python/langchain/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LangChain",
+            "homepage_url": "https://docs.langchain.com/oss/python/langchain/",
+            "repository_url": "https://github.com/langchain-ai/langchain"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "langgraph",
+      "source_name": "LangGraph",
+      "current": {
+        "display_name": "LangGraph",
+        "homepage_url": "https://docs.langchain.com/oss/python/langgraph/",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "Создавайте устойчивые языковые агенты в виде графов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.langchain.com/oss/python/langgraph/",
+        "repository_url": "https://github.com/langchain-ai/langgraph",
+        "cncf_status": null,
+        "original_text": "Build resilient language agents as graphs.",
+        "fact_source": "https://docs.langchain.com/oss/python/langgraph/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LangGraph",
+            "homepage_url": "https://docs.langchain.com/oss/python/langgraph/",
+            "repository_url": "https://github.com/langchain-ai/langgraph"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pydantic-ai",
+      "source_name": "Pydantic AI",
+      "current": {
+        "display_name": "Pydantic AI",
+        "homepage_url": "https://ai.pydantic.dev/",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "AI Agent Framework, путь Pydantic",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ai.pydantic.dev/",
+        "repository_url": "https://github.com/pydantic/pydantic-ai",
+        "cncf_status": null,
+        "original_text": "AI Agent Framework, the Pydantic way",
+        "fact_source": "https://ai.pydantic.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pydantic AI",
+            "homepage_url": "https://ai.pydantic.dev/",
+            "repository_url": "https://github.com/pydantic/pydantic-ai"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "semantic-kernel",
+      "source_name": "Semantic Kernel",
+      "current": {
+        "display_name": "Semantic Kernel",
+        "homepage_url": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "Быстро и легко интегрируйте передовые технологии LLM в свои приложения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+        "repository_url": "https://github.com/microsoft/semantic-kernel",
+        "cncf_status": null,
+        "original_text": "Integrate cutting-edge LLM technology quickly and easily into your apps.",
+        "fact_source": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Semantic Kernel",
+            "homepage_url": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+            "repository_url": "https://github.com/microsoft/semantic-kernel"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "smolagents",
+      "source_name": "Smolagents",
+      "current": {
+        "display_name": "Smolagents",
+        "homepage_url": "https://huggingface.co/docs/smolagents",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "Базовая библиотека для агентов, которые думают кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://huggingface.co/docs/smolagents",
+        "repository_url": "https://github.com/huggingface/smolagents",
+        "cncf_status": null,
+        "original_text": "A barebones library for agents that think in code.",
+        "fact_source": "https://huggingface.co/docs/smolagents",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Smolagents",
+            "homepage_url": "https://huggingface.co/docs/smolagents",
+            "repository_url": "https://github.com/huggingface/smolagents"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "strands",
+      "source_name": "Strands",
+      "current": {
+        "display_name": "Strands",
+        "homepage_url": "https://strandsagents.com/",
+        "type": "каркас или платформа для построения ИИ-агентов",
+        "summary_ru": "Модельно-ориентированный подход к созданию ИИ-агентов всего за несколько строк кода.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://strandsagents.com/",
+        "repository_url": "https://github.com/strands-agents/sdk-python",
+        "cncf_status": null,
+        "original_text": "A model-driven approach to building AI agents in just a few lines of code.",
+        "fact_source": "https://strandsagents.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Strands",
+            "homepage_url": "https://strandsagents.com/",
+            "repository_url": "https://github.com/strands-agents/sdk-python"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-framework",
+          "category": "AI Agent",
+          "subcategory": "Agent Framework",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "browser-use",
+      "source_name": "Browser Use",
+      "current": {
+        "display_name": "Browser Use",
+        "homepage_url": "https://browser-use.com/",
+        "type": "инструмент управления браузером для ИИ-агентов",
+        "summary_ru": "Browser Use даёт ИИ-агенту инструменты для работы с браузером. Агент использует их, чтобы открывать страницы, получать их содержимое и выполнять действия на веб-сайтах.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://browser-use.com/",
+        "repository_url": "https://github.com/browser-use/browser-use",
+        "cncf_status": null,
+        "original_text": "Make websites accessible for AI agents. Automate tasks online with ease.",
+        "fact_source": "https://browser-use.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Browser Use",
+            "homepage_url": "https://browser-use.com/",
+            "repository_url": "https://github.com/browser-use/browser-use"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-tool",
+          "category": "AI Agent",
+          "subcategory": "Agent Tool",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "composio",
+      "source_name": "Composio",
+      "current": {
+        "display_name": "Composio",
+        "homepage_url": "https://composio.dev/",
+        "type": "инструмент или адаптер для ИИ-агентов",
+        "summary_ru": "Composio поддерживает более 1000 наборов инструментов, поиск инструментов, управление контекстом, аутентификацию и изолированную рабочую среду, которые помогут вам создавать агенты ИИ, которые превращают намерения в действия.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://composio.dev/",
+        "repository_url": "https://github.com/ComposioHQ/composio",
+        "cncf_status": null,
+        "original_text": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
+        "fact_source": "https://composio.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Composio",
+            "homepage_url": "https://composio.dev/",
+            "repository_url": "https://github.com/ComposioHQ/composio"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-tool",
+          "category": "AI Agent",
+          "subcategory": "Agent Tool",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "firecrawl",
+      "source_name": "Firecrawl",
+      "current": {
+        "display_name": "Firecrawl",
+        "homepage_url": "https://www.firecrawl.dev/",
+        "type": "инструмент или адаптер для ИИ-агентов",
+        "summary_ru": "API для поиска, очистки данных и взаимодействия с Интернетом для ИИ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.firecrawl.dev/",
+        "repository_url": "https://github.com/firecrawl/firecrawl",
+        "cncf_status": null,
+        "original_text": "The API to search, scrape, and interact with the web for AI",
+        "fact_source": "https://www.firecrawl.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Firecrawl",
+            "homepage_url": "https://www.firecrawl.dev/",
+            "repository_url": "https://github.com/firecrawl/firecrawl"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-tool",
+          "category": "AI Agent",
+          "subcategory": "Agent Tool",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "jina-reader",
+      "source_name": "Jina Reader",
+      "current": {
+        "display_name": "Jina Reader",
+        "homepage_url": "https://jina.ai/reader/",
+        "type": "инструмент или адаптер для ИИ-агентов",
+        "summary_ru": "Преобразуйте любой URL-адрес в формат, удобный для LLM, с помощью простого префикса.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://jina.ai/reader/",
+        "repository_url": "https://github.com/jina-ai/reader",
+        "cncf_status": null,
+        "original_text": "Convert any URL to an LLM-friendly input with a simple prefix",
+        "fact_source": "https://jina.ai/reader/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Jina Reader",
+            "homepage_url": "https://jina.ai/reader/",
+            "repository_url": "https://github.com/jina-ai/reader"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-tool",
+          "category": "AI Agent",
+          "subcategory": "Agent Tool",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "selenium-grid",
+      "source_name": "Selenium Grid",
+      "current": {
+        "display_name": "Selenium Grid",
+        "homepage_url": "https://www.selenium.dev/documentation/grid/",
+        "type": "инструмент или адаптер для ИИ-агентов",
+        "summary_ru": "Платформа и экосистема автоматизации браузера.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.selenium.dev/documentation/grid/",
+        "repository_url": "https://github.com/SeleniumHQ/selenium",
+        "cncf_status": null,
+        "original_text": "A browser automation framework and ecosystem.",
+        "fact_source": "https://www.selenium.dev/documentation/grid/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Selenium Grid",
+            "homepage_url": "https://www.selenium.dev/documentation/grid/",
+            "repository_url": "https://github.com/SeleniumHQ/selenium"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "ai-agent",
+          "subcategory_id": "agent-tool",
+          "category": "AI Agent",
+          "subcategory": "Agent Tool",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

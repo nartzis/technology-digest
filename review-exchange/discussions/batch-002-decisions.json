@@ -1,0 +1,187 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-002",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_one_modified_proposal",
+  "scope": {
+    "cards": 30,
+    "placements": 33,
+    "confirmed": 4,
+    "revise": 26,
+    "uncertain": 0,
+    "proposals_total": 63,
+    "proposals_accepted": 62,
+    "proposals_modified": 1,
+    "proposals_rejected": 0
+  },
+  "note": "Полнота ответа проверена автоматически. Координатор проверял доказательства и предложения revise; четыре вердикта confirmed приняты без самостоятельной повторной фактпроверки каждой карточки. Подтверждённые карточки отмечены как reviewed без изменения текста.",
+  "confirmed_cards": ["akri", "ansible", "aws-cloudformation", "cloudify"],
+  "decisions": [
+    {
+      "id": "apollo",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "README Apollo подтверждает централизованное управление конфигурациями приложений, кластеров и окружений, а также распространение изменений."
+    },
+    {
+      "id": "atlantis",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Официальный сайт подтверждает Terraform Pull Request Automation, просмотр plan и согласование apply."
+    },
+    {
+      "id": "bosh",
+      "decision": "accepted_with_additional_evidence",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "README изменил краткое описание, но официальная документация содержит исходную цитату и подтверждает развёртывание на VM, обновления и восстановление после сбоев.",
+      "additional_evidence": {
+        "url": "https://bosh.io/docs/",
+        "quote": "BOSH can provision and deploy software over hundreds of VMs. It also performs monitoring, failure recovery, and software updates"
+      }
+    },
+    {
+      "id": "bub",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "role_ru", "fact_source"],
+      "verification": "README подтверждает agent runtime, плагины и встраивание BubAgent в приложение. Роль применена к полному размещению."
+    },
+    {
+      "id": "cadence-workflow",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Официальный репозиторий описывает оркестрацию длительных отказоустойчивых рабочих процессов."
+    },
+    {
+      "id": "caipe",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "role_ru", "placement_roles.ai-agent/agent-framework", "fact_source"],
+      "verification": "README подтверждает создание, развёртывание и управление агентами, подключение инструментов и знаний, контроль доступа и наблюдение. Первая роль применена к полному размещению, вторая — к повтору."
+    },
+    {
+      "id": "cdk-for-kubernetes-cdk8s",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Официальный сайт подтверждает преобразование cdk8s-приложений в стандартные манифесты Kubernetes."
+    },
+    {
+      "id": "cfengine",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Цитата официального репозитория подтверждает автоматическую настройку и сопровождение компьютерных систем."
+    },
+    {
+      "id": "chaterm",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "role_ru", "placement_roles.serverless/tools", "fact_source"],
+      "verification": "README подтверждает инфраструктурный терминал, рекомендации команд по контексту сервера, развёртывание и диагностику."
+    },
+    {
+      "id": "chef-infra",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Официальный репозиторий идентифицирует Chef Infra как инструмент управления конфигурацией инфраструктуры."
+    },
+    {
+      "id": "cloud-custodian",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "README подтверждает YAML-политики для отбора облачных ресурсов и выполнения действий."
+    },
+    {
+      "id": "couler",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "README подтверждает Python-интерфейс и передачу процесса движку; формулировка не преувеличивает текущую поддержку движков."
+    },
+    {
+      "id": "foreman",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Официальный сайт подтверждает управление жизненным циклом физических и виртуальных серверов."
+    },
+    {
+      "id": "goose",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "role_ru", "fact_source"],
+      "verification": "Официальный репозиторий перенаправляет в aaif-goose/goose. Quickstart подтверждает создание файлов и выполнение задач разработки через модель и расширения."
+    },
+    {
+      "id": "gthulhu",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Текущий README содержит исходную цитату и раздельно описывает eBPF-мониторинг и настраиваемое планирование CPU через sched_ext."
+    },
+    {
+      "id": "idem-project",
+      "decision": "modified",
+      "applied_fields": ["homepage_url", "type", "summary_ru", "fact_source"],
+      "original_proposal": "https://docs.idemproject.io/getting-started/en/latest/topics/gettingstarted/introducing.html",
+      "applied_homepage_url": "https://docs.idemproject.io/",
+      "reason": "Предложенная страница сохранена как источник факта, а для названия продукта использован корень официальной документации. Документация подтверждает декларативное применение состояния и генерацию описания существующих ресурсов."
+    },
+    {
+      "id": "juju",
+      "decision": "accepted",
+      "applied_fields": ["homepage_url", "type", "summary_ru", "fact_source"],
+      "verification": "Официальный репозиторий отделяет Juju от JAAS и подтверждает развёртывание, интеграцию и жизненный цикл приложений через charms на Kubernetes и другой инфраструктуре."
+    },
+    {
+      "id": "kagent",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "role_ru", "placement_roles.ai-agent/agent-framework", "fact_source"],
+      "verification": "Официальный сайт подтверждает управление агентами на Kubernetes, описание AgentTemplate и подключение MCP-инструментов."
+    },
+    {
+      "id": "kairos",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "Официальный сайт подтверждает неизменяемые образы Linux, жизненный цикл узлов, Kubernetes и edge-сценарии."
+    },
+    {
+      "id": "kapitan",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "README подтверждает шаблонное управление конфигурациями Kubernetes и Terraform."
+    },
+    {
+      "id": "kbind",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "README подтверждает установку API CRD в кластер потребителя и обмен объектами с поставщиком сервиса."
+    },
+    {
+      "id": "kcl",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "README подтверждает схемы, ограничения и автоматическую проверку конфигурационных данных."
+    },
+    {
+      "id": "kiosk",
+      "decision": "accepted_with_additional_evidence",
+      "applied_fields": ["type", "summary_ru", "role_ru", "fact_source"],
+      "verification": "README подтверждает самостоятельную выдачу namespace и шаблоны. HTML официального репозитория сообщает: This repository was archived by the owner on Apr 25, 2024."
+    },
+    {
+      "id": "kitops",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "README подтверждает упаковку моделей, данных, кода и конфигурации в версионированные OCI-артефакты и их распространение через OCI-реестр."
+    },
+    {
+      "id": "kosko",
+      "decision": "accepted_with_additional_evidence",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "README пакета Kosko подтверждает TypeScript, несколько окружений и проверку по Kubernetes OpenAPI.",
+      "additional_evidence": {
+        "url": "https://raw.githubusercontent.com/tommy351/kosko/HEAD/packages/kosko/README.md",
+        "quote": "Organize Kubernetes manifests in TypeScript."
+      }
+    },
+    {
+      "id": "kpt",
+      "decision": "accepted",
+      "applied_fields": ["type", "summary_ru", "fact_source"],
+      "verification": "README подтверждает пакетный подход и преобразование или проверку декларативной конфигурации повторно используемыми функциями."
+    }
+  ]
+}

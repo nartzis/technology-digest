@@ -1,0 +1,1216 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-029",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "breqwatr-bks",
+    "catalyst-kubernetes-service",
+    "centron-managed-kubernetes",
+    "china-mobile-kcs",
+    "civo-kubernetes",
+    "cloudlink-cmp",
+    "conoa-proact-managed-container-platform",
+    "control-plane-managed-kubernetes",
+    "coreweave-kubernetes-service-cks",
+    "cyso-managed-kubernetes",
+    "dg-i-kubernetes-platform",
+    "digitalocean-kubernetes",
+    "elastx-private-kubernetes",
+    "exoscale-scalable-kubernetes-service",
+    "gcore-managed-kubernetes",
+    "hikube",
+    "huawei-cloud-container-engine-cce",
+    "ibm-cloud-kubernetes-service",
+    "ionos-cloud-managed-kubernetes",
+    "leaseweb-managed-kubernetes",
+    "linode-kubernetes-engine",
+    "metal-stack-cloud-kubernetes",
+    "nebius-managed-service-for-kubernetes",
+    "netways-managed-kubernetes",
+    "nhn-kubernetes-service-nks",
+    "nirmata-managed-kubernetes",
+    "nscale-managed-kubernetes",
+    "okestro-viola",
+    "opennebula-elastic-kubernetes-service-oneks",
+    "oracle-kubernetes-engine-oke"
+  ],
+  "cards": [
+    {
+      "id": "breqwatr-bks",
+      "source_name": "Breqwatr BKS",
+      "current": {
+        "display_name": "Breqwatr BKS",
+        "homepage_url": "https://www.breqwatr.com/product",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "BKS — это служба Kubernetes, размещенная на OpenStack, использующая Cluster API для управления жизненным циклом кластера Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.breqwatr.com/product",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "BKS is a hosted Kubernetes service on OpenStack, leveraging Cluster API to manage Kubernetes cluster lifecycle.",
+        "fact_source": "https://www.breqwatr.com/product",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Breqwatr BKS",
+            "homepage_url": "https://www.breqwatr.com/product",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "catalyst-kubernetes-service",
+      "source_name": "Catalyst Kubernetes Service",
+      "current": {
+        "display_name": "Catalyst Kubernetes Service",
+        "homepage_url": "https://catalystcloud.nz/services/paas/kubernetes/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Служба Catalyst Kubernetes упрощает развертывание, управление и масштабирование кластеров Kubernetes для запуска контейнерных приложений в Catalyst Cloud.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://catalystcloud.nz/services/paas/kubernetes/",
+        "repository_url": "https://github.com/catalyst-cloud/magnum",
+        "cncf_status": null,
+        "original_text": "Catalyst Kubernetes Service makes it easy for you to deploy, manage, and scale Kubernetes clusters to run containerised applications on the Catalyst Cloud.",
+        "fact_source": "https://catalystcloud.nz/services/paas/kubernetes/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Catalyst Kubernetes Service",
+            "homepage_url": "https://catalystcloud.nz/services/paas/kubernetes/",
+            "repository_url": "https://github.com/catalyst-cloud/magnum"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "centron-managed-kubernetes",
+      "source_name": "centron Managed Kubernetes",
+      "current": {
+        "display_name": "centron Managed Kubernetes",
+        "homepage_url": "https://www.centron.de/produkte/managed-kubernetes",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "С помощью Centron Managed Kubernetes вы можете создавать кластеры, масштабировать их и удалять снова, когда захотите, а мы позаботимся об управлении плоскостью управления, сетью, хранилищем, резервным копированием, мониторингом и политиками.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.centron.de/produkte/managed-kubernetes",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "With centron Managed Kubernetes, you create clusters, scale them and delete them again whenever you like while we take care of operating the control plane, network, storage, backup, monitoring and policies.",
+        "fact_source": "https://www.centron.de/produkte/managed-kubernetes",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "centron Managed Kubernetes",
+            "homepage_url": "https://www.centron.de/produkte/managed-kubernetes",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "china-mobile-kcs",
+      "source_name": "China Mobile KCS",
+      "current": {
+        "display_name": "China Mobile KCS",
+        "homepage_url": "https://ecloud.10086.cn/home/product-introduction/containerser",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Ecloud Kubernetes Container Service (KCS) обеспечивает высокопроизводительные и надежные возможности управления контейнерными приложениями. Он упрощает создание облачной операционной среды для контейнерных приложений и обеспечивает полную облачную операционную среду для приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://ecloud.10086.cn/home/product-introduction/containerser",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Ecloud Kubernetes Container Service（KCS）provides high-performance and reliable container application management capabilities. It simplifies the establishment of a cloud operating environment for container applications and provides a complete cloud operating environment for applications.",
+        "fact_source": "https://ecloud.10086.cn/home/product-introduction/containerser",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "China Mobile KCS",
+            "homepage_url": "https://ecloud.10086.cn/home/product-introduction/containerser",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "civo-kubernetes",
+      "source_name": "Civo Kubernetes",
+      "current": {
+        "display_name": "Civo Kubernetes",
+        "homepage_url": "https://www.civo.com",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Первый поставщик облачных услуг, работающий только на Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.civo.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The first cloud native service provider powered only by Kubernetes",
+        "fact_source": "https://www.civo.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Civo Kubernetes",
+            "homepage_url": "https://www.civo.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudlink-cmp",
+      "source_name": "CloudLink-CMP",
+      "current": {
+        "display_name": "CloudLink-CMP",
+        "homepage_url": "https://www.bessystem.com/product/31f9842c24e5441394b85bfdc7a9d7df/info",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "CloudLink CMP — это корпоративное PaaS-решение с поддержкой Kubernetes, состоящее из таких функций, как CICD, многопользовательская поддержка, богатая поддержка микросервисов и компонентов, интегрированная с простым в использовании интерфейсом эксплуатации/обслуживания.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.bessystem.com/product/31f9842c24e5441394b85bfdc7a9d7df/info",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "CloudLink CMP is a kubernetes enabled enterprise-ready PaaS solution, consists of features like CICD、multi-tenant, rich micro-services and components support, integrated with an easy-to-use operation/maintenance interface.",
+        "fact_source": "https://www.bessystem.com/product/31f9842c24e5441394b85bfdc7a9d7df/info",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CloudLink-CMP",
+            "homepage_url": "https://www.bessystem.com/product/31f9842c24e5441394b85bfdc7a9d7df/info",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "conoa-proact-managed-container-platform",
+      "source_name": "Conoa Proact Managed Container Platform",
+      "current": {
+        "display_name": "Conoa Proact Managed Container Platform",
+        "homepage_url": "https://www.conoa.se/container-as-a-service/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Полнофункциональная управляемая платформа Kubernetes, которая позволяет вам сосредоточиться на своем приложении, а мы сделаем все остальное!",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.conoa.se/container-as-a-service/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Full stack managed Kubernetes platform which lets you focus on your application, we'll do the rest!",
+        "fact_source": "https://www.conoa.se/container-as-a-service/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Conoa Proact Managed Container Platform",
+            "homepage_url": "https://www.conoa.se/container-as-a-service/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "control-plane-managed-kubernetes",
+      "source_name": "Control Plane Managed Kubernetes",
+      "current": {
+        "display_name": "Control Plane Managed Kubernetes",
+        "homepage_url": "https://controlplane.com",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Control Plane Managed Kubernetes — это служба, которая создает кластеры Kubernetes и управляет ими на нескольких облачных платформах и в локальных средах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://controlplane.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Control Plane Managed Kubernetes is a service that creates and manages Kubernetes clusters across multiple cloud platforms and on-prem environments.",
+        "fact_source": "https://controlplane.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Control Plane Managed Kubernetes",
+            "homepage_url": "https://controlplane.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "coreweave-kubernetes-service-cks",
+      "source_name": "CoreWeave Kubernetes Service (CKS)",
+      "current": {
+        "display_name": "CoreWeave Kubernetes Service (CKS)",
+        "homepage_url": "https://www.coreweave.com/products/coreweave-kubernetes-service",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "CKS — это управляемая среда Kubernetes, специально созданная для создания, обучения и развертывания приложений искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.coreweave.com/products/coreweave-kubernetes-service",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "CKS is a managed Kubernetes environment purpose-built for building, training, and deploying AI applications.",
+        "fact_source": "https://www.coreweave.com/products/coreweave-kubernetes-service",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CoreWeave Kubernetes Service (CKS)",
+            "homepage_url": "https://www.coreweave.com/products/coreweave-kubernetes-service",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cyso-managed-kubernetes",
+      "source_name": "CYSO Managed Kubernetes",
+      "current": {
+        "display_name": "CYSO Managed Kubernetes",
+        "homepage_url": "https://cyso.cloud/managed-kubernetes/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Упростите свой путь в облаке с помощью Managed Kubernetes. На базе Gardener вы можете легко развертывать, управлять и масштабировать свои контейнерные приложения в облаке Cyso и за его пределами — все это соответствует требованиям GDPR.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cyso.cloud/managed-kubernetes/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Simplify your cloud-native journey with Managed Kubernetes. Powered by Gardener, deploy, manage, and scale your containerized apps effortlessly on Cyso Cloud and beyond—all GDPR compliant.",
+        "fact_source": "https://cyso.cloud/managed-kubernetes/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CYSO Managed Kubernetes",
+            "homepage_url": "https://cyso.cloud/managed-kubernetes/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dg-i-kubernetes-platform",
+      "source_name": "DG-i Kubernetes Platform",
+      "current": {
+        "display_name": "DG-i Kubernetes Platform",
+        "homepage_url": "https://www.dg-i.net/hosting/kubernetes/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Платформа DG-i Kubernetes — это проверенное и проверенное на практике решение для нашего полностью управляемого сервиса для регулируемых сред, включая мониторинг, ведение журналов и готовые к аудиту операции в частном облаке DG-i, локальных установках или в мультиоблачной среде.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.dg-i.net/hosting/kubernetes/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The DG-i Kubernetes Platform is a curated and production-proven solution for our fully managed service for regulated environments including monitoring, logging and audit-ready operations across the DG-i private cloud, on-premise installations or in a multi-cloud environment.",
+        "fact_source": "https://www.dg-i.net/hosting/kubernetes/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DG-i Kubernetes Platform",
+            "homepage_url": "https://www.dg-i.net/hosting/kubernetes/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "digitalocean-kubernetes",
+      "source_name": "DigitalOcean Kubernetes",
+      "current": {
+        "display_name": "DigitalOcean Kubernetes",
+        "homepage_url": "https://www.digitalocean.com/products/kubernetes/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "DigitalOcean Kubernetes предназначен для разработчиков, которым нужен простой и экономичный способ развертывания рабочих нагрузок контейнера в управляемом сервисе Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.digitalocean.com/products/kubernetes/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "DigitalOcean Kubernetes is designed for developers who want a simple and cost effective way to deploy container workloads to a managed Kubernetes service.",
+        "fact_source": "https://www.digitalocean.com/products/kubernetes/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "DigitalOcean Kubernetes",
+            "homepage_url": "https://www.digitalocean.com/products/kubernetes/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "elastx-private-kubernetes",
+      "source_name": "Elastx Private Kubernetes",
+      "current": {
+        "display_name": "Elastx Private Kubernetes",
+        "homepage_url": "https://elastx.se/en/kubernetes/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Elastx предоставляет полностью управляемую платформу Kubernetes производственного уровня, созданную для обеспечения высокой доступности, производительности и цифрового суверенитета. Работа распределена по трем центрам обработки данных в Швеции, обеспечивая полный контроль, постоянное размещение данных и соответствие требованиям безопасности.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://elastx.se/en/kubernetes/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Elastx delivers a fully managed, production-grade Kubernetes platform built for high availability, performance, and digital sovereignty. Running distributed across three data centers in Sweden - ensuring full control, data residency, and security compliance.",
+        "fact_source": "https://elastx.se/en/kubernetes/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Elastx Private Kubernetes",
+            "homepage_url": "https://elastx.se/en/kubernetes/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "exoscale-scalable-kubernetes-service",
+      "source_name": "Exoscale Scalable Kubernetes Service",
+      "current": {
+        "display_name": "Exoscale Scalable Kubernetes Service",
+        "homepage_url": "https://www.exoscale.com/sks/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Масштабируемые кластеры Kubernetes по требованию в общедоступном облаке, обеспечивающем конфиденциальность, для размещения как простых приложений, так и сложных архитектур. Разверните готовый к работе кластер за 90 секунд и управляйте им с помощью простого веб-портала, интерфейса командной строки, API или инструментов по вашему выбору, таких как Terraform.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.exoscale.com/sks/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Scalable, On-demand Kubernetes Clusters on a privacy minded public cloud to host from simple applications to complex architectures.  Deploy a production ready cluster in 90 seconds and manage it with a simple web portal, CLI, API or your choice of tools like Terraform.",
+        "fact_source": "https://www.exoscale.com/sks/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Exoscale Scalable Kubernetes Service",
+            "homepage_url": "https://www.exoscale.com/sks/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "gcore-managed-kubernetes",
+      "source_name": "Gcore Managed Kubernetes",
+      "current": {
+        "display_name": "Gcore Managed Kubernetes",
+        "homepage_url": "https://gcore.com/cloud/managed-kubernetes",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Gcore Managed Kubernetes — это сервис, который позволяет развертывать кластеры Kubernetes без сложностей с управлением плоскостью управления и контейнерной инфраструктурой.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gcore.com/cloud/managed-kubernetes",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Gcore Managed Kubernetes is a service that lets you deploy Kubernetes clusters without the complexities of handling the control plane and containerized infrastructure.",
+        "fact_source": "https://gcore.com/cloud/managed-kubernetes",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Gcore Managed Kubernetes",
+            "homepage_url": "https://gcore.com/cloud/managed-kubernetes",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "hikube",
+      "source_name": "Hikube",
+      "current": {
+        "display_name": "Hikube",
+        "homepage_url": "https://hikube.cloud/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Управляемый Kubernetes от Hikube представляет собой полностью управляемую среду Kubernetes с несколькими центрами обработки данных, распределенную по трем швейцарским площадкам, обеспечивающую избыточность кластера, автоматические обновления, интегрированный мониторинг и безопасную сеть для рабочих нагрузок производственного уровня.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://hikube.cloud/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Hikube’s Managed Kubernetes provides a fully managed, multi-datacenter Kubernetes environment distributed across three Swiss sites, ensuring cluster redundancy, automated updates, integrated monitoring, and secure networking for production-grade workloads.",
+        "fact_source": "https://hikube.cloud/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Hikube",
+            "homepage_url": "https://hikube.cloud/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "huawei-cloud-container-engine-cce",
+      "source_name": "Huawei Cloud Container Engine (CCE)",
+      "current": {
+        "display_name": "Huawei Cloud Container Engine (CCE)",
+        "homepage_url": "https://www.huaweicloud.com/intl/en-us",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Cloud Container Engine (CCE) — это высокопроизводительный и надежный сервис, с помощью которого предприятия могут управлять контейнерными приложениями. CCE поддерживает собственные приложения и инструменты Kubernetes, что позволяет легко настроить среду выполнения контейнера в облаке.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.huaweicloud.com/intl/en-us",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Cloud Container Engine (CCE) is a high-performance, high-reliability service through which enterprises can manage containerized applications. CCE supports native Kubernetes applications and tools, allowing you to set up a container runtime environment on the cloud with ease.",
+        "fact_source": "https://www.huaweicloud.com/intl/en-us",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Huawei Cloud Container Engine (CCE)",
+            "homepage_url": "https://www.huaweicloud.com/intl/en-us",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ibm-cloud-kubernetes-service",
+      "source_name": "IBM Cloud Kubernetes Service",
+      "current": {
+        "display_name": "IBM Cloud Kubernetes Service",
+        "homepage_url": "https://www.ibm.com/cloud/kubernetes-service",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "IBM Cloud Kubernetes Service — это управляемое предложение, позволяющее создать собственный кластер вычислительных хостов Kubernetes для развертывания контейнерных приложений и управления ими в IBM Cloud.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.ibm.com/cloud/kubernetes-service",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "IBM Cloud Kubernetes Service is a managed offering to create your own Kubernetes cluster of compute hosts to deploy and manage containerized apps on IBM Cloud.",
+        "fact_source": "https://www.ibm.com/cloud/kubernetes-service",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "IBM Cloud Kubernetes Service",
+            "homepage_url": "https://www.ibm.com/cloud/kubernetes-service",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "ionos-cloud-managed-kubernetes",
+      "source_name": "IONOS Cloud Managed Kubernetes",
+      "current": {
+        "display_name": "IONOS Cloud Managed Kubernetes",
+        "homepage_url": "https://cloud.ionos.com/managed/kubernetes",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "IONOS Cloud Managed Kubernetes — идеальная платформа для автоматизации развертывания, масштабирования и управления высокомасштабируемыми и требовательными контейнерными приложениями.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloud.ionos.com/managed/kubernetes",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "IONOS Cloud Managed Kubernetes is the ideal platform for automating the deployment, scaling and management of highly scalable and demanding containerized applications.",
+        "fact_source": "https://cloud.ionos.com/managed/kubernetes",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "IONOS Cloud Managed Kubernetes",
+            "homepage_url": "https://cloud.ionos.com/managed/kubernetes",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "leaseweb-managed-kubernetes",
+      "source_name": "Leaseweb Managed Kubernetes",
+      "current": {
+        "display_name": "Leaseweb Managed Kubernetes",
+        "homepage_url": "https://www.leaseweb.com/en/products-services/cloud/kubernetes",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Leaseweb Managed Kubernetes берет на себя установку, мониторинг и обслуживание плоскости управления Kubernetes. Leaseweb также управляет базовым оборудованием и сетевой инфраструктурой, что делает Kubernetes простым и эффективным.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.leaseweb.com/en/products-services/cloud/kubernetes",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Leaseweb Managed Kubernetes takes care of the Installation, Monitoring, and Maintenance of the Kubernetes control plane. Leaseweb also manages the underlying equipment and network infrastructure, making Kubernetes easy and efficient.",
+        "fact_source": "https://www.leaseweb.com/en/products-services/cloud/kubernetes",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Leaseweb Managed Kubernetes",
+            "homepage_url": "https://www.leaseweb.com/en/products-services/cloud/kubernetes",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "linode-kubernetes-engine",
+      "source_name": "Linode Kubernetes Engine",
+      "current": {
+        "display_name": "Linode Kubernetes Engine",
+        "homepage_url": "https://www.linode.com/products/kubernetes/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Linode Kubernetes Engine — это быстрый и простой способ развертывания, масштабирования и управления кластерами Kubernetes, работающими в глобальной инфраструктуре Linode.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.linode.com/products/kubernetes/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Linode Kubernetes Engine is a fast and simple way to deploy, scale, and manage Kubernetes clusters running on Linode's global infrastructure.",
+        "fact_source": "https://www.linode.com/products/kubernetes/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Linode Kubernetes Engine",
+            "homepage_url": "https://www.linode.com/products/kubernetes/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "metal-stack-cloud-kubernetes",
+      "source_name": "Metal Stack Cloud Kubernetes",
+      "current": {
+        "display_name": "Metal Stack Cloud Kubernetes",
+        "homepage_url": "https://metalstack.cloud",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Metal Stack Cloud Kubernetes — это полностью управляемый и масштабируемый сервис Kubernetes для развертывания и управления кластерами Kubernetes и контейнерными приложениями.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://metalstack.cloud",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Metal Stack Cloud Kubernetes is a fully managed and scalable Kubernetes service for the deployment and management of Kubernetes clusters and containerized applications.",
+        "fact_source": "https://metalstack.cloud",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Metal Stack Cloud Kubernetes",
+            "homepage_url": "https://metalstack.cloud",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nebius-managed-service-for-kubernetes",
+      "source_name": "Nebius Managed Service for Kubernetes",
+      "current": {
+        "display_name": "Nebius Managed Service for Kubernetes",
+        "homepage_url": "https://nebius.com/compute/kubernetes",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Полностью управляемый оркестратор контейнеров, оптимизированный для современных рабочих нагрузок искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nebius.com/compute/kubernetes",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "A fully managed container orchestrator optimized for modern AI workloads.",
+        "fact_source": "https://nebius.com/compute/kubernetes",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nebius Managed Service for Kubernetes",
+            "homepage_url": "https://nebius.com/compute/kubernetes",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "netways-managed-kubernetes",
+      "source_name": "NETWAYS Managed Kubernetes",
+      "current": {
+        "display_name": "NETWAYS Managed Kubernetes",
+        "homepage_url": "https://nws.netways.de/en/managed-kubernetes",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Создавайте, развертывайте и гибко масштабируйте с помощью NETWAYS Managed Kubernetes на базе OpenStack.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://nws.netways.de/en/managed-kubernetes",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Build, deploy, and scale flexibly with NETWAYS Managed Kubernetes powered by OpenStack.",
+        "fact_source": "https://nws.netways.de/en/managed-kubernetes",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NETWAYS Managed Kubernetes",
+            "homepage_url": "https://nws.netways.de/en/managed-kubernetes",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nhn-kubernetes-service-nks",
+      "source_name": "NHN Kubernetes Service (NKS)",
+      "current": {
+        "display_name": "NHN Kubernetes Service (NKS)",
+        "homepage_url": "https://www.toast.com",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "NKS (NHN Kubernetes Service) — это управляемая служба Kubernetes, которая позволяет легко развернуть кластер Kubernetes в облаке NHN.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.toast.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "NKS(NHN Kubernetes Service) is a managed Kubernetes service that allows you to easily deploy a Kubernetes cluster in NHN Cloud.",
+        "fact_source": "https://www.toast.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NHN Kubernetes Service (NKS)",
+            "homepage_url": "https://www.toast.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nirmata-managed-kubernetes",
+      "source_name": "Nirmata Managed Kubernetes",
+      "current": {
+        "display_name": "Nirmata Managed Kubernetes",
+        "homepage_url": "https://www.nirmata.com/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Nirmata — это унифицированная плоскость управления кластерами и рабочими нагрузками Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.nirmata.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Nirmata is a unified management plane for Kubernetes clusters and workloads.",
+        "fact_source": "https://www.nirmata.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nirmata Managed Kubernetes",
+            "homepage_url": "https://www.nirmata.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nscale-managed-kubernetes",
+      "source_name": "Nscale Managed Kubernetes",
+      "current": {
+        "display_name": "Nscale Managed Kubernetes",
+        "homepage_url": "https://www.nscale.com",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "NKS — это управляемая служба Kubernetes от Nscale, полностью управляемая среда Kubernetes с интеграцией инфраструктуры, предназначенная для обучения и вывода ИИ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.nscale.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "NKS is Nscale's Managed Kubernetes Service, a fully-managed Kubernetes environment with infrastructure integration designed for AI training and inference.",
+        "fact_source": "https://www.nscale.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Nscale Managed Kubernetes",
+            "homepage_url": "https://www.nscale.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "okestro-viola",
+      "source_name": "OKESTRO VIOLA",
+      "current": {
+        "display_name": "OKESTRO VIOLA",
+        "homepage_url": "https://www.okestro.com/product/viola.php",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "VIOLA — это управляемый сервис Kubernetes, который позволяет легко развернуть кластер Kubernetes в Okestro.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.okestro.com/product/viola.php",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "VIOLA is a managed Kubernetes service that allows you to easily deploy a Kubernetes cluster in Okestro.",
+        "fact_source": "https://www.okestro.com/product/viola.php",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OKESTRO VIOLA",
+            "homepage_url": "https://www.okestro.com/product/viola.php",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "opennebula-elastic-kubernetes-service-oneks",
+      "source_name": "OpenNebula Elastic Kubernetes Service (OneKS)",
+      "current": {
+        "display_name": "OpenNebula Elastic Kubernetes Service (OneKS)",
+        "homepage_url": "https://docs.opennebula.io/devel/platform_services/oneks/",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Виртуальное устройство для KVM с предустановленной службой Kubernetes доступно на публичном рынке OpenNebula.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.opennebula.io/devel/platform_services/oneks/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Virtual Appliance for KVM with preinstalled Kubernetes service is available from OpenNebula's Public Marketplace.",
+        "fact_source": "https://docs.opennebula.io/devel/platform_services/oneks/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenNebula Elastic Kubernetes Service (OneKS)",
+            "homepage_url": "https://docs.opennebula.io/devel/platform_services/oneks/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "oracle-kubernetes-engine-oke",
+      "source_name": "Oracle Kubernetes Engine (OKE)",
+      "current": {
+        "display_name": "Oracle Kubernetes Engine (OKE)",
+        "homepage_url": "https://www.oracle.com/cloud/cloud-native/kubernetes-engine",
+        "type": "размещённый или управляемый сервис Kubernetes",
+        "summary_ru": "Упростите работу Kubernetes корпоративного уровня в любом масштабе. Легко развертывайте и управляйте ресурсоемкими рабочими нагрузками, такими как искусственный интеллект, с помощью автоматического масштабирования, исправлений и обновлений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.oracle.com/cloud/cloud-native/kubernetes-engine",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Simplify operations of enterprise-grade Kubernetes at scale. Easily deploy and manage resource-intensive workloads such as AI with automatic scaling, patching, and upgrades.",
+        "fact_source": "https://www.oracle.com/cloud/cloud-native/kubernetes-engine",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Oracle Kubernetes Engine (OKE)",
+            "homepage_url": "https://www.oracle.com/cloud/cloud-native/kubernetes-engine",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Hosted",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

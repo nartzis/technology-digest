@@ -1,0 +1,1188 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-040",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "prometheus",
+    "quickwit",
+    "radar",
+    "replex",
+    "rizhiyi",
+    "rookout",
+    "sematext",
+    "sensu",
+    "sentry",
+    "serviceradar",
+    "sidekick",
+    "siglens",
+    "signalfx",
+    "skywalking",
+    "sofatracer",
+    "sosivio",
+    "splunk",
+    "spring-cloud-sleuth",
+    "stackstate",
+    "sumo-logic",
+    "sysdig",
+    "telemetryhub-by-scout-apm",
+    "tencent-cloud-log-service",
+    "thanos",
+    "tingyun",
+    "traas-bos",
+    "tracetest",
+    "trickster",
+    "trink-io",
+    "unryo"
+  ],
+  "cards": [
+    {
+      "id": "prometheus",
+      "source_name": "Prometheus",
+      "current": {
+        "display_name": "Prometheus",
+        "homepage_url": "https://prometheus.io/",
+        "type": "система мониторинга и хранения временных рядов",
+        "summary_ru": "Prometheus собирает метрики и хранит их как временные ряды. По этим данным можно отслеживать состояние сервисов, выполнять запросы PromQL и формировать оповещения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://prometheus.io/",
+        "repository_url": "https://github.com/prometheus/prometheus",
+        "cncf_status": "graduated",
+        "original_text": "The Prometheus monitoring system and time series database",
+        "fact_source": "https://prometheus.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Prometheus",
+            "homepage_url": "https://prometheus.io/",
+            "repository_url": "https://github.com/prometheus/prometheus"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "category": "AI Native Infra",
+          "subcategory": "Observability",
+          "current_role_ru": "В инфраструктуре ИИ Prometheus собирает метрики узлов, ускорителей, заданий и сервисов моделей."
+        }
+      ]
+    },
+    {
+      "id": "quickwit",
+      "source_name": "Quickwit",
+      "current": {
+        "display_name": "Quickwit",
+        "homepage_url": "https://quickwit.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Механизм поиска и аналитики за доли секунды в облачном хранилище",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://quickwit.io/",
+        "repository_url": "https://github.com/quickwit-oss/quickwit",
+        "cncf_status": null,
+        "original_text": "Sub-second search & analytics engine on cloud storage",
+        "fact_source": "https://quickwit.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Quickwit",
+            "homepage_url": "https://quickwit.io/",
+            "repository_url": "https://github.com/quickwit-oss/quickwit"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "source_name": "Radar",
+      "current": {
+        "display_name": "Radar",
+        "homepage_url": "https://radarhq.io",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Инструмент видимости Kubernetes с открытым исходным кодом, включающий визуализацию топологии, временную шкалу событий, управление Helm и встроенный сервер MCP для инструментов искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://radarhq.io",
+        "repository_url": "https://github.com/skyhook-io/radar",
+        "cncf_status": null,
+        "original_text": "Open-source Kubernetes visibility tool with topology visualization, event timeline, Helm management, and built-in MCP server for AI tools.",
+        "fact_source": "https://radarhq.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Radar",
+            "homepage_url": "https://radarhq.io",
+            "repository_url": "https://github.com/skyhook-io/radar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "replex",
+      "source_name": "Replex",
+      "current": {
+        "display_name": "Replex",
+        "homepage_url": "https://www.replex.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Центральный источник достоверной информации обо всей ИТ-инфраструктуре. Предоставление единой центральной платформы, которая уникальным образом сочетает в себе технические и финансовые показатели для успешного управления и оптимизации стеков современной контейнерной ИТ-инфраструктуры.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.replex.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "The central source of truth for all IT infrastructure insights. Providing one central platform that uniquely combines technical and financial metrics to manage and optimize modern containerized IT infrastructure stacks successfully.",
+        "fact_source": "https://www.replex.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Replex",
+            "homepage_url": "https://www.replex.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rizhiyi",
+      "source_name": "Rizhiyi",
+      "current": {
+        "display_name": "Rizhiyi",
+        "homepage_url": "https://www.rizhiyi.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Анализ журналов стал проще",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.rizhiyi.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Log analysis made easy",
+        "fact_source": "https://www.rizhiyi.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Rizhiyi",
+            "homepage_url": "https://www.rizhiyi.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "rookout",
+      "source_name": "Rookout",
+      "current": {
+        "display_name": "Rookout",
+        "homepage_url": "https://www.rookout.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Собирайте данные непосредственно из вашего живого кода, используя неразрывные точки останова. Отлаживайте, наблюдайте и понимайте что угодно, в любое время и в любом месте.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.rookout.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Collect data directly from your live code using non-breaking breakpoints. Debug, observe and understand anything, anytime, anywhere.",
+        "fact_source": "https://www.rookout.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Rookout",
+            "homepage_url": "https://www.rookout.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sematext",
+      "source_name": "Sematext",
+      "current": {
+        "display_name": "Sematext",
+        "homepage_url": "https://sematext.com/",
+        "type": "платформа мониторинга и анализа журналов",
+        "summary_ru": "Sematext собирает метрики, журналы, трассировки и данные об опыте пользователей. Платформа помогает наблюдать за приложениями и инфраструктурой, связывать сигналы при расследовании инцидентов и настраивать оповещения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://sematext.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://sematext.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sematext",
+            "homepage_url": "https://sematext.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sensu",
+      "source_name": "Sensu",
+      "current": {
+        "display_name": "Sensu",
+        "homepage_url": "https://sensu.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Простой. Масштабируемый. Мультиоблачный мониторинг.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sensu.io/",
+        "repository_url": "https://github.com/sensu/sensu-go",
+        "cncf_status": null,
+        "original_text": "Simple. Scalable. Multi-cloud monitoring.",
+        "fact_source": "https://github.com/sensu/sensu-go",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sensu",
+            "homepage_url": "https://sensu.io/",
+            "repository_url": "https://github.com/sensu/sensu-go"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sentry",
+      "source_name": "Sentry",
+      "current": {
+        "display_name": "Sentry",
+        "homepage_url": "https://sentry.io/welcome/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Отслеживание ошибок и мониторинг производительности в первую очередь для разработчиков",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sentry.io/welcome/",
+        "repository_url": "https://github.com/getsentry/sentry",
+        "cncf_status": null,
+        "original_text": "Developer-first error tracking and performance monitoring",
+        "fact_source": "https://github.com/getsentry/sentry",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sentry",
+            "homepage_url": "https://sentry.io/welcome/",
+            "repository_url": "https://github.com/getsentry/sentry"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "serviceradar",
+      "source_name": "ServiceRadar",
+      "current": {
+        "display_name": "ServiceRadar",
+        "homepage_url": "https://serviceradar.cloud/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Платформа управления сетью и наблюдения с открытым исходным кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://serviceradar.cloud/",
+        "repository_url": "https://github.com/carverauto/serviceradar",
+        "cncf_status": null,
+        "original_text": "Open Source network management and observability platform.",
+        "fact_source": "https://serviceradar.cloud/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ServiceRadar",
+            "homepage_url": "https://serviceradar.cloud/",
+            "repository_url": "https://github.com/carverauto/serviceradar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sidekick",
+      "source_name": "Sidekick",
+      "current": {
+        "display_name": "Sidekick",
+        "homepage_url": "https://github.com/runsidekick/sidekick",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Собирайте трассировки, стеки исключений и генерируйте журналы по требованию без остановки и повторного развертывания приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/runsidekick/sidekick",
+        "repository_url": "https://github.com/runsidekick/sidekick",
+        "cncf_status": null,
+        "original_text": "Collect traces, exception stacks and generate logs on-demand without stopping & redeploying your applications.",
+        "fact_source": "https://github.com/runsidekick/sidekick",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sidekick",
+            "homepage_url": "https://github.com/runsidekick/sidekick",
+            "repository_url": "https://github.com/runsidekick/sidekick"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "siglens",
+      "source_name": "SigLens",
+      "current": {
+        "display_name": "SigLens",
+        "homepage_url": "https://www.siglens.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "SigLens — это мощное решение для наблюдения с открытым исходным кодом, предназначенное для снижения затрат на инфраструктуру до 90%. Он легко масштабируется от обработки 8 ТБ/день на одном MacBook Air до 1 ПБ/день всего за 32 экземплярами EC2. Благодаря удобному интерфейсу и ориентированному на разработчиков языку запросов на основе каналов SigLens упрощает исследование и мониторинг наблюдаемых данных в любом масштабе.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.siglens.com/",
+        "repository_url": "https://github.com/siglens/siglens",
+        "cncf_status": null,
+        "original_text": "SigLens is a powerful open-source observability solution designed to reduce infrastructure costs by up to 90%. It scales seamlessly from handling 8 TB/day on a single MacBook Air to 1 PB/day across just 32 EC2 instances. With a user-friendly interface and a developer-oriented, pipe-based query language, SigLens simplifies observability data exploration and monitoring at any scale.",
+        "fact_source": "https://www.siglens.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SigLens",
+            "homepage_url": "https://www.siglens.com/",
+            "repository_url": "https://github.com/siglens/siglens"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "signalfx",
+      "source_name": "SignalFX",
+      "current": {
+        "display_name": "SignalFX",
+        "homepage_url": "https://www.splunk.com/en_us/devops/signalfx.html",
+        "type": "платформа потоковых метрик и наблюдаемости",
+        "summary_ru": "SignalFX собирает и анализирует метрики и трассировки распределённых систем почти в реальном времени. Панели, детекторы и оповещения помогают обнаруживать изменения в инфраструктуре и приложениях и локализовать их источник.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.splunk.com/en_us/devops/signalfx.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.splunk.com/en_us/devops/signalfx.html",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SignalFX",
+            "homepage_url": "https://www.splunk.com/en_us/devops/signalfx.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "skywalking",
+      "source_name": "SkyWalking",
+      "current": {
+        "display_name": "SkyWalking",
+        "homepage_url": "https://skywalking.apache.org/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Apache SkyWalking — это платформа наблюдения с открытым исходным кодом для облачных систем и искусственного интеллекта. Изучите сервисы, Kubernetes и инфраструктуру с помощью трассировок, метрик, журналов и профилирования, а также отслеживайте приложения с помощью агентов SkyWalking или OpenTelemetry; измерять вызовы моделей, использование токенов и качество ответов; воспроизводите разговоры агентов от Клода Кода, Киро и LangChain и оценивайте, достигла ли работа своих целей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://skywalking.apache.org/",
+        "repository_url": "https://github.com/apache/skywalking",
+        "cncf_status": null,
+        "original_text": "Apache SkyWalking is an open source observability platform for cloud-native systems and AI. Explore services, Kubernetes, and infrastructure with traces, metrics, logs, and profiling, and trace applications with SkyWalking agents or OpenTelemetry; measure model calls, token usage, and answer quality; replay agent conversations from Claude Code, Kiro, and LangChain, and judge whether the work met its goals. Investigate through Horizon or your connected AI client.",
+        "fact_source": "https://skywalking.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SkyWalking",
+            "homepage_url": "https://skywalking.apache.org/",
+            "repository_url": "https://github.com/apache/skywalking"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sofatracer",
+      "source_name": "SOFATracer",
+      "current": {
+        "display_name": "SOFATracer",
+        "homepage_url": "https://www.sofastack.tech/en/",
+        "type": "библиотека распределённой трассировки SOFAStack",
+        "summary_ru": "SOFATracer записывает трассировки вызовов и связанные операционные данные в приложениях SOFAStack. Он помогает связывать этапы распределённого запроса и анализировать взаимодействие компонентов через стандартизированные журналы трассировки.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.sofastack.tech/en/",
+        "repository_url": "https://github.com/sofastack/sofa-tracer",
+        "cncf_status": null,
+        "original_text": "SOFAStack is a Scalable Open Financial Architecture for building cloud native applications",
+        "fact_source": "https://www.sofastack.tech/en/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SOFATracer",
+            "homepage_url": "https://www.sofastack.tech/en/",
+            "repository_url": "https://github.com/sofastack/sofa-tracer"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sosivio",
+      "source_name": "Sosivio",
+      "current": {
+        "display_name": "Sosivio",
+        "homepage_url": "https://www.sosiv.io",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Sosivio — это неинтрузивная автономная облачная платформа, обеспечивающая непревзойденную прозрачность вашей облачной среды, беспрецедентное прогнозирование сбоев и автоматическое разрешение.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.sosiv.io",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Sosivio is a non-intrusive autonomous cloud native platform delivering unmatched visibility into your cloud native environment, eventless failure prediction, and automatic resolution.",
+        "fact_source": "https://www.sosiv.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sosivio",
+            "homepage_url": "https://www.sosiv.io",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "splunk",
+      "source_name": "Splunk",
+      "current": {
+        "display_name": "Splunk",
+        "homepage_url": "https://www.splunk.com/",
+        "type": "платформа анализа машинных данных и наблюдаемости",
+        "summary_ru": "Splunk собирает журналы, метрики, события безопасности и другую телеметрию для поиска и аналитики. Запросы, панели и оповещения используются как для диагностики приложений и инфраструктуры, так и для расследования событий безопасности.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.splunk.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.splunk.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Splunk",
+            "homepage_url": "https://www.splunk.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spring-cloud-sleuth",
+      "source_name": "Spring Cloud Sleuth",
+      "current": {
+        "display_name": "Spring Cloud Sleuth",
+        "homepage_url": "https://spring.io/projects/spring-cloud-sleuth",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Распределенная трассировка весеннего облака.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://spring.io/projects/spring-cloud-sleuth",
+        "repository_url": "https://github.com/spring-cloud/spring-cloud-sleuth",
+        "cncf_status": null,
+        "original_text": "Distributed tracing for spring cloud.",
+        "fact_source": "https://github.com/spring-attic/spring-cloud-sleuth",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Spring Cloud Sleuth",
+            "homepage_url": "https://spring.io/projects/spring-cloud-sleuth",
+            "repository_url": "https://github.com/spring-cloud/spring-cloud-sleuth"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stackstate",
+      "source_name": "StackState",
+      "current": {
+        "display_name": "StackState",
+        "homepage_url": "https://www.stackstate.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Отслеживайте, устраняйте неполадки и оптимизируйте рабочие нагрузки в облаках и командах. SUSE Cloud Observability обеспечивает быструю и безопасную аналитику с управляемым исправлением.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.stackstate.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Monitor, troubleshoot, and optimize workloads across clouds and teams. SUSE Cloud Observability delivers fast, secure insights with guided remediation.",
+        "fact_source": "https://www.suse.com/products/cloud/observability/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "StackState",
+            "homepage_url": "https://www.stackstate.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sumo-logic",
+      "source_name": "Sumo Logic",
+      "current": {
+        "display_name": "Sumo Logic",
+        "homepage_url": "https://www.sumologic.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Sumo Logic обеспечивает лучший в своем классе облачный мониторинг, управление журналами, инструменты SIEM и аналитику в реальном времени для веб-приложений и приложений SaaS.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.sumologic.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Sumo Logic provides best-in-class cloud monitoring, log management, SIEM tools, and real-time insights for web and SaaS based apps.",
+        "fact_source": "https://www.sumologic.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sumo Logic",
+            "homepage_url": "https://www.sumologic.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sysdig",
+      "source_name": "sysdig",
+      "current": {
+        "display_name": "sysdig",
+        "homepage_url": "https://sysdig.com/opensource/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "sysdig — это простой инструмент с глубокой видимостью системы для исследования и устранения неполадок, а также встроенной поддержкой контейнеров.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sysdig.com/opensource/",
+        "repository_url": "https://github.com/draios/sysdig",
+        "cncf_status": null,
+        "original_text": "sysdig is a simple tool with deep system visibility for exploration and troubleshooting, with native support for containers.",
+        "fact_source": "https://sysdig.com/opensource/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "sysdig",
+            "homepage_url": "https://sysdig.com/opensource/",
+            "repository_url": "https://github.com/draios/sysdig"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "telemetryhub-by-scout-apm",
+      "source_name": "TelemetryHub by Scout APM",
+      "current": {
+        "display_name": "TelemetryHub by Scout APM",
+        "homepage_url": "https://www.telemetryhub.com/",
+        "type": "платформа телеметрии и мониторинга приложений",
+        "summary_ru": "TelemetryHub объединяет данные наблюдаемости приложений и инфраструктуры в едином интерфейсе. Метрики, трассировки и сведения об ошибках помогают находить проблемы производительности и связывать их с работой конкретных сервисов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.telemetryhub.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.telemetryhub.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TelemetryHub by Scout APM",
+            "homepage_url": "https://www.telemetryhub.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tencent-cloud-log-service",
+      "source_name": "Tencent Cloud Log Service",
+      "current": {
+        "display_name": "Tencent Cloud Log Service",
+        "homepage_url": "https://cloud.tencent.com/product/cls",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Служба журналов (CLS) — это универсальная платформа обслуживания журналов, предоставляемая Tencent Cloud. Он предоставляет множество услуг: от сбора журналов, их хранения до извлечения и анализа журналов, потребления в реальном времени, доставки журналов и т. д., помогая пользователям решать такие проблемы, как бизнес-операции, мониторинг безопасности, аудит журналов и анализ журналов с помощью журналов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cloud.tencent.com/product/cls",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "日志服务（CLS）是腾讯云提供的一站式日志服务平台，提供了从日志采集、日志存储到日志检索分析、实时消费、日志投递等多项服务，协助用户通过日志来解决业务运营、安全监控、日志审计、日志分析等问题。用户无需关注资源扩容问题，五分钟快速便捷接入，即可享受稳定可靠的日志服务。",
+        "fact_source": "https://cloud.tencent.com/product/cls",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tencent Cloud Log Service",
+            "homepage_url": "https://cloud.tencent.com/product/cls",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "thanos",
+      "source_name": "Thanos",
+      "current": {
+        "display_name": "Thanos",
+        "homepage_url": "https://thanos.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Высокодоступная установка Prometheus с открытым исходным кодом и возможностью долгосрочного хранения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://thanos.io/",
+        "repository_url": "https://github.com/thanos-io/thanos",
+        "cncf_status": "incubating",
+        "original_text": "Open source, highly available Prometheus setup with long term storage capabilities",
+        "fact_source": "https://thanos.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Thanos",
+            "homepage_url": "https://thanos.io/",
+            "repository_url": "https://github.com/thanos-io/thanos"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tingyun",
+      "source_name": "Tingyun",
+      "current": {
+        "display_name": "Tingyun",
+        "homepage_url": "https://www.tingyun.com/tingyun-app",
+        "type": "платформа мониторинга производительности приложений",
+        "summary_ru": "Tingyun отслеживает ответы приложений, вызовы компонентов и пользовательские операции. Данные APM помогают обнаруживать медленные транзакции и ошибки и связывать их с сервисами и инфраструктурой.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.tingyun.com/tingyun-app",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.tingyun.com/tingyun-app",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tingyun",
+            "homepage_url": "https://www.tingyun.com/tingyun-app",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "traas-bos",
+      "source_name": "TRaaS BOS",
+      "current": {
+        "display_name": "TRaaS BOS",
+        "homepage_url": "https://antchain.antgroup.com/products/biosp",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Обеспечьте возможности многомерного интегрированного мониторинга бизнеса, приложений, сети и других аспектов для измерения доступности бизнеса, получения информации о состоянии работоспособности сервисов и поддержки сбора и анализа журналов в реальном времени для эффективного выявления проблем.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://antchain.antgroup.com/products/biosp",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Provide multi-dimensional integrated monitoring capabilities for business, application, network, and other aspects to measure business availability, gain insight into service health status, and support real-time log collection and analysis to efficiently locate problems. Provide non-invasive automatic link generation capabilities for heterogeneous applications on and off the cloud, and support defining services to aggregate massive link data into business links, achieving customized association between services and applications and intelligent diagnosis and positioning.",
+        "fact_source": "https://antchain.antgroup.com/products/biosp",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "TRaaS BOS",
+            "homepage_url": "https://antchain.antgroup.com/products/biosp",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tracetest",
+      "source_name": "Tracetest",
+      "current": {
+        "display_name": "Tracetest",
+        "homepage_url": "https://tracetest.io",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Tracetest позволяет легко создавать комплексные тесты через простой пользовательский интерфейс. Он использует ваши текущие инвестиции в трассировку на основе OpenTelemetry, чтобы упростить глубокую интеграцию и тестирование E2E.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tracetest.io",
+        "repository_url": "https://github.com/kubeshop/tracetest",
+        "cncf_status": null,
+        "original_text": "Tracetest allows easy creation of end-to-end tests via a simple user interface. It leverages your current investment in OpenTelemetry based tracing to make deep integration and E2E testing simple.",
+        "fact_source": "https://tracetest.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tracetest",
+            "homepage_url": "https://tracetest.io",
+            "repository_url": "https://github.com/kubeshop/tracetest"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "trickster",
+      "source_name": "Trickster",
+      "current": {
+        "display_name": "Trickster",
+        "homepage_url": "https://trickstercache.org",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Кэш обратного прокси-сервера HTTP с открытым исходным кодом и ускоритель панели мониторинга временных рядов",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://trickstercache.org",
+        "repository_url": "https://github.com/trickstercache/trickster",
+        "cncf_status": "sandbox",
+        "original_text": "Open Source HTTP Reverse Proxy Cache and Time Series Dashboard Accelerator",
+        "fact_source": "https://trickstercache.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Trickster",
+            "homepage_url": "https://trickstercache.org",
+            "repository_url": "https://github.com/trickstercache/trickster"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "trink-io",
+      "source_name": "Trink.io",
+      "current": {
+        "display_name": "Trink.io",
+        "homepage_url": "https://trink.io/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Trink.io — это первая платформа доставки журналов, созданная для замены фрагментированных решений и обходных решений единым решением, которое заботится об основах, обеспечивая при этом прозрачность и контроль, которые могут обеспечить только управляемое решение. Trink выполняет за вас весь объем сбора операционных данных, подключаясь ко всем вашим источникам (например, AWS) и позволяя вам выбирать предпочтительные места назначения (Datadog, Logz и т. д.) за считанные минуты, а не дни.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://trink.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Trink.io is the first log shipping platform, built to replace fragmented solutions and workarounds with a single solution that takes care of the basics while offering visibility and control that only a managed solution can. Trink handles the entire operational data collection scope for you, connecting to all of your sources (e.g AWS) and enabling you to choose your preferred destinations (Datadog, Logz, etc.) in minutes instead of days.",
+        "fact_source": "https://trink.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Trink.io",
+            "homepage_url": "https://trink.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "unryo",
+      "source_name": "unryo",
+      "current": {
+        "display_name": "unryo",
+        "homepage_url": "https://www.unryo.com/",
+        "type": "инструмент наблюдаемости, мониторинга или диагностики систем",
+        "summary_ru": "Наблюдаемость и межуровневая корреляция топологии поверх экосистемы CNCF: Prometheus, Influx, Kubernetes, Elastic, сети и 5G.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.unryo.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Observability and cross-layer topology correlation on top of CNCF ecosystem: Prometheus, Influx, Kubernetes, Elastic, networks and 5G.",
+        "fact_source": "https://www.unryo.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "unryo",
+            "homepage_url": "https://www.unryo.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "category": "Observability and Analysis",
+          "subcategory": "Observability",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

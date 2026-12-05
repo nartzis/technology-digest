@@ -1,0 +1,1202 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-031",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "kiac",
+    "kind",
+    "kops",
+    "kubeasz",
+    "kubeaver",
+    "kubeclipper",
+    "kubekey",
+    "kubeops",
+    "kubermatic-kubeone",
+    "kubernetes-the-easier-way",
+    "kubespray",
+    "kwok",
+    "minikube",
+    "nkd-nestos-kubernetes-deployer",
+    "nvidia-kubernetes-engine-nvke",
+    "sidero-talos-linux",
+    "nvidia-nim-on-eks",
+    "akka",
+    "application-platform-for-lke",
+    "atomist",
+    "choreo",
+    "clever-cloud",
+    "cloud-foundry-application-runtime",
+    "heroku",
+    "jhipster",
+    "kubero",
+    "kyma",
+    "no-code",
+    "paasta",
+    "platform-sh"
+  ],
+  "cards": [
+    {
+      "id": "kiac",
+      "source_name": "kiac",
+      "current": {
+        "display_name": "kiac",
+        "homepage_url": "https://saiyam1814.github.io/kiac/",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "Локальный многоузловой Kubernetes на процессоре Apple с использованием яблока/контейнера, при этом каждый узел работает на собственной облегченной виртуальной машине.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://saiyam1814.github.io/kiac/",
+        "repository_url": "https://github.com/saiyam1814/kiac",
+        "cncf_status": null,
+        "original_text": "Local multi-node Kubernetes on Apple silicon using apple/container, with every node running in its own lightweight virtual machine.",
+        "fact_source": "https://saiyam1814.github.io/kiac/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kiac",
+            "homepage_url": "https://saiyam1814.github.io/kiac/",
+            "repository_url": "https://github.com/saiyam1814/kiac"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kind",
+      "source_name": "kind",
+      "current": {
+        "display_name": "kind",
+        "homepage_url": "https://github.com/kubernetes-sigs/kind",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "kind создает локальные многоузловые кластеры Kubernetes, используя узлы контейнера Docker.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/kubernetes-sigs/kind",
+        "repository_url": "https://github.com/kubernetes-sigs/kind",
+        "cncf_status": null,
+        "original_text": "kind creates local multi-node Kubernetes clusters using Docker container nodes.",
+        "fact_source": "https://github.com/kubernetes-sigs/kind",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kind",
+            "homepage_url": "https://github.com/kubernetes-sigs/kind",
+            "repository_url": "https://github.com/kubernetes-sigs/kind"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kops",
+      "source_name": "kOps",
+      "current": {
+        "display_name": "kOps",
+        "homepage_url": "https://kops.sigs.k8s.io",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "kOps — это поддерживаемый сообществом инструмент с открытым исходным кодом для установки, управления и обновления кластера Kubernetes промышленного уровня.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kops.sigs.k8s.io",
+        "repository_url": "https://github.com/kubernetes/kops",
+        "cncf_status": null,
+        "original_text": "kOps is open-source, community-maintained tooling for production-grade Kubernetes cluster installation, management and upgrades.",
+        "fact_source": "https://kops.sigs.k8s.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kOps",
+            "homepage_url": "https://kops.sigs.k8s.io",
+            "repository_url": "https://github.com/kubernetes/kops"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeasz",
+      "source_name": "Kubeasz",
+      "current": {
+        "display_name": "Kubeasz",
+        "homepage_url": "https://github.com/easzlab/kubeasz",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "Kubeasz — это инструмент для развертывания готового к работе кластера Kubernetes с помощью ansible playbooks.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/easzlab/kubeasz",
+        "repository_url": "https://github.com/easzlab/kubeasz",
+        "cncf_status": null,
+        "original_text": "Kubeasz is a tool to deploy a Production Ready Kubernetes Cluster with ansible playbooks.",
+        "fact_source": "https://github.com/easzlab/kubeasz",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeasz",
+            "homepage_url": "https://github.com/easzlab/kubeasz",
+            "repository_url": "https://github.com/easzlab/kubeasz"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeaver",
+      "source_name": "Kubeaver",
+      "current": {
+        "display_name": "Kubeaver",
+        "homepage_url": "https://github.com/eb-k8s/kubeaver",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "Разверните высокодоступный кластер Kubernetes в автономных средах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/eb-k8s/kubeaver",
+        "repository_url": "https://github.com/eb-k8s/kubeaver",
+        "cncf_status": null,
+        "original_text": "Deploy a highly available Kubernetes cluster in offline environments.",
+        "fact_source": "https://github.com/eb-k8s/kubeaver",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubeaver",
+            "homepage_url": "https://github.com/eb-k8s/kubeaver",
+            "repository_url": "https://github.com/eb-k8s/kubeaver"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeclipper",
+      "source_name": "KubeClipper",
+      "current": {
+        "display_name": "KubeClipper",
+        "homepage_url": "https://www.kubeclipper.io/",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "Управляйте kubernetes самым простым и удобным способом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubeclipper.io/",
+        "repository_url": "https://github.com/kubeclipper/kubeclipper",
+        "cncf_status": "sandbox",
+        "original_text": "Manage kubernetes in the most light and convenient way.",
+        "fact_source": "https://www.kubeclipper.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeClipper",
+            "homepage_url": "https://www.kubeclipper.io/",
+            "repository_url": "https://github.com/kubeclipper/kubeclipper"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubekey",
+      "source_name": "Kubekey",
+      "current": {
+        "display_name": "Kubekey",
+        "homepage_url": "https://kubesphere.io/docs/installing-on-linux/introduction/kubekey",
+        "type": "установщик Kubernetes и KubeSphere",
+        "summary_ru": "KubeKey создаёт кластеры Kubernetes и при необходимости развёртывает KubeSphere и дополнительные облачные компоненты. Он также автоматизирует добавление узлов и обновление существующего кластера.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://kubesphere.io/docs/installing-on-linux/introduction/kubekey",
+        "repository_url": "https://github.com/kubesphere/kubekey",
+        "cncf_status": null,
+        "original_text": "Kubekey provides a flexible, rapid and convenient way to install Kubernetes only, both Kubernetes and KubeSphere, and related cloud-native add-ons.  It is also an efficient tool to scale and upgrade your cluster.",
+        "fact_source": "https://kubesphere.io/docs/installing-on-linux/introduction/kubekey",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubekey",
+            "homepage_url": "https://kubesphere.io/docs/installing-on-linux/introduction/kubekey",
+            "repository_url": "https://github.com/kubesphere/kubekey"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeops",
+      "source_name": "KubeOps",
+      "current": {
+        "display_name": "KubeOps",
+        "homepage_url": "https://kubeops.net/",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "Платформа KubeOps включает в себя все действия, необходимые для запуска, управления и обслуживания кластеров Kubernetes в производственных средах, включая наши лучшие практики, инструменты для самостоятельного развертывания и стратегии.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubeops.net/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "KubeOps Platform involves all the activities required to run, manage and maintain Kubernetes clusters in production environments, including our best practices, self-deployed tools, and strategies.",
+        "fact_source": "https://kubeops.net/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeOps",
+            "homepage_url": "https://kubeops.net/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubermatic-kubeone",
+      "source_name": "Kubermatic KubeOne",
+      "current": {
+        "display_name": "Kubermatic KubeOne",
+        "homepage_url": "https://www.kubermatic.com",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "Инструмент управления жизненным циклом высокодоступных кластеров Kubernetes в любой инфраструктуре.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubermatic.com",
+        "repository_url": "https://github.com/kubermatic/kubeone",
+        "cncf_status": null,
+        "original_text": "Lifecycle management tool for Highly-Available Kubernetes clusters on any infrastructure",
+        "fact_source": "https://www.kubermatic.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubermatic KubeOne",
+            "homepage_url": "https://www.kubermatic.com",
+            "repository_url": "https://github.com/kubermatic/kubeone"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-the-easier-way",
+      "source_name": "Kubernetes - The Easier Way",
+      "current": {
+        "display_name": "Kubernetes - The Easier Way",
+        "homepage_url": "https://github.com/darxkies/k8s-tew",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "Kubernetes — The Easier Way позволяет пользователям создавать и управлять легко настраиваемым кластером HA Kubernetes с помощью всего лишь пары команд.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/darxkies/k8s-tew",
+        "repository_url": "https://github.com/darxkies/k8s-tew",
+        "cncf_status": null,
+        "original_text": "Kubernetes - The Easier Way enables users to create and manage an easily customizable HA Kubernetes cluster with only a couple of commands",
+        "fact_source": "https://github.com/darxkies/k8s-tew",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubernetes - The Easier Way",
+            "homepage_url": "https://github.com/darxkies/k8s-tew",
+            "repository_url": "https://github.com/darxkies/k8s-tew"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubespray",
+      "source_name": "Kubespray",
+      "current": {
+        "display_name": "Kubespray",
+        "homepage_url": "https://kubespray.io/",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "Развертывание готового к работе кластера Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubespray.io/",
+        "repository_url": "https://github.com/kubernetes-sigs/kubespray",
+        "cncf_status": null,
+        "original_text": "Deploy a Production Ready Kubernetes Cluster",
+        "fact_source": "https://kubespray.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubespray",
+            "homepage_url": "https://kubespray.io/",
+            "repository_url": "https://github.com/kubernetes-sigs/kubespray"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kwok",
+      "source_name": "kwok",
+      "current": {
+        "display_name": "kwok",
+        "homepage_url": "https://kwok.sigs.k8s.io",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "Kubernetes WithOut Kubelet — имитирует тысячи узлов и кластеров.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kwok.sigs.k8s.io",
+        "repository_url": "https://github.com/kubernetes-sigs/kwok",
+        "cncf_status": null,
+        "original_text": "Kubernetes WithOut Kubelet - Simulates thousands of Nodes and Clusters.",
+        "fact_source": "https://kwok.sigs.k8s.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "kwok",
+            "homepage_url": "https://kwok.sigs.k8s.io",
+            "repository_url": "https://github.com/kubernetes-sigs/kwok"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "minikube",
+      "source_name": "minikube",
+      "current": {
+        "display_name": "minikube",
+        "homepage_url": "https://minikube.sigs.k8s.io",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "minikube запускает локальный кластер Kubernetes в macOS, Linux и Windows.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://minikube.sigs.k8s.io",
+        "repository_url": "https://github.com/kubernetes/minikube",
+        "cncf_status": null,
+        "original_text": "minikube runs a local Kubernetes cluster on macOS, Linux, and Windows.",
+        "fact_source": "https://minikube.sigs.k8s.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "minikube",
+            "homepage_url": "https://minikube.sigs.k8s.io",
+            "repository_url": "https://github.com/kubernetes/minikube"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nkd-nestos-kubernetes-deployer",
+      "source_name": "NKD - NestOS Kubernetes Deployer",
+      "current": {
+        "display_name": "NKD - NestOS Kubernetes Deployer",
+        "homepage_url": "https://gitee.com/openeuler/nestos-kubernetes-deployer",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "NKD (NestOS Kubernetes Deployer) — это решение, специально созданное для развертывания и обслуживания кластеров Kubernetes на NestOS. Цель его разработки — обеспечить удобство работы кластера, позволяя пользователям легко выполнять сложные задачи управления, тем самым повышая эффективность общего развертывания и обслуживания.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gitee.com/openeuler/nestos-kubernetes-deployer",
+        "repository_url": "https://github.com/openeuler-mirror/nestos-kubernetes-deployer",
+        "cncf_status": null,
+        "original_text": "NKD (NestOS Kubernetes Deployer) is a solution specially built for deploying and maintaining Kubernetes clusters on NestOS. Its design goal is to provide a convenient cluster operation experience, allowing users to easily complete complex management tasks, thereby improving the efficiency of overall deployment and maintenance.",
+        "fact_source": "https://gitee.com/openeuler/nestos-kubernetes-deployer",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NKD - NestOS Kubernetes Deployer",
+            "homepage_url": "https://gitee.com/openeuler/nestos-kubernetes-deployer",
+            "repository_url": "https://github.com/openeuler-mirror/nestos-kubernetes-deployer"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-kubernetes-engine-nvke",
+      "source_name": "NVIDIA Kubernetes Engine (NVKE)",
+      "current": {
+        "display_name": "NVIDIA Kubernetes Engine (NVKE)",
+        "homepage_url": "https://docs.nvidia.com/dsx",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "NVIDIA Kubernetes Engine (NVKE) — это программное обеспечение с открытым исходным кодом, которое операторы облачных вычислений искусственного интеллекта устанавливают в свою собственную инфраструктуру для создания и запуска множества кластеров с графическим ускорением в исходных Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.nvidia.com/dsx",
+        "repository_url": "https://github.com/dsx-ai-factory/nvke",
+        "cncf_status": null,
+        "original_text": "NVIDIA Kubernetes Engine (NVKE) is open source software that AI cloud operators install on their own infrastructure to create and run fleets of GPU-accelerated clusters on upstream Kubernetes.",
+        "fact_source": "https://docs.nvidia.com/dsx",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NVIDIA Kubernetes Engine (NVKE)",
+            "homepage_url": "https://docs.nvidia.com/dsx",
+            "repository_url": "https://github.com/dsx-ai-factory/nvke"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sidero-talos-linux",
+      "source_name": "Sidero Talos Linux",
+      "current": {
+        "display_name": "Sidero Talos Linux",
+        "homepage_url": "https://www.sideroLabs.com",
+        "type": "установщик кластеров Kubernetes",
+        "summary_ru": "Talos Linux — это Linux, разработанный для Kubernetes — безопасный, неизменяемый и минимальный.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.sideroLabs.com",
+        "repository_url": "https://github.com/siderolabs/talos",
+        "cncf_status": null,
+        "original_text": "Talos Linux is Linux designed for Kubernetes - secure, immutable, and minimal.",
+        "fact_source": "https://www.sideroLabs.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sidero Talos Linux",
+            "homepage_url": "https://www.sideroLabs.com",
+            "repository_url": "https://github.com/siderolabs/talos"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-installer",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - Installer",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nvidia-nim-on-eks",
+      "source_name": "NVIDIA NIM on EKS",
+      "current": {
+        "display_name": "NVIDIA NIM on EKS",
+        "homepage_url": "https://developer.nvidia.com/nim",
+        "type": "AI-платформа на базе Kubernetes",
+        "summary_ru": "NVIDIA NIM on EKS — это платформа вывода искусственного интеллекта на базе Kubernetes, которая развертывает микросервисы NVIDIA NIM в Amazon EKS и управляет ими с помощью планирования графического процессора, автоматического масштабирования и интеграции API шлюза.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://developer.nvidia.com/nim",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "NVIDIA NIM on EKS is a Kubernetes-based AI inference platform that deploys and manages NVIDIA NIM microservices on Amazon EKS with GPU scheduling, autoscaling, and Gateway API integration.",
+        "fact_source": "https://developer.nvidia.com/nim",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NVIDIA NIM on EKS",
+            "homepage_url": "https://developer.nvidia.com/nim",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "category": "Platform",
+          "subcategory": "Certified Kubernetes - AI Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "akka",
+      "source_name": "Akka",
+      "current": {
+        "display_name": "Akka",
+        "homepage_url": "https://akka.io/",
+        "type": "платформа устойчивых распределённых и агентных приложений",
+        "summary_ru": "Akka предоставляет модели акторов, сохранения состояния и распределённой координации для приложений, которым важны устойчивость и масштабирование. Современная платформа также применяет эти механизмы к выполнению агентных и событийных рабочих процессов.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://akka.io/",
+        "repository_url": "https://github.com/akka/akka",
+        "cncf_status": null,
+        "original_text": "The Akka Agentic AI Platform guarantees resilience and scalability. The platform uses smart shared abstractions to make every AI system as efficient as possible.",
+        "fact_source": "https://akka.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Akka",
+            "homepage_url": "https://akka.io/",
+            "repository_url": "https://github.com/akka/akka"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "application-platform-for-lke",
+      "source_name": "Application Platform for LKE",
+      "current": {
+        "display_name": "Application Platform for LKE",
+        "homepage_url": "https://apl-docs.net",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Платформа приложений для Linode Kubernetes Engine (LKE)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://apl-docs.net",
+        "repository_url": "https://github.com/linode/apl-core",
+        "cncf_status": null,
+        "original_text": "Application Platform for Linode Kubernetes Engine (LKE)",
+        "fact_source": "https://apl-docs.net",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Application Platform for LKE",
+            "homepage_url": "https://apl-docs.net",
+            "repository_url": "https://github.com/linode/apl-core"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "atomist",
+      "source_name": "Atomist",
+      "current": {
+        "display_name": "Atomist",
+        "homepage_url": "https://atomist.com/",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Docker Scout предоставляет практически в реальном времени полезную информацию для решения проблем безопасности облачных приложений до того, как они попадут в рабочую среду.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://atomist.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Docker Scout provides near real-time, actionable insights to address cloud-native application security issues before they hit production.",
+        "fact_source": "https://www.docker.com/products/docker-scout/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Atomist",
+            "homepage_url": "https://atomist.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "choreo",
+      "source_name": "Choreo",
+      "current": {
+        "display_name": "Choreo",
+        "homepage_url": "https://wso2.com/choreo/",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Автоматизируйте рабочие процессы, уменьшите сложность и дайте командам возможность создавать, защищать и развертывать в любом масштабе с помощью универсальной внутренней платформы разработки с искусственным интеллектом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wso2.com/choreo/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Automate workflows, reduce complexity, and empower teams to build, secure, and deploy at scale with an all-in-one AI-native internal developer platform.",
+        "fact_source": "https://choreolabs.com/engineering-platform/developer-platform/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Choreo",
+            "homepage_url": "https://wso2.com/choreo/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "clever-cloud",
+      "source_name": "Clever Cloud",
+      "current": {
+        "display_name": "Clever Cloud",
+        "homepage_url": "https://www.clever-cloud.com",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Clever Cloud — это платформа ИТ-автоматизации, помогающая разработчикам сосредоточиться на бизнес-ценности, а не на операционной работе.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.clever-cloud.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Clever Cloud is an IT Automation platform helping developers to focus on business value instead of ops work.",
+        "fact_source": "https://www.clever-cloud.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Clever Cloud",
+            "homepage_url": "https://www.clever-cloud.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloud-foundry-application-runtime",
+      "source_name": "Cloud Foundry Application Runtime",
+      "current": {
+        "display_name": "Cloud Foundry Application Runtime",
+        "homepage_url": "https://www.cloudfoundry.org/working-groups",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Cloud Foundry Application Runtime использует контейнеры как часть своей ДНК, и с тех пор Docker популяризировал контейнеры. Новая среда выполнения контейнеров CF обеспечивает более детальный контроль и управление контейнерами с помощью Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cloudfoundry.org/working-groups",
+        "repository_url": "https://github.com/cloudfoundry/cli",
+        "cncf_status": null,
+        "original_text": "Cloud Foundry Application Runtime utilizes containers as part of its DNA, and has since before Docker popularized containers. The new CF Container Runtime gives you more granular control and management of containers with Kubernetes.",
+        "fact_source": "https://www.cloudfoundry.org/working-groups",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cloud Foundry Application Runtime",
+            "homepage_url": "https://www.cloudfoundry.org/working-groups",
+            "repository_url": "https://github.com/cloudfoundry/cli"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "heroku",
+      "source_name": "Heroku",
+      "current": {
+        "display_name": "Heroku",
+        "homepage_url": "https://www.heroku.com",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Разработчики, команды и компании любого размера используют Heroku для развертывания, управления и масштабирования приложений.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.heroku.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Developers, teams, and businesses of all sizes use Heroku to deploy, manage, and scale apps.",
+        "fact_source": "https://www.heroku.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Heroku",
+            "homepage_url": "https://www.heroku.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "jhipster",
+      "source_name": "JHipster",
+      "current": {
+        "display_name": "JHipster",
+        "homepage_url": "https://www.jhipster.tech/",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "JHipster — это платформа разработки для быстрого создания, разработки и развертывания современных веб-приложений и микросервисных архитектур.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.jhipster.tech/",
+        "repository_url": "https://github.com/jhipster/generator-jhipster",
+        "cncf_status": null,
+        "original_text": "JHipster is a development platform to quickly generate, develop, & deploy modern web applications & microservice architectures.",
+        "fact_source": "https://github.com/jhipster/generator-jhipster",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "JHipster",
+            "homepage_url": "https://www.jhipster.tech/",
+            "repository_url": "https://github.com/jhipster/generator-jhipster"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubero",
+      "source_name": "Kubero",
+      "current": {
+        "display_name": "Kubero",
+        "homepage_url": "https://www.kubero.dev/",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Kubero — это удобная для разработчиков платформа самообслуживания для Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kubero.dev/",
+        "repository_url": "https://github.com/kubero-dev/kubero",
+        "cncf_status": null,
+        "original_text": "Kubero is a developer friendly selfservice platform for Kubernetes.",
+        "fact_source": "https://www.kubero.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kubero",
+            "homepage_url": "https://www.kubero.dev/",
+            "repository_url": "https://github.com/kubero-dev/kubero"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kyma",
+      "source_name": "Kyma",
+      "current": {
+        "display_name": "Kyma",
+        "homepage_url": "https://kyma-project.io",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Kyma — это продуманный набор модульных строительных блоков на базе Kubernetes, который включает в себя необходимые возможности для разработки и запуска облачных приложений корпоративного уровня.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kyma-project.io",
+        "repository_url": "https://github.com/kyma-project/kyma",
+        "cncf_status": null,
+        "original_text": "Kyma is the opinionated set of Kubernetes based modular building blocks that includes the necessary capabilities to develop and run enterprise-grade cloud-native applications.",
+        "fact_source": "https://kyma-project.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kyma",
+            "homepage_url": "https://kyma-project.io",
+            "repository_url": "https://github.com/kyma-project/kyma"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "no-code",
+      "source_name": "No Code",
+      "current": {
+        "display_name": "No Code",
+        "homepage_url": "https://github.com/kelseyhightower/nocode",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Лучший способ написания безопасных и надежных приложений. Ничего не пишите; развернуть некуда.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/kelseyhightower/nocode",
+        "repository_url": "https://github.com/kelseyhightower/nocode",
+        "cncf_status": null,
+        "original_text": "The best way to write secure and reliable applications. Write nothing; deploy nowhere.",
+        "fact_source": "https://github.com/kelseyhightower/nocode",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "No Code",
+            "homepage_url": "https://github.com/kelseyhightower/nocode",
+            "repository_url": "https://github.com/kelseyhightower/nocode"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "paasta",
+      "source_name": "PaaSTA",
+      "current": {
+        "display_name": "PaaSTA",
+        "homepage_url": "https://engineeringblog.yelp.com/2015/11/introducing-paasta-an-open-platform-as-a-service.html",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Представляем PaaSTA: открытую распределенную платформу как услугу Кайл Андерсон, инженер по надежности сайта 10 ноября 2015 г. Как инженер по эксплуатации, моим главным приоритетом является поддержание сайта в рабочем состоянии....",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://engineeringblog.yelp.com/2015/11/introducing-paasta-an-open-platform-as-a-service.html",
+        "repository_url": "https://github.com/Yelp/paasta",
+        "cncf_status": null,
+        "original_text": "Introducing PaaSTA: An Open, Distributed, Platform as a Service Kyle Anderson, Site Reliability Engineer Nov 10, 2015 As an Operations engineer, my first priority is to keep the site up....",
+        "fact_source": "https://engineeringblog.yelp.com/2015/11/introducing-paasta-an-open-platform-as-a-service.html",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "PaaSTA",
+            "homepage_url": "https://engineeringblog.yelp.com/2015/11/introducing-paasta-an-open-platform-as-a-service.html",
+            "repository_url": "https://github.com/Yelp/paasta"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "platform-sh",
+      "source_name": "Platform.sh",
+      "current": {
+        "display_name": "Platform.sh",
+        "homepage_url": "https://platform.sh/",
+        "type": "платформа приложений или управляемый контейнерный сервис",
+        "summary_ru": "Корабль со скоростью агента, следя за людьми. Upsun Dispatch запускает агентские рабочие процессы с шлюзами утверждения и отслеживанием затрат. Upsun Cloud использует весь ваш стек в пяти облаках и 14 регионах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://platform.sh/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Ship at agent speed with humans in the loop. Upsun Dispatch runs agentic workflows with approval gates and cost tracking. Upsun Cloud runs your full stack across five clouds and 14 regions.",
+        "fact_source": "https://upsun.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Platform.sh",
+            "homepage_url": "https://platform.sh/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "paas-container-service",
+          "category": "Platform",
+          "subcategory": "PaaS/Container Service",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

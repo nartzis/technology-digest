@@ -1,0 +1,510 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-049",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T23:35:13.566351+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "cann",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "программная платформа",
+      "proposed_summary_ru": "Программная платформа для выполнения задач ИИ на ускорителях Ascend. Предоставляет интерфейсы для приложений и фреймворков ИИ.",
+      "evidence": [
+        {
+          "url": "https://www.hiascend.com/en-sg/document/detail/en/CANNCommunityEdition/920/index/index.html",
+          "quote": "designed for AI tasks on Ascend hardware",
+          "supports": "Документация связывает платформу с вычислениями на ускорителях Ascend."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "accelerator-and-superpod",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация связывает платформу с вычислениями на ускорителях Ascend."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nccl",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека коллективных операций",
+      "proposed_summary_ru": "Библиотека NVIDIA для коллективного обмена данными между GPU при распределённых вычислениях.",
+      "evidence": [
+        {
+          "url": "https://github.com/NVIDIA/nccl",
+          "quote": "Optimized primitives for collective multi-GPU communication",
+          "supports": "Обеспечивает коллективный обмен данными между ускорителями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "accelerator-and-superpod",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Обеспечивает коллективный обмен данными между ускорителями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "agentgateway",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "прокси-шлюз",
+      "proposed_summary_ru": "Прокси-шлюз с открытым исходным кодом для управления взаимодействием ИИ-агентов с моделями, инструментами и другими агентами.",
+      "evidence": [
+        {
+          "url": "https://agentgateway.dev/",
+          "quote": "open source proxy built on AI-native protocols (MCP & A2A)",
+          "supports": "Поддержка MCP и A2A определяет его роль как шлюза."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Поддержка MCP и A2A определяет его роль как шлюза."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "envoy-ai-gateway",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "шлюз",
+      "proposed_summary_ru": "Шлюз на базе Envoy Gateway, который предоставляет приложениям единый доступ к сервисам генеративного ИИ.",
+      "evidence": [
+        {
+          "url": "https://github.com/envoyproxy/ai-gateway",
+          "quote": "Manages Unified Access to Generative AI Services built on Envoy Gateway",
+          "supports": "Envoy Gateway служит основой шлюза, через который приложения обращаются к сервисам ИИ."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Envoy Gateway служит основой шлюза, через который приложения обращаются к сервисам ИИ."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mcp-gateway-registry",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "шлюз и реестр MCP",
+      "proposed_summary_ru": "Шлюз и реестр MCP для централизованного предоставления инструментов ИИ-агентам и помощникам по программированию. Поддерживает обнаружение инструментов и аутентификацию OAuth.",
+      "evidence": [
+        {
+          "url": "https://github.com/agentic-community/mcp-gateway-registry",
+          "quote": "centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access",
+          "supports": "Объединяет доступ к инструментам MCP через шлюз."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "gateway",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Объединяет доступ к инструментам MCP через шлюз."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubeflow-model-registry",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubeflow/model-registry",
+          "quote": "store and manage models, versions, and artifact metadata",
+          "supports": "Репозиторий описывает реестр и уточняет, что он хранит метаданные артефактов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "model-asset-and-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает реестр и уточняет, что он хранит метаданные артефактов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "matrixhub",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "реестр моделей",
+      "proposed_summary_ru": "Самостоятельно развёртываемый реестр моделей с открытым исходным кодом и совместимостью с Hugging Face. Предоставляет модели системам инференса, в том числе vLLM и SGLang.",
+      "evidence": [
+        {
+          "url": "https://github.com/matrixhub-ai/matrixhub",
+          "quote": "an open-source, self-hosted AI model registry engineered for large-scale enterprise inference",
+          "supports": "README прямо относит MatrixHub к реестрам моделей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "model-asset-and-registry",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README прямо относит MatrixHub к реестрам моделей."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kyverno-json",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "движок политик",
+      "proposed_summary_ru": "Движок для применения политик Kyverno к данным в формате JSON, в том числе к конфигурации.",
+      "evidence": [
+        {
+          "url": "https://kyverno.github.io/kyverno-json/latest/",
+          "quote": "Apply Kyverno policies anywhere!",
+          "supports": "Применение политик Kyverno является функцией инструмента."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Применение политик Kyverno является функцией инструмента."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opa-gatekeeper",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "вебхук допуска Kubernetes",
+      "proposed_summary_ru": "Вебхук допуска Kubernetes, который проверяет и изменяет ресурсы при поступлении запросов к API. Применяет политики на базе Open Policy Agent.",
+      "evidence": [
+        {
+          "url": "https://open-policy-agent.github.io/gatekeeper/website/docs/",
+          "quote": "Gatekeeper is a validating and mutating webhook that enforces CRD-based policies",
+          "supports": "Контролирует применение политик на этапе допуска ресурсов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контролирует применение политик на этапе допуска ресурсов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "opea",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк интеграции",
+      "proposed_summary_ru": "Фреймворк для интеграции компонентов и рабочих процессов генеративного ИИ.",
+      "evidence": [
+        {
+          "url": "https://github.com/opea-project",
+          "quote": "an ecosystem orchestration framework to integrate performant GenAI technologies & workflows",
+          "supports": "Описание проекта подтверждает оркестрацию процессов. Основание для рубрики политик и безопасности не установлено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Описание проекта подтверждает оркестрацию процессов. Основание для рубрики политик и безопасности не установлено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stacklok-minder",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/mindersec/minder",
+          "quote": "a set of checks and policies to minimize risk along the software supply chain",
+          "supports": "Платформа применяет проверки и политики безопасности цепочки поставок ПО."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "governance-policy-and-security",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Платформа применяет проверки и политики безопасности цепочки поставок ПО."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "deepchecks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека проверок",
+      "proposed_summary_ru": "Библиотека с открытым исходным кодом для автоматических проверок данных и моделей машинного обучения. Проверки можно применять при разработке и мониторинге моделей.",
+      "evidence": [
+        {
+          "url": "https://github.com/deepchecks/deepchecks",
+          "quote": "Continuous Validation for AI & ML: Testing, CI & Monitoring",
+          "supports": "Репозиторий прямо указывает мониторинг наряду с тестированием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий прямо указывает мониторинг наряду с тестированием."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "influxdb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/influxdata/influxdb",
+          "quote": "Open source time series database for real-time events, analytics, and monitoring",
+          "supports": "База временных рядов предназначена в том числе для хранения данных мониторинга."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "База временных рядов предназначена в том числе для хранения данных мониторинга."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "langfuse",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости и оценки",
+      "proposed_summary_ru": "Платформа с открытым исходным кодом для трассировки и оценки приложений с языковыми моделями и ИИ-агентов. Поддерживает управление промптами и наборами данных для оценки.",
+      "evidence": [
+        {
+          "url": "https://github.com/langfuse/langfuse",
+          "quote": "an open source AI engineering platform for agent evals and observability",
+          "supports": "Наблюдаемость агентов прямо указана среди задач проекта."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Наблюдаемость агентов прямо указана среди задач проекта."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "weight-and-biases-wandb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/wandb/wandb",
+          "quote": "track, visualize, and manage machine learning experiments of any size",
+          "supports": "Отслеживание и визуализация экспериментов дают наблюдаемость процесса обучения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Отслеживание и визуализация экспериментов дают наблюдаемость процесса обучения."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "bentoml",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "фреймворк упаковки и развёртывания",
+      "proposed_summary_ru": "Фреймворк для упаковки кода, моделей и зависимостей ИИ-приложений в развёртываемый артефакт.",
+      "evidence": [
+        {
+          "url": "https://github.com/bentoml/BentoML",
+          "quote": "package necessary code, models, dependency configs into a Bento",
+          "supports": "Упаковка в стандартизированный артефакт относится к этапу сборки и доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "continuous-integration-and-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Упаковка в стандартизированный артефакт относится к этапу сборки и доставки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubeflow-pipelines",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа конвейеров",
+      "proposed_summary_ru": "Платформа для создания и запуска контейнерных конвейеров машинного обучения в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://www.kubeflow.org/docs/components/pipelines/overview/",
+          "quote": "building and deploying portable and scalable machine learning (ML) workflows",
+          "supports": "Документация подтверждает развёртывание ML-конвейеров. Связь с непрерывной интеграцией или доставкой моделей по этой цитате не установлена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "continuous-integration-and-delivery",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает развёртывание ML-конвейеров. Связь с непрерывной интеграцией или доставкой моделей по этой цитате не установлена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mlflow",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://mlflow.org/docs/latest/ml/model-registry/",
+          "quote": "promoting models to experimental, staging, or production environments",
+          "supports": "Реестр моделей MLflow поддерживает продвижение версий между средами, включая производственную."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "continuous-integration-and-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Реестр моделей MLflow поддерживает продвижение версий между средами, включая производственную."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "mlrun",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа MLOps",
+      "proposed_summary_ru": "Платформа MLOps для автоматизации жизненного цикла машинного обучения и доставки конвейеров, данных и приложений в рабочую среду.",
+      "evidence": [
+        {
+          "url": "https://github.com/mlrun/mlrun",
+          "quote": "automates the delivery of production data, ML pipelines, and online applications",
+          "supports": "README прямо подтверждает автоматизацию доставки и интеграцию с CI/CD."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "continuous-integration-and-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README прямо подтверждает автоматизацию доставки и интеграцию с CI/CD."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tensorflow-extended-tfx",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.tensorflow.org/tfx",
+          "quote": "an end-to-end platform for deploying production ML pipelines",
+          "supports": "Страница подтверждает развёртывание производственных ML-конвейеров. Поддержку непрерывной интеграции или доставки эта цитата не устанавливает."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "continuous-integration-and-delivery",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Страница подтверждает развёртывание производственных ML-конвейеров. Поддержку непрерывной интеграции или доставки эта цитата не устанавливает."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

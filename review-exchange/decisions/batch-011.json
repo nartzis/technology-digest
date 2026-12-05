@@ -1,0 +1,582 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-011",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-011.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 34,
+    "revise": 22,
+    "uncertain": 3,
+    "confirmed": 5,
+    "deferred": 5,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "portabase",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/Portabase/portabase",
+          "quote": "Database backup & restore tool for PostgreSQL, MySQL",
+          "supports": "Резервное копирование прикладных данных."
+        }
+      ]
+    },
+    {
+      "id": "portworx",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://portworx.com/",
+          "quote": "Kubernetes Disaster Recovery",
+          "supports": "Постоянные тома и операции защиты данных."
+        }
+      ]
+    },
+    {
+      "id": "pure-storage",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.purestorage.com/products.html",
+          "quote": "Enterprise File Storage Services",
+          "supports": "Запись обозначает портфель поставщика."
+        }
+      ]
+    },
+    {
+      "id": "qingstor",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.qingcloud.com/products/qingstor/",
+          "quote": "对象存储",
+          "supports": "Портфель систем хранения, включая объектный сервис."
+        }
+      ]
+    },
+    {
+      "id": "qumulo",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.qumulo.com/",
+          "quote": "A unified foundation for managing file data at scale",
+          "supports": "Общий файловый доступ к данным приложений."
+        }
+      ]
+    },
+    {
+      "id": "quobyte",
+      "reviewer_verdict": "revise",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "official_source_unavailable_or_insufficient",
+      "verification": "Автоматическое совпадение цитаты отсутствует; повторная проверка официального источника не дала достаточного подтверждения.",
+      "evidence": [
+        {
+          "url": "https://www.quobyte.com/product/native-s3/",
+          "quote": "a distributed parallel file system with unified storage access",
+          "supports": "Совместный файловый и объектный доступ."
+        }
+      ]
+    },
+    {
+      "id": "robin-systems",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://symphony.rakuten.com/newsroom/rakuten-symphony-agrees-to-acquire-leading-us-based-cloud-technology-company-robin-io-to-deliver-highly-integrated-telco-cloud-for-mobile",
+          "quote": "application-aware storage solution that has been built from the ground-up for Kubernetes.",
+          "supports": "Продукт Robin CNS обеспечивает хранение данных приложений. Источник идентифицирует его отдельно от других продуктов Robin.io."
+        }
+      ]
+    },
+    {
+      "id": "rook",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/rook/rook",
+          "quote": "Rook automates deployment and management of Ceph",
+          "supports": "Оркестрация распределённого хранилища в кластере."
+        }
+      ]
+    },
+    {
+      "id": "sandstone",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "sangfor-eds",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.sangfor.com/sites/default/files/2026-01/sangfor-astor-hybrid-flash-brochure.pdf",
+          "quote": "Sangfor Enterprise Distributed Storage is a storage solution",
+          "supports": "Рубрика относится к продукту Enterprise Distributed Storage."
+        }
+      ]
+    },
+    {
+      "id": "scaleflash",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "scality-ring",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.scality.com/products/ring/",
+          "quote": "Scality RING is distributed object storage",
+          "supports": "Объектное хранение прикладных данных."
+        }
+      ]
+    },
+    {
+      "id": "simplyblock",
+      "reviewer_verdict": "revise",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "official_source_unavailable_or_insufficient",
+      "verification": "Автоматическое совпадение цитаты отсутствует; повторная проверка официального источника не дала достаточного подтверждения.",
+      "evidence": [
+        {
+          "url": "https://simplyblock.io/",
+          "quote": "software-defined block storage",
+          "supports": "Постоянные блочные тома для контейнерных нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "soda-foundation",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/sodafoundation/api",
+          "quote": "an open source implementation of SODA API connecting storage to platforms like Kubernetes, OpenStack, and VMware",
+          "supports": "Исходная ссылка ведёт на изображение. Репозиторий идентифицирует модуль Terra API, который интегрирует хранилище с платформами."
+        }
+      ]
+    },
+    {
+      "id": "stash-by-appscode",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/stashed/stash",
+          "quote": "Backup your Kubernetes Stateful Applications",
+          "supports": "Резервное копирование и восстановление данных нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "storpool",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://kb.storpool.com/intro/index.html",
+          "quote": "It pools the attached storage (HDDs, SSDs or NVMe drives) of standard servers to create a single pool of shared storage.",
+          "supports": "Общий пул дисков предоставляет блочные тома клиентам."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://kb.storpool.com/intro/index.html"
+      }
+    },
+    {
+      "id": "swift",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://docs.openstack.org/swift/latest/",
+          "quote": "Object Storage v1 REST API Documentation",
+          "supports": "Предоставляет объектное хранение и отдельный программный интерфейс."
+        }
+      ]
+    },
+    {
+      "id": "trilio",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.trilio.io/",
+          "quote": "Kubernetes Backup and Recovery",
+          "supports": "Резервное копирование и восстановление облачных нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "triton-object-storage",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/TritonDataCenter/manta",
+          "quote": "Manta is a scalable HTTP-based object store",
+          "supports": "HTTP-доступ к объектам. Репозиторий идентифицирует Manta."
+        }
+      ]
+    },
+    {
+      "id": "velero",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/velero-io/velero",
+          "quote": "back up and restore your Kubernetes cluster resources and persistent volumes.",
+          "supports": "Резервное копирование объектов Kubernetes и постоянных томов с восстановлением в кластере."
+        }
+      ]
+    },
+    {
+      "id": "xsky",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.xsky.com/en",
+          "quote": "XEOS",
+          "supports": "Запись обозначает портфель поставщика."
+        }
+      ]
+    },
+    {
+      "id": "yrcloudfile",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "zenko",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/scality/zenko",
+          "quote": "Zenko provides a unified namespace, access API, and search capabilities",
+          "supports": "Унифицирует доступ к объектным данным нескольких поставщиков."
+        }
+      ]
+    },
+    {
+      "id": "composefs",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/containers/composefs",
+          "quote": "read-only mountable filesystem trees",
+          "supports": "Подготавливает монтируемое файловое представление образа на узле. В рубрике Container Runtime работает как компонент файлового слоя."
+        }
+      ]
+    },
+    {
+      "id": "containerd",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/containerd/containerd",
+          "quote": "can manage the complete container lifecycle of its host system",
+          "supports": "В обоих размещениях работает на узле и управляет образами и жизненным циклом контейнеров, включая контейнеры с ИИ-нагрузками."
+        }
+      ]
+    },
+    {
+      "id": "cri-o",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/cri-o/cri-o",
+          "quote": "OCI Kubernetes Container Runtime daemon",
+          "supports": "В обеих рубриках отвечает за запуск контейнеров на узле, включая контейнеры с ИИ-нагрузками."
+        }
+      ]
+    },
+    {
+      "id": "firecracker",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/firecracker-microvm/firecracker",
+          "quote": "a virtual machine monitor (VMM) that uses the Linux Kernel Virtual Machine (KVM) to create and run microVMs.",
+          "supports": "В общем размещении изолирует нагрузки виртуализацией. В ИИ-инфраструктуре пригоден как слой изоляции выполнения."
+        }
+      ]
+    },
+    {
+      "id": "gvisor",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/gvisor/gvisor",
+          "quote": "an application kernel that implements a",
+          "supports": "В обоих размещениях изолирует рабочие нагрузки от ядра хоста. В ИИ-инфраструктуре может служить средой изоляции процессов агентов."
+        }
+      ]
+    },
+    {
+      "id": "hyperlight",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/hyperlight-dev/hyperlight",
+          "quote": "You embed it as a library in your Rust application",
+          "supports": "Изоляция кода в среде выполнения. Библиотека встраивается в хост-приложение."
+        }
+      ]
+    },
+    {
+      "id": "inclavare-containers",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/inclavare-containers/inclavare-containers",
+          "quote": "for cloud-native confidential computing and enclave runtime ecosystem.",
+          "supports": "Встроенная изоляция при запуске конфиденциальных нагрузок."
+        }
+      ]
+    }
+  ]
+}

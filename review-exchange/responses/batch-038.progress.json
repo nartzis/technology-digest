@@ -1,0 +1,761 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-038",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T14:40:31.543255+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "honeycomb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.honeycomb.io/",
+          "quote": "Honeycomb's high-cardinality, event-based foundation lets engineers query production data in real time",
+          "supports": "Официальный сайт подтверждает анализ событий и распределённых трассировок по большому числу атрибутов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает анализ событий и распределённых трассировок по большому числу атрибутов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "huatuo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент диагностики Linux",
+      "proposed_summary_ru": "Huatuo собирает данные о работе ядра Linux с помощью eBPF. Он помогает исследовать производительность систем через автоматическую трассировку и непрерывное профилирование.",
+      "evidence": [
+        {
+          "url": "https://github.com/ccfos/huatuo",
+          "quote": "eBPF-based observability for the Linux kernel",
+          "supports": "README подтверждает фокус на ядре Linux и описывает трассировку и профилирование."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает фокус на ядре Linux и описывает трассировку и профилирование."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hubble",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/cilium/hubble",
+          "quote": "Network, Service & Security Observability for Kubernetes using eBPF",
+          "supports": "README подтверждает наблюдаемость сетей, сервисов и безопасности Kubernetes с использованием eBPF."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает наблюдаемость сетей, сервисов и безопасности Kubernetes с использованием eBPF."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "humio",
+      "verdict": "revise",
+      "proposed_display_name": "CrowdStrike Falcon LogScale (ранее Humio)",
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа анализа журналов",
+      "proposed_summary_ru": "CrowdStrike Falcon LogScale, ранее Humio, принимает, хранит и анализирует журналы приложений и инфраструктуры. Команды используют поиск и агрегирование данных для мониторинга и расследований.",
+      "evidence": [
+        {
+          "url": "https://www.crowdstrike.com/en-us/blog/announcing-falcon-logscale-and-falcon-complete-logscale/",
+          "quote": "Falcon LogScale, formerly known as Humio",
+          "supports": "CrowdStrike прямо подтверждает переименование и сохранение анализа журналов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "CrowdStrike прямо подтверждает переименование и сохранение анализа журналов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "icinga",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "ядро системы мониторинга",
+      "proposed_summary_ru": "Icinga 2 запускает проверки доступности хостов и сервисов, собирает результаты и формирует оповещения. Это ядро платформы Icinga с конфигурационным языком и REST API.",
+      "evidence": [
+        {
+          "url": "https://github.com/Icinga/icinga2",
+          "quote": "The core of our monitoring platform with a powerful configuration language and REST API.",
+          "supports": "Репозиторий определяет компонент как ядро платформы и описывает распределённый мониторинг."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий определяет компонент как ядро платформы и описывает распределённый мониторинг."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "influxdata",
+      "verdict": "revise",
+      "proposed_display_name": "InfluxDB (InfluxData)",
+      "proposed_homepage_url": null,
+      "proposed_type": "база данных временных рядов",
+      "proposed_summary_ru": "InfluxDB — база данных временных рядов от InfluxData. Она принимает и хранит метрики и события и позволяет запрашивать их для мониторинга и оперативной аналитики.",
+      "evidence": [
+        {
+          "url": "https://github.com/influxdata/influxdb",
+          "quote": "a database built to collect, process, transform, and store event and time series data.",
+          "supports": "README определяет тип базы и поддерживаемые данные. InfluxData — разработчик InfluxDB."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README определяет тип базы и поддерживаемые данные. InfluxData — разработчик InfluxDB."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "inspektor-gadget",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/inspektor-gadget/inspektor-gadget",
+          "quote": "data collection and system inspection on Kubernetes clusters and Linux hosts using",
+          "supports": "README подтверждает диагностику и сбор данных через eBPF на Linux и Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает диагностику и сбор данных через eBPF на Linux и Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "instana",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.ibm.com/products/instana",
+          "quote": "keeping logs connected to traces, services and infrastructure for investigation.",
+          "supports": "Страница IBM подтверждает связь телеметрии с сервисами и инфраструктурой и описывает автоматическое обнаружение компонентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница IBM подтверждает связь телеметрии с сервисами и инфраструктурой и описывает автоматическое обнаружение компонентов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "irondb",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://docs.circonus.com/circonus/on-premises/introduction/",
+      "proposed_type": "распределённая база данных временных рядов",
+      "proposed_summary_ru": "IRONdb хранит и обслуживает запросы к временным рядам метрик. Базу можно использовать отдельно или как слой хранения в составе Circonus.",
+      "evidence": [
+        {
+          "url": "https://docs.circonus.com/circonus/on-premises/introduction/",
+          "quote": "IRONdb is a fault-tolerant, distributed time-series database.",
+          "supports": "Документация Circonus подтверждает базу данных и оба варианта использования. Исходная карточка описывает другое предложение Apica."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Circonus подтверждает базу данных и оба варианта использования. Исходная карточка описывает другое предложение Apica."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "jaeger",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.jaegertracing.io/",
+          "quote": "Jaeger maps the flow of requests and data as they traverse a distributed system.",
+          "supports": "Официальный сайт подтверждает распределённую трассировку и диагностику задержек и ошибок."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает распределённую трассировку и диагностику задержек и ошибок."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "k8sgpt",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент диагностики Kubernetes",
+      "proposed_summary_ru": "K8sGPT проверяет ресурсы Kubernetes, выявляет типовые проблемы и формирует понятные объяснения. Он помогает оператору найти причину сбоя и определить, что проверить дальше.",
+      "evidence": [
+        {
+          "url": "https://github.com/k8sgpt-ai/k8sgpt",
+          "quote": "a tool for scanning your Kubernetes clusters, diagnosing, and triaging issues",
+          "supports": "README прямо подтверждает сканирование и диагностику кластеров."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README прямо подтверждает сканирование и диагностику кластеров."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "keep",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/keephq/keep",
+          "quote": "The open-source AIOps and alert management platform",
+          "supports": "Репозиторий подтверждает платформу управления оповещениями для ИТ-эксплуатации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает платформу управления оповещениями для ИТ-эксплуатации."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kepler",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "экспортёр метрик энергопотребления",
+      "proposed_summary_ru": "Kepler экспортирует в Prometheus метрики энергопотребления узлов, подов и контейнеров Kubernetes. Он использует доступные измерения оборудования и распределяет потребление по нагрузкам. Для поддерживаемых GPU NVIDIA есть отдельный сбор через NVML.",
+      "evidence": [
+        {
+          "url": "https://github.com/sustainable-computing-io/kepler",
+          "quote": "measures energy consumption metrics at the container, pod, and node level in Kubernetes clusters.",
+          "supports": "README подтверждает уровни детализации и Prometheus. В документации Power Attribution описан отдельный учёт GPU."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Показывает энергопотребление компонентов Kubernetes через метрики Prometheus."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает учёт энергопотребления поддерживаемых GPU NVIDIA и распределение по нагрузкам."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kiali",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "консоль наблюдаемости Istio",
+      "proposed_summary_ru": "Kiali показывает связи между сервисами и состояние трафика в сервисной сетке Istio. Консоль помогает исследовать метрики и проверять конфигурацию сетки.",
+      "evidence": [
+        {
+          "url": "https://github.com/kiali/kiali",
+          "quote": "observability for the Istio service mesh",
+          "supports": "Репозиторий подтверждает тождество и наблюдаемость Istio. Навигационный текст удалён."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает тождество и наблюдаемость Istio. Навигационный текст удалён."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kloudfuse-member",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.kloudfuse.com/",
+          "quote": "Alert on metrics, logs, traces and events from the same place",
+          "supports": "Страница продукта подтверждает единую работу с метриками, журналами, трассировками и событиями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница продукта подтверждает единую работу с метриками, журналами, трассировками и событиями."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubereport",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В официальном репозитории KubeSuite подтверждено, что KubeReport формирует отчёты о Kubernetes. Основной репозиторий не дал читаемой документации для подтверждения форматов PDF/CSV и состава показателей."
+        }
+      ],
+      "comment": "В официальном репозитории KubeSuite подтверждено, что KubeReport формирует отчёты о Kubernetes. Основной репозиторий не дал читаемой документации для подтверждения форматов PDF/CSV и состава показателей."
+    },
+    {
+      "id": "kuberhealthy",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор синтетических проверок",
+      "proposed_summary_ru": "Kuberhealthy запускает синтетические проверки в подах Kubernetes и отправляет их результаты в Prometheus. Проверки позволяют непрерывно контролировать работоспособность кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/kuberhealthy/kuberhealthy",
+          "quote": "A Kubernetes operator for running synthetic checks as pods.",
+          "supports": "README подтверждает тип оператора, поды и метрики Prometheus."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает тип оператора, поды и метрики Prometheus."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kubeskoop",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/alibaba/kubeskoop",
+          "quote": "Network monitoring & diagnosis suite for Kubernetes",
+          "supports": "Репозиторий подтверждает сетевую наблюдаемость и диагностику Kubernetes, включая карту связей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает сетевую наблюдаемость и диагностику Kubernetes, включая карту связей."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubetail",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "интерфейс просмотра журналов Kubernetes",
+      "proposed_summary_ru": "Kubetail показывает журналы Kubernetes в реальном времени. Он объединяет записи нескольких контейнеров в одну ленту, доступную в браузере или терминале.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubetail-org/kubetail",
+          "quote": "Real-time logging dashboard for Kubernetes.",
+          "supports": "README подтверждает роль интерфейса и оба способа просмотра."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает роль интерфейса и оба способа просмотра."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kunobi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "настольный клиент Kubernetes и GitOps",
+      "proposed_summary_ru": "Kunobi — настольный клиент для управления кластерами Kubernetes и GitOps-ресурсами. Он показывает состояние ресурсов и предоставляет интеграции для работы с ИИ-инструментами.",
+      "evidence": [
+        {
+          "url": "https://www.kunobi.ninja/",
+          "quote": "Kunobi Desktop",
+          "supports": "Сайт подтверждает настольный клиент и отдельно описывает Agent Gateway для подключения моделей и MCP-серверов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает настольный клиент и отдельно описывает Agent Gateway для подключения моделей и MCP-серверов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "last9",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://last9.io",
+          "quote": "Unified, high-cardinality observability.",
+          "supports": "Официальный сайт подтверждает работу с телеметрией высокой кардинальности и объединение сигналов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает работу с телеметрией высокой кардинальности и объединение сигналов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "lightrun",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://docs.lightrun.com/plugins/",
+          "quote": "dynamic insertion of Lightrun actions, such as Logs, Metrics, and Snapshots",
+          "supports": "Документация подтверждает добавление диагностических действий в работающем приложении и отсутствие повторного развёртывания для этих действий."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает добавление диагностических действий в работающем приложении и отсутствие повторного развёртывания для этих действий."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "lightstep",
+      "verdict": "revise",
+      "proposed_display_name": "ServiceNow Cloud Observability (ранее Lightstep)",
+      "proposed_homepage_url": "https://www.servicenow.com/docs/r/cloud-observability/cloud-observability-landing.html",
+      "proposed_type": "облачная платформа наблюдаемости",
+      "proposed_summary_ru": "ServiceNow Cloud Observability, ранее Lightstep, связывает метрики, журналы и распределённые трассировки. Платформа помогает исследовать задержки и ошибки по пути запроса между сервисами.",
+      "evidence": [
+        {
+          "url": "https://www.servicenow.com/docs/r/yokohama/cloud-observability/cloud-observability-landing.html",
+          "quote": "ServiceNow Cloud Observability (formerly Lightstep) provides a unified platform",
+          "supports": "ServiceNow подтверждает переименование и применение трассировок для диагностики распределённых запросов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "ServiceNow подтверждает переименование и применение трассировок для диагностики распределённых запросов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "lindb",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/lindb/lindb",
+          "quote": "a scalable, high performance, high availability distributed time series database.",
+          "supports": "Репозиторий прямо подтверждает тип распределённой базы временных рядов и горизонтальное масштабирование."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий прямо подтверждает тип распределённой базы временных рядов и горизонтальное масштабирование."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "loggie",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "агент и агрегатор журналов",
+      "proposed_summary_ru": "Loggie собирает, обрабатывает и пересылает журналы. Он может работать около источников как агент или между агентами и хранилищем как агрегатор.",
+      "evidence": [
+        {
+          "url": "https://github.com/loggie-io/loggie",
+          "quote": "A lightweight, cloud-native data transfer agent and aggregator",
+          "supports": "README различает режимы агента и агрегатора. Язык реализации уточнения назначения не требует."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README различает режимы агента и агрегатора. Язык реализации уточнения назначения не требует."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "logging-operator-kube-logging",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор конвейеров журналов",
+      "proposed_summary_ru": "Logging Operator автоматизирует развёртывание и настройку конвейеров журналов в Kubernetes. Он связывает источники журналов, правила обработки и места назначения.",
+      "evidence": [
+        {
+          "url": "https://github.com/kube-logging/logging-operator",
+          "quote": "automating the deployment and configuration of a Kubernetes logging pipeline.",
+          "supports": "README прямо подтверждает автоматизацию конвейера журналов в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README прямо подтверждает автоматизацию конвейера журналов в Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "loggly",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://documentation.solarwinds.com/en/success_center/loggly/content/admin/troubleshooting.htm",
+          "quote": "because Loggly is a managed service",
+          "supports": "Документация SolarWinds подтверждает централизованный анализ журналов и модель управляемого сервиса."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация SolarWinds подтверждает централизованный анализ журналов и модель управляемого сервиса."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "logicmonitor",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.logicmonitor.com/",
+          "quote": "manage modern hybrid environments with predictive insights, intelligent automation, and full-stack observability.",
+          "supports": "Официальный сайт подтверждает наблюдаемость гибридной среды и автоматизацию мониторинга."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает наблюдаемость гибридной среды и автоматизацию мониторинга."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "logiq",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа обработки телеметрии",
+      "proposed_summary_ru": "LOGIQ.AI разработала платформу сбора и анализа данных наблюдаемости, в том числе журналов приложений и инфраструктуры. После приобретения Apica развивала эти возможности в составе Apica Ascent.",
+      "evidence": [
+        {
+          "url": "https://www.apica.io/blog/apica-acquires-logiq-ai-to-revolutionize-observability/",
+          "quote": "an observability data fabric company that unifies, integrates, and connects observability data",
+          "supports": "Apica описывает назначение LOGIQ.AI и подтверждает приобретение. Компания также связывает приобретённую технологию с Ascent."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Apica описывает назначение LOGIQ.AI и подтверждает приобретение. Компания также связывает приобретённую технологию с Ascent."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "logz-io",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа наблюдаемости",
+      "proposed_summary_ru": "Logz.io объединяет сбор и анализ журналов, метрик и трассировок. Команды могут сопоставлять эти сигналы для мониторинга, оповещений и расследования сбоев.",
+      "evidence": [
+        {
+          "url": "https://docs.logz.io/docs/user-guide/quick-start/",
+          "quote": "It provides unified log, metric, and trace collection",
+          "supports": "Документация подтверждает унифицированную телеметрию. Гарантированные результаты и рекламные заявления исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает унифицированную телеметрию. Гарантированные результаты и рекламные заявления исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

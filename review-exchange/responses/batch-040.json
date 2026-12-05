@@ -1,0 +1,749 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-040",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T23:06:42.628535+00:00",
+  "completed_at": "2026-12-04T23:09:05.111137+00:00",
+  "results": [
+    {
+      "id": "prometheus",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://prometheus.io/docs/introduction/overview/",
+          "quote": "Prometheus scrapes metrics from instrumented jobs",
+          "supports": "Документация подтверждает сбор, локальное хранение и правила оповещений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Собирает и запрашивает метрики сервисов."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Тот же сборщик может получать метрики ИИ-сервисов и экспортёров ускорителей."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "quickwit",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "поисковый движок для телеметрии",
+      "proposed_summary_ru": "Quickwit индексирует журналы и трассировки и выполняет поиск по данным, размещённым в объектном хранилище.",
+      "evidence": [
+        {
+          "url": "https://github.com/quickwit-oss/quickwit",
+          "quote": "search engine on cloud storage",
+          "supports": "README подтверждает поиск в облачном хранилище и применение для наблюдаемости."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает поиск в облачном хранилище и применение для наблюдаемости."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "radar",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/skyhook-io/radar/blob/main/CLAUDE.md",
+          "quote": "It provides topology visualization, event timeline, service traffic maps, resource browsing, Helm management",
+          "supports": "Документация подтверждает визуализацию Kubernetes и управление Helm. В основном репозитории описан встроенный MCP."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает визуализацию Kubernetes и управление Helm. В основном репозитории описан встроенный MCP."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "replex",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа анализа инфраструктуры Kubernetes",
+      "proposed_summary_ru": "Replex разрабатывала средства сбора и анализа данных Kubernetes для управления инфраструктурой. Cisco приобрела компанию в 2021 году для развития AppDynamics.",
+      "evidence": [
+        {
+          "url": "https://www.cisco.com/c/en/us/about/corporate-strategy-office/acquisitions/acquisitions-list-names.html",
+          "quote": "Replex’s deep expertise in Kubernetes, real-time data extraction and analytics",
+          "supports": "Cisco подтверждает приобретение, область работы и назначение сделки. Доступность самостоятельного продукта не подтверждена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Cisco подтверждает приобретение, область работы и назначение сделки. Доступность самостоятельного продукта не подтверждена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "rizhiyi",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа анализа журналов",
+      "proposed_summary_ru": "Rizhiyi (日志易) собирает и систематизирует журналы инфраструктуры. Поиск и анализ этих данных помогают восстанавливать последовательность событий и находить причины сбоев.",
+      "evidence": [
+        {
+          "url": "https://www.rizhiyi.com/",
+          "quote": "日志易平台通过对海量设备日志的收集整理",
+          "supports": "Официальный сайт подтверждает сбор журналов и диагностику."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает сбор журналов и диагностику."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "rookout",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент отладки работающих приложений",
+      "proposed_summary_ru": "Rookout разработала средство отладки работающего кода без остановки исполнения. Dynatrace приобрела Rookout и развивает эту технологию в Live Debugger.",
+      "evidence": [
+        {
+          "url": "https://ir.dynatrace.com/news-events/press-releases/detail/312/dynatrace-reports-second-quarter-of-fiscal-year-2024-financial-results",
+          "quote": "integrate their live debugging technology into the Dynatrace platform",
+          "supports": "Dynatrace подтверждает сделку и интеграцию. Документация Live Debugger описывает точки отладки без остановки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Dynatrace подтверждает сделку и интеграцию. Документация Live Debugger описывает точки отладки без остановки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sematext",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://sematext.com/docs/",
+          "quote": "Traces Correlation",
+          "supports": "Документация Sematext включает метрики, журналы, трассировки, мониторинг пользовательского опыта и оповещения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Sematext включает метрики, журналы, трассировки, мониторинг пользовательского опыта и оповещения."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "sensu",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "агентная система мониторинга",
+      "proposed_summary_ru": "Sensu Go запускает проверки состояния сервисов и собирает телеметрию через агенты. Результаты поступают в общий слой мониторинга для обработки и оповещений.",
+      "evidence": [
+        {
+          "url": "https://github.com/sensu/sensu-go",
+          "quote": "Sensu uses service checks to monitor service health and collect telemetry data.",
+          "supports": "README подтверждает агентную архитектуру и проверки сервисов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает агентную архитектуру и проверки сервисов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sentry",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа мониторинга приложений",
+      "proposed_summary_ru": "Sentry собирает ошибки и данные производительности приложений. Команды используют стек вызовов и трассировки, чтобы понять, где возникла проблема.",
+      "evidence": [
+        {
+          "url": "https://docs.sentry.io/",
+          "quote": "an application monitoring platform that helps developers and their agents",
+          "supports": "Документация подтверждает ошибки, производительность и связь сигналов по идентификатору трассировки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает ошибки, производительность и связь сигналов по идентификатору трассировки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "serviceradar",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/carverauto/serviceradar",
+          "quote": "Open-Source Network Management, Monitoring, ITOM, Observability, and Security Analytics",
+          "supports": "README подтверждает открытый код, управление сетью и сбор сетевой телеметрии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает открытый код, управление сетью и сбор сетевой телеметрии."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "sidekick",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент отладки работающих приложений",
+      "proposed_summary_ru": "Sidekick добавляет диагностические точки в работающие приложения. Они собирают снимки состояния, стек вызовов и журналы по запросу без остановки приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/runsidekick/sidekick-client-node",
+          "quote": "add logs and put non-breaking breakpoints in your application code",
+          "supports": "Репозиторий клиента подтверждает диагностические точки и захват состояния."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий клиента подтверждает диагностические точки и захват состояния."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "siglens",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа хранения и анализа телеметрии",
+      "proposed_summary_ru": "SigLens собирает и индексирует журналы, метрики и трассировки. Он позволяет искать и анализировать данные наблюдаемости через общий интерфейс.",
+      "evidence": [
+        {
+          "url": "https://github.com/siglens/siglens",
+          "quote": "uniquely suited for logs, metrics and traces with zero external dependencies",
+          "supports": "README подтверждает тип данных и поставку одним файлом. Сравнения стоимости и производительности исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает тип данных и поставку одним файлом. Сравнения стоимости и производительности исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "signalfx",
+      "verdict": "revise",
+      "proposed_display_name": "Splunk Infrastructure Monitoring (ранее SignalFx)",
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис мониторинга инфраструктуры",
+      "proposed_summary_ru": "Splunk Infrastructure Monitoring, ранее SignalFx, собирает и анализирует метрики инфраструктуры. Панели и детекторы помогают отслеживать изменения и формировать оповещения.",
+      "evidence": [
+        {
+          "url": "https://www.splunk.com/en_us/blog/it/get-the-most-out-of-splunk-infrastructure-monitoring-and-splunk-itsi.html",
+          "quote": "Splunk Infrastructure Monitoring (formerly known as SignalFx)",
+          "supports": "Splunk подтверждает преемственность названий. Распределённые трассировки описываются отдельно в Splunk APM."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Splunk подтверждает преемственность названий. Распределённые трассировки описываются отдельно в Splunk APM."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "skywalking",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости с открытым кодом",
+      "proposed_summary_ru": "Apache SkyWalking собирает трассировки, метрики, журналы и профили приложений и инфраструктуры. Он принимает данные собственных агентов и OpenTelemetry и помогает исследовать зависимости между сервисами.",
+      "evidence": [
+        {
+          "url": "https://skywalking.apache.org/",
+          "quote": "OTLP traces, metrics, and logs",
+          "supports": "Официальный сайт подтверждает типы данных, агентов и OTLP. Длинный перечень сценариев сокращён."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает типы данных, агентов и OTLP. Длинный перечень сценариев сокращён."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sofatracer",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/sofastack/sofa-tracer",
+          "quote": "提供分布式链路跟踪 SOFATracer 的解决方案",
+          "supports": "Репозиторий подтверждает распределённую трассировку и связь с OpenTracing."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает распределённую трассировку и связь с OpenTracing."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "sosivio",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт Sosivio не дал доступного описания. Официальная организация GitHub подтверждает связь с Kubernetes, но не раскрывает текущий продукт и заявленные возможности."
+        }
+      ],
+      "comment": "Сайт Sosivio не дал доступного описания. Официальная организация GitHub подтверждает связь с Kubernetes, но не раскрывает текущий продукт и заявленные возможности."
+    },
+    {
+      "id": "splunk",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.splunk.com/",
+          "quote": "for security, observability, and trusted AI.",
+          "supports": "Сайт Splunk подтверждает анализ машинных данных для наблюдаемости и безопасности и описывает источники телеметрии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт Splunk подтверждает анализ машинных данных для наблюдаемости и безопасности и описывает источники телеметрии."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "spring-cloud-sleuth",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "библиотека распределённой трассировки Spring",
+      "proposed_summary_ru": "Spring Cloud Sleuth инструментировал приложения Spring для распределённой трассировки. Основные возможности проекта перенесены в Micrometer Tracing.",
+      "evidence": [
+        {
+          "url": "https://spring.io/projects/spring-cloud-sleuth",
+          "quote": "The core of this project got moved to",
+          "supports": "Официальная страница проекта подтверждает перенос ядра и ссылается на руководство по миграции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница проекта подтверждает перенос ядра и ссылается на руководство по миграции."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stackstate",
+      "verdict": "revise",
+      "proposed_display_name": "SUSE Observability (ранее StackState)",
+      "proposed_homepage_url": "https://documentation.suse.com/cloudnative/suse-observability/index.html",
+      "proposed_type": "платформа наблюдаемости Kubernetes",
+      "proposed_summary_ru": "SUSE Observability, ранее StackState, связывает метрики, журналы и трассировки с топологией Kubernetes. Платформа помогает исследовать сбои. SUSE Cloud Observability — управляемый вариант.",
+      "evidence": [
+        {
+          "url": "https://www.suse.com/ko-kr/blogs/2024/08/suse-revolutionizes-observability-for-cncf-projects-a-case-study-on-the-longhorn-project/",
+          "quote": "With StackState, now known as SUSE Observability",
+          "supports": "SUSE подтверждает приобретение и преемственность названия. Документация также описывает миграцию StackState."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "SUSE подтверждает приобретение и преемственность названия. Документация также описывает миграцию StackState."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sumo-logic",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа анализа и мониторинга",
+      "proposed_summary_ru": "Sumo Logic собирает и анализирует журналы, метрики, трассировки и события приложений и инфраструктуры. Платформа предоставляет мониторинг и оповещения, а отдельные возможности SIEM применяются к событиям безопасности.",
+      "evidence": [
+        {
+          "url": "https://www.sumologic.com/",
+          "quote": "See logs, metrics, traces, events, and LLM activity in one place.",
+          "supports": "Сайт подтверждает типы телеметрии и направления применения. Сравнительная оценка исключена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает типы телеметрии и направления применения. Сравнительная оценка исключена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sysdig",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/draios/sysdig",
+          "quote": "Linux system exploration and troubleshooting tool with first class support for containers",
+          "supports": "README подтверждает системную диагностику Linux и поддержку контейнеров. Вывод относится к открытому инструменту sysdig."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает системную диагностику Linux и поддержку контейнеров. Вывод относится к открытому инструменту sysdig."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "telemetryhub-by-scout-apm",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://app.telemetryhub.com/docs",
+          "quote": "uses OpenTelemetry libraries and the OTLP protocol to receive data",
+          "supports": "Документация подтверждает метрики, журналы и трассировки через OTLP для наблюдаемости приложений."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает метрики, журналы и трассировки через OTLP для наблюдаемости приложений."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "tencent-cloud-log-service",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный сервис журналов",
+      "proposed_summary_ru": "Tencent Cloud Log Service (CLS) собирает, хранит и анализирует журналы. Он поддерживает поиск, панели и оповещения и может передавать данные в другие системы.",
+      "evidence": [
+        {
+          "url": "https://cloud.tencent.com/product/cls",
+          "quote": "提供了从日志采集、日志存储到日志检索",
+          "supports": "Страница Tencent Cloud перечисляет сбор, хранение, поиск, оповещения и доставку журналов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница Tencent Cloud перечисляет сбор, хранение, поиск, оповещения и доставку журналов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "thanos",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённая система хранения метрик Prometheus",
+      "proposed_summary_ru": "Thanos объединяет метрики нескольких экземпляров Prometheus, предоставляет общий интерфейс запросов и хранит долговременные данные в объектном хранилище.",
+      "evidence": [
+        {
+          "url": "https://thanos.io/",
+          "quote": "Open source, highly available Prometheus setup with long term storage capabilities.",
+          "supports": "Сайт подтверждает долговременное хранение и использование с Prometheus."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает долговременное хранение и использование с Prometheus."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tingyun",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система мониторинга мобильных приложений",
+      "proposed_summary_ru": "Tingyun App отслеживает производительность мобильных приложений с позиции пользователя. Он измеряет сетевые запросы и операции интерфейса и показывает, где возникают задержки.",
+      "evidence": [
+        {
+          "url": "https://doc.tingyun.com/app/html/qingbaohuizong.html",
+          "quote": "应用交互性能概览",
+          "supports": "Документация для указанной версии App описывает производительность взаимодействий, загрузку экранов и время ответа HTTP."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация для указанной версии App описывает производительность взаимодействий, загрузку экранов и время ответа HTTP."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "traas-bos",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Страница AntChain не дала извлекаемого описания TRaaS BOS. Поиск по официальным доменам не подтвердил ни точное наименование, ни состав продукта."
+        }
+      ],
+      "comment": "Страница AntChain не дала извлекаемого описания TRaaS BOS. Поиск по официальным доменам не подтвердил ни точное наименование, ни состав продукта."
+    },
+    {
+      "id": "tracetest",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент тестирования по трассировкам",
+      "proposed_summary_ru": "Tracetest использует распределённые трассировки для интеграционных и сквозных тестов. Он запускает тестовый запрос и проверяет атрибуты выбранных участков трассировки.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeshop/tracetest",
+          "quote": "the selector defines which spans will be targeted by the assertions",
+          "supports": "README подтверждает проверку трассировок. Роль в наблюдаемости состоит в использовании телеметрии как источника для тестов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает проверку трассировок. Роль в наблюдаемости состоит в использовании телеметрии как источника для тестов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "trickster",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/trickstercache/trickster",
+          "quote": "an HTTP reverse proxy/cache for http applications and a dashboard query accelerator for time series databases.",
+          "supports": "README подтверждает обе роли: HTTP-прокси с кэшем и ускорение запросов к базам временных рядов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает обе роли: HTTP-прокси с кэшем и ускорение запросов к базам временных рядов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "trink-io",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт Trink.io не дал читаемой документации. Официальное описание действующего сервиса доставки журналов и поддерживаемых интеграций не найдено."
+        }
+      ],
+      "comment": "Сайт Trink.io не дал читаемой документации. Официальное описание действующего сервиса доставки журналов и поддерживаемых интеграций не найдено."
+    },
+    {
+      "id": "unryo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости и анализа топологии",
+      "proposed_summary_ru": "Unryo объединяет телеметрию Kubernetes, сетей и других слоёв инфраструктуры. Платформа строит карты зависимостей по данным из Prometheus, InfluxDB, Elastic и других подключённых систем.",
+      "evidence": [
+        {
+          "url": "https://www.unryo.com/",
+          "quote": "automatic topology correlation and cross-domain observability",
+          "supports": "Официальный сайт подтверждает межуровневый анализ топологии и перечисляет источники."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает межуровневый анализ топологии и перечисляет источники."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

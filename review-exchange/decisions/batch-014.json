@@ -1,0 +1,607 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-014",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-014.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 48,
+    "revise": 27,
+    "uncertain": 1,
+    "confirmed": 2,
+    "deferred": 1,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "fluid",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/fluid-cloudnative/fluid",
+          "quote": "Kubernetes-native Distributed Dataset Orchestrator and Accelerator for data-intensive applications",
+          "supports": "В оркестрации координирует доступ задач к наборам данных. В архитектуре данных работает между источником и приложением."
+        }
+      ]
+    },
+    {
+      "id": "godel-scheduler",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/godel-scheduler",
+          "quote": "a unified scheduler for online and offline tasks",
+          "supports": "Размещает сервисы и пакетные задания."
+        }
+      ]
+    },
+    {
+      "id": "hami",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/Project-HAMi/HAMi",
+          "quote": "Heterogeneous GPU Sharing on Kubernetes",
+          "supports": "В общей рубрике участвует в размещении нагрузок. В ИИ-рубрике распределяет ресурсы ускорителей между задачами."
+        }
+      ]
+    },
+    {
+      "id": "isscloud",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "k0rdent",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/k0rdent/k0rdent",
+          "quote": "a declarative approach to cluster management using the principles of the Kubernetes Cluster API",
+          "supports": "В оркестрации управляет парком кластеров. В двух сертификационных рубриках требуется привязка к конкретной поставке и версии; репозиторий описывает систему управления."
+        }
+      ]
+    },
+    {
+      "id": "k0s",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/k0sproject/k0s",
+          "quote": "no host OS deps besides the kernel",
+          "supports": "В оркестрации и платформенных размещениях предоставляет дистрибутив Kubernetes. Статус сертификации применим к конкретному выпуску, а роль ИИ зависит от развернутых дополнений."
+        }
+      ]
+    },
+    {
+      "id": "k2s",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/k2s-project/k2s",
+          "quote": "Kubernetes distribution for Windows Hosts",
+          "supports": "Предоставляет среду Kubernetes для нагрузок Windows и Linux."
+        }
+      ]
+    },
+    {
+      "id": "kai-scheduler",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kai-scheduler/KAI-Scheduler",
+          "quote": "an open source Kubernetes Native scheduler for AI workloads at large scale",
+          "supports": "В обеих рубриках планирует размещение задач, в ИИ-инфраструктуре учитывает ускорители."
+        }
+      ]
+    },
+    {
+      "id": "karmada",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/karmada-io/karmada",
+          "quote": "Propagation(placement) Policy API to define multi-cluster scheduling and spreading requirements.",
+          "supports": "В общей рубрике размещает приложения по кластерам. В ИИ-рубрике может распределять ресурсы ИИ-приложений между кластерами."
+        }
+      ]
+    },
+    {
+      "id": "katalyst",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/katalyst-core",
+          "quote": "fine-grained resource over-commitment, allocation and isolation strategies for each QoS",
+          "supports": "Управляет совместным размещением нагрузок и распределением ресурсов."
+        }
+      ]
+    },
+    {
+      "id": "kcp",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kcp-dev/kcp",
+          "quote": "A control plane for many independent, isolated “clusters” known as workspaces",
+          "supports": "Масштабируемый управляющий слой для ресурсов платформы."
+        }
+      ]
+    },
+    {
+      "id": "keda",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kedacore/keda",
+          "quote": "integrates natively with Kubernetes components such as the Horizontal Pod Autoscaler",
+          "supports": "В оркестрации и ИИ масштабирует по спросу. В устанавливаемой рубрике дополняет Kubernetes как компонент."
+        }
+      ]
+    },
+    {
+      "id": "kestra",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kestra-io/kestra",
+          "quote": "It unifies scheduled and event-driven automation behind a declarative, language-agnostic interface.",
+          "supports": "Координирует запуск и порядок выполнения задач."
+        }
+      ]
+    },
+    {
+      "id": "knative",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://knative.dev/docs/",
+          "quote": "These resources are used to define and control how your serverless workload behaves on the cluster.",
+          "supports": "В оркестрации управляет жизненным циклом сервисов. В Installable Platform устанавливается поверх Kubernetes. В Embedded Functions предоставляет среду доставки событий и запуска сервисов. В ИИ-рубрике может обслуживать модельные сервисы."
+        }
+      ]
+    },
+    {
+      "id": "koordinator",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/koordinator-sh/koordinator",
+          "quote": "a QoS based scheduling system for hybrid orchestration workloads on Kubernetes",
+          "supports": "В обеих рубриках планирует размещение и ресурсы, включая вычислительные задачи ИИ."
+        }
+      ]
+    },
+    {
+      "id": "kube-green",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kube-green/kube-green",
+          "quote": "automatically shuts down (some of) your resources",
+          "supports": "Управляет временем работы выбранных нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "kube-rs",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kube-rs/kube",
+          "quote": "Rust Kubernetes client and controller runtime",
+          "supports": "Библиотека разработки компонентов управления Kubernetes."
+        }
+      ]
+    },
+    {
+      "id": "kubeadmiral",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubewharf/kubeadmiral",
+          "quote": "manage Kubernetes resources across multiple clusters",
+          "supports": "Оркестрация ресурсов между кластерами."
+        }
+      ]
+    },
+    {
+      "id": "kubefleet",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubefleet-dev/kubefleet",
+          "quote": "evaluates member cluster properties, available capacity, and declarative placement policies",
+          "supports": "Размещает ресурсы приложений в парке кластеров."
+        }
+      ]
+    },
+    {
+      "id": "kubeflow",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeflow/kubeflow",
+          "quote": "modular, open source projects that form the Kubernetes-native stack for data & AI workloads.",
+          "supports": "Организует вычислительные и прикладные этапы жизненного цикла ML."
+        }
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/overview/",
+          "quote": "platform for managing containerized workloads and services",
+          "supports": "В базовой оркестрации управляет подами и сервисами. В Wasm-размещении координирует нагрузки при наличии подключённой среды Wasm. В ИИ-рубрике служит основой размещения задач и сервисов."
+        }
+      ]
+    },
+    {
+      "id": "kubeslice",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubeslice/kubeslice",
+          "quote": "creates a flat overlay network connecting clusters.",
+          "supports": "Поддерживает многокластерные приложения на уровне сетевой связности."
+        }
+      ]
+    },
+    {
+      "id": "kubestellar",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/kubestellar/kubestellar",
+          "quote": "define a binding policy between clusters and Kubernetes objects.",
+          "supports": "Координирует применение конфигураций в нескольких кластерах."
+        }
+      ]
+    },
+    {
+      "id": "kured",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://kured.dev/",
+          "quote": "Utilises a lock in the API server to ensure only one node reboots at a time.",
+          "supports": "Координирует обслуживание узлов, учитывая размещение нагрузок."
+        }
+      ]
+    },
+    {
+      "id": "nomad",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/hashicorp/nomad",
+          "quote": "can deploy a mix of microservice, batch, containerized, and non-containerized applications.",
+          "supports": "Планирует и сопровождает разнородные нагрузки."
+        }
+      ]
+    },
+    {
+      "id": "open-cluster-management",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/open-cluster-management-io/ocm",
+          "quote": "Dynamic placement of content and behavior across multiple clusters.",
+          "supports": "Размещение и распространение ресурсов по парку кластеров."
+        }
+      ]
+    },
+    {
+      "id": "openfunction",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/OpenFunction/OpenFunction",
+          "quote": "Cloud Native Function-as-a-Service Platform",
+          "supports": "В оркестрации управляет функциями. В Installable Platform разворачивается в кластере. В Embedded Functions предоставляет исполнение прикладных функций."
+        }
+      ]
+    },
+    {
+      "id": "opennebula",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/OpenNebula/one",
+          "quote": "manage Virtual Machines, Kubernetes Clusters, and GPU-accelerated workloads",
+          "supports": "Оркестрация инфраструктурных и вычислительных ресурсов."
+        }
+      ]
+    },
+    {
+      "id": "opensandbox",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://open-sandbox.ai/",
+          "quote": "Fast, high-density sandboxes on Kubernetes.",
+          "supports": "Управляет жизненным циклом изолированных сред."
+        }
+      ]
+    },
+    {
+      "id": "prefect",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/PrefectHQ/prefect",
+          "quote": "a workflow orchestration framework for building resilient data pipelines in Python.",
+          "supports": "Планирование и координация рабочих процессов обработки данных."
+        }
+      ]
+    }
+  ]
+}

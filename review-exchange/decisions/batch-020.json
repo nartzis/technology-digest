@@ -1,0 +1,611 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-020",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted",
+  "response": "responses/batch-020.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 34,
+    "revise": 21,
+    "confirmed": 8,
+    "uncertain": 1,
+    "deferred": 0,
+    "modified_proposals": 0
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "shardingsphere",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/shardingsphere",
+          "quote": "Distributed SQL for Sharding, Scalability, and Security Across All Databases.",
+          "supports": "Координирует работу существующих баз данных через слой распределённого SQL."
+        }
+      ]
+    },
+    {
+      "id": "singlestore",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://docs.singlestore.com/cloud/getting-started-with-singlestore-helios/about-singlestore-helios/singlestore-helios-faqs/clustering/",
+          "quote": "Clients query an aggregator node, which in turn queries one or more leaf nodes",
+          "supports": "Узлы-агрегаторы распределяют выполнение запросов между узлами с данными."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://docs.singlestore.com/cloud/getting-started-with-singlestore-helios/about-singlestore-helios/singlestore-helios-faqs/clustering/"
+      }
+    },
+    {
+      "id": "snowflake",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_with_coordinator_completion",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_used_to_fill_empty_card",
+      "verification": "Координатор добавил описание по официальному источнику: карточка была пустой несмотря на вердикт confirmed.",
+      "evidence": [
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/intro-key-concepts",
+          "quote": "Snowflake separates storage and compute",
+          "supports": "Управляемое аналитическое хранилище с раздельными вычислительными ресурсами и хранением."
+        }
+      ],
+      "additional_evidence": {
+        "url": "https://docs.snowflake.com/en/user-guide/intro-key-concepts"
+      }
+    },
+    {
+      "id": "software-ag",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.softwareag.com/en_corporate/platform/adabas-natural/cloud-transformation.html",
+          "quote": "Adabas & Natural Community Edition for Docker",
+          "supports": "В рубрике Database запись обозначает Adabas. Превосходство по скорости и потреблению ресурсов из источника не следует."
+        }
+      ]
+    },
+    {
+      "id": "spicedb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/authzed/spicedb",
+          "quote": "write relationships that represent the permissions in your application.",
+          "supports": "В Database хранит связи авторизации, в управлении безопасностью вычисляет решения о доступе, включая доступ к компонентам ИИ-систем."
+        }
+      ]
+    },
+    {
+      "id": "starrocks",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/StarRocks/starrocks",
+          "quote": "ad-hoc analytics both on and off the data lakehouse.",
+          "supports": "Аналитические запросы и агрегации, включая запросы к внешним таблицам."
+        }
+      ]
+    },
+    {
+      "id": "stolon",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/sorintlab/stolon",
+          "quote": "a cloud native PostgreSQL manager for PostgreSQL high availability.",
+          "supports": "Управляет доступностью экземпляров PostgreSQL."
+        }
+      ]
+    },
+    {
+      "id": "supabase",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/supabase/supabase",
+          "quote": "Supabase gives you a dedicated Postgres database",
+          "supports": "В рубрике Database основной слой хранения — PostgreSQL."
+        }
+      ]
+    },
+    {
+      "id": "tarantool",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/tarantool/tarantool",
+          "quote": "an in-memory computing platform consisting of a database and an application server.",
+          "supports": "Хранит данные приложения и позволяет выполнять прикладной код рядом с ними."
+        }
+      ]
+    },
+    {
+      "id": "tdengine",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/taosdata/TDengine",
+          "quote": "time-series database designed for Industrial IoT",
+          "supports": "Хранит и анализирует временные ряды."
+        }
+      ]
+    },
+    {
+      "id": "tidb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/pingcap/tidb",
+          "quote": "a row-based storage engine, and TiFlash, a columnar storage engine.",
+          "supports": "Прикладная база для транзакционной и аналитической обработки."
+        }
+      ]
+    },
+    {
+      "id": "tikv",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/tikv/tikv",
+          "quote": "TiKV is an open-source, distributed, and transactional key-value database.",
+          "supports": "Транзакционное распределённое хранилище, в том числе для TiDB."
+        }
+      ]
+    },
+    {
+      "id": "timescale",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/timescale/timescaledb",
+          "quote": "packaged as a Postgres extension",
+          "supports": "Расширяет PostgreSQL для работы с временными рядами."
+        }
+      ]
+    },
+    {
+      "id": "uqbar",
+      "reviewer_verdict": "uncertain",
+      "decision": "accepted_after_coordinator_source_check",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "additional_official_source_check",
+      "verification": "Повторная проверка официального источника сняла неопределённость в основном назначении; спорные свойства и статус продукта не утверждаются.",
+      "evidence": [],
+      "additional_evidence": {
+        "url": "https://mogdb.io/en/uqbar/"
+      }
+    },
+    {
+      "id": "vald",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/vdaas/vald",
+          "quote": "approximate nearest neighbor (ANN) dense vector search engine.",
+          "supports": "Индексирование и поиск по близости векторов."
+        }
+      ]
+    },
+    {
+      "id": "valkey",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/valkey-io/valkey",
+          "quote": "data structure server that primarily serves key/value workloads.",
+          "supports": "В Database хранит прикладные структуры. В Data Architecture может служить быстрым слоем доступа к промежуточным данным."
+        }
+      ]
+    },
+    {
+      "id": "vertica",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.vertica.com/",
+          "quote": "massively parallel processing engine and optimized columnar storage",
+          "supports": "Аналитическое хранилище. Текущая официальная страница использует название Rocket Vertica."
+        }
+      ]
+    },
+    {
+      "id": "vitess",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/vitessio/vitess",
+          "quote": "a database clustering system for horizontal scaling of MySQL.",
+          "supports": "Масштабирует прикладное хранилище MySQL."
+        }
+      ]
+    },
+    {
+      "id": "voltdb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://www.voltactivedata.com/blog/2022/02/we-are-volt-active-data/",
+          "quote": "Volt has evolved from an open-source in-memory database",
+          "supports": "Транзакционная обработка оперативных данных. Название карточки историческое."
+        }
+      ]
+    },
+    {
+      "id": "weaviate",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/weaviate/weaviate",
+          "quote": "stores both objects and vectors, allowing for the combination of vector search with structured filtering",
+          "supports": "В Database хранит объекты и векторы. В Vector Database выдаёт близкие векторы с фильтрацией по полям объектов."
+        }
+      ]
+    },
+    {
+      "id": "xtdb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/xtdb/xtdb",
+          "quote": "all data is accurately versioned as updates are made",
+          "supports": "Хранение исторических версий прикладных данных и запросы к ним."
+        }
+      ]
+    },
+    {
+      "id": "ydb",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/ydb-platform/ydb",
+          "quote": "Distributed SQL Database that combines high availability and scalability with strict consistency and ACID transactions.",
+          "supports": "Распределённое транзакционное хранение и SQL-запросы."
+        }
+      ]
+    },
+    {
+      "id": "yellowbrick",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.yellowbrick.com/",
+          "quote": "powered by Kubernetes cloud-native architecture.",
+          "supports": "Хранение и анализ больших наборов данных."
+        }
+      ]
+    },
+    {
+      "id": "yugabytedb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/YugaByte/yugabyte-db",
+          "quote": "YugabyteDB's distributed storage architecture",
+          "supports": "Распределённое транзакционное хранение прикладных данных."
+        }
+      ]
+    },
+    {
+      "id": "amazon-kinesis",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/streams/latest/dev/introduction.html",
+          "quote": "collect and process large",
+          "supports": "Передаёт поток событий между источниками и приложениями обработки."
+        }
+      ]
+    },
+    {
+      "id": "apache-nifi",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/nifi",
+          "quote": "system to process and distribute data.",
+          "supports": "Передача и преобразование данных между системами."
+        }
+      ]
+    },
+    {
+      "id": "apache-rocketmq",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/rocketmq",
+          "quote": "a distributed messaging and streaming platform",
+          "supports": "Асинхронно доставляет сообщения между производителями и потребителями."
+        }
+      ]
+    },
+    {
+      "id": "apache-spark",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/spark",
+          "quote": "Structured Streaming for stream processing",
+          "supports": "В потоковой рубрике обрабатывает события через Structured Streaming. В архитектуре данных выполняет аналитические и пакетные вычисления."
+        }
+      ]
+    },
+    {
+      "id": "apache-storm",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://storm.apache.org/",
+          "quote": "distributed realtime computation system.",
+          "supports": "Вычислительный слой для непрерывных потоков."
+        }
+      ]
+    },
+    {
+      "id": "apache-streampipes",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://streampipes.apache.org/",
+          "quote": "Subscribe to the topics your broker already carries, turn raw payloads into typed streams",
+          "supports": "Преобразует и анализирует потоки данных промышленного оборудования."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-044",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "wasm2c",
+    "wit-bindgen",
+    "witc",
+    "container2wasm",
+    "cri-o-wasm",
+    "crun",
+    "docker-wasm",
+    "kuasar-wasm",
+    "kubeedge-wasm",
+    "kwasm",
+    "meshery-wasm",
+    "podman-wasm",
+    "runwasi",
+    "spinkube",
+    "superedge-wasm",
+    "youki-wasm",
+    "azure-kubernetes-service-aks-wasm",
+    "cloudflare-workers-wasm",
+    "cosmonic",
+    "cosmonic-wasm",
+    "fastly-compute-edge",
+    "fermyon-cloud",
+    "flows-network",
+    "golem-cloud-wasm",
+    "taikun-cloudworks-wasm",
+    "taubyte",
+    "wasmer-edge",
+    "casper",
+    "cosmwasm",
+    "dfinity"
+  ],
+  "cards": [
+    {
+      "id": "wasm2c",
+      "source_name": "wasm2c",
+      "current": {
+        "display_name": "wasm2c",
+        "homepage_url": "https://github.com/WebAssembly/wabt/tree/main/wasm2c",
+        "type": "транспилятор WebAssembly в C",
+        "summary_ru": "wasm2c преобразует WebAssembly-модуль в переносимый C-код, который затем компилируется обычной инструментальной цепочкой. Это помогает выполнять Wasm-логику в средах без готового WebAssembly runtime и исследовать устройство модуля.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/WebAssembly/wabt/tree/main/wasm2c",
+        "repository_url": "https://github.com/WebAssembly/wabt",
+        "cncf_status": null,
+        "original_text": "The WebAssembly Binary Toolkit.",
+        "fact_source": "https://github.com/WebAssembly/wabt/tree/main/wasm2c",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "wasm2c",
+            "homepage_url": "https://github.com/WebAssembly/wabt/tree/main/wasm2c",
+            "repository_url": "https://github.com/WebAssembly/wabt"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wit-bindgen",
+      "source_name": "Wit-bindgen",
+      "current": {
+        "display_name": "Wit-bindgen",
+        "homepage_url": "https://github.com/bytecodealliance/wit-bindgen",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Генератор привязки языка для типов интерфейса WebAssembly.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/bytecodealliance/wit-bindgen",
+        "repository_url": "https://github.com/bytecodealliance/wit-bindgen",
+        "cncf_status": null,
+        "original_text": "A language binding generator for WebAssembly interface types",
+        "fact_source": "https://github.com/bytecodealliance/wit-bindgen",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Wit-bindgen",
+            "homepage_url": "https://github.com/bytecodealliance/wit-bindgen",
+            "repository_url": "https://github.com/bytecodealliance/wit-bindgen"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "witc",
+      "source_name": "Witc",
+      "current": {
+        "display_name": "Witc",
+        "homepage_url": "https://github.com/second-state/witc",
+        "type": "инструмент разработки и сопровождения WebAssembly",
+        "summary_ru": "Дополнение к типам интерфейса Wasm и компилятор Wasmedge",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/second-state/witc",
+        "repository_url": "https://github.com/second-state/witc",
+        "cncf_status": null,
+        "original_text": "wasm-interface-types supplement & compiler of wasmedge",
+        "fact_source": "https://github.com/second-state/witc",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Witc",
+            "homepage_url": "https://github.com/second-state/witc",
+            "repository_url": "https://github.com/second-state/witc"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "tooling",
+          "category": "Wasm",
+          "subcategory": "Tooling",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "container2wasm",
+      "source_name": "container2wasm",
+      "current": {
+        "display_name": "container2wasm",
+        "homepage_url": "https://github.com/container2wasm/container2wasm",
+        "type": "инструмент оркестрации WebAssembly-нагрузок",
+        "summary_ru": "Инструмент для запуска контейнеров в средах с поддержкой Wasm.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/container2wasm/container2wasm",
+        "repository_url": "https://github.com/container2wasm/container2wasm",
+        "cncf_status": "sandbox",
+        "original_text": "A tool to run containers on Wasm-enabled environments.",
+        "fact_source": "https://github.com/container2wasm/container2wasm",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "container2wasm",
+            "homepage_url": "https://github.com/container2wasm/container2wasm",
+            "repository_url": "https://github.com/container2wasm/container2wasm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cri-o-wasm",
+      "source_name": "cri-o (Wasm)",
+      "current": {
+        "display_name": "cri-o (Wasm)",
+        "homepage_url": "https://cri-o.io/",
+        "type": "инструмент оркестрации WebAssembly-нагрузок",
+        "summary_ru": "Облегченная среда выполнения контейнеров для Kubernetes",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cri-o.io/",
+        "repository_url": "https://github.com/cri-o/cri-o",
+        "cncf_status": null,
+        "original_text": "Lightweight Container Runtime for Kubernetes",
+        "fact_source": "https://cri-o.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "cri-o (Wasm)",
+            "homepage_url": "https://cri-o.io/",
+            "repository_url": "https://github.com/cri-o/cri-o"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "crun",
+      "source_name": "crun",
+      "current": {
+        "display_name": "crun",
+        "homepage_url": "https://github.com/containers/crun",
+        "type": "инструмент оркестрации WebAssembly-нагрузок",
+        "summary_ru": "Быстрая и легкая полнофункциональная среда выполнения OCI и библиотека C для запуска контейнеров.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/containers/crun",
+        "repository_url": "https://github.com/containers/crun",
+        "cncf_status": null,
+        "original_text": "A fast and lightweight fully featured OCI runtime and C library for running containers",
+        "fact_source": "https://github.com/containers/crun",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "crun",
+            "homepage_url": "https://github.com/containers/crun",
+            "repository_url": "https://github.com/containers/crun"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "docker-wasm",
+      "source_name": "Docker (Wasm)",
+      "current": {
+        "display_name": "Docker (Wasm)",
+        "homepage_url": "https://www.docker.com",
+        "type": "инструмент оркестрации WebAssembly-нагрузок",
+        "summary_ru": "Безопасно запускайте агенты и контейнеры ИИ где угодно. Docker предоставляет разработчикам надежные песочницы, средства управления и безопасную цепочку поставок современного программного обеспечения.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.docker.com",
+        "repository_url": "https://github.com/docker/compose",
+        "cncf_status": null,
+        "original_text": "Run AI agents and containers safely, anywhere. Docker gives builders trusted sandboxes, governance, and a secure supply chain for modern software.",
+        "fact_source": "https://www.docker.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Docker (Wasm)",
+            "homepage_url": "https://www.docker.com",
+            "repository_url": "https://github.com/docker/compose"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kuasar-wasm",
+      "source_name": "Kuasar (Wasm)",
+      "current": {
+        "display_name": "Kuasar (Wasm)",
+        "homepage_url": "https://kuasar.io/",
+        "type": "запуск WebAssembly-нагрузок через Kuasar",
+        "summary_ru": "В сочетании с WebAssembly Kuasar позволяет запускать Wasm-модули как изолированные рабочие нагрузки рядом с контейнерами. Интеграция с containerd и Kubernetes сохраняет знакомую модель образов и управления жизненным циклом.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://kuasar.io/",
+        "repository_url": "https://github.com/kuasar-io/kuasar",
+        "cncf_status": null,
+        "original_text": "A multi-sandbox container runtime that provides cloud-native, all-scenario multiple sandbox container solutions.",
+        "fact_source": "https://github.com/kuasar-io/kuasar",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kuasar (Wasm)",
+            "homepage_url": "https://kuasar.io/",
+            "repository_url": "https://github.com/kuasar-io/kuasar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kubeedge-wasm",
+      "source_name": "KubeEdge (Wasm)",
+      "current": {
+        "display_name": "KubeEdge (Wasm)",
+        "homepage_url": "https://kubeedge.io/en/",
+        "type": "инструмент оркестрации WebAssembly-нагрузок",
+        "summary_ru": "Kubernetes Native Edge Computing Framework (проект под эгидой CNCF)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kubeedge.io/en/",
+        "repository_url": "https://github.com/kubeedge/kubeedge",
+        "cncf_status": null,
+        "original_text": "Kubernetes Native Edge Computing Framework (project under CNCF)",
+        "fact_source": "https://github.com/kubeedge/kubeedge",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "KubeEdge (Wasm)",
+            "homepage_url": "https://kubeedge.io/en/",
+            "repository_url": "https://github.com/kubeedge/kubeedge"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kwasm",
+      "source_name": "Kwasm",
+      "current": {
+        "display_name": "Kwasm",
+        "homepage_url": "https://kwasm.sh/",
+        "type": "инструмент оркестрации WebAssembly-нагрузок",
+        "summary_ru": "Эти операторы Kubernetes устанавливают поддержку WebAssembly на ваши узлы Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kwasm.sh/",
+        "repository_url": "https://github.com/KWasm/kwasm-operator",
+        "cncf_status": null,
+        "original_text": "This Kubernetes Operators installs WebAssembly support on your Kubernetes Nodes",
+        "fact_source": "https://github.com/KWasm/kwasm-operator",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kwasm",
+            "homepage_url": "https://kwasm.sh/",
+            "repository_url": "https://github.com/KWasm/kwasm-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "meshery-wasm",
+      "source_name": "Meshery (Wasm)",
+      "current": {
+        "display_name": "Meshery (Wasm)",
+        "homepage_url": "https://meshery.io",
+        "type": "инструмент оркестрации WebAssembly-нагрузок",
+        "summary_ru": "Meshery превращает вашу инфраструктуру в общую модель с учетом взаимосвязей, поэтому каждое изменение, написанное инженером или предложенное ИИ, становится видимым, проверенным и доступным для просмотра еще до того, как оно достигнет рабочей среды.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://meshery.io",
+        "repository_url": "https://github.com/meshery/meshery",
+        "cncf_status": null,
+        "original_text": "Meshery turns your infrastructure into a shared, relationship-aware model, so every change, whether written by an engineer or suggested by an AI, is visible, validated, and reviewable before it reaches production.",
+        "fact_source": "https://meshery.io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Meshery (Wasm)",
+            "homepage_url": "https://meshery.io",
+            "repository_url": "https://github.com/meshery/meshery"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "podman-wasm",
+      "source_name": "podman (Wasm)",
+      "current": {
+        "display_name": "podman (Wasm)",
+        "homepage_url": "https://podman.io/",
+        "type": "запуск WebAssembly через инструментарий Podman",
+        "summary_ru": "Интеграция Podman с WebAssembly позволяет упаковывать и запускать Wasm-нагрузки через знакомый контейнерный инструментарий. Совместимые runtime-компоненты исполняют модуль, а Podman сохраняет единый интерфейс управления образами и процессами.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://podman.io/",
+        "repository_url": "https://github.com/containers/podman",
+        "cncf_status": null,
+        "original_text": "Podman: A tool for managing OCI containers and pods.",
+        "fact_source": "https://github.com/podman-container-tools/podman",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "podman (Wasm)",
+            "homepage_url": "https://podman.io/",
+            "repository_url": "https://github.com/containers/podman"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "runwasi",
+      "source_name": "runwasi",
+      "current": {
+        "display_name": "runwasi",
+        "homepage_url": "https://github.com/containerd/runwasi",
+        "type": "инструмент оркестрации WebAssembly-нагрузок",
+        "summary_ru": "Облегчает запуск рабочих нагрузок Wasm/WASI, управляемых контейнером.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/containerd/runwasi",
+        "repository_url": "https://github.com/containerd/runwasi",
+        "cncf_status": null,
+        "original_text": "Facilitates running Wasm / WASI workloads managed by containerd",
+        "fact_source": "https://github.com/containerd/runwasi",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "runwasi",
+            "homepage_url": "https://github.com/containerd/runwasi",
+            "repository_url": "https://github.com/containerd/runwasi"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spinkube",
+      "source_name": "SpinKube",
+      "current": {
+        "display_name": "SpinKube",
+        "homepage_url": "https://www.spinkube.dev/",
+        "type": "инструмент оркестрации WebAssembly-нагрузок",
+        "summary_ru": "Платформа с открытым исходным кодом для эффективного запуска (безконтейнерных) приложений WebAssembly (Wasm) на основе Spin в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.spinkube.dev/",
+        "repository_url": "https://github.com/spinframework/spin-operator",
+        "cncf_status": "sandbox",
+        "original_text": "Open source platform for efficiently running (containerless) Spin-based WebAssembly (Wasm) applications on Kubernetes.",
+        "fact_source": "https://www.spinkube.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SpinKube",
+            "homepage_url": "https://www.spinkube.dev/",
+            "repository_url": "https://github.com/spinframework/spin-operator"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "superedge-wasm",
+      "source_name": "SuperEdge (Wasm)",
+      "current": {
+        "display_name": "SuperEdge (Wasm)",
+        "homepage_url": "https://superedge.io/",
+        "type": "инструмент оркестрации WebAssembly-нагрузок",
+        "summary_ru": "Edge-родная система управления контейнерами",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://superedge.io/",
+        "repository_url": "https://github.com/superedge/superedge",
+        "cncf_status": null,
+        "original_text": "Edge-native container management system",
+        "fact_source": "https://superedge.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SuperEdge (Wasm)",
+            "homepage_url": "https://superedge.io/",
+            "repository_url": "https://github.com/superedge/superedge"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "youki-wasm",
+      "source_name": "youki (wasm)",
+      "current": {
+        "display_name": "youki (wasm)",
+        "homepage_url": "https://github.com/youki-dev/youki",
+        "type": "OCI-runtime для WebAssembly-нагрузок",
+        "summary_ru": "В Wasm-сценарии youki используется как низкоуровневый OCI-runtime для запуска WebAssembly-модулей через совместимые компоненты. Это позволяет контейнерной платформе обращаться к Wasm-нагрузке через знакомую спецификацию OCI.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://github.com/youki-dev/youki",
+        "repository_url": "https://github.com/youki-dev/youki",
+        "cncf_status": null,
+        "original_text": "A container runtime written in Rust.",
+        "fact_source": "https://github.com/youki-dev/youki",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "youki (wasm)",
+            "homepage_url": "https://github.com/youki-dev/youki",
+            "repository_url": "https://github.com/youki-dev/youki"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "orchestration-management",
+          "category": "Wasm",
+          "subcategory": "Orchestration & Management",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "azure-kubernetes-service-aks-wasm",
+      "source_name": "Azure Kubernetes Service (AKS) (Wasm)",
+      "current": {
+        "display_name": "Azure Kubernetes Service (AKS) (Wasm)",
+        "homepage_url": "https://learn.microsoft.com/en-us/azure/aks/use-wasi-node-pools",
+        "type": "размещённая платформа WebAssembly",
+        "summary_ru": "Узнайте, как создать пул узлов системного интерфейса WebAssembly (WASI) в службе Azure Kubernetes (AKS) для запуска рабочей нагрузки WebAssembly (Wasm) в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://learn.microsoft.com/en-us/azure/aks/use-wasi-node-pools",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Learn how to create a WebAssembly System Interface (WASI) node pool in Azure Kubernetes Service (AKS) to run your WebAssembly (Wasm) workload on Kubernetes.",
+        "fact_source": "https://learn.microsoft.com/en-us/previous-versions/azure/aks/use-wasi-node-pools",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Azure Kubernetes Service (AKS) (Wasm)",
+            "homepage_url": "https://learn.microsoft.com/en-us/azure/aks/use-wasi-node-pools",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cloudflare-workers-wasm",
+      "source_name": "Cloudflare Workers (Wasm)",
+      "current": {
+        "display_name": "Cloudflare Workers (Wasm)",
+        "homepage_url": "https://workers.cloudflare.com/",
+        "type": "размещённая платформа WebAssembly",
+        "summary_ru": "Развертывайте бессерверные функции по всему миру за считанные секунды. Никаких холодных запусков, более 330 городов, бесконечный параллелизм и оплата только за процессорное время. Поддержка JavaScript, TypeScript, Python и Rust.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://workers.cloudflare.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Deploy serverless functions globally in seconds. No cold starts, 330+ cities, infinite concurrency, and pay only for CPU time. Support for JavaScript, TypeScript, Python, and Rust.",
+        "fact_source": "https://www.cloudflare.com/products/workers/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cloudflare Workers (Wasm)",
+            "homepage_url": "https://workers.cloudflare.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cosmonic",
+      "source_name": "Cosmonic",
+      "current": {
+        "display_name": "Cosmonic",
+        "homepage_url": "https://cosmonic.com/",
+        "type": "платформа изолированного запуска ИИ-агентов и инструментов",
+        "summary_ru": "Cosmonic запускает агенты и их инструменты в отдельных изолированных средах с запретом действий по умолчанию. Платформа помогает явно ограничивать разрешённые вызовы и направлять обращения к моделям через контролируемый шлюз.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://cosmonic.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Run every AI agent and tool in its own Cosmonic sandbox: deny-by-default, only the calls you grant, any model through a gateway. Free on macOS, Windows, Linux.",
+        "fact_source": "https://cosmonic.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cosmonic",
+            "homepage_url": "https://cosmonic.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cosmonic-wasm",
+      "source_name": "Cosmonic (Wasm)",
+      "current": {
+        "display_name": "Cosmonic (Wasm)",
+        "homepage_url": "https://cosmonic.com/",
+        "type": "платформа WebAssembly-компонентов и размещённых приложений",
+        "summary_ru": "Cosmonic использует модель компонентов WebAssembly для переносимого развёртывания прикладных возможностей. В Wasm-разделе карточка обозначает применение этой платформы к изоляции, связыванию и выполнению компонентов независимо от конкретного хоста.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://cosmonic.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Run every AI agent and tool in its own Cosmonic sandbox: deny-by-default, only the calls you grant, any model through a gateway. Free on macOS, Windows, Linux.",
+        "fact_source": "https://cosmonic.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cosmonic (Wasm)",
+            "homepage_url": "https://cosmonic.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "fastly-compute-edge",
+      "source_name": "Fastly Compute@Edge",
+      "current": {
+        "display_name": "Fastly Compute@Edge",
+        "homepage_url": "https://www.fastly.com/products/edge-compute",
+        "type": "edge-платформа выполнения WebAssembly",
+        "summary_ru": "Fastly Compute@Edge запускает пользовательский код близко к точкам обработки сетевых запросов. WebAssembly обеспечивает изолированное и быстро стартующее выполнение функций для маршрутизации, персонализации и обработки данных на edge.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.fastly.com/products/edge-compute",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.fastly.com/products/edge-compute",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Fastly Compute@Edge",
+            "homepage_url": "https://www.fastly.com/products/edge-compute",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "fermyon-cloud",
+      "source_name": "Fermyon Cloud",
+      "current": {
+        "display_name": "Fermyon Cloud",
+        "homepage_url": "https://www.fermyon.com/cloud",
+        "type": "размещённая платформа WebAssembly",
+        "summary_ru": "Развертывание и управление собственными облачными приложениями WebAssembly",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.fermyon.com/cloud",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Deploy & manage cloud native WebAssembly apps",
+        "fact_source": "https://www.fermyon.com/cloud",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Fermyon Cloud",
+            "homepage_url": "https://www.fermyon.com/cloud",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flows-network",
+      "source_name": "flows.network",
+      "current": {
+        "display_name": "flows.network",
+        "homepage_url": "https://flows.network/",
+        "type": "размещённая платформа событийных WebAssembly-функций",
+        "summary_ru": "flows.network связывает внешние события и сервисы с функциями, выполняемыми в среде WebAssembly. Платформа используется для автоматизации интеграций и рабочих процессов без самостоятельного управления серверами.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://flows.network/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://flows.network/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "flows.network",
+            "homepage_url": "https://flows.network/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "golem-cloud-wasm",
+      "source_name": "Golem Cloud (Wasm)",
+      "current": {
+        "display_name": "Golem Cloud (Wasm)",
+        "homepage_url": "https://www.golem.cloud/",
+        "type": "размещённая платформа устойчивого выполнения WebAssembly",
+        "summary_ru": "Golem Cloud выполняет компоненты WebAssembly как долговременные рабочие сущности с сохранением состояния. Платформа берёт на себя восстановление и управление выполнением, позволяя описывать распределённую логику без отдельной сборки всей инфраструктуры отказоустойчивости.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.golem.cloud/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.golem.cloud/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Golem Cloud (Wasm)",
+            "homepage_url": "https://www.golem.cloud/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "taikun-cloudworks-wasm",
+      "source_name": "Taikun CloudWorks (Wasm)",
+      "current": {
+        "display_name": "Taikun CloudWorks (Wasm)",
+        "homepage_url": "https://taikun.cloud",
+        "type": "размещённая платформа WebAssembly",
+        "summary_ru": "Taikun — это платформа оркестрации управления гибридным облаком.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://taikun.cloud",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Taikun is a hybrid cloud management orchestration platform.",
+        "fact_source": "https://taikun.cloud",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Taikun CloudWorks (Wasm)",
+            "homepage_url": "https://taikun.cloud",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "taubyte",
+      "source_name": "Taubyte",
+      "current": {
+        "display_name": "Taubyte",
+        "homepage_url": "https://taubyte.com/",
+        "type": "размещённая платформа WebAssembly",
+        "summary_ru": "Taubite — это полнофункциональное рабочее пространство для разработчиков и агентов кодирования, позволяющее перемещать программное обеспечение от локального создания к производству в инфраструктуре, которую вы контролируете.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://taubyte.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Taubyte is a fullstack workspace for developers and coding agents, moving software from local creation to production on infrastructure you control.",
+        "fact_source": "https://taubyte.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Taubyte",
+            "homepage_url": "https://taubyte.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasmer-edge",
+      "source_name": "Wasmer Edge",
+      "current": {
+        "display_name": "Wasmer Edge",
+        "homepage_url": "https://wasmer.io/products/edge",
+        "type": "размещённая платформа WebAssembly",
+        "summary_ru": "Wasmer Edge предоставляет бессерверную среду выполнения, которая позволяет легко создавать и масштабировать приложения на периферии.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wasmer.io/products/edge",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Wasmer Edge provides a serverless execution environment that allows you to create and scale your application at ease on the edge",
+        "fact_source": "https://wasmer.io/products/edge",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Wasmer Edge",
+            "homepage_url": "https://wasmer.io/products/edge",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "hosted-platforms",
+          "category": "Wasm",
+          "subcategory": "Hosted Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "casper",
+      "source_name": "Casper",
+      "current": {
+        "display_name": "Casper",
+        "homepage_url": "https://casper.network/",
+        "type": "децентрализованная платформа на основе WebAssembly",
+        "summary_ru": "Используйте блокчейн, предназначенный для учреждений, пользователей и агентов ИИ.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://casper.network/",
+        "repository_url": "https://github.com/casper-network/casper-node",
+        "cncf_status": null,
+        "original_text": "Build on the blockchain designed for institutions, users, and AI agents.",
+        "fact_source": "https://www.casper.network/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Casper",
+            "homepage_url": "https://casper.network/",
+            "repository_url": "https://github.com/casper-network/casper-node"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "category": "Wasm",
+          "subcategory": "Decentralized Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cosmwasm",
+      "source_name": "CosmWasm",
+      "current": {
+        "display_name": "CosmWasm",
+        "homepage_url": "https://cosmwasm.com/",
+        "type": "децентрализованная платформа на основе WebAssembly",
+        "summary_ru": "CosmWasm — это платформа смарт-контрактов, ориентированная на безопасность, производительность и совместимость. Единственная платформа смарт-контрактов для публичных блокчейнов, получившая широкое распространение за пределами мира EVM.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cosmwasm.com/",
+        "repository_url": "https://github.com/CosmWasm/cosmwasm",
+        "cncf_status": null,
+        "original_text": "CosmWasm is a smart contract platform focusing on security, performance, and interoperability. The only smart contract platform for public blockchains with heavy adoption outside of the EVM world.",
+        "fact_source": "https://cosmwasm.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "CosmWasm",
+            "homepage_url": "https://cosmwasm.com/",
+            "repository_url": "https://github.com/CosmWasm/cosmwasm"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "category": "Wasm",
+          "subcategory": "Decentralized Platforms",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "dfinity",
+      "source_name": "Dfinity",
+      "current": {
+        "display_name": "Dfinity",
+        "homepage_url": "https://dfinity.org/",
+        "type": "децентрализованная платформа на основе WebAssembly",
+        "summary_ru": "Источник блокчейна Интернет-компьютера: программное обеспечение клиента/реплики, запускаемое узлами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://dfinity.org/",
+        "repository_url": "https://github.com/dfinity/ic",
+        "cncf_status": null,
+        "original_text": "Internet Computer blockchain source: the client/replica software run by nodes",
+        "fact_source": "https://github.com/dfinity/ic",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Dfinity",
+            "homepage_url": "https://dfinity.org/",
+            "repository_url": "https://github.com/dfinity/ic"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "wasm",
+          "subcategory_id": "decentralized-platforms",
+          "category": "Wasm",
+          "subcategory": "Decentralized Platforms",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

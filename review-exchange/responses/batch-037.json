@@ -1,0 +1,761 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-037",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T14:37:49.835888+00:00",
+  "completed_at": "2026-12-04T14:40:10.299146+00:00",
+  "results": [
+    {
+      "id": "dynatrace",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости",
+      "proposed_summary_ru": "Dynatrace собирает метрики, журналы, трассировки и события приложений и инфраструктуры. Платформа сопоставляет сигналы для диагностики и поддерживает автоматизацию эксплуатационных действий.",
+      "evidence": [
+        {
+          "url": "https://docs.dynatrace.com/docs/discover-dynatrace/what-is-dynatrace",
+          "quote": "the Dynatrace platform correlates logs with metrics, traces, and events",
+          "supports": "Документация подтверждает виды телеметрии и слои анализа и автоматизации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает виды телеметрии и слои анализа и автоматизации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "easeagent",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "агент инструментирования Java",
+      "proposed_summary_ru": "EaseAgent подключается к Java-приложениям и собирает метрики и трассировки. Он интегрируется с Prometheus и Zipkin и допускает расширение через плагины.",
+      "evidence": [
+        {
+          "url": "https://github.com/megaease/easeagent",
+          "quote": "the `metric` data can be sent to `kafka` server and pull by `Prometheus` server.",
+          "supports": "README подтверждает направления передачи метрик и трассировок и описывает расширения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает направления передачи метрик и трассировок и описывает расширения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "edge-delta",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа конвейеров телеметрии",
+      "proposed_summary_ru": "Edge Delta собирает, обрабатывает и маршрутизирует телеметрию. Агенты могут преобразовывать данные на узлах и в кластерах Kubernetes перед отправкой в хранилища и системы наблюдаемости.",
+      "evidence": [
+        {
+          "url": "https://docs.edgedelta.com/edge-delta-architecture/",
+          "quote": "Edge Delta agents process telemetry at the source (on the node or within the cluster)",
+          "supports": "Архитектурная документация подтверждает обработку у источника. Утверждение об уникальности удалено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Архитектурная документация подтверждает обработку у источника. Утверждение об уникальности удалено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "elastic",
+      "verdict": "revise",
+      "proposed_display_name": "Elastic Observability",
+      "proposed_homepage_url": "https://www.elastic.co/observability",
+      "proposed_type": "платформа наблюдаемости",
+      "proposed_summary_ru": "Elastic Observability собирает и анализирует журналы, метрики и трассировки. Elasticsearch хранит телеметрию и выполняет поиск, а визуализации помогают диагностировать сбои.",
+      "evidence": [
+        {
+          "url": "https://www.elastic.co/observability",
+          "quote": "Elasticsearch stores logs, metrics, and traces",
+          "supports": "Страница Elastic определяет функцию Elasticsearch как хранилища телеметрии внутри решения наблюдаемости."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Страница Elastic определяет функцию Elasticsearch как хранилища телеметрии внутри решения наблюдаемости."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "elastic-apm",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система мониторинга производительности приложений",
+      "proposed_summary_ru": "Elastic APM измеряет производительность приложений и отслеживает запросы между сервисами. Он связывает распределённые трассировки с метриками и журналами для диагностики замедлений и ошибок.",
+      "evidence": [
+        {
+          "url": "https://github.com/elastic/apm-server",
+          "quote": "Track requests across your stack with lightweight, OpenTelemetry-based",
+          "supports": "Официальная страница подтверждает распределённую трассировку и контекстную связь с другими сигналами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает распределённую трассировку и контекстную связь с другими сигналами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "elastiflow",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система сбора и анализа сетевой телеметрии",
+      "proposed_summary_ru": "ElastiFlow собирает записи о сетевых потоках с маршрутизаторов и других устройств. Он принимает NetFlow, IPFIX и sFlow и помогает анализировать трафик и состояние сети.",
+      "evidence": [
+        {
+          "url": "https://www.elastiflow.com/blog/posts/automating-network-assurance-with-pliant-and-elastiflow",
+          "quote": "The ElastiFlow application receives flow data (IPFIX, netflow, or sflow) from network devices",
+          "supports": "Производитель подтверждает роль коллектора и форматы данных."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Производитель подтверждает роль коллектора и форматы данных."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "embrace",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "SDK наблюдаемости приложений Apple",
+      "proposed_summary_ru": "Embrace Apple SDK — библиотека Swift для сбора телеметрии мобильных и других приложений Apple. Она построена на OpenTelemetry и помогает сопоставлять клиентские данные с телеметрией серверных сервисов.",
+      "evidence": [
+        {
+          "url": "https://github.com/embrace-io/embrace-apple-sdk",
+          "quote": "to capture performance data for iOS/iPadOs/tvOS/visionOS/watchOS apps",
+          "supports": "README подтверждает тип SDK, платформы и связь с серверной наблюдаемостью."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает тип SDK, платформы и связь с серверной наблюдаемостью."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "epsagon",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости облачных приложений",
+      "proposed_summary_ru": "Epsagon разработала систему распределённой трассировки для контейнерных и бессерверных приложений. Cisco приобрела Epsagon в 2021 году для развития своих средств наблюдаемости.",
+      "evidence": [
+        {
+          "url": "https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/epsagon/index.html",
+          "quote": "Cisco has completed the Epsagon LTD. acquisition",
+          "supports": "Cisco подтверждает завершение сделки и специализацию наблюдаемости. Самостоятельная доступность отдельно не подтверждена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Cisco подтверждает завершение сделки и специализацию наблюдаемости. Самостоятельная доступность отдельно не подтверждена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "falcon",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система мониторинга инфраструктуры",
+      "proposed_summary_ru": "Open-Falcon — система мониторинга с открытым кодом. Она собирает и хранит показатели инфраструктуры и формирует оповещения. Для современных сред Kubernetes авторы репозитория предлагают Nightingale.",
+      "evidence": [
+        {
+          "url": "https://github.com/open-falcon/falcon-plus",
+          "quote": "An open-source and enterprise-level monitoring system.",
+          "supports": "Репозиторий подтверждает тип продукта и направление развития для Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает тип продукта и направление развития для Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "flowmill",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "технология сетевой наблюдаемости",
+      "proposed_summary_ru": "Flowmill использовал eBPF для анализа сетевого трафика распределённых приложений и построения карты связей между сервисами. После приобретения технологии Splunk применила её в своём eBPF-коллекторе.",
+      "evidence": [
+        {
+          "url": "https://embargo.splunk.com/en_us/blog/conf-splunklive/innovate-faster-and-deliver-better-user-experiences-with-new-enterprise-observability-capabilities.html",
+          "quote": "the technology acquired last year from Flowmill",
+          "supports": "Splunk подтверждает происхождение коллектора и построение карт зависимостей без изменений кода."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Splunk подтверждает происхождение коллектора и построение карт зависимостей без изменений кода."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "fluentd",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.fluentd.org/",
+          "quote": "an open source data collector for unified logging layer.",
+          "supports": "Официальный сайт подтверждает открытый коллектор и его роль в унифицированном сборе журналов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает открытый коллектор и его роль в унифицированном сборе журналов."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "foresight",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт RunForesight не дал доступного описания продукта. По запросу не найден официальный первоисточник, подтверждающий текущий сервис анализа CI и нестабильных тестов."
+        }
+      ],
+      "comment": "Сайт RunForesight не дал доступного описания продукта. По запросу не найден официальный первоисточник, подтверждающий текущий сервис анализа CI и нестабильных тестов."
+    },
+    {
+      "id": "gigapipe",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "хранилище телеметрии",
+      "proposed_summary_ru": "Gigapipe — хранилище журналов, метрик, трассировок и профилей на ClickHouse. Оно принимает телеметрию в нескольких форматах и предоставляет совместимые API для инструментов запросов и визуализации.",
+      "evidence": [
+        {
+          "url": "https://github.com/metrico/gigapipe",
+          "quote": "All-in-one, drop-in compatible with Loki, Prometheus, Tempo, Pyroscope",
+          "supports": "README подтверждает совместимость с Loki, Prometheus, Tempo и Pyroscope. Исправлено название Pyroscope и уточнена роль API."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает совместимость с Loki, Prometheus, Tempo и Pyroscope. Исправлено название Pyroscope и уточнена роль API."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gonzo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "терминальный анализатор журналов",
+      "proposed_summary_ru": "Gonzo — терминальный интерфейс для анализа журналов в реальном времени. Он фильтрует сообщения и отображает сводки и графики по потоку событий.",
+      "evidence": [
+        {
+          "url": "https://github.com/control-theory/gonzo",
+          "quote": "A powerful, real-time log analysis terminal UI inspired by k9s.",
+          "supports": "README подтверждает терминальный интерфейс и анализ живых журналов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает терминальный интерфейс и анализ живых журналов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "google-stackdriver",
+      "verdict": "revise",
+      "proposed_display_name": "Google Cloud Observability (ранее Stackdriver)",
+      "proposed_homepage_url": "https://docs.cloud.google.com/stackdriver/docs",
+      "proposed_type": "набор облачных сервисов наблюдаемости",
+      "proposed_summary_ru": "Google Cloud Observability продолжает набор инструментов, ранее известных как Stackdriver. Cloud Monitoring собирает метрики, Cloud Logging обрабатывает журналы, а Cloud Trace помогает анализировать распределённые запросы.",
+      "evidence": [
+        {
+          "url": "https://cloud.google.com/blog/products/management-tools/cloud-operations-grows-with-monitoring-logging-more",
+          "quote": "We’re now saying goodbye to the Stackdriver brand",
+          "supports": "Google официально сообщила об отказе от бренда Stackdriver. Действующая документация группирует сервисы под Google Cloud Observability."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Google официально сообщила об отказе от бренда Stackdriver. Действующая документация группирует сервисы под Google Cloud Observability."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "grafana",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент визуализации и оповещений",
+      "proposed_summary_ru": "Grafana запрашивает данные из подключённых источников и отображает их на панелях. Она помогает исследовать метрики и другую телеметрию и настраивать оповещения.",
+      "evidence": [
+        {
+          "url": "https://github.com/grafana/grafana",
+          "quote": "Grafana allows you to query, visualize, alert on and understand your metrics",
+          "supports": "README подтверждает визуализацию, запросы и оповещения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Панели и оповещения для телеметрии из подключённых источников."
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "observability",
+          "verdict": "revise",
+          "proposed_role_ru": "Grafana отображает телеметрию ИИ-сервисов на панелях из подключённых источников. Специализированные функции AI Observability относятся к отдельному предложению Grafana Cloud.",
+          "comment": "Документация Grafana Cloud описывает отдельные функции мониторинга ИИ. Репозиторий Grafana подтверждает общие возможности визуализации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "grafana-loki",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённое хранилище журналов",
+      "proposed_summary_ru": "Grafana Loki принимает и хранит потоки журналов. Он индексирует метки потоков и позволяет искать содержимое журналов через LogQL.",
+      "evidence": [
+        {
+          "url": "https://github.com/grafana/loki",
+          "quote": "indexes and groups log streams using the same labels",
+          "supports": "README подтверждает группировку и индексирование по меткам. Оценочные заявления исключены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает группировку и индексирование по меткам. Оценочные заявления исключены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "grafana-mimir",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "распределённое хранилище метрик",
+      "proposed_summary_ru": "Grafana Mimir обеспечивает долговременное хранение метрик Prometheus и выполнение запросов PromQL. Он масштабируется горизонтально и поддерживает изоляцию данных разных пользователей.",
+      "evidence": [
+        {
+          "url": "https://github.com/grafana/mimir",
+          "quote": "horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus.",
+          "supports": "README подтверждает масштабирование, многопользовательский режим и долговременное хранение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает масштабирование, многопользовательский режим и долговременное хранение."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "grafana-pyroscope",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "система непрерывного профилирования",
+      "proposed_summary_ru": "Grafana Pyroscope хранит и анализирует непрерывные профили приложений. Профили показывают, какие участки программы потребляют процессорное время и другие ресурсы.",
+      "evidence": [
+        {
+          "url": "https://grafana.com/oss/pyroscope",
+          "quote": "continuous profiling database",
+          "supports": "Официальная страница подтверждает хранилище профилей. Исправлено написание Pyroscope."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает хранилище профилей. Исправлено написание Pyroscope."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "grafana-tempo",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "хранилище распределённых трассировок",
+      "proposed_summary_ru": "Grafana Tempo принимает и хранит распределённые трассировки. Он поддерживает форматы Jaeger, Zipkin и OpenTelemetry, а для долговременного хранения использует объектное хранилище.",
+      "evidence": [
+        {
+          "url": "https://github.com/grafana/tempo",
+          "quote": "Tempo can ingest common open source tracing protocols, including Jaeger, Zipkin, and OpenTelemetry.",
+          "supports": "Сайт подтверждает тип серверной части, распространённые протоколы и объектное хранение."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает тип серверной части, распространённые протоколы и объектное хранение."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "graphite",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "хранилище и визуализатор метрик",
+      "proposed_summary_ru": "Graphite принимает числовые временные ряды от внешних источников, хранит их и строит графики по запросу. Carbon принимает данные, а Whisper хранит временные ряды.",
+      "evidence": [
+        {
+          "url": "https://graphiteapp.org/",
+          "quote": "Store numeric time-series data",
+          "supports": "Сайт подтверждает хранение и называет компоненты Carbon и Whisper."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает хранение и называет компоненты Carbon и Whisper."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "graylog",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления журналами",
+      "proposed_summary_ru": "Graylog централизованно собирает и индексирует журналы для поиска, анализа и оповещений. Исходный код серверной части доступен на условиях SSPL 1.0.",
+      "evidence": [
+        {
+          "url": "https://github.com/Graylog2/graylog2-server",
+          "quote": "Graylog is released under version 1 of the",
+          "supports": "В разделе лицензии репозитория прямо указана SSPL 1.0. Формулировка о бесплатности и открытости всей платформы слишком широкая."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В разделе лицензии репозитория прямо указана SSPL 1.0. Формулировка о бесплатности и открытости всей платформы слишком широкая."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "groundcover",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа наблюдаемости",
+      "proposed_summary_ru": "groundcover использует датчики eBPF для сбора телеметрии приложений и инфраструктуры. В варианте BYOC серверная часть данных работает в окружении заказчика и связывается с сервисом groundcover.",
+      "evidence": [
+        {
+          "url": "https://docs.groundcover.com/architecture/overview",
+          "quote": "groundcover's BYOC data backend and its connector to the groundcover cloud.",
+          "supports": "Документация различает датчик, серверную часть и соединение с облачной платформой. Обещание отсутствия эксплуатационных затрат исключено."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация различает датчик, серверную часть и соединение с облачной платформой. Обещание отсутствия эксплуатационных затрат исключено."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "guance-cloud",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачная платформа наблюдаемости",
+      "proposed_summary_ru": "Guance Cloud собирает телеметрию приложений и инфраструктуры. Метрики, журналы и трассировки можно исследовать в общем интерфейсе, в том числе для приложений в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://www.guance.com/en/product-dashboard",
+          "quote": "collects, stores, queries and visualises metrics, logs, traces",
+          "supports": "Официальная страница подтверждает виды данных, операции с ними и мониторинг Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает виды данных, операции с ними и мониторинг Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "harmonycloud",
+      "verdict": "revise",
+      "proposed_display_name": "Kindling (HarmonyCloud)",
+      "proposed_homepage_url": "https://github.com/KindlingProject/kindling",
+      "proposed_type": "инструмент наблюдаемости приложений Kubernetes",
+      "proposed_summary_ru": "Kindling использует eBPF, чтобы собирать данные о поведении приложений и сети в Kubernetes. Он помогает диагностировать проблемы от уровня ядра Linux до приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/harmonycloud/kindling",
+          "quote": "Kindling is an eBPF-based cloud native monitoring tool",
+          "supports": "Связанный репозиторий описывает продукт Kindling. HarmonyCloud — разработчик, фигурирующий в исходной карточке."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связанный репозиторий описывает продукт Kindling. HarmonyCloud — разработчик, фигурирующий в исходной карточке."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "headlamp",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kubernetes-sigs/headlamp/blob/main/docs/tutorials/plugin-development/getting-started/running-from-source/index.md",
+          "quote": "an open-source, extensible Kubernetes web UI.",
+          "supports": "README и документация подтверждают расширяемый интерфейс и несколько кластеров. В наблюдаемости Headlamp показывает объекты и состояние кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README и документация подтверждают расширяемый интерфейс и несколько кластеров. В наблюдаемости Headlamp показывает объекты и состояние кластера."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "helios",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа анализа телеметрии приложений",
+      "proposed_summary_ru": "Helios собирала телеметрию выполнения распределённых приложений и помогала исследовать связи между сервисами. В 2024 году Snyk приобрела Helios для анализа рисков приложений от облачной среды до кода.",
+      "evidence": [
+        {
+          "url": "https://snyk.io/news/snyk-acquires-runtime-data-pioneer-helios/",
+          "quote": "the acquisition of Helios, an industry pioneer capturing application runtime data",
+          "supports": "Snyk подтверждает происхождение технологии и сделку. Актуальность отдельного предложения Helios не установлена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Snyk подтверждает происхождение технологии и сделку. Актуальность отдельного предложения Helios не установлена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hertzbeat",
+      "verdict": "revise",
+      "proposed_display_name": "Apache HertzBeat",
+      "proposed_homepage_url": null,
+      "proposed_type": "система мониторинга",
+      "proposed_summary_ru": "Apache HertzBeat отслеживает доступность и показатели приложений, баз данных и инфраструктуры. Поддерживает настраиваемые проверки без установки агентов на целевые системы и оповещения о сбоях.",
+      "evidence": [
+        {
+          "url": "https://hertzbeat.apache.org/blog/2026/09/23/new-committer/",
+          "quote": "HertzBeat is a top-level project of the Apache Software Foundation.",
+          "supports": "Apache подтверждает выход из инкубатора. Страница продукта описывает безагентный мониторинг."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Apache подтверждает выход из инкубатора. Страница продукта описывает безагентный мониторинг."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "holmesgpt",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "агент диагностики инфраструктуры",
+      "proposed_summary_ru": "HolmesGPT исследует инциденты в облачной инфраструктуре и Kubernetes. Он сопоставляет оповещения, телеметрию и контекст из подключённых инструментов и предлагает объяснение и возможные действия.",
+      "evidence": [
+        {
+          "url": "https://github.com/HolmesGPT/holmesgpt",
+          "quote": "HolmesGPT runs in the background",
+          "supports": "Репозиторий описывает инициативное расследование и поддержку инструментов диагностики. Автоматическое исправление зависит от интеграций."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает инициативное расследование и поддержку инструментов диагностики. Автоматическое исправление зависит от интеграций."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "honeybadger",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.honeybadger.io/",
+          "quote": "Honeybadger filters out framework noise to show exactly where your code broke.",
+          "supports": "Сайт подтверждает отслеживание ошибок и диагностический контекст. В составе платформы также описаны проверки доступности и фоновых задач."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "observability",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает отслеживание ошибок и диагностический контекст. В составе платформы также описаны проверки доступности и фоновых задач."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

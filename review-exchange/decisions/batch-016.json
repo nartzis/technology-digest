@@ -1,0 +1,584 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-016",
+  "coordinator": "kimi-code-cli",
+  "decision": "accepted_with_deferred_cards",
+  "response": "responses/batch-016.json",
+  "reviewed_at": "2026-12-04T10:26:12.019438+00:00",
+  "scope": {
+    "cards": 30,
+    "placements": 30,
+    "revise": 22,
+    "confirmed": 5,
+    "uncertain": 3,
+    "deferred": 3,
+    "modified_proposals": 1
+  },
+  "note": "Полнота и схема проверены автоматически. Координатор прочитал предложения и проверил доказательства revise. Вердикты confirmed приняты по протоколу без повторной фактпроверки; пустые подтверждённые карточки дополнены по их официальным источникам. Неразрешённые карточки сохранены со статусом needs_review.",
+  "decisions": [
+    {
+      "id": "caddy",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://caddyserver.com/docs/quick-starts/reverse-proxy",
+          "quote": "a production-ready reverse proxy with or without HTTPS",
+          "supports": "Принимает запросы на границе приложения и передаёт их сервисам."
+        }
+      ]
+    },
+    {
+      "id": "citrix-adc-formerly-netscaler-adc",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "homepage_url",
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.netscaler.com/",
+          "quote": "Why NetScaler for application delivery?",
+          "supports": "Балансировка и проксирование входящего трафика. Текущий сайт использует имя NetScaler."
+        }
+      ]
+    },
+    {
+      "id": "contour",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://projectcontour.io/",
+          "quote": "providing the control plane for the Envoy edge and service proxy.",
+          "supports": "Контроллер настраивает прокси в тракте входящего трафика."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "reviewer_verdict": "revise",
+      "decision": "accepted_modified",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста. Убрана метаформулировка «В этом размещении»; предмет карточки назван прямо.",
+      "evidence": [
+        {
+          "url": "https://www.f5.com/products/big-ip-services",
+          "quote": "BIG-IP consolidates these critical L4–L7 services into a single, unified platform.",
+          "supports": "Уточнить продукт поставщика, соответствующий рубрике Service Proxy."
+        }
+      ]
+    },
+    {
+      "id": "haproxy",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.haproxy.org/",
+          "quote": "proxying for TCP and HTTP-based applications.",
+          "supports": "Проксирование и балансировка трафика приложений."
+        }
+      ]
+    },
+    {
+      "id": "inlets",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/inlets/inlets-pro",
+          "quote": "Secure HTTP and TCP tunnels",
+          "supports": "Проксирует трафик через границу сети."
+        }
+      ]
+    },
+    {
+      "id": "loxilb",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/loxilb-io/loxilb",
+          "quote": "eBPF based cloud-native load-balancer",
+          "supports": "Распределение входящего трафика между сервисными экземплярами."
+        }
+      ]
+    },
+    {
+      "id": "metallb",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/metallb/metallb",
+          "quote": "load-balancer implementation for bare metal",
+          "supports": "Предоставляет внешние адреса сервисам Kubernetes и объявляет маршруты к ним."
+        }
+      ]
+    },
+    {
+      "id": "mosn",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/mosn/mosn",
+          "quote": "The Cloud-Native Network Proxy Platform",
+          "supports": "Проксирует сетевой трафик между сервисами и на границе приложений."
+        }
+      ]
+    },
+    {
+      "id": "netflix-zuul",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/Netflix/zuul",
+          "quote": "a gateway service that provides dynamic routing",
+          "supports": "Маршрутизация входящих запросов и применение фильтров."
+        }
+      ]
+    },
+    {
+      "id": "nginx",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://nginx.org/en/",
+          "quote": "HTTP web server, reverse proxy, content cache, load balancer",
+          "supports": "Проксирует и балансирует запросы, может кэшировать ответы и завершать TLS."
+        }
+      ]
+    },
+    {
+      "id": "openresty",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://openresty.org/en/",
+          "quote": "integrates an enhanced Nginx core with LuaJIT",
+          "supports": "Программируемая обработка прикладного трафика."
+        }
+      ]
+    },
+    {
+      "id": "pipy",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/flomesh-io/pipy",
+          "quote": "fully programmable by using PipyJS",
+          "supports": "Программируемая маршрутизация и обработка трафика."
+        }
+      ]
+    },
+    {
+      "id": "praxis",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/praxis-proxy/praxis",
+          "quote": "AI features live in a separate repository:",
+          "supports": "Каркас построения прокси, используемых в тракте трафика."
+        }
+      ]
+    },
+    {
+      "id": "sangfor-cnad",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "sentinel",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://github.com/alibaba/Sentinel",
+          "quote": "flow control, traffic shaping, concurrency limiting, circuit breaking",
+          "supports": "В рубрике Service Proxy дополняет обработку запросов политиками устойчивости на уровне приложений."
+        }
+      ]
+    },
+    {
+      "id": "skipper",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://github.com/zalando/skipper",
+          "quote": "an HTTP router and reverse proxy for service composition.",
+          "supports": "Маршрутизирует HTTP-запросы к сервисам и поддерживает сценарий Kubernetes Ingress."
+        }
+      ]
+    },
+    {
+      "id": "snapt-nova",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "stunner",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/l7mp/stunner",
+          "quote": "A Kubernetes media gateway for WebRTC.",
+          "supports": "Проксирует медиатрафик к сервисам кластера."
+        }
+      ]
+    },
+    {
+      "id": "tengine",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/alibaba/tengine",
+          "quote": "A high-performance web server and reverse proxy",
+          "supports": "Проксирование и балансировка прикладных запросов."
+        }
+      ]
+    },
+    {
+      "id": "3scale",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/3scale/apicast",
+          "quote": "APIcast is an API gateway built on top of",
+          "supports": "Управляет API через шлюз APIcast на пути прикладных запросов."
+        }
+      ]
+    },
+    {
+      "id": "akana",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "manual_official_source_check",
+      "verification": "Официальный источник повторно проверен координатором; доступное содержимое подтверждает предложенное описание. Отсутствие автоматического совпадения связано с доступом, форматом страницы или изменением текста.",
+      "evidence": [
+        {
+          "url": "https://www.akana.com/",
+          "quote": "from security and authentication to automation and analytics.",
+          "supports": "Управление публикацией, доступом и телеметрией API."
+        }
+      ]
+    },
+    {
+      "id": "apioak",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/apioak/apioak",
+          "quote": "Full Lifecycle Management API Gateway.",
+          "supports": "Прокси на входе в API."
+        }
+      ]
+    },
+    {
+      "id": "apisix",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/apache/apisix",
+          "quote": "load balancing, dynamic upstream, canary release, circuit breaking, authentication, observability",
+          "supports": "Маршрутизация и применение правил к API-трафику."
+        }
+      ]
+    },
+    {
+      "id": "avap",
+      "reviewer_verdict": "uncertain",
+      "decision": "deferred_needs_review",
+      "applied_fields": [
+        "review_status"
+      ],
+      "evidence_check": "uncertain_reported_by_reviewer",
+      "verification": "Предложения uncertain не применены; прежние тип и описание сохранены без статуса проверенных.",
+      "evidence": []
+    },
+    {
+      "id": "azure-api-management",
+      "reviewer_verdict": "confirmed",
+      "decision": "accepted_existing",
+      "applied_fields": [
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "reviewer_evidence_not_rechecked",
+      "verification": "Вердикт confirmed принят по протоколу без повторной независимой фактпроверки.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/api-management/api-management-key-concepts",
+          "quote": "manage APIs hosted on-premises and across clouds from a single API Management service in Azure.",
+          "supports": "Управляемая плоскость управления API и развёртываемые шлюзы."
+        }
+      ]
+    },
+    {
+      "id": "easegress",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/easegress-io/easegress",
+          "quote": "A Cloud Native traffic orchestration system.",
+          "supports": "Маршрутизирует трафик API и выполняет фильтры."
+        }
+      ]
+    },
+    {
+      "id": "emissary-ingress",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/emissary-ingress/emissary",
+          "quote": "it relies on Kubernetes for scaling and resiliency.",
+          "supports": "Управляет конфигурацией прокси на входе в кластер."
+        }
+      ]
+    },
+    {
+      "id": "enroute-onestep-ingress",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/saarasio/enroute",
+          "quote": "works for both Kubernetes Ingress and Standalone use-cases.",
+          "supports": "Маршрутизация API и управление входящим трафиком."
+        }
+      ]
+    },
+    {
+      "id": "envoy-gateway",
+      "reviewer_verdict": "revise",
+      "decision": "accepted",
+      "applied_fields": [
+        "type",
+        "summary_ru",
+        "fact_source",
+        "review_status"
+      ],
+      "evidence_check": "exact_quote_match",
+      "verification": "Цитата независимо найдена на указанной официальной странице или в официальном репозитории; предложение прочитано координатором.",
+      "evidence": [
+        {
+          "url": "https://github.com/envoyproxy/gateway",
+          "quote": "resources are used to dynamically provision and configure the managed Envoy Proxies.",
+          "supports": "Плоскость управления шлюзом Envoy."
+        }
+      ]
+    }
+  ]
+}

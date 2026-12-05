@@ -1,0 +1,755 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-025",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T13:43:50.653946+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "caepe",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа развёртывания и сопровождения Kubernetes-приложений",
+      "proposed_summary_ru": "CAEPE помогает выпускать изменения в нескольких окружениях Kubernetes. После развёртывания команда может отслеживать эксплуатационные проблемы и состояние нагрузок.",
+      "evidence": [
+        {
+          "url": "https://caepe.sh/",
+          "quote": "a Kubernetes deployment and Day 2 operations tool",
+          "supports": "Доставка приложений и сопровождение после выпуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Доставка приложений и сопровождение после выпуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "cartographer",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "контроллер описания цепочек поставки ПО в Kubernetes",
+      "proposed_summary_ru": "Cartographer связывает ресурсы Kubernetes в повторно используемые цепочки поставки. К цепочке можно подключать инструменты сборки, проверок и подготовки артефактов к развёртыванию.",
+      "evidence": [
+        {
+          "url": "https://github.com/vmware-tanzu/cartographer",
+          "quote": "configure Kubernetes resources into reusable Supply Chains.",
+          "supports": "Координирует этапы подготовки приложений к выпуску."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует этапы подготовки приложений к выпуску."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "circleci",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "В доступных материалах https://circleci.com/, https://circleci.com/docs/ и репозитории документации не удалось подтвердить точную формулировку о модели размещения исполнителей."
+        }
+      ],
+      "comment": "В доступных материалах https://circleci.com/, https://circleci.com/docs/ и репозитории документации не удалось подтвердить точную формулировку о модели размещения исполнителей."
+    },
+    {
+      "id": "cloud-66-skycap",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "На https://www.cloud66.com и по адресу https://help.cloud66.com/skycap/ не удалось подтвердить статус отдельного предложения Skycap и его границы."
+        }
+      ],
+      "comment": "На https://www.cloud66.com и по адресу https://help.cloud66.com/skycap/ не удалось подтвердить статус отдельного предложения Skycap и его границы."
+    },
+    {
+      "id": "cloudbees-codeship",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный сервис CI/CD, снятый с поддержки",
+      "proposed_summary_ru": "CloudBees CodeShip был облачным сервисом сборки и доставки приложений. Поддержка продукта прекращена в январе 2026 года.",
+      "evidence": [
+        {
+          "url": "https://docs.cloudbees.com/docs/cloudbees-codeship/latest/",
+          "quote": "As of January 2026, Cloudbees no longer supports the Cloudbees CodeShip product.",
+          "supports": "Исторический сервис выполнения конвейеров CI/CD."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Исторический сервис выполнения конвейеров CI/CD."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "codefresh",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа непрерывной доставки приложений Kubernetes",
+      "proposed_summary_ru": "Codefresh предназначалась для автоматизации доставки приложений Kubernetes, в том числе через Argo CD. В феврале 2024 года компанию приобрела Octopus.",
+      "evidence": [
+        {
+          "url": "https://codefresh.io/",
+          "quote": "In February 2024, Octopus acquired Codefresh.",
+          "supports": "Доставка приложений Kubernetes. Отметить приобретение отдельно от назначения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Доставка приложений Kubernetes. Отметить приобретение отдельно от назначения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "concourse",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/concourse/concourse",
+          "quote": "Concourse is a container-based automation system written in Go.",
+          "supports": "Выполняет задачи конвейеров сборки и доставки в контейнерах."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выполняет задачи конвейеров сборки и доставки в контейнерах."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "devtron",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа доставки приложений Kubernetes",
+      "proposed_summary_ru": "Devtron координирует сборку и развёртывание приложений Kubernetes. Команды могут выполнять доставку через Helm или GitOps с Argo CD.",
+      "evidence": [
+        {
+          "url": "https://github.com/devtron-labs/devtron",
+          "quote": "software delivery workflow for Kubernetes through Helm or GitOps with ArgoCD",
+          "supports": "Связывает подготовку выпуска с его развёртыванием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает подготовку выпуска с его развёртыванием."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "flagger",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "оператор постепенного выпуска приложений Kubernetes",
+      "proposed_summary_ru": "Flagger постепенно переводит трафик на новую версию приложения и проверяет метрики. По результатам он продолжает выпуск или останавливает его.",
+      "evidence": [
+        {
+          "url": "https://github.com/fluxcd/flagger",
+          "quote": "gradually shifting traffic to the new version while measuring metrics",
+          "supports": "Управляет постепенным развёртыванием новой версии."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет постепенным развёртыванием новой версии."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "flux",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/fluxcd/flux2",
+          "quote": "a set of composable APIs and specialized tools for building Continuous Delivery on top of Kubernetes.",
+          "supports": "Согласует конфигурацию Kubernetes с декларативными источниками в процессе доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Согласует конфигурацию Kubernetes с декларативными источниками в процессе доставки."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "fortio",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/fortio/fortio",
+          "quote": "Allows to specify a set query-per-second load and record latency histograms",
+          "supports": "Нагрузочная проверка приложений в конвейере."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Нагрузочная проверка приложений в конвейере."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "github-actions",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис автоматизации рабочих процессов GitHub",
+      "proposed_summary_ru": "GitHub Actions запускает задания сборки, тестирования и доставки по событиям репозитория, расписанию или вручную. Команда описывает задания в YAML.",
+      "evidence": [
+        {
+          "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+          "quote": "automate your build, test, and deployment pipeline.",
+          "supports": "Координирует этапы CI/CD из репозитория."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует этапы CI/CD из репозитория."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gitlab",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа разработки ПО с конвейерами CI/CD",
+      "proposed_summary_ru": "GitLab хранит код и запускает конвейеры, описанные в репозитории. Задания конвейера выполняют агенты GitLab Runner.",
+      "evidence": [
+        {
+          "url": "https://docs.gitlab.com/ci/",
+          "quote": "A CI/CD component is a reusable pipeline configuration unit.",
+          "supports": "Связывает изменения кода с проверками и выпуском."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает изменения кода с проверками и выпуском."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gitness",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/harness/gitness",
+          "quote": "with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries.",
+          "supports": "Предоставляет конвейеры и управление исходным кодом. Репозиторий использует имя Harness Open Source."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Предоставляет конвейеры и управление исходным кодом. Репозиторий использует имя Harness Open Source."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "gocd",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер непрерывной доставки",
+      "proposed_summary_ru": "GoCD связывает сборку, тестирование и выпуск в конвейеры. Команда определяет зависимости между этапами и отслеживает продвижение артефактов.",
+      "evidence": [
+        {
+          "url": "https://github.com/gocd/gocd",
+          "quote": "automate and streamline the build-test-release cycle",
+          "supports": "Управляет этапами проверки и выпуска."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет этапами проверки и выпуска."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "google-cloud-build",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис запуска задач сборки",
+      "proposed_summary_ru": "Cloud Build выполняет шаги сборки в контейнерах по файлу конфигурации. В эти шаги можно включить тесты и подготовку артефактов к развёртыванию.",
+      "evidence": [
+        {
+          "url": "https://docs.cloud.google.com/build/docs/overview",
+          "quote": "Cloud Build uses a",
+          "supports": "Выполняет задания CI/CD."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Выполняет задания CI/CD."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "harness-io",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://developer.harness.io/docs/",
+          "quote": "delivery and deployment of application and infrastructure changes",
+          "supports": "Управляет сборкой, проверками и развёртыванием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет сборкой, проверками и развёртыванием."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "helmwave",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "утилита управления несколькими релизами Helm",
+      "proposed_summary_ru": "Helmwave развёртывает набор релизов Helm по общей декларативной конфигурации. Команда задаёт параметры и порядок применения релизов.",
+      "evidence": [
+        {
+          "url": "https://github.com/helmwave/helmwave",
+          "quote": "New 🌊 wave for",
+          "supports": "Координирует развёртывание чартов в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует развёртывание чартов в Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "hyscale",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "средство декларативного развёртывания приложений Kubernetes",
+      "proposed_summary_ru": "HyScale использует описание приложения для подготовки его развёртывания в Kubernetes. Команда описывает сервисы приложения и их конфигурацию.",
+      "evidence": [
+        {
+          "url": "https://github.com/hyscale/hyscale",
+          "quote": "app-centric declarative way",
+          "supports": "Связывает описание приложения и развёртывание."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Связывает описание приложения и развёртывание."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "jenkins",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.jenkins.io/",
+          "quote": "As an extensible automation server, Jenkins can be used as a simple CI server",
+          "supports": "Запускает задачи сборки, тестирования и доставки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запускает задачи сборки, тестирования и доставки."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "jenkinsx",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа CI/CD на Tekton и GitOps",
+      "proposed_summary_ru": "JayeX автоматизирует сборку и доставку приложений Kubernetes через конвейеры Tekton. Команды управляют конфигурацией доставки через Git.",
+      "evidence": [
+        {
+          "url": "https://jenkins-x.io/",
+          "quote": "JayeX will automate awesome Tekton pipelines for your projects",
+          "supports": "Конвейеры CI/CD для Kubernetes. Текущий сайт использует имя JayeX."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Конвейеры CI/CD для Kubernetes. Текущий сайт использует имя JayeX."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "k6",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент нагрузочного тестирования",
+      "proposed_summary_ru": "Grafana k6 выполняет сценарии нагрузки и измеряет задержки и ошибки приложения. Команды включают его в конвейеры, чтобы выявлять ухудшения производительности до выпуска.",
+      "evidence": [
+        {
+          "url": "https://github.com/grafana/k6",
+          "quote": "A modern load testing tool, using Go and JavaScript",
+          "supports": "Проверка производительности в CI/CD."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Проверка производительности в CI/CD."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "keploy",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент записи и повторного запуска интеграционных тестов",
+      "proposed_summary_ru": "Keploy записывает взаимодействия приложения с API и зависимостями. На основе записей он создаёт тесты и имитации ответов для повторной проверки приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/keploy/keploy",
+          "quote": "Real API + integration flows are automatically captured as tests and mocks.",
+          "supports": "Автоматизирует подготовку интеграционных тестов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует подготовку интеграционных тестов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "kube-burner",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/kube-burner/kube-burner",
+          "quote": "Kube-burner is a Kubernetes performance and scale test orchestration toolset.",
+          "supports": "Запускает сценарии создания и изменения ресурсов для измерения работы кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Запускает сценарии создания и изменения ресурсов для измерения работы кластера."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "liquibase",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент миграции схем баз данных",
+      "proposed_summary_ru": "Liquibase хранит описание изменений схемы и применяет их в заданном порядке к целевой базе. Команды используют его для доставки миграций вместе с выпуском приложения.",
+      "evidence": [
+        {
+          "url": "https://github.com/liquibase/liquibase",
+          "quote": "track, version, and deploy database schema changes.",
+          "supports": "Контролирует применение обновлений схемы в CI/CD."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Контролирует применение обновлений схемы в CI/CD."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mergify",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис автоматизации слияния изменений",
+      "proposed_summary_ru": "Mergify ставит изменения в очередь слияния и проверяет их по правилам репозитория. Изменения объединяются после прохождения заданных проверок.",
+      "evidence": [
+        {
+          "url": "https://mergify.com/",
+          "quote": "Merge Queue",
+          "supports": "Координирует проверку изменений перед слиянием."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Координирует проверку изменений перед слиянием."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "mockserver",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервер имитации API и тестовый прокси",
+      "proposed_summary_ru": "MockServer имитирует ответы зависимостей и позволяет проверять поведение приложения при задержках и ошибках. Его используют в интеграционных тестах и сценариях проверки устойчивости.",
+      "evidence": [
+        {
+          "url": "https://github.com/mock-server/mockserver-monorepo",
+          "quote": "mock APIs, inspect and modify live traffic, and inject failures.",
+          "supports": "В CI/CD имитирует зависимости для тестов. В Chaos Engineering моделирует сбои через прокси."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В CI/CD имитирует зависимости для тестов. В Chaos Engineering моделирует сбои через прокси."
+        },
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В CI/CD имитирует зависимости для тестов. В Chaos Engineering моделирует сбои через прокси."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "northflank",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://northflank.com/",
+          "quote": "builds, deploys, releases, scales, secures, observes, and recovers every workload on Kubernetes",
+          "supports": "Автоматизирует сборку и выпуск приложений в Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует сборку и выпуск приложений в Kubernetes."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "octopus-deploy",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа автоматизации развёртывания",
+      "proposed_summary_ru": "Octopus Deploy продвигает выпуски приложений по целевым средам. Команды задают шаги развёртывания и запускают повторяемые процедуры выпуска.",
+      "evidence": [
+        {
+          "url": "https://octopus.com/",
+          "quote": "Standardize deployments at scale",
+          "supports": "Управляет этапом доставки готовых артефактов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Управляет этапом доставки готовых артефактов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "omnistrate-member",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://omnistrate.com/",
+          "quote": "a lifecycle engine that handles Day 2 operations automatically inside every customer environment.",
+          "supports": "Автоматизирует доставку и эксплуатацию управляемых сервисов в окружениях клиентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "app-definition-and-development",
+          "subcategory_id": "continuous-integration-delivery",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Автоматизирует доставку и эксплуатацию управляемых сервисов в окружениях клиентов."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

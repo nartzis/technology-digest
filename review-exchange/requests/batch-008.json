@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-008",
+  "status": "assigned",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "signserver-community",
+    "sigstore",
+    "slimtoolkit",
+    "snyk",
+    "sonatype",
+    "sonobuoy",
+    "sops",
+    "spyderbat",
+    "sso",
+    "stackhawk",
+    "stackrox",
+    "syft",
+    "sysdig-secure",
+    "teleport",
+    "tensor-security",
+    "terrascan",
+    "tesseral",
+    "tetragon",
+    "the-update-framework-tuf",
+    "threatmapper",
+    "tigera",
+    "tokenetes",
+    "topaz",
+    "tracee",
+    "trend-micro-cloud-one",
+    "trivy",
+    "varmor",
+    "veinmind-tools",
+    "whitesource",
+    "zettaset"
+  ],
+  "cards": [
+    {
+      "id": "signserver-community",
+      "source_name": "SignServer Community",
+      "current": {
+        "display_name": "SignServer Community",
+        "homepage_url": "https://www.signserver.org/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Подписывайте код, контейнеры и аттестации, а также создавайте временные метки с помощью программного обеспечения для подписи на основе сертификатов x509 с открытым исходным кодом SignServer.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.signserver.org/",
+        "repository_url": "https://github.com/Keyfactor/signserver-ce",
+        "cncf_status": null,
+        "original_text": "Sign code, containers, and attestations and create timestamps with the open-source, x509 certificate-based signing software SignServer.",
+        "fact_source": "https://www.signserver.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SignServer Community",
+            "homepage_url": "https://www.signserver.org/",
+            "repository_url": "https://github.com/Keyfactor/signserver-ce"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sigstore",
+      "source_name": "sigstore",
+      "current": {
+        "display_name": "sigstore",
+        "homepage_url": "https://www.sigstore.dev/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "знак. проверять. защищать. Убедитесь, что ваше программное обеспечение соответствует заявленному.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.sigstore.dev/",
+        "repository_url": "https://github.com/sigstore/sigstore",
+        "cncf_status": null,
+        "original_text": "sign. verify. protect. Make sure your software is what it claims to be.",
+        "fact_source": "https://www.sigstore.dev/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "sigstore",
+            "homepage_url": "https://www.sigstore.dev/",
+            "repository_url": "https://github.com/sigstore/sigstore"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "slimtoolkit",
+      "source_name": "SlimToolkit",
+      "current": {
+        "display_name": "SlimToolkit",
+        "homepage_url": "https://slimtoolkit.org/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Проверяйте, оптимизируйте и отлаживайте свои контейнеры",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://slimtoolkit.org/",
+        "repository_url": "https://github.com/slimtoolkit/slim",
+        "cncf_status": "sandbox",
+        "original_text": "Inspect, Optimize and Debug Your Containers",
+        "fact_source": "https://slimtoolkit.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SlimToolkit",
+            "homepage_url": "https://slimtoolkit.org/",
+            "repository_url": "https://github.com/slimtoolkit/slim"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "snyk",
+      "source_name": "Snyk",
+      "current": {
+        "display_name": "Snyk",
+        "homepage_url": "https://snyk.io/",
+        "type": "платформа безопасности кода и зависимостей",
+        "summary_ru": "Snyk проверяет исходный код, open-source-зависимости, контейнерные образы и конфигурации инфраструктуры как кода. Инструмент помогает находить уязвимости и небезопасные настройки в процессе разработки и связывать их с рекомендациями по исправлению.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://snyk.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://snyk.io/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Snyk",
+            "homepage_url": "https://snyk.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sonatype",
+      "source_name": "Sonatype",
+      "current": {
+        "display_name": "Sonatype",
+        "homepage_url": "https://www.sonatype.com",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Sonatype — это удобная для разработчиков поставка полного спектра программного обеспечения, платформа управления цепочкой помогает организациям и разработчикам программного обеспечения. Один из продуктов Sonatype включает менеджер репозиториев программного обеспечения с открытым исходным кодом Sonatype Nexus Repository.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.sonatype.com",
+        "repository_url": "https://github.com/sonatype/nexus-public",
+        "cncf_status": null,
+        "original_text": "Sonatype is the developer-friendly full-spectrum software supply, chain management platform helps organizations and software developers. One of the Sonatype products includes the open source software repository manager Sonatype Nexus Repository.",
+        "fact_source": "https://www.sonatype.com",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sonatype",
+            "homepage_url": "https://www.sonatype.com",
+            "repository_url": "https://github.com/sonatype/nexus-public"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sonobuoy",
+      "source_name": "Sonobuoy",
+      "current": {
+        "display_name": "Sonobuoy",
+        "homepage_url": "https://sonobuoy.io",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Sonobuoy — это диагностический инструмент, который упрощает понимание состояния кластера Kubernetes путем запуска набора тестов на соответствие Kubernetes и других плагинов доступным и неразрушающим способом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sonobuoy.io",
+        "repository_url": "https://github.com/vmware-tanzu/sonobuoy",
+        "cncf_status": null,
+        "original_text": "Sonobuoy is a diagnostic tool that makes it easier to understand the state of a Kubernetes cluster by running a set of Kubernetes conformance tests and other plugins in an accessible and non-destructive manner.",
+        "fact_source": "https://github.com/vmware-tanzu/sonobuoy",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sonobuoy",
+            "homepage_url": "https://sonobuoy.io",
+            "repository_url": "https://github.com/vmware-tanzu/sonobuoy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sops",
+      "source_name": "SOPS",
+      "current": {
+        "display_name": "SOPS",
+        "homepage_url": "https://github.com/getsops",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "sops — это редактор зашифрованных файлов, который поддерживает форматы YAML, JSON, ENV, INI и BINARY и шифрует с помощью AWS KMS, GCP KMS, Azure Key Vault, age и PGP.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/getsops",
+        "repository_url": "https://github.com/getsops/sops",
+        "cncf_status": "sandbox",
+        "original_text": "sops is an editor of encrypted files that supports YAML, JSON, ENV, INI and BINARY formats and encrypts with AWS KMS, GCP KMS, Azure Key Vault, age, and PGP.",
+        "fact_source": "https://github.com/getsops",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SOPS",
+            "homepage_url": "https://github.com/getsops",
+            "repository_url": "https://github.com/getsops/sops"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "spyderbat",
+      "source_name": "Spyderbat",
+      "current": {
+        "display_name": "Spyderbat",
+        "homepage_url": "https://www.spyderbat.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Spyderbat обеспечивает безопасность во время выполнения Linux, защищая динамические среды путем упреждающего отслеживания всех действий пользователей по их причинным связям для обнаружения и устранения внешних атак, неправильных конфигураций и внутренних угроз.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.spyderbat.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Spyderbat provides Linux runtime security, protecting dynamic environments by proactively tracking all user activities by their causal connections to detect and resolve external attacks, misconfigurations, and insider threats.",
+        "fact_source": "https://www.spyderbat.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Spyderbat",
+            "homepage_url": "https://www.spyderbat.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sso",
+      "source_name": "sso",
+      "current": {
+        "display_name": "sso",
+        "homepage_url": "https://github.com/buzzfeed/sso",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "sso, он же S.S.Octopus, он же Octoboi, представляет собой решение единого входа для защиты внутренних сервисов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/buzzfeed/sso",
+        "repository_url": "https://github.com/buzzfeed/sso",
+        "cncf_status": null,
+        "original_text": "sso, aka S.S.Octopus, aka octoboi, is a single sign-on solution for securing internal services",
+        "fact_source": "https://github.com/buzzfeed/sso",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "sso",
+            "homepage_url": "https://github.com/buzzfeed/sso",
+            "repository_url": "https://github.com/buzzfeed/sso"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stackhawk",
+      "source_name": "StackHawk",
+      "current": {
+        "display_name": "StackHawk",
+        "homepage_url": "https://www.stackhawk.com/index.html",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "StackHawk помогает разработчикам находить и устранять уязвимости безопасности приложений до того, как они попадут в рабочую среду, с помощью автоматизации CI/CD.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.stackhawk.com/index.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "StackHawk helps developers find and fix application security vulnerabilities before they hit production with CI/CD automation.",
+        "fact_source": "https://www.stackhawk.com/index.html",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "StackHawk",
+            "homepage_url": "https://www.stackhawk.com/index.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stackrox",
+      "source_name": "StackRox",
+      "current": {
+        "display_name": "StackRox",
+        "homepage_url": "https://www.stackrox.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "StackRox — это собственная платформа безопасности Kubernetes для облачных приложений, контейнеров, бессерверных приложений и Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.stackrox.io/",
+        "repository_url": "https://github.com/stackrox/stackrox",
+        "cncf_status": null,
+        "original_text": "StackRox is a Kubernetes-native security platform for cloud-native applications, containers, serverless, and Kubernetes.",
+        "fact_source": "https://www.stackrox.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "StackRox",
+            "homepage_url": "https://www.stackrox.io/",
+            "repository_url": "https://github.com/stackrox/stackrox"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "syft",
+      "source_name": "Syft",
+      "current": {
+        "display_name": "Syft",
+        "homepage_url": "https://github.com/anchore/syft",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Syft — это инструмент и библиотека CLI для создания спецификации программного обеспечения на основе образов контейнеров и файловых систем.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/anchore/syft",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Syft is a CLI tool and library for generating a Software Bill of Materials from container images and filesystems",
+        "fact_source": "https://github.com/anchore/syft",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Syft",
+            "homepage_url": "https://github.com/anchore/syft",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sysdig-secure",
+      "source_name": "Sysdig Secure",
+      "current": {
+        "display_name": "Sysdig Secure",
+        "homepage_url": "https://sysdig.com/use-cases/kubernetes-security",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Sysdig Secure обеспечивает безопасность и соответствие требованиям на этапах сборки, запуска и реагирования жизненного цикла Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sysdig.com/use-cases/kubernetes-security",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Sysdig Secure embeds security and compliance into the build, run and respond stages of the Kubernetes lifecycle. ",
+        "fact_source": "https://sysdig.com/use-cases/kubernetes-security",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sysdig Secure",
+            "homepage_url": "https://sysdig.com/use-cases/kubernetes-security",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "teleport",
+      "source_name": "Teleport",
+      "current": {
+        "display_name": "Teleport",
+        "homepage_url": "https://goteleport.com",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Teleport объединяет идентификаторы человека, машины и искусственного интеллекта с помощью надежной реализации идентификаторов, что ускоряет разработку, повышает отказоустойчивость и обеспечивает безопасность искусственного интеллекта в производстве.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://goteleport.com",
+        "repository_url": "https://github.com/gravitational/teleport",
+        "cncf_status": null,
+        "original_text": "Teleport unifies human, machine, and AI identities with strong identity implementation to speed up engineering, improve resiliency, and secure AI in production.",
+        "fact_source": "https://goteleport.com",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Teleport",
+            "homepage_url": "https://goteleport.com",
+            "repository_url": "https://github.com/gravitational/teleport"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tensor-security",
+      "source_name": "Tensor Security",
+      "current": {
+        "display_name": "Tensor Security",
+        "homepage_url": "https://www.tensorsecurity.cn",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Tensor Security — это облачная компания по обеспечению безопасности, специализирующаяся на предоставлении полнофункциональных облачных решений безопасности на основе искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tensorsecurity.cn",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Tensor Security is a cloud-native security company focused on providing AI-based and full-stack cloud-native security solutions.",
+        "fact_source": "https://www.tensorsecurity.cn",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tensor Security",
+            "homepage_url": "https://www.tensorsecurity.cn",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "terrascan",
+      "source_name": "Terrascan",
+      "current": {
+        "display_name": "Terrascan",
+        "homepage_url": "https://www.tenable.com/products/tenable-cs",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Обнаруживайте нарушения нормативных требований и безопасности в рамках «Инфраструктура как код», чтобы снизить риски, прежде чем развертывать собственную облачную инфраструктуру.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tenable.com/products/tenable-cs",
+        "repository_url": "https://github.com/tenable/terrascan",
+        "cncf_status": null,
+        "original_text": "Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure.",
+        "fact_source": "https://github.com/tenable/terrascan",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Terrascan",
+            "homepage_url": "https://www.tenable.com/products/tenable-cs",
+            "repository_url": "https://github.com/tenable/terrascan"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tesseral",
+      "source_name": "Tesseral",
+      "current": {
+        "display_name": "Tesseral",
+        "homepage_url": "https://www.tesseral.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Tesseral — это платформа с открытым исходным кодом для управления идентификацией и доступом в бизнес-программном обеспечении.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tesseral.com/",
+        "repository_url": "https://github.com/tesseral-labs/tesseral",
+        "cncf_status": null,
+        "original_text": "Tesseral is the open source platform for managing identity and access in business software.",
+        "fact_source": "https://www.tesseral.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tesseral",
+            "homepage_url": "https://www.tesseral.com/",
+            "repository_url": "https://github.com/tesseral-labs/tesseral"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tetragon",
+      "source_name": "Tetragon",
+      "current": {
+        "display_name": "Tetragon",
+        "homepage_url": "https://github.com/cilium/tetragon",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Наблюдение за безопасностью и обеспечение соблюдения мер безопасности на основе eBPF",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/cilium/tetragon",
+        "repository_url": "https://github.com/cilium/tetragon",
+        "cncf_status": null,
+        "original_text": "eBPF-based Security Observability and Runtime Enforcement",
+        "fact_source": "https://github.com/cilium/tetragon",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tetragon",
+            "homepage_url": "https://github.com/cilium/tetragon",
+            "repository_url": "https://github.com/cilium/tetragon"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "the-update-framework-tuf",
+      "source_name": "The Update Framework (TUF)",
+      "current": {
+        "display_name": "The Update Framework (TUF)",
+        "homepage_url": "https://theupdateframework.github.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Эталонная реализация The Update Framework (TUF) на Python",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://theupdateframework.github.io/",
+        "repository_url": "https://github.com/theupdateframework/python-tuf",
+        "cncf_status": "graduated",
+        "original_text": "Python reference implementation of The Update Framework (TUF)",
+        "fact_source": "https://theupdateframework.github.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "The Update Framework (TUF)",
+            "homepage_url": "https://theupdateframework.github.io/",
+            "repository_url": "https://github.com/theupdateframework/python-tuf"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "threatmapper",
+      "source_name": "ThreatMapper",
+      "current": {
+        "display_name": "ThreatMapper",
+        "homepage_url": "https://deepfence.io/threatmapper/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Платформа защиты собственных облачных приложений с открытым исходным кодом (CNAPP)",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://deepfence.io/threatmapper/",
+        "repository_url": "https://github.com/deepfence/ThreatMapper",
+        "cncf_status": null,
+        "original_text": "Open Source Cloud Native Application Protection Platform (CNAPP)",
+        "fact_source": "https://github.com/deepfence/ThreatMapper",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "ThreatMapper",
+            "homepage_url": "https://deepfence.io/threatmapper/",
+            "repository_url": "https://github.com/deepfence/ThreatMapper"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tigera",
+      "source_name": "Tigera",
+      "current": {
+        "display_name": "Tigera",
+        "homepage_url": "https://www.tigera.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Lynx находит агенты искусственного интеллекта, работающие в ваших кластерах Kubernetes, проверяет каждый их вызов и содержит агентов, которые выходят за рамки без каких-либо изменений кода.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.tigera.io/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Lynx finds the AI agents running in your Kubernetes clusters, checks every call they make & contains agents that step out of line without any code changes.",
+        "fact_source": "https://www.tigera.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tigera",
+            "homepage_url": "https://www.tigera.io/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tokenetes",
+      "source_name": "Tokenetes",
+      "current": {
+        "display_name": "Tokenetes",
+        "homepage_url": "https://tokenetes.io/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Tokenetes реализует токены транзакций (TraT) для цепочек вызовов микросервисов. Это собственная платформа Kubernetes, обеспечивающая неизменяемую идентификацию и контекст при взаимодействии между службами для предотвращения таких атак, как цепочка поставок программного обеспечения или компрометация привилегированных пользователей.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tokenetes.io/",
+        "repository_url": "https://github.com/tokenetes/tokenetes",
+        "cncf_status": "sandbox",
+        "original_text": "Tokenetes implements Transaction Tokens (TraTs) for microservices call chains.  It's a Kubernetes-native framework providing immutable identity and context in  service-to-service communication to prevent attacks like software supply chain  or privileged user compromise.",
+        "fact_source": "https://tokenetes.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tokenetes",
+            "homepage_url": "https://tokenetes.io/",
+            "repository_url": "https://github.com/tokenetes/tokenetes"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "topaz",
+      "source_name": "Topaz",
+      "current": {
+        "display_name": "Topaz",
+        "homepage_url": "https://www.topaz.sh",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Облачная авторизация для современных приложений и API, сочетающая в себе лучшее от Open Policy Agent и Google Zanzibar.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.topaz.sh",
+        "repository_url": "https://github.com/aserto-dev/topaz",
+        "cncf_status": null,
+        "original_text": "Cloud-native authorization for modern applications and APIs, combining the best of Open Policy Agent and Google Zanzibar",
+        "fact_source": "https://www.topaz.sh",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Topaz",
+            "homepage_url": "https://www.topaz.sh",
+            "repository_url": "https://github.com/aserto-dev/topaz"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tracee",
+      "source_name": "Tracee",
+      "current": {
+        "display_name": "Tracee",
+        "homepage_url": "https://aquasecurity.github.io/tracee/latest/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Tracee помогает вам понять поведение ваших систем и приложений и применить к ним безопасность во время выполнения. Он использует технологию Linux eBPF и надежные методы безопасности для инструментирования системы и предоставления вам соответствующих событий для потребления и обработки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://aquasecurity.github.io/tracee/latest/",
+        "repository_url": "https://github.com/aquasecurity/tracee",
+        "cncf_status": null,
+        "original_text": "Tracee helps you understand your systems and applications behavior, and apply runtime security to them. It uses Linux eBPF technology and strong security techniques to instrument the system and expose relevant events for you to consume and process.",
+        "fact_source": "https://aquasecurity.github.io/tracee/latest/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tracee",
+            "homepage_url": "https://aquasecurity.github.io/tracee/latest/",
+            "repository_url": "https://github.com/aquasecurity/tracee"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "trend-micro-cloud-one",
+      "source_name": "Trend Micro Cloud One",
+      "current": {
+        "display_name": "Trend Micro Cloud One",
+        "homepage_url": "https://www.trendmicro.com/en_us/business/campaigns/cloud-one-services.html",
+        "type": "набор сервисов безопасности облачных рабочих нагрузок",
+        "summary_ru": "Trend Micro Cloud One объединяет защиту серверов, контейнеров, сетей, файлового хранения и облачных конфигураций. Сервисы помогают обнаруживать уязвимости и атаки, применять политики и контролировать соответствие требованиям.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.trendmicro.com/en_us/business/campaigns/cloud-one-services.html",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.trendmicro.com/en_us/business/campaigns/cloud-one-services.html",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Trend Micro Cloud One",
+            "homepage_url": "https://www.trendmicro.com/en_us/business/campaigns/cloud-one-services.html",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "trivy",
+      "source_name": "Trivy",
+      "current": {
+        "display_name": "Trivy",
+        "homepage_url": "https://trivy.dev",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Trivy — это универсальный сканер безопасности, объединяющий уязвимости, SBOM, неправильные конфигурации, утечку секретов и сканирование лицензий в образах контейнеров, репозиториях кода, кластерах Kubernetes и т. д.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://trivy.dev",
+        "repository_url": "https://github.com/aquasecurity/trivy",
+        "cncf_status": null,
+        "original_text": "Trivy is an all-in-one security scanner brings vulnerability, SBOM, misconfigurations, leaked secrets, and license scanning together, across container images, code repositories, Kubernetes clusters and more. ",
+        "fact_source": "https://trivy.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Trivy",
+            "homepage_url": "https://trivy.dev",
+            "repository_url": "https://github.com/aquasecurity/trivy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "varmor",
+      "source_name": "vArmor",
+      "current": {
+        "display_name": "vArmor",
+        "homepage_url": "https://varmor.org",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "vArmor — это облачная система защиты контейнеров для Kubernetes. Он использует AppArmor, BPF LSM, Seccomp и дополнительный модуль NetworkProxy на базе Envoy для обеспечения контроля доступа от системных вызовов к протоколам приложений. Его мультиинфорсерская архитектура и встроенные правила обеспечивают готовую защиту контейнеров и рабочих нагрузок AI-агента, не требуя глубоких знаний профиля безопасности.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://varmor.org",
+        "repository_url": "https://github.com/bytedance/vArmor",
+        "cncf_status": null,
+        "original_text": "vArmor is a cloud-native container hardening system for Kubernetes. It leverages AppArmor, BPF LSM, Seccomp, and an Envoy-based NetworkProxy sidecar to enforce access control from system calls to application protocols. Its multi-enforcer architecture and built-in rules provide out-of-the-box protection for containers and AI Agent workloads without requiring deep security profile expertise.",
+        "fact_source": "https://varmor.org",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "vArmor",
+            "homepage_url": "https://varmor.org",
+            "repository_url": "https://github.com/bytedance/vArmor"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "veinmind-tools",
+      "source_name": "Veinmind Tools",
+      "current": {
+        "display_name": "Veinmind Tools",
+        "homepage_url": "https://veinmind.chaitin.com/",
+        "type": "инструмент облачной безопасности и соответствия требованиям",
+        "summary_ru": "Viennamind-tools — это собственная разработка компании Chaitin Technology, инкубация команды Cloudwalker, набор инструментов для обеспечения безопасности контейнеров, основанный на Viennamind-sdk.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://veinmind.chaitin.com/",
+        "repository_url": "https://github.com/chaitin/veinmind-tools",
+        "cncf_status": null,
+        "original_text": "veinmind-tools is self-developed by chaitin technology, cloudwalker team incubation, a container security toolset based on veinmind-sdk",
+        "fact_source": "https://veinmind.chaitin.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Veinmind Tools",
+            "homepage_url": "https://veinmind.chaitin.com/",
+            "repository_url": "https://github.com/chaitin/veinmind-tools"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "whitesource",
+      "source_name": "WhiteSource",
+      "current": {
+        "display_name": "WhiteSource",
+        "homepage_url": "https://www.whitesourcesoftware.com/",
+        "type": "платформа анализа состава и безопасности open-source-компонентов",
+        "summary_ru": "WhiteSource выявляет open-source-зависимости, связанные с ними уязвимости и лицензионные риски. Проверки встраиваются в разработку и сборку, помогая отслеживать состав программного продукта и применять политики безопасности.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.whitesourcesoftware.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.whitesourcesoftware.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WhiteSource",
+            "homepage_url": "https://www.whitesourcesoftware.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "zettaset",
+      "source_name": "Zettaset",
+      "current": {
+        "display_name": "Zettaset",
+        "homepage_url": "https://www.zettaset.com/",
+        "type": "платформа шифрования и защиты данных",
+        "summary_ru": "Zettaset помогает шифровать данные и управлять ключами и политиками доступа в распределённых инфраструктурах. Решение относится к защите хранимой информации независимо от конкретного приложения или системы хранения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.zettaset.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.zettaset.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Zettaset",
+            "homepage_url": "https://www.zettaset.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "provisioning",
+          "subcategory_id": "security-compliance",
+          "category": "Provisioning",
+          "subcategory": "Security & Compliance",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

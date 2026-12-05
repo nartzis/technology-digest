@@ -1,0 +1,1181 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-016",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "caddy",
+    "citrix-adc-formerly-netscaler-adc",
+    "contour",
+    "f5",
+    "haproxy",
+    "inlets",
+    "loxilb",
+    "metallb",
+    "mosn",
+    "netflix-zuul",
+    "nginx",
+    "openresty",
+    "pipy",
+    "praxis",
+    "sangfor-cnad",
+    "sentinel",
+    "skipper",
+    "snapt-nova",
+    "stunner",
+    "tengine",
+    "3scale",
+    "akana",
+    "apioak",
+    "apisix",
+    "avap",
+    "azure-api-management",
+    "easegress",
+    "emissary-ingress",
+    "enroute-onestep-ingress",
+    "envoy-gateway"
+  ],
+  "cards": [
+    {
+      "id": "caddy",
+      "source_name": "Caddy",
+      "current": {
+        "display_name": "Caddy",
+        "homepage_url": "https://caddyserver.com/",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Caddy — это мощный, готовый к использованию веб-сервер с открытым исходным кодом и автоматическим HTTPS, написанный на Go.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://caddyserver.com/",
+        "repository_url": "https://github.com/caddyserver/caddy",
+        "cncf_status": null,
+        "original_text": "Caddy is a powerful, enterprise-ready, open source web server with automatic HTTPS written in Go",
+        "fact_source": "https://caddyserver.com/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Caddy",
+            "homepage_url": "https://caddyserver.com/",
+            "repository_url": "https://github.com/caddyserver/caddy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "citrix-adc-formerly-netscaler-adc",
+      "source_name": "Citrix ADC (formerly NetScaler ADC)",
+      "current": {
+        "display_name": "Citrix ADC (formerly NetScaler ADC)",
+        "homepage_url": "https://www.citrix.com/products/citrix-adc/",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Citrix ADC — это решение для доставки приложений и балансировки нагрузки, которое обеспечивает высококачественное взаимодействие с пользователем для ваших веб-приложений, традиционных и облачных приложений независимо от того, где они размещены.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.citrix.com/products/citrix-adc/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Citrix ADC is an application delivery and load balancing solution that provides a high-quality user experience for your web, traditional, and cloud-native applications regardless of where they are hosted.",
+        "fact_source": "https://www.citrix.com/products/citrix-adc/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Citrix ADC (formerly NetScaler ADC)",
+            "homepage_url": "https://www.citrix.com/products/citrix-adc/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "contour",
+      "source_name": "Contour",
+      "current": {
+        "display_name": "Contour",
+        "homepage_url": "https://projectcontour.io",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Contour — это входной контроллер Kubernetes с открытым исходным кодом, обеспечивающий плоскость управления для периферии Envoy и сервисного прокси.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://projectcontour.io",
+        "repository_url": "https://github.com/projectcontour/contour",
+        "cncf_status": "incubating",
+        "original_text": "Contour is an open source Kubernetes ingress controller providing the control plane for the Envoy edge and service proxy",
+        "fact_source": "https://projectcontour.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Contour",
+            "homepage_url": "https://projectcontour.io",
+            "repository_url": "https://github.com/projectcontour/contour"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "source_name": "F5",
+      "current": {
+        "display_name": "F5",
+        "homepage_url": "https://www.f5.com/",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Унифицированная доставка и безопасность приложений, API и рабочих нагрузок искусственного интеллекта в любой инфраструктуре, которым доверяют 85 % компаний из списка Fortune 500. Защитите свою цифровую экосистему.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.f5.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Unified delivery & security for applications, APIs, & AI workloads across any infrastructure, trusted by 85% of the Fortune 500. Secure your digital ecosystem.",
+        "fact_source": "https://www.f5.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "F5",
+            "homepage_url": "https://www.f5.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "haproxy",
+      "source_name": "HAProxy",
+      "current": {
+        "display_name": "HAProxy",
+        "homepage_url": "https://www.haproxy.com/",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Упрощайте, масштабируйте и защищайте современные приложения, API и службы искусственного интеллекта в любой среде. HAProxy Technologies — компания, стоящая за HAProxy.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.haproxy.com/",
+        "repository_url": "https://github.com/haproxy/haproxy",
+        "cncf_status": null,
+        "original_text": "Simplify, scale, and secure modern applications, APIs, and AI services in any environment. HAProxy Technologies is the company behind HAProxy.",
+        "fact_source": "https://www.haproxy.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "HAProxy",
+            "homepage_url": "https://www.haproxy.com/",
+            "repository_url": "https://github.com/haproxy/haproxy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "inlets",
+      "source_name": "Inlets",
+      "current": {
+        "display_name": "Inlets",
+        "homepage_url": "https://docs.inlets.dev",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Inlets обеспечивает безопасные туннели от разработки до облака",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://docs.inlets.dev",
+        "repository_url": "https://github.com/inlets/inlets-pro",
+        "cncf_status": null,
+        "original_text": "Inlets Secure Tunnels From Dev to Cloud",
+        "fact_source": "https://docs.inlets.dev",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Inlets",
+            "homepage_url": "https://docs.inlets.dev",
+            "repository_url": "https://github.com/inlets/inlets-pro"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "loxilb",
+      "source_name": "LoxiLB",
+      "current": {
+        "display_name": "LoxiLB",
+        "homepage_url": "https://loxilb.io",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Облачный балансировщик нагрузки на основе eBPF. Поддержка приложений Kubernetes|Edge|5G|IoT|XaaS.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://loxilb.io",
+        "repository_url": "https://github.com/loxilb-io/loxilb",
+        "cncf_status": "sandbox",
+        "original_text": "eBPF based cloud-native load-balancer. Powering Kubernetes|Edge|5G|IoT|XaaS Apps.",
+        "fact_source": "https://loxilb.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "LoxiLB",
+            "homepage_url": "https://loxilb.io",
+            "repository_url": "https://github.com/loxilb-io/loxilb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "metallb",
+      "source_name": "MetalLB",
+      "current": {
+        "display_name": "MetalLB",
+        "homepage_url": "https://metallb.universe.tf",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Реализация балансировщика сетевой нагрузки для Kubernetes с использованием стандартных протоколов маршрутизации.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://metallb.universe.tf",
+        "repository_url": "https://github.com/metallb/metallb",
+        "cncf_status": "sandbox",
+        "original_text": "A network load-balancer implementation for Kubernetes using standard routing protocols",
+        "fact_source": "https://metallb.universe.tf",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MetalLB",
+            "homepage_url": "https://metallb.universe.tf",
+            "repository_url": "https://github.com/metallb/metallb"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "mosn",
+      "source_name": "MOSN",
+      "current": {
+        "display_name": "MOSN",
+        "homepage_url": "https://mosn.io",
+        "type": "облачный сетевой прокси на Go",
+        "summary_ru": "MOSN проксирует сетевой трафик edge- и service mesh-сценариев и поддерживает расширяемые протоколы и фильтры. Проект используется как dataplane для маршрутизации, балансировки и управления межсервисными соединениями.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://mosn.io",
+        "repository_url": "https://github.com/mosn/mosn",
+        "cncf_status": null,
+        "original_text": "用于边缘或服务网格的云原生网络代理",
+        "fact_source": "https://mosn.io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "MOSN",
+            "homepage_url": "https://mosn.io",
+            "repository_url": "https://github.com/mosn/mosn"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "netflix-zuul",
+      "source_name": "Netflix Zuul",
+      "current": {
+        "display_name": "Netflix Zuul",
+        "homepage_url": "https://github.com/Netflix/zuul",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Zuul — это служба шлюза, обеспечивающая динамическую маршрутизацию, мониторинг, отказоустойчивость, безопасность и многое другое.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/Netflix/zuul",
+        "repository_url": "https://github.com/Netflix/zuul",
+        "cncf_status": null,
+        "original_text": "Zuul is a gateway service that provides dynamic routing, monitoring, resiliency, security, and more.",
+        "fact_source": "https://github.com/Netflix/zuul",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Netflix Zuul",
+            "homepage_url": "https://github.com/Netflix/zuul",
+            "repository_url": "https://github.com/Netflix/zuul"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "nginx",
+      "source_name": "NGINX",
+      "current": {
+        "display_name": "NGINX",
+        "homepage_url": "https://www.nginx.com/",
+        "type": "веб-сервер, обратный прокси и балансировщик нагрузки",
+        "summary_ru": "NGINX обслуживает HTTP-трафик, проксирует запросы к backend-сервисам и распределяет нагрузку между экземплярами. Он также применяется как точка терминации TLS, кеширования и маршрутизации на границе приложения.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.nginx.com/",
+        "repository_url": "https://github.com/nginx/nginx",
+        "cncf_status": null,
+        "original_text": "Deliver modern applications with NGINX. Explore high-performance load balancing, API gateways, and web server solutions trusted by top global enterprises.",
+        "fact_source": "https://www.f5.com/products/nginx",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "NGINX",
+            "homepage_url": "https://www.nginx.com/",
+            "repository_url": "https://github.com/nginx/nginx"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "openresty",
+      "source_name": "OpenResty",
+      "current": {
+        "display_name": "OpenResty",
+        "homepage_url": "https://openresty.com/en/",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Высокопроизводительная веб-платформа на базе Nginx и LuaJIT",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://openresty.com/en/",
+        "repository_url": "https://github.com/openresty/openresty",
+        "cncf_status": null,
+        "original_text": "High Performance Web Platform Based on Nginx and LuaJIT",
+        "fact_source": "https://github.com/openresty/openresty",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "OpenResty",
+            "homepage_url": "https://openresty.com/en/",
+            "repository_url": "https://github.com/openresty/openresty"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "pipy",
+      "source_name": "Pipy",
+      "current": {
+        "display_name": "Pipy",
+        "homepage_url": "https://flomesh.io/pipy/",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Pipy — это программируемый прокси-сервер для облака, периферии и Интернета вещей. Он написан на C++, что делает его чрезвычайно легким и быстрым. Его также можно полностью программировать с помощью PipyJS, адаптированной версии стандартного языка JavaScript.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://flomesh.io/pipy/",
+        "repository_url": "https://github.com/flomesh-io/pipy",
+        "cncf_status": null,
+        "original_text": "Pipy is a programmable proxy for the cloud, edge and IoT. It's written in C++, which makes it extremely lightweight and fast. It's also fully programmable by using PipyJS, a tailored version from the standard JavaScript language.",
+        "fact_source": "https://flomesh.io/pipy/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Pipy",
+            "homepage_url": "https://flomesh.io/pipy/",
+            "repository_url": "https://github.com/flomesh-io/pipy"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "praxis",
+      "source_name": "Praxis",
+      "current": {
+        "display_name": "Praxis",
+        "homepage_url": "https://praxis.fast",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Облачный прокси-сервер и платформа с поддержкой искусственного интеллекта.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://praxis.fast",
+        "repository_url": "https://github.com/praxis-proxy/praxis",
+        "cncf_status": "sandbox",
+        "original_text": "The cloud and AI-native proxy server and framework.",
+        "fact_source": "https://praxis.fast",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Praxis",
+            "homepage_url": "https://praxis.fast",
+            "repository_url": "https://github.com/praxis-proxy/praxis"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sangfor-cnad",
+      "source_name": "Sangfor CNAD",
+      "current": {
+        "display_name": "Sangfor CNAD",
+        "homepage_url": "https://www.sangfor.com.cn/product-and-solution/sangfor-its/5",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Sangfor CNAD — это собственный облачный прокси-сервер приложений, который обеспечивает службу балансировки нагрузки уровней 7 и 4, высокопроизводительный пул ресурсов шифрования и дешифрования TLS, а также Ingress & Loadbalancer для Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.sangfor.com.cn/product-and-solution/sangfor-its/5",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Sangfor CNAD is a cloud native application proxy, that provides layer7&layer4 load balance service, high performance TLS encryption and decryption resource pool, and Ingress&Loadbalancer for kubernetes.",
+        "fact_source": "https://www.sangfor.com.cn/product-and-solution/sangfor-its/5",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sangfor CNAD",
+            "homepage_url": "https://www.sangfor.com.cn/product-and-solution/sangfor-its/5",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sentinel",
+      "source_name": "Sentinel",
+      "current": {
+        "display_name": "Sentinel",
+        "homepage_url": "https://sentinelguard.io/en-us/",
+        "type": "система контроля потока и отказоустойчивости микросервисов",
+        "summary_ru": "Sentinel ограничивает скорость вызовов, управляет перегрузкой и применяет правила circuit breaking к распределённым сервисам. Он помогает предотвращать каскадные сбои и адаптировать пропускную способность к состоянию системы.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://sentinelguard.io/en-us/",
+        "repository_url": "https://github.com/alibaba/Sentinel",
+        "cncf_status": null,
+        "original_text": "home",
+        "fact_source": "https://sentinelguard.io/en-us/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sentinel",
+            "homepage_url": "https://sentinelguard.io/en-us/",
+            "repository_url": "https://github.com/alibaba/Sentinel"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "skipper",
+      "source_name": "Skipper",
+      "current": {
+        "display_name": "Skipper",
+        "homepage_url": "https://opensource.zalando.com/skipper/",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "HTTP-маршрутизатор и обратный прокси-сервер для составления сервисов, включая такие варианты использования, как Kubernetes Ingress.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://opensource.zalando.com/skipper/",
+        "repository_url": "https://github.com/zalando/skipper",
+        "cncf_status": null,
+        "original_text": "An HTTP router and reverse proxy for service composition, including use cases like Kubernetes Ingress",
+        "fact_source": "https://github.com/zalando/skipper",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Skipper",
+            "homepage_url": "https://opensource.zalando.com/skipper/",
+            "repository_url": "https://github.com/zalando/skipper"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "snapt-nova",
+      "source_name": "Snapt Nova",
+      "current": {
+        "display_name": "Snapt Nova",
+        "homepage_url": "https://github.com/snapt",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Современная балансировка нагрузки и безопасность по требованию. Snapt имеет 15 доступных репозиториев. Следуйте их коду на GitHub.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/snapt",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Modern load balancing and security on-demand. Snapt has 15 repositories available. Follow their code on GitHub.",
+        "fact_source": "https://github.com/snapt",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Snapt Nova",
+            "homepage_url": "https://github.com/snapt",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stunner",
+      "source_name": "STUNner",
+      "current": {
+        "display_name": "STUNner",
+        "homepage_url": "https://l7mp.io",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "L7mp Technologies создает инструменты с открытым исходным кодом для запуска WebRTC, VoIP и живого видео в Kubernetes, включая STUNner, медиа-шлюз Kubernetes, и помогает командам запускать их в рабочей среде.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://l7mp.io",
+        "repository_url": "https://github.com/l7mp/stunner",
+        "cncf_status": null,
+        "original_text": "L7mp Technologies builds open-source tooling for running WebRTC, VoIP and live video on Kubernetes, including STUNner, the Kubernetes media gateway, and helps teams run it in production.",
+        "fact_source": "https://l7mp.io",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "STUNner",
+            "homepage_url": "https://l7mp.io",
+            "repository_url": "https://github.com/l7mp/stunner"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "tengine",
+      "source_name": "Tengine",
+      "current": {
+        "display_name": "Tengine",
+        "homepage_url": "https://tengine.taobao.org/",
+        "type": "прокси для маршрутизации и управления сетевым трафиком",
+        "summary_ru": "Высокопроизводительный веб-сервер и обратный прокси-сервер, на 100% совместимый с nginx.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://tengine.taobao.org/",
+        "repository_url": "https://github.com/alibaba/tengine",
+        "cncf_status": null,
+        "original_text": "A high-performance web server and reverse proxy, 100% compatible with nginx.",
+        "fact_source": "https://github.com/alibaba/tengine",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Tengine",
+            "homepage_url": "https://tengine.taobao.org/",
+            "repository_url": "https://github.com/alibaba/tengine"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "service-proxy",
+          "category": "Orchestration & Management",
+          "subcategory": "Service Proxy",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "3scale",
+      "source_name": "3Scale",
+      "current": {
+        "display_name": "3Scale",
+        "homepage_url": "https://www.3scale.net/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Инфраструктурная платформа, которая позволяет вам делиться, распространять, контролировать и монетизировать ваши интерфейсы прикладного программирования.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.3scale.net/",
+        "repository_url": "https://github.com/3scale/apicast",
+        "cncf_status": null,
+        "original_text": "An infrastructure platform that lets you share, distribute, control, and monetize your application programming interfaces.",
+        "fact_source": "https://www.redhat.com/en/technologies/jboss-middleware/3scale",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "3Scale",
+            "homepage_url": "https://www.3scale.net/",
+            "repository_url": "https://github.com/3scale/apicast"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "akana",
+      "source_name": "Akana",
+      "current": {
+        "display_name": "Akana",
+        "homepage_url": "https://www.akana.com/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Узнайте, как платформа управления API Perforce Akana, мейнфрейм Akana Sola и профессиональные услуги экспертов могут помочь вашему бизнесу создавать, защищать и отслеживать корпоративные API.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.akana.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Discover how the Perforce Akana API Management Platform, Akana Sola Mainframe, and expert professional services can help your business create, secure, and monitor enterprise APIs.",
+        "fact_source": "https://www.perforce.com/products/akana",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Akana",
+            "homepage_url": "https://www.akana.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apioak",
+      "source_name": "APIOAK",
+      "current": {
+        "display_name": "APIOAK",
+        "homepage_url": "https://github.com/apioak/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "APIOAK обеспечивает полный жизненный цикл выпуска API, управления, эксплуатации и обслуживания. - Шлюз APIOAK",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/apioak/",
+        "repository_url": "https://github.com/apioak/apioak",
+        "cncf_status": null,
+        "original_text": "APIOAK provides full life cycle management of API release, management, and operation and maintenance. - The APIOAK Gateway",
+        "fact_source": "https://github.com/apioak/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "APIOAK",
+            "homepage_url": "https://github.com/apioak/",
+            "repository_url": "https://github.com/apioak/apioak"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "apisix",
+      "source_name": "APISIX",
+      "current": {
+        "display_name": "APISIX",
+        "homepage_url": "https://apisix.apache.org/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Apache APISIX — это динамичный, высокопроизводительный шлюз API с открытым исходным кодом и шлюз искусственного интеллекта. Функции включают балансировку нагрузки, аутентификацию, ограничение скорости, проксирование AI, балансировку нагрузки LLM и более 100 плагинов.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://apisix.apache.org/",
+        "repository_url": "https://github.com/apache/apisix",
+        "cncf_status": null,
+        "original_text": "Apache APISIX is a dynamic, high-performance, open-source API gateway and AI gateway. Features include load balancing, authentication, rate limiting, AI proxying, LLM load balancing, and 100+ plugins.",
+        "fact_source": "https://apisix.apache.org/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "APISIX",
+            "homepage_url": "https://apisix.apache.org/",
+            "repository_url": "https://github.com/apache/apisix"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "avap",
+      "source_name": "AVAP",
+      "current": {
+        "display_name": "AVAP",
+        "homepage_url": "https://avapsphere.com",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Создавайте и эксплуатируйте системы искусственного интеллекта с помощью AVAP, собственной серверной платформы искусственного интеллекта для API, серверов MCP, агентов и бизнес-логики. Вносите живые изменения без перестройки.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://avapsphere.com",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Build and operate AI Systems with AVAP, an AI-native backend platform for APIs, MCP servers, agents and business logic. Make live changes without rebuilding.",
+        "fact_source": "https://avap.ai/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "AVAP",
+            "homepage_url": "https://avapsphere.com",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "azure-api-management",
+      "source_name": "Azure API Management",
+      "current": {
+        "display_name": "Azure API Management",
+        "homepage_url": "https://azure.microsoft.com/en-us/services/api-management",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Azure API Management — это гибридная мультиоблачная платформа управления полным жизненным циклом API во всех средах. Это позволяет клиентам самостоятельно размещать шлюзы API в качестве контейнеров в Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://azure.microsoft.com/en-us/services/api-management",
+        "repository_url": "https://github.com/azure/api-management",
+        "cncf_status": null,
+        "original_text": "Azure API Management is a hybrid, multi-cloud API, full lifecycle management platform for APIs across all environments. It allows customers to self-host API gateways as containers on Kubernetes.",
+        "fact_source": "https://azure.microsoft.com/en-us/services/api-management",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Azure API Management",
+            "homepage_url": "https://azure.microsoft.com/en-us/services/api-management",
+            "repository_url": "https://github.com/azure/api-management"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "easegress",
+      "source_name": "Easegress",
+      "current": {
+        "display_name": "Easegress",
+        "homepage_url": "https://megaease.cn/easegress/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Система оркестрации трафика Cloud Native.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://megaease.cn/easegress/",
+        "repository_url": "https://github.com/easegress-io/easegress",
+        "cncf_status": "sandbox",
+        "original_text": "A Cloud Native traffic orchestration system",
+        "fact_source": "https://megaease.cn/easegress/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Easegress",
+            "homepage_url": "https://megaease.cn/easegress/",
+            "repository_url": "https://github.com/easegress-io/easegress"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "emissary-ingress",
+      "source_name": "Emissary-Ingress",
+      "current": {
+        "display_name": "Emissary-Ingress",
+        "homepage_url": "https://emissary-ingress.dev/",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Собственный API-шлюз Kubernetes с открытым исходным кодом для микросервисов, созданных на основе Envoy Proxy",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://emissary-ingress.dev/",
+        "repository_url": "https://github.com/emissary-ingress/emissary",
+        "cncf_status": "incubating",
+        "original_text": "open source Kubernetes-native API gateway for microservices built on the Envoy Proxy",
+        "fact_source": "https://emissary-ingress.dev/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Emissary-Ingress",
+            "homepage_url": "https://emissary-ingress.dev/",
+            "repository_url": "https://github.com/emissary-ingress/emissary"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "enroute-onestep-ingress",
+      "source_name": "EnRoute OneStep Ingress",
+      "current": {
+        "display_name": "EnRoute OneStep Ingress",
+        "homepage_url": "https://www.getenroute.io",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "EnRoute Ingress API Gateway — встроенный в Kubernetes шлюз Ingress API на базе Envoy",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.getenroute.io",
+        "repository_url": "https://github.com/saarasio/enroute",
+        "cncf_status": null,
+        "original_text": "EnRoute Ingress API Gateway - Kubernetes-native, Ingress API Gateway Powered using Envoy",
+        "fact_source": "https://github.com/saarasio/enroute",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "EnRoute OneStep Ingress",
+            "homepage_url": "https://www.getenroute.io",
+            "repository_url": "https://github.com/saarasio/enroute"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "envoy-gateway",
+      "source_name": "Envoy Gateway",
+      "current": {
+        "display_name": "Envoy Gateway",
+        "homepage_url": "https://gateway.envoyproxy.io",
+        "type": "API-шлюз или контроллер входного API-трафика",
+        "summary_ru": "Envoy Gateway, являющийся частью проекта Envoy, представляет собой плоскость управления для динамического управления прокси-сервером Envoy, целью которой является значительное снижение барьера для входа при использовании его для сценариев использования Gateway (иногда называемых «север-юг»).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gateway.envoyproxy.io",
+        "repository_url": "https://github.com/envoyproxy/gateway",
+        "cncf_status": null,
+        "original_text": "Part of the Envoy project, Envoy Gateway is the control plane for dynamically managing Envoy Proxy, aimed at significantly decreasing the barrier to entry when using it for Gateway (sometimes known as \"north-south\") use cases.",
+        "fact_source": "https://gateway.envoyproxy.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Envoy Gateway",
+            "homepage_url": "https://gateway.envoyproxy.io",
+            "repository_url": "https://github.com/envoyproxy/gateway"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "orchestration-management",
+          "subcategory_id": "api-gateway",
+          "category": "Orchestration & Management",
+          "subcategory": "API Gateway",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}

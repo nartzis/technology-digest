@@ -1,0 +1,807 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-028",
+  "reviewer": "codex",
+  "status": "done",
+  "started_at": "2026-12-04T13:51:04.114915+00:00",
+  "completed_at": "2026-12-04T13:53:35.376597+00:00",
+  "results": [
+    {
+      "id": "orkestrix-mk8s-qks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Kubernetes",
+      "proposed_summary_ru": "ORKESTRIX — дистрибутив Kubernetes компании QUANTUM C&S. Входящий в него QKS используется для развёртывания и сопровождения кластеров на инфраструктуре заказчика.",
+      "evidence": [
+        {
+          "url": "https://docs.quantumcns.ai/en/k8s-ai-conformance/",
+          "quote": "the QUANTUM C&S Kubernetes distribution (which includes QKS)",
+          "supports": "Документация производителя прямо называет ORKESTRIX дистрибутивом и указывает, что QKS входит в него."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация производителя прямо называет ORKESTRIX дистрибутивом и указывает, что QKS входит в него."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "palette",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления Kubernetes",
+      "proposed_summary_ru": "Palette — платформа Spectro Cloud для создания и сопровождения кластеров Kubernetes в облаках и дата-центрах. Вариант PaletteAI предназначен для эксплуатации нагрузок AI и ML.",
+      "evidence": [
+        {
+          "url": "https://docs.spectrocloud.com/introduction/",
+          "quote": "Palette is a complete and integrated platform that enables organizations to effectively manage the entire lifecycle",
+          "supports": "Palette управляет кластерами и предлагает собственный PXK. Для размещения в AI-категории важно различать базовую Palette и вариант PaletteAI, описанный на той же странице."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Palette управляет кластерами и предлагает собственный PXK. Для размещения в AI-категории важно различать базовую Palette и вариант PaletteAI, описанный на той же странице."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Palette управляет кластерами и предлагает собственный PXK. Для размещения в AI-категории важно различать базовую Palette и вариант PaletteAI, описанный на той же странице."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "platform9-managed-kubernetes",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Ссылка карточки ведёт на сайт с описанием виртуализации и встроенного Kubernetes. Эта страница не подтверждает текущую доступность и условия отдельного сервиса Platform9 Managed Kubernetes."
+        }
+      ],
+      "comment": "Ссылка карточки ведёт на сайт с описанием виртуализации и встроенного Kubernetes. Эта страница не подтверждает текущую доступность и условия отдельного сервиса Platform9 Managed Kubernetes."
+    },
+    {
+      "id": "playcekube",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Главная страница OSCI не дала проверяемого описания PlayceKube. Назначение, состав и текущую доступность этого продукта следует сверить с его документацией."
+        }
+      ],
+      "comment": "Главная страница OSCI не дала проверяемого описания PlayceKube. Назначение, состав и текущую доступность этого продукта следует сверить с его документацией."
+    },
+    {
+      "id": "plural",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления Kubernetes",
+      "proposed_summary_ru": "Plural — платформа централизованного управления Kubernetes. Она помогает командам сопровождать кластеры и развёртывать приложения через GitOps.",
+      "evidence": [
+        {
+          "url": "https://github.com/pluralsh/plural",
+          "quote": "Enterprise Kubernetes management, accelerated.",
+          "supports": "Репозиторий описывает управление Kubernetes. Для места в каталоге важно различать функции платформы управления и сведения о сертификации конкретной конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий описывает управление Kubernetes. Для места в каталоге важно различать функции платформы управления и сведения о сертификации конкретной конфигурации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "rancher-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления Kubernetes",
+      "proposed_summary_ru": "Rancher — платформа централизованного управления Kubernetes. Она позволяет создавать кластеры и подключать уже работающие кластеры, включая управляемые облачные сервисы.",
+      "evidence": [
+        {
+          "url": "https://github.com/rancher/rancher",
+          "quote": "Rancher is an open source container management platform",
+          "supports": "Репозиторий rancher/rancher описывает слой управления. Требуется уточнить, какой дистрибутив и какая версия лежат в основе размещения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий rancher/rancher описывает слой управления. Требуется уточнить, какой дистрибутив и какая версия лежат в основе размещения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "red-hat-build-of-microshift",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облегчённый дистрибутив Kubernetes",
+      "proposed_summary_ru": "Red Hat build of MicroShift — облегчённый вариант OpenShift для оркестрации контейнеров на периферийных устройствах. Он входит в Red Hat Device Edge.",
+      "evidence": [
+        {
+          "url": "https://github.com/openshift/microshift",
+          "quote": "A small form factor OpenShift/Kubernetes optimized for edge computing",
+          "supports": "Репозиторий подтверждает назначение Kubernetes-сборки для периферийных устройств."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Репозиторий подтверждает назначение Kubernetes-сборки для периферийных устройств."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "red-hat-openshift",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа приложений на Kubernetes",
+      "proposed_summary_ru": "Red Hat OpenShift — платформа для разработки, развёртывания и сопровождения приложений на Kubernetes. Доступна в самостоятельно управляемых редакциях и как облачный сервис. Поддерживает эксплуатацию приложений на основе ИИ.",
+      "evidence": [
+        {
+          "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift",
+          "quote": "on a single, centralized platform with Kubernetes at its core",
+          "supports": "Kubernetes служит ядром платформы. На той же странице описано управление жизненным циклом агентных приложений для AI-размещения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Kubernetes служит ядром платформы. На той же странице описано управление жизненным циклом агентных приложений для AI-размещения."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Kubernetes служит ядром платформы. На той же странице описано управление жизненным циклом агентных приложений для AI-размещения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "rke2",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Kubernetes",
+      "proposed_summary_ru": "RKE2 — дистрибутив Kubernetes с упором на безопасность и соблюдение требований. Он используется для развёртывания кластеров и учитывает требования федерального сектора США.",
+      "evidence": [
+        {
+          "url": "https://docs.rke2.io/",
+          "quote": "a fully conformant Kubernetes distribution",
+          "supports": "Документация подтверждает конформность дистрибутива и федеральный фокус. Для AI-размещения требуется отдельное свидетельство AI Conformance."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает конформность дистрибутива и федеральный фокус. Для AI-размещения требуется отдельное свидетельство AI Conformance."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает конформность дистрибутива и федеральный фокус. Для AI-размещения требуется отдельное свидетельство AI Conformance."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "secloudit",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Страница Innogrid не дала проверяемого текста о продукте. Тип, функции CI/CD и основание размещения остаются без подтверждения."
+        }
+      ],
+      "comment": "Страница Innogrid не дала проверяемого текста о продукте. Тип, функции CI/CD и основание размещения остаются без подтверждения."
+    },
+    {
+      "id": "shturval",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа Kubernetes",
+      "proposed_summary_ru": "«Штурвал» — платформа для развёртывания и сопровождения кластеров Kubernetes, в том числе в изолированных корпоративных средах. Она дополняет Kubernetes средствами мониторинга, сбора журналов и управления трафиком.",
+      "evidence": [
+        {
+          "url": "https://shturval.tech/",
+          "quote": "Помимо чистого Kubernetes в платформе есть мониторинг, логирование, управление входящим и исходящим трафиком",
+          "supports": "Сайт подтверждает, что Kubernetes служит основой платформы."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает, что Kubernetes служит основой платформы."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "sighup-distribution",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Kubernetes",
+      "proposed_summary_ru": "SIGHUP Distribution — дистрибутив Kubernetes с открытым исходным кодом. Он объединяет Kubernetes с инфраструктурными компонентами для развёртывания и эксплуатации кластеров.",
+      "evidence": [
+        {
+          "url": "https://github.com/sighupio/distribution",
+          "quote": "SIGHUP Distribution (SD) - A battle-tested open-source Kubernetes distribution",
+          "supports": "В README также указано прохождение проверки соответствия CNCF для версий Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "В README также указано прохождение проверки соответствия CNCF для версий Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "stratum-kubernetes-engine-ske",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Kubernetes",
+      "proposed_summary_ru": "Stratum Kubernetes Engine — дистрибутив Kubernetes, который поставляет исполняемые компоненты и образы контейнеров в одном самораспаковывающемся файле. Такая упаковка упрощает установку кластеров, в том числе без доступа к интернету.",
+      "evidence": [
+        {
+          "url": "https://github.com/ctrliq/stratum",
+          "quote": "it opens itself and extracts `bin/` and `images/`",
+          "supports": "README подтверждает формат пакета для установки кластера."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает формат пакета для установки кластера."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "talos-linux",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "операционная система для Kubernetes",
+      "proposed_summary_ru": "Talos Linux — специализированная операционная система для узлов Kubernetes. Она разворачивает Kubernetes и управляет настройками узла через API без интерактивной оболочки.",
+      "evidence": [
+        {
+          "url": "https://github.com/siderolabs/talos",
+          "quote": "Talos is a modern OS for running Kubernetes",
+          "supports": "Документация описывает ОС и способ развёртывания кластера. AI-размещение требует отдельной сверки конкретной сертифицированной конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает ОС и способ развёртывания кластера. AI-размещение требует отдельной сверки конкретной сертифицированной конфигурации."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает ОС и способ развёртывания кластера. AI-размещение требует отдельной сверки конкретной сертифицированной конфигурации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "tarook",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий управления кластерами Kubernetes",
+      "proposed_summary_ru": "Tarook автоматизирует развёртывание и сопровождение кластеров Kubernetes на физических серверах, OpenStack и Proxmox VE.",
+      "evidence": [
+        {
+          "url": "https://github.com/alasca-association/tarook",
+          "quote": "life cycle management of Kubernetes clusters on bare metal, OpenStack or Proxmox VE",
+          "supports": "README подтверждает охват жизненного цикла кластеров и три поддерживаемые среды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает охват жизненного цикла кластеров и три поддерживаемые среды."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "typhoon",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Kubernetes",
+      "proposed_summary_ru": "Typhoon — минималистичный дистрибутив Kubernetes для развёртывания кластеров. Он объединяет компоненты исходного проекта Kubernetes, соглашения о конфигурации и дополнения для кластера.",
+      "evidence": [
+        {
+          "url": "https://github.com/poseidon/typhoon",
+          "quote": "Typhoon distributes upstream Kubernetes, architectural conventions, and cluster addons",
+          "supports": "README прямо описывает Typhoon как базовый дистрибутив Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README прямо описывает Typhoon как базовый дистрибутив Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vcluster",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент виртуализации кластеров Kubernetes",
+      "proposed_summary_ru": "vCluster создаёт изолированные окружения Kubernetes с отдельным контуром управления. В режиме общих узлов рабочие нагрузки используют узлы базового кластера. Платформа также поддерживает другие варианты развёртывания.",
+      "evidence": [
+        {
+          "url": "https://www.vcluster.com/docs/vcluster/introduction/what-are-virtual-clusters",
+          "quote": "Each tenant still gets a dedicated virtualized control plane",
+          "supports": "Документация различает режим общих узлов и самостоятельный дистрибутив. AI-размещение требует отдельной сверки конфигурации."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация различает режим общих узлов и самостоятельный дистрибутив. AI-размещение требует отдельной сверки конфигурации."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация различает режим общих узлов и самостоятельный дистрибутив. AI-размещение требует отдельной сверки конфигурации."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "viettel-ai-platform",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт Viettel Cloud не дал доступного описания именно Viettel AI Platform. Для обоих размещений нужны документация платформы и материалы проверки соответствия."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Сайт Viettel Cloud не дал доступного описания именно Viettel AI Platform. Для обоих размещений нужны документация платформы и материалы проверки соответствия."
+        }
+      ],
+      "comment": "Сайт Viettel Cloud не дал доступного описания именно Viettel AI Platform. Для обоих размещений нужны документация платформы и материалы проверки соответствия."
+    },
+    {
+      "id": "vmware-tanzu-kubernetes-grid",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "дистрибутив Kubernetes",
+      "proposed_summary_ru": "VMware Tanzu Kubernetes Grid — дистрибутив для развёртывания и сопровождения кластеров Kubernetes. Самостоятельно управляемые кластеры TKGm используют версии Tanzu Kubernetes Release с отдельным жизненным циклом.",
+      "evidence": [
+        {
+          "url": "https://knowledge.broadcom.com/external/article/397456",
+          "quote": "VKr EOL/EOS dates do not apply to VMware Tanzu Kubernetes Grid (TKGm) clusters",
+          "supports": "Документация Broadcom отдельно указывает кластеры TKGm и их версии Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация Broadcom отдельно указывает кластеры TKGm и их версии Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "vmware-vsphere-kubernetes-service",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "сервис Kubernetes в VMware Cloud Foundation",
+      "proposed_summary_ru": "VMware vSphere Kubernetes Service — встроенный сервис VMware Cloud Foundation для развёртывания и сопровождения кластеров Kubernetes. Ранее назывался Tanzu Kubernetes Grid Service.",
+      "evidence": [
+        {
+          "url": "https://blogs.vmware.com/cloud-foundation/2025/07/24/unlocking-new-possibilities-extend-vmware-cloud-foundation-with-enhanced-vsphere-kubernetes-service-add-ons/",
+          "quote": "Certified Kubernetes distribution integrated directly into VMware Cloud Foundation",
+          "supports": "Broadcom подтверждает конформность дистрибутива и интеграцию с VCF. Для AI-размещения требуется отдельное свидетельство AI Conformance."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Broadcom подтверждает конформность дистрибутива и интеграцию с VCF. Для AI-размещения требуется отдельное свидетельство AI Conformance."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Broadcom подтверждает конформность дистрибутива и интеграцию с VCF. Для AI-размещения требуется отдельное свидетельство AI Conformance."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "whitestack-whitemist",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://whitestack.com/products/kubernetes-based-containers-orchestration/",
+          "quote": "WhiteMist is Whitestack’s own Kubernetes distribution",
+          "supports": "Производитель прямо называет WhiteMist своим дистрибутивом Kubernetes и перечисляет соответствующие группы пользователей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Производитель прямо называет WhiteMist своим дистрибутивом Kubernetes и перечисляет соответствующие группы пользователей."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "wind-river-studio-cloud-platform",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.windriver.com/products",
+      "proposed_type": "платформа частного облака",
+      "proposed_summary_ru": "Wind River Cloud Platform — коммерческая платформа частного облака на базе StarlingX. Она управляет контейнерными приложениями и виртуальными машинами в дата-центрах и на периферийных площадках.",
+      "evidence": [
+        {
+          "url": "https://www.windriver.com/products",
+          "quote": "Cloud Platform manages both containerized and virtualized applications",
+          "supports": "Wind River подтверждает основу StarlingX и распределённую эксплуатацию. Текущая страница описывает более широкую платформу, чем один дистрибутив Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Wind River подтверждает основу StarlingX и распределённую эксплуатацию. Текущая страница описывает более широкую платформу, чем один дистрибутив Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "zstack-zaku",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-distribution",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Указанная страница ZStack не дала проверяемого описания Zaku. Тип продукта и соответствие категории дистрибутивов требуют подтверждения."
+        }
+      ],
+      "comment": "Указанная страница ZStack не дала проверяемого описания Zaku. Тип продукта и соответствие категории дистрибутивов требуют подтверждения."
+    },
+    {
+      "id": "alibaba-cloud-container-service-for-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Alibaba Cloud Container Service for Kubernetes (ACK) — управляемый сервис Kubernetes. В управляемой конфигурации Alibaba Cloud обслуживает контур управления, а команда развёртывает приложения и может самостоятельно управлять рабочими узлами.",
+      "evidence": [
+        {
+          "url": "https://www.alibabacloud.com/product/kubernetes",
+          "quote": "You only need to create and manage worker nodes while master nodes will be managed by ACK.",
+          "supports": "Документация подтверждает управляемый контур кластера. AI-размещение требует отдельной сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает управляемый контур кластера. AI-размещение требует отдельной сверки."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает управляемый контур кластера. AI-размещение требует отдельной сверки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "amazon-elastic-container-service-for-kubernetes-eks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Amazon Elastic Kubernetes Service (Amazon EKS) — управляемый Kubernetes в AWS. AWS обслуживает контур управления, а управление рабочими узлами зависит от выбранного режима.",
+      "evidence": [
+        {
+          "url": "https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html",
+          "quote": "AWS manages the Kubernetes control plane when you create a cluster with EKS",
+          "supports": "Документация подтверждает современное имя и управляемый контур. AI-размещение требует отдельной сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает современное имя и управляемый контур. AI-размещение требует отдельной сверки."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает современное имя и управляемый контур. AI-размещение требует отдельной сверки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "ardc-nectar-research-cloud-magnum-service",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный сервис Kubernetes",
+      "proposed_summary_ru": "ARDC Nectar Research Cloud Magnum Service создаёт кластеры Kubernetes в исследовательском облаке Nectar. Сервис использует OpenStack Magnum.",
+      "evidence": [
+        {
+          "url": "https://support.ehelp.edu.au/support/solutions/articles/6000252075-container-orchestration-service",
+          "quote": "provisioning Kubernetes clusters as a service on the Nectar Research Cloud using OpenStack Magnum",
+          "supports": "Документация оператора подтверждает модель Kubernetes как сервиса и сообщает о прохождении Kubernetes Conformance."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация оператора подтверждает модель Kubernetes как сервиса и сообщает о прохождении Kubernetes Conformance."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "aruba-managed-kubernetes",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": "https://www.arubacloud.com/container/managed-kubernetes",
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Aruba Managed Kubernetes — сервис для создания и эксплуатации кластеров Kubernetes в Aruba Cloud. Провайдер обслуживает инфраструктуру и выпускает обновления безопасности.",
+      "evidence": [
+        {
+          "url": "https://www.arubacloud.com/container/managed-kubernetes",
+          "quote": "The Aruba Managed Kubernetes service is built on the Aruba Cloud infrastructure",
+          "supports": "Официальная страница описывает управляемый сервис и контур управления в инфраструктуре Aruba."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница описывает управляемый сервис и контур управления в инфраструктуре Aruba."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "avisi-ame",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "AME — сервис Avisi Cloud для создания и сопровождения кластеров Kubernetes у публичных и частных облачных провайдеров.",
+      "evidence": [
+        {
+          "url": "https://docs.avisi.cloud/docs/product/overview/introduction",
+          "quote": "AME runs in the public cloud, as well as on private cloud providers",
+          "supports": "Документация подтверждает запуск кластеров у провайдеров обоих типов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает запуск кластеров у провайдеров обоих типов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "azure-kubernetes-service-aks",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "управляемый сервис Kubernetes",
+      "proposed_summary_ru": "Azure Kubernetes Service (AKS) — управляемый сервис Azure для развёртывания и сопровождения контейнерных приложений в Kubernetes. Степень автоматизации управления узлами зависит от режима кластера.",
+      "evidence": [
+        {
+          "url": "https://learn.microsoft.com/azure/aks/intro-kubernetes",
+          "quote": "a managed Kubernetes service for deploying and managing containerized applications",
+          "supports": "Документация подтверждает Kubernetes и различает Standard и Automatic. AI-размещение требует отдельной сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает Kubernetes и различает Standard и Automatic. AI-размещение требует отдельной сверки."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает Kubernetes и различает Standard и Automatic. AI-размещение требует отдельной сверки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "baidu-cloud-container-engine",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "облачный сервис Kubernetes",
+      "proposed_summary_ru": "Baidu Cloud Container Engine (CCE) — сервис Baidu AI Cloud для создания и эксплуатации кластеров Kubernetes. Он интегрируется с облачной инфраструктурой Baidu и поддерживает контейнерные нагрузки глубокого обучения.",
+      "evidence": [
+        {
+          "url": "https://intl.cloud.baidu.com/zh/product/cce.html",
+          "quote": "弹性、高可用的云端Kubernetes容器运行平台",
+          "supports": "Официальная страница подтверждает облачный Kubernetes и поддержку AI-задач. Статус AI Conformance требует отдельной сверки."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-hosted",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает облачный Kubernetes и поддержку AI-задач. Статус AI Conformance требует отдельной сверки."
+        },
+        {
+          "category_id": "platform",
+          "subcategory_id": "certified-kubernetes-ai-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Официальная страница подтверждает облачный Kubernetes и поддержку AI-задач. Статус AI Conformance требует отдельной сверки."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-034",
+  "reviewer": "codex",
+  "status": "in_progress",
+  "started_at": "2026-12-04T14:28:18.037362+00:00",
+  "completed_at": null,
+  "results": [
+    {
+      "id": "kubeelasti",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "компонент автомасштабирования Kubernetes",
+      "proposed_summary_ru": "KubeElasti уменьшает число экземпляров неактивного приложения Kubernetes до нуля и возобновляет их запуск при обращении. Прокси удерживает запросы, пока целевой компонент запускается.",
+      "evidence": [
+        {
+          "url": "https://github.com/KubeElasti/KubeElasti",
+          "quote": "It takes just a few steps to enable scale to zero for any service.",
+          "supports": "README подтверждает интеграцию с Kubernetes и масштабирование до нуля. Абсолютная гарантия сохранности запросов исключена."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "revise",
+          "proposed_role_ru": "Устанавливаемый компонент масштабирования до нуля для существующих сервисов Kubernetes.",
+          "comment": "README подтверждает интеграцию с Kubernetes и масштабирование до нуля. Абсолютная гарантия сохранности запросов исключена."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "nuclio",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "устанавливаемая платформа функций",
+      "proposed_summary_ru": "Nuclio развёртывает и запускает функции для обработки событий и данных. Платформа подключает функции к источникам событий и может масштабировать выполнение в Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://github.com/nuclio/nuclio",
+          "quote": "Serverless event and data processing platform",
+          "supports": "Официальный репозиторий указывает событийную платформу и Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий указывает событийную платформу и Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openfaas",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "устанавливаемая платформа функций",
+      "proposed_summary_ru": "OpenFaaS развёртывает функции как контейнерные образы. Платформа запускает их по запросу и событиям в Kubernetes или в отдельной среде faasd.",
+      "evidence": [
+        {
+          "url": "https://www.openfaas.com/",
+          "quote": "Functions are portable OCI images that run anywhere Kubernetes does.",
+          "supports": "Сайт подтверждает OCI-образы. README описывает Kubernetes, OpenShift и faasd."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает OCI-образы. README описывает Kubernetes, OpenShift и faasd."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "pipelineai",
+      "verdict": "uncertain",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "uncertain",
+          "proposed_role_ru": null,
+          "comment": "Указанный репозиторий недоступен. Официальная организация https://github.com/pipelineai архивирована и не содержит публичных репозиториев. Точный состав платформы и её роль в устанавливаемой бессерверной категории не подтверждены."
+        }
+      ],
+      "comment": "Указанный репозиторий недоступен. Официальная организация https://github.com/pipelineai архивирована и не содержит публичных репозиториев. Точный состав платформы и её роль в устанавливаемой бессерверной категории не подтверждены."
+    },
+    {
+      "id": "slimfaas",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "устанавливаемая платформа функций",
+      "proposed_summary_ru": "SlimFaas запускает и масштабирует функции в Kubernetes, локальных процессах и средах Docker Compose или Podman Compose. При отсутствии запросов функции можно масштабировать до нуля.",
+      "evidence": [
+        {
+          "url": "https://github.com/SlimPlanet/SlimFaas",
+          "quote": "a lightweight, plug-and-play Function-as-a-Service (FaaS) platform for Kubernetes",
+          "supports": "README описывает варианты развёртывания и механизмы масштабирования."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README описывает варианты развёртывания и механизмы масштабирования."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bucket",
+      "verdict": "revise",
+      "proposed_display_name": "Reflag (ранее Bucket)",
+      "proposed_homepage_url": "https://reflag.com/",
+      "proposed_type": "платформа управления флагами функций",
+      "proposed_summary_ru": "Reflag, ранее Bucket, управляет включением функций в SaaS-приложениях. Флаги позволяют постепенно открывать возможности отдельным компаниям или группам пользователей.",
+      "evidence": [
+        {
+          "url": "https://reflag.com/blog/bucket-reflag",
+          "quote": "Bucket is now Reflag",
+          "supports": "Разработчик подтверждает переименование и назначение для SaaS. Глоссарий Reflag описывает правила по атрибутам компаний и пользователей."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Разработчик подтверждает переименование и назначение для SaaS. Глоссарий Reflag описывает правила по атрибутам компаний и пользователей."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "bucketeer",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления флагами функций",
+      "proposed_summary_ru": "Bucketeer управляет включением функций приложения и поддерживает A/B-тестирование. Команды могут задавать правила выдачи функций и изолировать настройки по средам.",
+      "evidence": [
+        {
+          "url": "https://github.com/bucketeer-io/bucketeer",
+          "quote": "Feature Flag Management and A/B Testing platform",
+          "supports": "README подтверждает флаги, эксперименты и отдельные среды."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает флаги, эксперименты и отдельные среды."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "devcycle",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления флагами функций",
+      "proposed_summary_ru": "DevCycle управляет флагами функций и постепенным включением изменений для пользователей. Платформа интегрируется с OpenFeature через совместимые SDK и провайдеры.",
+      "evidence": [
+        {
+          "url": "https://docs.devcycle.com/",
+          "quote": "Native OpenFeature Integrations",
+          "supports": "Документация подтверждает интеграцию. Заявления об исключительности и превосходстве удалены."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает интеграцию. Заявления об исключительности и превосходстве удалены."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "featurehub",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления флагами функций",
+      "proposed_summary_ru": "FeatureHub управляет флагами функций, удалённой конфигурацией и A/B-экспериментами. Приложения получают настройки через SDK. Платформу можно установить у себя или использовать как управляемый сервис.",
+      "evidence": [
+        {
+          "url": "https://github.com/featurehub-io/featurehub",
+          "quote": "Run on your own infrastructure (self-hosted) or use fully managed SaaS option",
+          "supports": "README различает самостоятельную установку и полностью управляемый SaaS."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README различает самостоятельную установку и полностью управляемый SaaS."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "flagsmith",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления флагами функций",
+      "proposed_summary_ru": "Flagsmith управляет флагами функций, удалённой конфигурацией и экспериментами. Он поддерживает постепенное включение функций для групп пользователей и доступен для самостоятельного размещения или использования в облаке.",
+      "evidence": [
+        {
+          "url": "https://github.com/Flagsmith/flagsmith",
+          "quote": "an open-source feature management platform that offers remote configuration and experimentation solutions",
+          "supports": "README подтверждает флаги, конфигурацию и варианты размещения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает флаги, конфигурацию и варианты размещения."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "flipt",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "самостоятельно размещаемый сервис флагов функций",
+      "proposed_summary_ru": "Flipt управляет флагами функций и правилами их вычисления. Сервис можно установить на собственной инфраструктуре. Серверный код распространяется по Fair Core License 1.0 с последующим переходом на MIT по условиям лицензии.",
+      "evidence": [
+        {
+          "url": "https://github.com/flipt-io/flipt",
+          "quote": "The server code is licensed under the",
+          "supports": "README различает лицензии клиента и сервера. Для сервера указана Fair Core License, Version 1.0, MIT Future License."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README различает лицензии клиента и сервера. Для сервера указана Fair Core License, Version 1.0, MIT Future License."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "go-feature-flag",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "комплект управления флагами функций",
+      "proposed_summary_ru": "GO Feature Flag вычисляет значения флагов по правилам из конфигурационных файлов. Приложения получают их через SDK OpenFeature, в том числе через самостоятельно размещаемый relay proxy.",
+      "evidence": [
+        {
+          "url": "https://gofeatureflag.org",
+          "quote": "your applications consume flags through OpenFeature SDKs",
+          "supports": "Официальный сайт описывает архитектуру с конфигурацией, прокси и SDK."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт описывает архитектуру с конфигурацией, прокси и SDK."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "launchdarkly",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления флагами функций",
+      "proposed_summary_ru": "LaunchDarkly управляет выборочным включением функций и постепенным выпуском изменений. Команды могут задавать правила выдачи, отслеживать результаты и отключать изменения через флаги.",
+      "evidence": [
+        {
+          "url": "https://launchdarkly.com",
+          "quote": "Feature flags Quickstart",
+          "supports": "Официальный сайт отдельно перечисляет флаги, автоматизацию релизов, эксперименты и средства управления агентами."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт отдельно перечисляет флаги, автоматизацию релизов, эксперименты и средства управления агентами."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "openfeature",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "открытая спецификация API",
+      "proposed_summary_ru": "OpenFeature задаёт единый API для вычисления значений флагов функций. Приложение использует стандартный SDK, а подключаемый провайдер связывает его с выбранной системой управления флагами.",
+      "evidence": [
+        {
+          "url": "https://openfeature.dev/",
+          "quote": "an open specification that provides a vendor-agnostic, community-driven API for feature flagging",
+          "supports": "Сайт подтверждает спецификацию и независимость прикладного API от поставщика."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает спецификацию и независимость прикладного API от поставщика."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "split",
+      "verdict": "revise",
+      "proposed_display_name": "Harness Feature Management and Experimentation (ранее Split)",
+      "proposed_homepage_url": "https://www.harness.io/products/feature-management-experimentation/feature-management",
+      "proposed_type": "платформа управления флагами и экспериментами",
+      "proposed_summary_ru": "Harness Feature Management and Experimentation, ранее Split, управляет включением функций и сопоставляет варианты с измеряемыми результатами. Платформа поддерживает постепенный выпуск изменений и контролируемые эксперименты.",
+      "evidence": [
+        {
+          "url": "https://www.harness.io/blog/split-io",
+          "quote": "It is now known as Harness Feature Management and Experimentation (FME)",
+          "supports": "Harness прямо связывает действующее название с приобретённым продуктом Split."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Harness прямо связывает действующее название с приобретённым продуктом Split."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "unleash",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа управления флагами функций",
+      "proposed_summary_ru": "Unleash управляет флагами функций и постепенным выпуском изменений для пользователей. Сервер хранит правила, а приложения получают значения флагов через SDK.",
+      "evidence": [
+        {
+          "url": "https://github.com/Unleash/unleash",
+          "quote": "control how and when they roll out new features to end users",
+          "supports": "README подтверждает флаги, постепенный выпуск и открытый код."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "feature-flagging",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает флаги, постепенный выпуск и открытый код."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "chaos-mesh",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа экспериментов с отказами",
+      "proposed_summary_ru": "Chaos Mesh позволяет проверять устойчивость приложений в Kubernetes с помощью управляемых экспериментов с отказами. Эксперименты описываются ресурсами Kubernetes.",
+      "evidence": [
+        {
+          "url": "https://chaos-mesh.org/",
+          "quote": "Chaos Mesh leverages CRDs for natural integration with the Kubernetes ecosystem.",
+          "supports": "Официальный сайт подтверждает Kubernetes как основную среду и использование CRD."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает Kubernetes как основную среду и использование CRD."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "chaos-toolkit",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий экспериментов с отказами",
+      "proposed_summary_ru": "Chaos Toolkit описывает и запускает эксперименты по проверке устойчивости систем. Команды хранят сценарии в JSON или YAML и могут выполнять их через подключаемые интеграции.",
+      "evidence": [
+        {
+          "url": "https://chaostoolkit.org/",
+          "quote": "Declare and store your Chaos Engineering experiments as JSON/YAML files",
+          "supports": "Сайт подтверждает декларативный формат и автоматизацию экспериментов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает декларативный формат и автоматизацию экспериментов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "chaosblade",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструментарий экспериментов с отказами",
+      "proposed_summary_ru": "ChaosBlade имитирует сбои, чтобы проверять устойчивость приложений и инфраструктуры. Инструментарий поддерживает сценарии для Kubernetes и других сред.",
+      "evidence": [
+        {
+          "url": "https://github.com/chaosblade-io/chaosblade",
+          "quote": "chaos engineering experiment toolkit",
+          "supports": "README подтверждает инструмент для экспериментов и поддержку Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает инструмент для экспериментов и поддержку Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "chaoskube",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент экспериментов с отказами",
+      "proposed_summary_ru": "chaoskube периодически удаляет случайно выбранные поды Kubernetes, чтобы проверить, как приложение и кластер восстанавливаются после их исчезновения.",
+      "evidence": [
+        {
+          "url": "https://github.com/linki/chaoskube",
+          "quote": "chaoskube periodically kills random pods in your Kubernetes cluster.",
+          "supports": "README подтверждает периодическое удаление случайных подов. Слово «модули» заменено термином Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает периодическое удаление случайных подов. Слово «модули» заменено термином Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "chaosmeta",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа экспериментов с отказами",
+      "proposed_summary_ru": "ChaosMeta проводит управляемые эксперименты с отказами приложений и инфраструктуры. Платформа имитирует сбои в контейнерах и помогает наблюдать реакцию системы и её восстановление.",
+      "evidence": [
+        {
+          "url": "https://chaosmeta.gitbook.io/chaosmeta-en",
+          "quote": "Stand-alone fault injection tool：chaosmetad",
+          "supports": "Документация описывает внедрение отказов и отдельный компонент для этого."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация описывает внедрение отказов и отдельный компонент для этого."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "gremlin",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа проверки устойчивости",
+      "proposed_summary_ru": "Gremlin позволяет проверять устойчивость сервисов, хостов и контейнеров в контролируемых экспериментах с отказами. Команды используют результаты для поиска слабых мест и проверки восстановления.",
+      "evidence": [
+        {
+          "url": "https://www.gremlin.com/docs/fault-injection-overview",
+          "quote": "inject controlled failure into services, hosts, or containers.",
+          "supports": "Документация подтверждает контролируемые эксперименты и типы проверяемых компонентов."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Документация подтверждает контролируемые эксперименты и типы проверяемых компонентов."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "krkn",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://krkn-chaos.dev/",
+          "quote": "chaos and resiliency testing tool for Kubernetes",
+          "supports": "Официальный сайт подтверждает проверку устойчивости Kubernetes через эксперименты с отказами и мониторинг состояния."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный сайт подтверждает проверку устойчивости Kubernetes через эксперименты с отказами и мониторинг состояния."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "kubeinvaders",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "интерактивный инструмент экспериментов с отказами",
+      "proposed_summary_ru": "KubeInvaders в игровом интерфейсе показывает узлы и поды Kubernetes и позволяет изучать реакцию системы на сбои. В учебном режиме ресурсы имитируются.",
+      "evidence": [
+        {
+          "url": "https://github.com/lucky-sideburn/kubeinvaders",
+          "quote": "Gamified Chaos Engineering and Educational Tool for Kubernetes",
+          "supports": "README описывает инструмент для экспериментов и обучения и отдельно подтверждает режим симуляции."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README описывает инструмент для экспериментов и обучения и отдельно подтверждает режим симуляции."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "litmus",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://github.com/litmuschaos/litmus",
+          "quote": "identify weaknesses & potential outages in infrastructures by inducing chaos tests in a controlled way.",
+          "supports": "Официальный репозиторий подтверждает открытый код и контролируемые тесты устойчивости."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Официальный репозиторий подтверждает открытый код и контролируемые тесты устойчивости."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "powerfulseal",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "инструмент экспериментов с отказами",
+      "proposed_summary_ru": "PowerfulSeal создаёт контролируемые сбои в кластере Kubernetes. Сценарии позволяют проверять, как приложения и инфраструктура реагируют на такие сбои.",
+      "evidence": [
+        {
+          "url": "https://github.com/powerfulseal/powerfulseal",
+          "quote": "PowerfulSeal injects failure into your Kubernetes clusters",
+          "supports": "README подтверждает внедрение отказов и описание экспериментов сценариями."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "README подтверждает внедрение отказов и описание экспериментов сценариями."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "steadybit",
+      "verdict": "revise",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": "платформа проверки устойчивости",
+      "proposed_summary_ru": "Steadybit проводит управляемые эксперименты с отказами приложений и инфраструктуры. Платформа проверяет состояние системы до и после эксперимента и помогает выявлять риски для надёжности.",
+      "evidence": [
+        {
+          "url": "https://www.steadybit.com/",
+          "quote": "Check the state of your cluster and inject faults into it",
+          "supports": "Сайт подтверждает проверки состояния, эксперименты и интеграцию с Kubernetes."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "chaos-engineering",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает проверки состояния, эксперименты и интеграцию с Kubernetes."
+        }
+      ],
+      "comment": "Уточнены тип и назначение."
+    },
+    {
+      "id": "akamas",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.akamas.io/",
+          "quote": "the continuous, AI-driven tuning of every layer an application depends on",
+          "supports": "Сайт подтверждает подбор параметров ресурсов, сред исполнения и масштабирования в нескольких слоях приложения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает подбор параметров ресурсов, сред исполнения и масштабирования в нескольких слоях приложения."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "bmc-helix",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://www.bmc.com/it-solutions/bmc-helix.html",
+          "quote": "accelerate root cause analysis, deliver best-action recommendations, and drive faster remediation across IT operations.",
+          "supports": "BMC подтверждает автоматизацию ИТ-операций и анализ причин сбоев. Оптимизация здесь относится к эксплуатации и реагированию."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "BMC подтверждает автоматизацию ИТ-операций и анализ причин сбоев. Оптимизация здесь относится к эксплуатации и реагированию."
+        }
+      ],
+      "comment": ""
+    },
+    {
+      "id": "cast-ai",
+      "verdict": "confirmed",
+      "proposed_display_name": null,
+      "proposed_homepage_url": null,
+      "proposed_type": null,
+      "proposed_summary_ru": null,
+      "evidence": [
+        {
+          "url": "https://cast.ai/",
+          "quote": "Workload rightsizing informs node capacity, bin-packing, and placement.",
+          "supports": "Сайт подтверждает подбор ресурсов нагрузки и согласование ёмкости узлов и размещения."
+        }
+      ],
+      "placement_results": [
+        {
+          "category_id": "observability-and-analysis",
+          "subcategory_id": "continuous-optimization",
+          "verdict": "confirmed",
+          "proposed_role_ru": null,
+          "comment": "Сайт подтверждает подбор ресурсов нагрузки и согласование ёмкости узлов и размещения."
+        }
+      ],
+      "comment": ""
+    }
+  ]
+}

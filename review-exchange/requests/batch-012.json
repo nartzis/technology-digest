@@ -1,0 +1,1272 @@
+{
+  "protocol_version": 1,
+  "batch_id": "batch-012",
+  "status": "pending",
+  "created_at": "2026-12-04T04:28:50.377272+00:00",
+  "source_commit": "50dbda00211607ce849502405f966cb729bca372",
+  "card_ids": [
+    "interlink",
+    "isulad",
+    "kata-containers",
+    "kuasar",
+    "lima",
+    "lxd",
+    "podman-container-tools",
+    "runc",
+    "singularity",
+    "smartos",
+    "stratovirt",
+    "sysbox",
+    "urunc",
+    "virtual-kubelet",
+    "vsphere-pods",
+    "wasmedge-runtime",
+    "youki",
+    "antrea",
+    "aviatrix",
+    "chelsio-t6-unified-wire-100gbe-adapters",
+    "cilium",
+    "container-network-interface-cni",
+    "cumulus",
+    "fd-io",
+    "flannel",
+    "guardicore-centra",
+    "isovalent",
+    "kilo",
+    "kube-ovn",
+    "kube-router"
+  ],
+  "cards": [
+    {
+      "id": "interlink",
+      "source_name": "Interlink",
+      "current": {
+        "display_name": "Interlink",
+        "homepage_url": "https://interlink-project.dev",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "InterLink стремится предоставить абстракцию для выполнения модуля Kubernetes на любом удаленном ресурсе, способном управлять жизненным циклом выполнения контейнера благодаря интерфейсу Virtual Kubelet. Он позволяет расширять облачную среду где угодно, выполняя рабочие нагрузки Kubernetes в различных инфраструктурах, создавая единую облачную среду в различных средах.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://interlink-project.dev",
+        "repository_url": "https://github.com/interlink-hq/interLink",
+        "cncf_status": "sandbox",
+        "original_text": "InterLink aims to provide an abstraction for the execution of a Kubernetes pod on any remote resource capable of managing a Container execution lifecycle thanks to the Virtual Kubelet interface. It allows you to extend your cloud environment anywhere by running Kubernetes workloads on various infrastructures, creating a seamless cloud-native experience across diverse environments.",
+        "fact_source": "https://interlink-project.dev",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Interlink",
+            "homepage_url": "https://interlink-project.dev",
+            "repository_url": "https://github.com/interlink-hq/interLink"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "isulad",
+      "source_name": "iSulad",
+      "current": {
+        "display_name": "iSulad",
+        "homepage_url": "https://gitee.com/openeuler/iSulad",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "openEuler/iSulad: Этот проект был перенесен на AtomGit || Этот проект был перенесен на AtomGit || Ссылка: https://atomgit.com/openeuler/iSulad",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gitee.com/openeuler/iSulad",
+        "repository_url": "https://github.com/openeuler-mirror/iSulad",
+        "cncf_status": null,
+        "original_text": "openEuler/iSulad: 本项目已经迁移至 AtomGit || This project has been migrated to AtomGit || Linked: https://atomgit.com/openeuler/iSulad",
+        "fact_source": "https://gitee.com/openeuler/iSulad",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "iSulad",
+            "homepage_url": "https://gitee.com/openeuler/iSulad",
+            "repository_url": "https://github.com/openeuler-mirror/iSulad"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kata-containers",
+      "source_name": "Kata Containers",
+      "current": {
+        "display_name": "Kata Containers",
+        "homepage_url": "https://katacontainers.io",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Kata Containers — это проект с открытым исходным кодом и сообщество, работающее над созданием стандартной реализации облегченных виртуальных машин (ВМ), которые ощущаются и работают как контейнеры, но обеспечивают изоляцию рабочей нагрузки и преимущества безопасности виртуальных машин. https://katacontainers.io/",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://katacontainers.io",
+        "repository_url": "https://github.com/kata-containers/kata-containers",
+        "cncf_status": null,
+        "original_text": "Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs. https://katacontainers.io/",
+        "fact_source": "https://github.com/kata-containers/kata-containers",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kata Containers",
+            "homepage_url": "https://katacontainers.io",
+            "repository_url": "https://github.com/kata-containers/kata-containers"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kuasar",
+      "source_name": "Kuasar",
+      "current": {
+        "display_name": "Kuasar",
+        "homepage_url": "https://kuasar.io/",
+        "type": "контейнерный runtime с несколькими механизмами изоляции",
+        "summary_ru": "Kuasar объединяет разные sandbox-технологии, включая лёгкие виртуальные машины и WebAssembly, за единым интерфейсом containerd. Он позволяет выбирать способ изоляции рабочей нагрузки без создания отдельной модели управления для каждого runtime.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://kuasar.io/",
+        "repository_url": "https://github.com/kuasar-io/kuasar",
+        "cncf_status": "sandbox",
+        "original_text": "A multi-sandbox container runtime that provides cloud-native, all-scenario multiple sandbox container solutions.",
+        "fact_source": "https://kuasar.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kuasar",
+            "homepage_url": "https://kuasar.io/",
+            "repository_url": "https://github.com/kuasar-io/kuasar"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lima",
+      "source_name": "Lima",
+      "current": {
+        "display_name": "Lima",
+        "homepage_url": "https://lima-vm.io/",
+        "type": "менеджер Linux VM для контейнерной разработки",
+        "summary_ru": "Lima запускает Linux виртуальные машины, особенно на macOS, чтобы предоставить привычную среду для containerd и других контейнерных инструментов. Автоматическая настройка файлового доступа и сети связывает VM с локальным рабочим процессом разработчика.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://lima-vm.io/",
+        "repository_url": "https://github.com/lima-vm/lima",
+        "cncf_status": "incubating",
+        "original_text": "Linux virtual machines, typically on macOS, for running containerd",
+        "fact_source": "https://lima-vm.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Lima",
+            "homepage_url": "https://lima-vm.io/",
+            "repository_url": "https://github.com/lima-vm/lima"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "lxd",
+      "source_name": "lxd",
+      "current": {
+        "display_name": "lxd",
+        "homepage_url": "https://linuxcontainers.org/lxd/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Зонтичный проект, лежащий в основе Incus, LXC, LXCFS, Distrobuilder и других.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://linuxcontainers.org/lxd/",
+        "repository_url": "https://github.com/lxc/lxd",
+        "cncf_status": null,
+        "original_text": "The umbrella project behind Incus, LXC, LXCFS, Distrobuilder and more.",
+        "fact_source": "https://linuxcontainers.org/lxd/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "lxd",
+            "homepage_url": "https://linuxcontainers.org/lxd/",
+            "repository_url": "https://github.com/lxc/lxd"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "podman-container-tools",
+      "source_name": "Podman Container Tools",
+      "current": {
+        "display_name": "Podman Container Tools",
+        "homepage_url": "https://podman.io/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Набор инструментов, обеспечивающих полное управление жизненным циклом контейнера, включая Podman, Buildah и Skopeo, которые управляют контейнерами и образами без необходимости использования демона или привилегий root.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://podman.io/",
+        "repository_url": "https://github.com/podman-container-tools/podman",
+        "cncf_status": "sandbox",
+        "original_text": "A set of tools providing full management of container lifecycle, including Podman, Buildah, and Skopeo, which manage containers and images without requiring a daemon or root privileges.",
+        "fact_source": "https://podman.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Podman Container Tools",
+            "homepage_url": "https://podman.io/",
+            "repository_url": "https://github.com/podman-container-tools/podman"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "runc",
+      "source_name": "runc",
+      "current": {
+        "display_name": "runc",
+        "homepage_url": "https://www.opencontainers.org/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Инструмент CLI для создания и запуска контейнеров в соответствии со спецификацией OCI.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.opencontainers.org/",
+        "repository_url": "https://github.com/opencontainers/runc",
+        "cncf_status": null,
+        "original_text": "CLI tool for spawning and running containers according to the OCI specification",
+        "fact_source": "https://github.com/opencontainers/runc",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "runc",
+            "homepage_url": "https://www.opencontainers.org/",
+            "repository_url": "https://github.com/opencontainers/runc"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "singularity",
+      "source_name": "Singularity",
+      "current": {
+        "display_name": "Singularity",
+        "homepage_url": "https://sylabs.io/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Sylabs делает HPC более доступным с помощью Singularity, самой передовой контейнерной технологии для рабочих нагрузок приложений, требующих высокой производительности.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://sylabs.io/",
+        "repository_url": "https://github.com/apptainer/singularity",
+        "cncf_status": null,
+        "original_text": "Sylabs makes HPC more accessible using Singularity, the most advanced container technology for performance-intensive applications workloads.",
+        "fact_source": "https://sylabs.io/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Singularity",
+            "homepage_url": "https://sylabs.io/",
+            "repository_url": "https://github.com/apptainer/singularity"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "smartos",
+      "source_name": "SmartOS",
+      "current": {
+        "display_name": "SmartOS",
+        "homepage_url": "https://www.TritonDataCenter.com/smartos",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Для получения дополнительной информации посетите http://smartos.org/. По любым вопросам, на которые там нет ответа, присоединяйтесь к списку обсуждения SmartOS: https://smartos.topicbox.com/groups/smartos-discuss.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.TritonDataCenter.com/smartos",
+        "repository_url": "https://github.com/TritonDataCenter/smartos-live",
+        "cncf_status": null,
+        "original_text": "For more information, please see http://smartos.org/ For any questions that aren't answered there, please join the SmartOS discussion list: https://smartos.topicbox.com/groups/smartos-discuss",
+        "fact_source": "https://github.com/TritonDataCenter/smartos-live",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "SmartOS",
+            "homepage_url": "https://www.TritonDataCenter.com/smartos",
+            "repository_url": "https://github.com/TritonDataCenter/smartos-live"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "stratovirt",
+      "source_name": "StratoVirt",
+      "current": {
+        "display_name": "StratoVirt",
+        "homepage_url": "https://gitee.com/openeuler/stratovirt",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "openEuler/stratovirt: Этот проект перенесен на AtomGit || Этот проект был перенесен на AtomGit || Ссылка: https://atomgit.com/openeuler/stratovirt.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://gitee.com/openeuler/stratovirt",
+        "repository_url": "https://github.com/openeuler-mirror/stratovirt",
+        "cncf_status": null,
+        "original_text": "openEuler/stratovirt: 本项目已经迁移至 AtomGit || This project has been migrated to AtomGit || Linked: https://atomgit.com/openeuler/stratovirt",
+        "fact_source": "https://gitee.com/openeuler/stratovirt",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "StratoVirt",
+            "homepage_url": "https://gitee.com/openeuler/stratovirt",
+            "repository_url": "https://github.com/openeuler-mirror/stratovirt"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "sysbox",
+      "source_name": "Sysbox",
+      "current": {
+        "display_name": "Sysbox",
+        "homepage_url": "https://github.com/nestybox/sysbox",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "«runc» нового поколения с открытым исходным кодом, который позволяет контейнерам без root-прав запускать такие рабочие нагрузки, как Systemd, Docker, Kubernetes, точно так же, как виртуальные машины.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/nestybox/sysbox",
+        "repository_url": "https://github.com/nestybox/sysbox",
+        "cncf_status": null,
+        "original_text": "An open-source, next-generation \"runc\" that empowers rootless containers to run workloads such as Systemd, Docker, Kubernetes, just like VMs.",
+        "fact_source": "https://github.com/nestybox/sysbox",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Sysbox",
+            "homepage_url": "https://github.com/nestybox/sysbox",
+            "repository_url": "https://github.com/nestybox/sysbox"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "urunc",
+      "source_name": "urunc",
+      "current": {
+        "display_name": "urunc",
+        "homepage_url": "https://urunc.io/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Среда выполнения изолированного контейнера, совместимая с OCI и CRI, которая запускает каждый контейнер как одноядерное или одноприкладное ядро ​​в собственной минимальной, строго изолированной песочнице. Благодаря подключаемому дизайну для мониторов песочницы и гостей, urunc поддерживает разнообразные песочницы на базе виртуальных машин и программного обеспечения и легко интегрируется с облачными архитектурами.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://urunc.io/",
+        "repository_url": "https://github.com/urunc-dev/urunc",
+        "cncf_status": "sandbox",
+        "original_text": "An OCI- and CRI-compatible sandboxed container runtime that runs each container as a unikernel or single-application kernel in its own minimal, strongly isolated sandbox. With a pluggable design for sandbox monitors and guests, urunc supports diverse VM-based and software-based sandboxes and integrates seamlessly with cloud-native architectures.",
+        "fact_source": "https://urunc.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "urunc",
+            "homepage_url": "https://urunc.io/",
+            "repository_url": "https://github.com/urunc-dev/urunc"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "virtual-kubelet",
+      "source_name": "Virtual Kubelet",
+      "current": {
+        "display_name": "Virtual Kubelet",
+        "homepage_url": "https://virtual-kubelet.io/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Virtual Kubelet — это реализация Kubernetes kubelet с открытым исходным кодом.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://virtual-kubelet.io/",
+        "repository_url": "https://github.com/virtual-kubelet/virtual-kubelet",
+        "cncf_status": "sandbox",
+        "original_text": "Virtual Kubelet is an open source Kubernetes kubelet implementation",
+        "fact_source": "https://virtual-kubelet.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Virtual Kubelet",
+            "homepage_url": "https://virtual-kubelet.io/",
+            "repository_url": "https://github.com/virtual-kubelet/virtual-kubelet"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "serverless",
+          "subcategory_id": "installable-platform",
+          "category": "Serverless",
+          "subcategory": "Installable Platform",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "vsphere-pods",
+      "source_name": "vSphere Pods",
+      "current": {
+        "display_name": "vSphere Pods",
+        "homepage_url": "https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/vsphere-supervisor-installation-and-configuration/vsphere-supervisor-concepts/vsphere-iaas-control-plane-concepts/what-is-vsphere-with-tanzu.html#GUID-c8800037-a1ce-4afb-814a-0b884d9358a3-en",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "Среда выполнения контейнера, которая выполняет OCI-совместимые контейнеры Linux, управляет их жизненным циклом и обеспечивает соблюдение границ ресурсов, предоставляя облегченную виртуальную машину для каждого модуля. Каждый модуль vSphere запускает один или несколько контейнеров и имеет размер, соответствующий его рабочей нагрузке, с резервированием ЦП и памяти и выделенным хранилищем. Доступно как часть VMware Cloud Foundation (VCF).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/vsphere-supervisor-installation-and-configuration/vsphere-supervisor-concepts/vsphere-iaas-control-plane-concepts/what-is-vsphere-with-tanzu.html#GUID-c8800037-a1ce-4afb-814a-0b884d9358a3-en",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "A container runtime that executes OCI-compatible Linux containers, manages their lifecycle, and enforces resource boundaries by provisioning a lightweight VM for each pod. Each vSphere Pod runs one or more containers and is sized for its workload, with CPU and memory reservations and allocated storage. Available as part of VMware Cloud Foundation (VCF).",
+        "fact_source": "https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/vsphere-supervisor-installation-and-configuration/vsphere-supervisor-concepts/vsphere-iaas-control-plane-concepts/what-is-vsphere-with-tanzu.html#GUID-c8800037-a1ce-4afb-814a-0b884d9358a3-en",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "vSphere Pods",
+            "homepage_url": "https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/vsphere-supervisor-installation-and-configuration/vsphere-supervisor-concepts/vsphere-iaas-control-plane-concepts/what-is-vsphere-with-tanzu.html#GUID-c8800037-a1ce-4afb-814a-0b884d9358a3-en",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "wasmedge-runtime",
+      "source_name": "WasmEdge Runtime",
+      "current": {
+        "display_name": "WasmEdge Runtime",
+        "homepage_url": "https://wasmedge.org/",
+        "type": "среда или компонент запуска контейнеров",
+        "summary_ru": "WasmEdge — это легкая, высокопроизводительная и расширяемая среда выполнения WebAssembly для облачных, периферийных и децентрализованных приложений. Он поддерживает бессерверные приложения, встроенные функции, микросервисы, смарт-контракты и устройства IoT.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://wasmedge.org/",
+        "repository_url": "https://github.com/WasmEdge/WasmEdge",
+        "cncf_status": "sandbox",
+        "original_text": "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices",
+        "fact_source": "https://wasmedge.org/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "WasmEdge Runtime",
+            "homepage_url": "https://wasmedge.org/",
+            "repository_url": "https://github.com/WasmEdge/WasmEdge"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "runtimes",
+          "category": "Wasm",
+          "subcategory": "Runtimes",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "wasm",
+          "subcategory_id": "application-frameworks",
+          "category": "Wasm",
+          "subcategory": "Application Frameworks",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "workload-runtime",
+          "category": "AI Native Infra",
+          "subcategory": "Workload Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "youki",
+      "source_name": "youki",
+      "current": {
+        "display_name": "youki",
+        "homepage_url": "https://youki-dev.github.io/youki/",
+        "type": "низкоуровневый OCI-runtime на Rust",
+        "summary_ru": "youki реализует спецификацию OCI Runtime и создаёт контейнерные процессы на Linux. Он находится ниже containerd и других менеджеров контейнеров, которые передают ему конфигурацию для непосредственной настройки изоляции и запуска процесса.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://youki-dev.github.io/youki/",
+        "repository_url": "https://github.com/youki-dev/youki",
+        "cncf_status": "sandbox",
+        "original_text": "A container runtime written in Rust",
+        "fact_source": "https://youki-dev.github.io/youki/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "youki",
+            "homepage_url": "https://youki-dev.github.io/youki/",
+            "repository_url": "https://github.com/youki-dev/youki"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "container-runtime",
+          "category": "Runtime",
+          "subcategory": "Container Runtime",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "antrea",
+      "source_name": "Antrea",
+      "current": {
+        "display_name": "Antrea",
+        "homepage_url": "https://antrea.io/",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Сеть Kubernetes на основе Open vSwitch",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://antrea.io/",
+        "repository_url": "https://github.com/antrea-io/antrea",
+        "cncf_status": "sandbox",
+        "original_text": "Kubernetes networking based on Open vSwitch",
+        "fact_source": "https://antrea.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Antrea",
+            "homepage_url": "https://antrea.io/",
+            "repository_url": "https://github.com/antrea-io/antrea"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "aviatrix",
+      "source_name": "Aviatrix",
+      "current": {
+        "display_name": "Aviatrix",
+        "homepage_url": "https://www.aviatrix.com/",
+        "type": "платформа сетевой связности и безопасности для мультиоблачных сред",
+        "summary_ru": "Aviatrix создаёт управляемый сетевой уровень между облаками, локальными площадками и рабочими нагрузками. Платформа централизует маршрутизацию, шифрование, сегментацию и визуализацию сетевых соединений.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.aviatrix.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.aviatrix.com/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Aviatrix",
+            "homepage_url": "https://www.aviatrix.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "chelsio-t6-unified-wire-100gbe-adapters",
+      "source_name": "Chelsio T6 Unified Wire 100GbE Adapters",
+      "current": {
+        "display_name": "Chelsio T6 Unified Wire 100GbE Adapters",
+        "homepage_url": "https://www.chelsio.com/nic/unified-wire-adapters/",
+        "type": "сетевые адаптеры для высокоскоростной передачи данных",
+        "summary_ru": "Chelsio T6 Unified Wire — семейство адаптеров 100GbE для связи серверов и систем хранения. Аппаратное ускорение сетевых протоколов помогает передавать большие потоки данных с меньшей нагрузкой на процессор.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.chelsio.com/nic/unified-wire-adapters/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.chelsio.com/nic/unified-wire-adapters/",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Chelsio T6 Unified Wire 100GbE Adapters",
+            "homepage_url": "https://www.chelsio.com/nic/unified-wire-adapters/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cilium",
+      "source_name": "Cilium",
+      "current": {
+        "display_name": "Cilium",
+        "homepage_url": "https://cilium.io/",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Сеть, наблюдаемость и безопасность на основе eBPF",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://cilium.io/",
+        "repository_url": "https://github.com/cilium/cilium",
+        "cncf_status": "graduated",
+        "original_text": "eBPF-based Networking, Observability, and Security",
+        "fact_source": "https://cilium.io/",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cilium",
+            "homepage_url": "https://cilium.io/",
+            "repository_url": "https://github.com/cilium/cilium"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "network",
+          "category": "AI Native Infra",
+          "subcategory": "Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "container-network-interface-cni",
+      "source_name": "Container Network Interface (CNI)",
+      "current": {
+        "display_name": "Container Network Interface (CNI)",
+        "homepage_url": "https://www.cni.dev/",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Сетевой интерфейс контейнера — сеть для контейнеров Linux.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.cni.dev/",
+        "repository_url": "https://github.com/containernetworking/cni",
+        "cncf_status": "incubating",
+        "original_text": "Container Network Interface - networking for Linux containers",
+        "fact_source": "https://github.com/containernetworking/cni",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Container Network Interface (CNI)",
+            "homepage_url": "https://www.cni.dev/",
+            "repository_url": "https://github.com/containernetworking/cni"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        },
+        {
+          "category_id": "ai-native-infra",
+          "subcategory_id": "network",
+          "category": "AI Native Infra",
+          "subcategory": "Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "cumulus",
+      "source_name": "Cumulus",
+      "current": {
+        "display_name": "Cumulus",
+        "homepage_url": "https://www.nvidia.com/en-us/networking/ethernet-switching",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "NVIDIA сочетает в себе преимущества коммутаторов NVIDIA Spectrum, основанных на ведущей в отрасли технологии специализированных интегральных схем (ASIC).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.nvidia.com/en-us/networking/ethernet-switching",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "NVIDIA combines the benefits of NVIDIA Spectrum switches, based on industry-leading application-specific integrated circuit (ASIC) technology.",
+        "fact_source": "https://www.nvidia.com/en-us/networking/ethernet-switching/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Cumulus",
+            "homepage_url": "https://www.nvidia.com/en-us/networking/ethernet-switching",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "fd-io",
+      "source_name": "FD.io",
+      "current": {
+        "display_name": "FD.io",
+        "homepage_url": "https://fd.io/",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Зеркало базы кода VPP, размещенное по адресу git.fd.io.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://fd.io/",
+        "repository_url": "https://github.com/FDio/vpp",
+        "cncf_status": null,
+        "original_text": "Mirror of VPP code base hosted at git.fd.io.",
+        "fact_source": "https://github.com/FDio/vpp",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "FD.io",
+            "homepage_url": "https://fd.io/",
+            "repository_url": "https://github.com/FDio/vpp"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "flannel",
+      "source_name": "Flannel",
+      "current": {
+        "display_name": "Flannel",
+        "homepage_url": "https://github.com/flannel-io/flannel",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "flannel — сетевая ткань для контейнеров, разработанная для Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://github.com/flannel-io/flannel",
+        "repository_url": "https://github.com/flannel-io/flannel",
+        "cncf_status": null,
+        "original_text": "flannel is a network fabric for containers, designed for Kubernetes",
+        "fact_source": "https://github.com/flannel-io/flannel",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Flannel",
+            "homepage_url": "https://github.com/flannel-io/flannel",
+            "repository_url": "https://github.com/flannel-io/flannel"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "guardicore-centra",
+      "source_name": "Guardicore Centra",
+      "current": {
+        "display_name": "Guardicore Centra",
+        "homepage_url": "https://www.guardicore.com/cyber-security-platform",
+        "type": "платформа микросегментации и защиты рабочих нагрузок",
+        "summary_ru": "Guardicore Centra визуализирует связи между рабочими нагрузками и ограничивает допустимый сетевой обмен политиками микросегментации. Это помогает уменьшать зону распространения компрометации в центрах обработки данных и облачных средах.",
+        "role_ru": "",
+        "review_status": "reviewed"
+      },
+      "source": {
+        "homepage_url": "https://www.guardicore.com/cyber-security-platform",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "",
+        "fact_source": "https://www.guardicore.com/cyber-security-platform",
+        "source_kind": "unavailable",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Guardicore Centra",
+            "homepage_url": "https://www.guardicore.com/cyber-security-platform",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "isovalent",
+      "source_name": "Isovalent",
+      "current": {
+        "display_name": "Isovalent",
+        "homepage_url": "https://isovalent.com/",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Isoвалент предоставляет решения на базе Cilium и eBPF для безопасных, наблюдаемых и масштабируемых сетей Kubernetes, которым доверяют ведущие предприятия.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://isovalent.com/",
+        "repository_url": null,
+        "cncf_status": null,
+        "original_text": "Isovalent delivers Cilium-based, eBPF-powered solutions for secure, observable, and scalable Kubernetes networking, trusted by top enterprises.",
+        "fact_source": "https://isovalent.com/",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Isovalent",
+            "homepage_url": "https://isovalent.com/",
+            "repository_url": null
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kilo",
+      "source_name": "Kilo",
+      "current": {
+        "display_name": "Kilo",
+        "homepage_url": "https://kilo.squat.ai",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Kilo — это оверлейная мультиоблачная сеть, построенная на WireGuard и предназначенная для Kubernetes (k8s + wg = кг).",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kilo.squat.ai",
+        "repository_url": "https://github.com/squat/kilo",
+        "cncf_status": null,
+        "original_text": "Kilo is a multi-cloud network overlay built on WireGuard and designed for Kubernetes (k8s + wg = kg)",
+        "fact_source": "https://kilo.squat.ai",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kilo",
+            "homepage_url": "https://kilo.squat.ai",
+            "repository_url": "https://github.com/squat/kilo"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kube-ovn",
+      "source_name": "Kube-OVN",
+      "current": {
+        "display_name": "Kube-OVN",
+        "homepage_url": "https://kube-ovn.io",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Сетевая структура Kubernetes для предприятий, богатая функциями и простая в эксплуатации",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://kube-ovn.io",
+        "repository_url": "https://github.com/kubeovn/kube-ovn",
+        "cncf_status": "sandbox",
+        "original_text": "A Kubernetes Network Fabric for Enterprises that is Rich in Functions and Easy in Operations",
+        "fact_source": "https://kube-ovn.io",
+        "source_kind": "landscape",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kube-OVN",
+            "homepage_url": "https://kube-ovn.io",
+            "repository_url": "https://github.com/kubeovn/kube-ovn"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    },
+    {
+      "id": "kube-router",
+      "source_name": "Kube-router",
+      "current": {
+        "display_name": "Kube-router",
+        "homepage_url": "https://www.kube-router.io",
+        "type": "сетевое решение для облачных и контейнерных сред",
+        "summary_ru": "Kube-router — готовое решение для работы в сети Kubernetes.",
+        "role_ru": "",
+        "review_status": "source_based_machine_assisted"
+      },
+      "source": {
+        "homepage_url": "https://www.kube-router.io",
+        "repository_url": "https://github.com/cloudnativelabs/kube-router",
+        "cncf_status": null,
+        "original_text": "Kube-router, a turnkey solution for Kubernetes networking.",
+        "fact_source": "https://github.com/cloudnativelabs/kube-router",
+        "source_kind": "homepage_metadata",
+        "source_refs": [
+          {
+            "source_id": "cncf-landscape",
+            "commit": "50dbda00211607ce849502405f966cb729bca372",
+            "name": "Kube-router",
+            "homepage_url": "https://www.kube-router.io",
+            "repository_url": "https://github.com/cloudnativelabs/kube-router"
+          }
+        ]
+      },
+      "placements": [
+        {
+          "category_id": "runtime",
+          "subcategory_id": "cloud-native-network",
+          "category": "Runtime",
+          "subcategory": "Cloud Native Network",
+          "current_role_ru": null
+        }
+      ]
+    }
+  ]
+}
